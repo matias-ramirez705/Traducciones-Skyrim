@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/MCM-Helper/main/docs/config.schema.json",
+  "modName": "NPC Mining Yields Ore",
+  "displayName": "$NMYO_MODNAME",
+  "minMcmVersion": 13,
+  "cursorFillMode": "topToBottom",
+  "content": [
+    {
+      "id": "fYeildIntervalMin:Main",
+      "text": "$NMYO_INTERVALMIN",
+      "help": "$NMYO_INTERVALMINH",
+      "type": "slider",
+      "valueOptions": {
+        "min": 0.5,
+        "max": 10.0,
+        "step": 0.5,
+        "formatString": "{1}",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "id": "fYeildIntervalMax:Main",
+      "text": "$NMYO_INTERVALMAX",
+      "help": "$NMYO_INTERVALMAXH",
+      "type": "slider",
+      "valueOptions": {
+        "min": 3,
+        "max": 20.0,
+        "step": 0.5,
+        "formatString": "{1}",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "id": "iYeildMax:Main",
+      "text": "$NMYO_MAX",
+      "help": "$NMYO_MAXH",
+      "type": "slider",
+      "valueOptions": {
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "sourceType": "ModSettingInt"
+      }
+    }
+  ]
+}
