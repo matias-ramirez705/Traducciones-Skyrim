@@ -1,0 +1,443 @@
+[
+  {
+    "editor_id": "AlchFortifyPickpocket",
+    "form_id": "0003EB20|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AlchFortifyPickpocket",
+    "form_id": "0003EB20|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Security skill is increased by <mag>% for <dur> seconds.",
+    "string": "La habilidad de Seguridad aumenta en <mag>% durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchFortifyPickpocketConstantSelf",
+    "form_id": "0007A100|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchFortifyPickpocketConstantSelf",
+    "form_id": "0007A100|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Increases Security skill by <mag>%.",
+    "string": "Aumenta la habilidad de Seguridad en <mag>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocket01",
+    "form_id": "0007A115|Skyrim.esm",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocket02",
+    "form_id": "000AD473|Skyrim.esm",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocket03",
+    "form_id": "000AD474|Skyrim.esm",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocket04",
+    "form_id": "000BE012|Skyrim.esm",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocket05",
+    "form_id": "000BE013|Skyrim.esm",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocket06",
+    "form_id": "000BE014|Skyrim.esm",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchArmorFortifyPickpocketBase20_SSR",
+    "form_id": "02000868|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Security",
+    "string": "Fortalecer Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Collector25",
+    "form_id": "00018E6A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Collector",
+    "string": "Coleccionista ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Collector25",
+    "form_id": "00018E6A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 50% more likely to succeed at lockpicking and pickpocketing.",
+    "string": "Tienes un 50% más de probabilidad de éxito al abrir cerraduras y al robar de bolsillos.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Specialist30",
+    "form_id": "00051B1C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Specialist",
+    "string": "Especialista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Specialist30",
+    "form_id": "00051B1C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You recieve a 25% armor bonus while wearing a light armor chest piece, and your \r\ncarry weight is increased by 50.",
+    "string": "Recibes un bono de 25% de armadura mientras llevas una pieza de armadura ligera en el pecho, y tu capacidad de carga aumenta en 50.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Misdirection",
+    "form_id": "00058201|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Misdirection",
+    "string": "Dirección errónea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Misdirection",
+    "form_id": "00058201|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your maximum chance to succeed at pickpocketing is increased to 100% ",
+    "string": "Tu probabilidad máxima de éxito al robar de bolsillos se incrementa a 100%.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Cutpurse",
+    "form_id": "00058202|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Cutpurse",
+    "string": "Cortar bolsa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Cutpurse",
+    "form_id": "00058202|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 50% more likely to succeed when pickpocketing gold, gems, or jewelry. ",
+    "string": "Tienes un 50% más de probabilidad de éxito al robar oro, gemas o joyas.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_PracticedThief",
+    "form_id": "00058204|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Practiced Thief",
+    "string": "Ladrón Experimentado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_PracticedThief",
+    "form_id": "00058204|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are more likely to succeed when pickpocketing gems or jewelry.",
+    "string": "Tienes más probabilidades de éxito al robar gemas o joyas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_PerfectTouch",
+    "form_id": "00058205|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Perfect Touch",
+    "string": "Toque perfecto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_PerfectTouch",
+    "form_id": "00058205|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You can pickpocket equipped weapons, armor, and jewelry. ",
+    "string": "Puedes robar armas, armaduras y joyas equipadas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_TreasureHunter",
+    "form_id": "00058208|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Treasure Hunter",
+    "string": "Buscador de tesoros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_TreasureHunter",
+    "form_id": "00058208|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You have a chance to find valuable treasure in any chest. ",
+    "string": "Tienes la posibilidad de encontrar tesoros valiosos en cualquier cofre. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Locksmith",
+    "form_id": "00058209|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Locksmith",
+    "string": "Cerrajero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Locksmith",
+    "form_id": "00058209|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your lockpicks start closer to the opening position.",
+    "string": "Tus ganzúas comienzan más cerca de la posición de apertura. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_GoldenTouch",
+    "form_id": "0005820A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Golden Touch",
+    "string": "Toque dorado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_GoldenTouch",
+    "form_id": "0005820A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You find more gold when opening chests and picking pockets. ",
+    "string": "Encuentras más oro al abrir cofres y robar de bolsillos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Conditioning20",
+    "form_id": "00058F6D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Conditioning",
+    "string": "Condicionamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Conditioning20",
+    "form_id": "00058F6D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You gain 50% Health Regeneration while wearing a heavy armor chest piece, and your carry weight is increased by 80.",
+    "string": "Ganas un 50% de regeneración de salud mientras llevas una pieza de armadura pesada en el pecho, y tu capacidad de carga aumenta en 80.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_DeepPockets40",
+    "form_id": "00096590|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Deep Pockets",
+    "string": "Bolsillos Profundos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_DeepPockets40",
+    "form_id": "00096590|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your Carry Weight is increased by 50.",
+    "string": "Tu Capacidad de Carga aumenta en 50. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Collector00",
+    "form_id": "000BE124|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Collector",
+    "string": "Coleccionista ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Collector00",
+    "form_id": "000BE124|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 25% more likely to succeed at lockpicking and pickpocketing. Allows you to create lockpicks at a forge.",
+    "string": "Tienes un 25% más de probabilidad de éxito al abrir cerraduras y robar de bolsillos. Permite crear ganzúas en una forja.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_SleightofHand30",
+    "form_id": "000D79A0|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sleight of Hand",
+    "string": "Juego de Manos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_SleightofHand30",
+    "form_id": "000D79A0|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 50% more likely to succeed against targets who are not detecting you.",
+    "string": "Tienes un 50% más de probabilidad de éxito contra objetivos que no te detectan.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Locksmith00",
+    "form_id": "000F392A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Locksmith",
+    "string": "Cerrajero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Locksmith00",
+    "form_id": "000F392A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 25% better at picking locks.",
+    "string": "Eres 25% mejor abriendo cerraduras.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_DungeonDelver",
+    "form_id": "00105F26|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Dungeon Delver",
+    "string": "Explorador de Mazmorras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_DungeonDelver",
+    "form_id": "00105F26|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You find more rare loot in dungeons.",
+    "string": "Encuentras más botín raro en las mazmorras.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Poisoner30",
+    "form_id": "00105F28|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Poisoner",
+    "string": "Envenenador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_Poisoner30",
+    "form_id": "00105F28|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Poisons that you place in enemy pockets are 50% stronger.",
+    "string": "Los venenos que colocas en los bolsillos de los enemigos son un 50% más fuertes.  ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_QuickHands",
+    "form_id": "00106259|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Quick Hands",
+    "string": "Manos rápidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MAG_QuickHands",
+    "form_id": "00106259|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You can pick locks without being seen.",
+    "string": "Puedes abrir cerraduras sin ser visto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVPickpocket",
+    "form_id": "00000453|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "Security",
+    "string": "Seguridad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVPickpocket",
+    "form_id": "00000453|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "Security is the art of opening locks and picking pockets. Those who are skilled in Security can find hidden treasures, disarm an unaware target, and silently poison their foes. ",
+    "string": "La Seguridad es el arte de abrir cerraduras y robar de bolsillos. Quienes son hábiles en Seguridad pueden encontrar tesoros ocultos, desarmar a un objetivo desprevenido y envenenar silenciosamente a sus enemigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVLockpicking",
+    "form_id": "00000454|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "Hand to Hand",
+    "string": "Combate Cuerpo a Cuerpo ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVLockpicking",
+    "form_id": "00000454|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "Hand to Hand is the art of fighting with fist and claw. Those who are skilled in Hand to Hand can face armed opponents without a weapon. ",
+    "string": "El Combate Cuerpo a Cuerpo es el arte de pelear con puños y garras. Quienes son hábiles en Combate Cuerpo a Cuerpo pueden enfrentarse a oponentes armados sin necesidad de un arma.  ",
+    "status": "TranslationComplete"
+  }
+]

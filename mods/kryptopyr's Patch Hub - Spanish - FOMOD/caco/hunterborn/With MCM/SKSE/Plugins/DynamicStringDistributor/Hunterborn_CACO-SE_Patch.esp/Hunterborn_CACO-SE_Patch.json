@@ -1,0 +1,929 @@
+[
+  {
+    "editor_id": "CACO_GoatEye_RWS",
+    "form_id": "051FB129|Complete Alchemy & Cooking Overhaul.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Goat Eye",
+    "string": "Ojo de cabra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BearEyeball",
+    "form_id": "0600AA1E|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Bear",
+    "string": "Ojo de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_FoxEyeball",
+    "form_id": "0600AA1F|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Fox",
+    "string": "Ojo de zorro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedHareEye",
+    "form_id": "0600AA21|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Hare Eye",
+    "string": "Ojo de liebre pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedMammothEye",
+    "form_id": "0600AA23|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Mammoth Eye",
+    "string": "Ojo de mamut pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_WolfEyeball",
+    "form_id": "0600AA25|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Wolf",
+    "string": "Ojo de lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BearHeart",
+    "form_id": "0600AA27|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bear Heart",
+    "string": "Corazon de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_DeerHeart",
+    "form_id": "0600AA29|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Deer Heart",
+    "string": "Corazón de ciervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_GoatHeart",
+    "form_id": "0600AA2B|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Goat Heart",
+    "string": "Corazon de cabra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_SabrecatHeart",
+    "form_id": "0600AA2D|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Sabre Cat Heart",
+    "string": "Corazon de gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_WolfHeart",
+    "form_id": "0600AA2F|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Wolf Heart",
+    "string": "Corazon de lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_MammothHeart",
+    "form_id": "0600AA31|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Mammoth Heart",
+    "string": "Corazon de mamut",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BearTooth",
+    "form_id": "0600AA33|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bear Tooth",
+    "string": "Diente de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_CanineTooth",
+    "form_id": "0600AA35|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Canine Tooth",
+    "string": "Diente canino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_SabrecatClaws",
+    "form_id": "0600AA37|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Sabre Cat Claws",
+    "string": "Garras de gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_WolfClaws",
+    "form_id": "0600AA39|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Wolf Claws",
+    "string": "Garras de lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PowderedMudcrabChitin",
+    "form_id": "0600BFCC|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Powdered Mudcrab Chitin",
+    "string": "Quitina de cangrejo de barro en polvo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BullHorn",
+    "form_id": "0600CA98|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bull Horn",
+    "string": "Cuerno de toro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BoiledSkeeverTail",
+    "form_id": "0601CFA8|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Boiled Skeever Tail",
+    "string": "Cola de Skeever hervida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedScales",
+    "form_id": "0601CFA9|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Scales",
+    "string": "Escalas pulidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_CuredSkeeverHide",
+    "form_id": "0601CFAA|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Cured Skeever Hide",
+    "string": "Piel de Skeever curada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_LargeMudcrabChitin",
+    "form_id": "0601CFAB|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Large Mudcrab Chitin",
+    "string": "Quitina de cangrejo de barro grande",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_LargeBearClaws",
+    "form_id": "0601CFAC|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Large Bear Claws",
+    "string": "Grandes garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_FawlessSabrecatTooth",
+    "form_id": "0601CFAD|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Flawless Sabre Cat Tooth",
+    "string": "Diente de gato sable impecable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedSabrecatEye",
+    "form_id": "0601CFAE|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Sabre Cat Eye",
+    "string": "Ojo de gato sable pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_AntlersGreat",
+    "form_id": "0601CFAF|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Great Antlers",
+    "string": "Grandes astas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_AntlersDoe",
+    "form_id": "0601CFB0|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Doe Antlers",
+    "string": "Cornamenta de gama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_CharredHawkBeak",
+    "form_id": "0601CFB1|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Charred Hawk Beak",
+    "string": "Pico de halcón carbonizado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_DyedHawkFeathers",
+    "form_id": "0601CFB2|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Dyed Hawk Feathers",
+    "string": "Plumas de halcón teñidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_LargeSabrecatClaws",
+    "form_id": "0601DA7A|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Large Sabre Cat Claws",
+    "string": "Grandes garras de gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_FlawlessBearTooth",
+    "form_id": "0601DA7B|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Flawless Bear Tooth",
+    "string": "Diente de oso impecable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedWolfEye",
+    "form_id": "0601DA80|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Wolf Eye",
+    "string": "Ojo de lobo pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedFoxEye",
+    "form_id": "0601DA81|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Fox Eye",
+    "string": "Ojo de zorro pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedBearEye",
+    "form_id": "0601DA83|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Bear Eye",
+    "string": "Ojo de oso pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_HareEyeball",
+    "form_id": "0601DA85|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Hare",
+    "string": "Ojo de liebre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_MammothEyeball",
+    "form_id": "0601DA87|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Mammoth",
+    "string": "Ojo de mamut",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_TrollEyeball",
+    "form_id": "06029DC2|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Troll",
+    "string": "Ojo de trol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_WerewolfEyeball",
+    "form_id": "06029DC3|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Werewolf",
+    "string": "Ojo de hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_DragonEyeball",
+    "form_id": "06029DC5|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Dragon",
+    "string": "Ojo de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_WerewolfHeart",
+    "form_id": "06029DC7|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Werewolf Heart",
+    "string": "Corazon de hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_TrollHeart",
+    "form_id": "06029DC9|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Troll Heart",
+    "string": "Corazon de trol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_DragonHeart",
+    "form_id": "06029DCB|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Dragon Heart",
+    "string": "Corazon de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedTrollEye",
+    "form_id": "06029DD2|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Troll Eye",
+    "string": "Ojo de trol pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedWerewolfEye",
+    "form_id": "06029DD4|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Werewolf Eye",
+    "string": "Ojo de hombre lobo pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedDragonEye",
+    "form_id": "0602A339|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Dragon Eye",
+    "string": "Ojo de dragón pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Bonesap",
+    "form_id": "06035058|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bonesap",
+    "string": "Savia de huesos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BristlebackHeart",
+    "form_id": "06064A81|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bristleback Heart",
+    "string": "Corazon de tatabro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_BristlebackEyeball",
+    "form_id": "06064A83|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Eye of Bristleback",
+    "string": "Ojo de tatabro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_PolishedBristlebackEye",
+    "form_id": "0614DA06|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Bristleback Eye",
+    "string": "Ojo de tatabro pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_OilOfVitriol",
+    "form_id": "0625A252|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Oil of Vitriol",
+    "string": "Aceite de vitriolo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Panacea",
+    "form_id": "0625A254|Hunterborn.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Panacea",
+    "string": "Panacea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HB_PolishedGoatEye",
+    "form_id": "07000845|Hunterborn_CACO-SE_Patch.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Polished Goat Eye",
+    "string": "Ojo de cabra pulido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FrostbiteVenom",
+    "form_id": "000E41B8|Skyrim.esm",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Frostbite Venom",
+    "string": "Veneno congelador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_EdibleFlower",
+    "form_id": "06014226|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Edible Flower",
+    "string": "Flor comestible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_EdibleInsect",
+    "form_id": "06014228|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Edible Insect",
+    "string": "Insecto comestible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_EdibleMushroom",
+    "form_id": "0601422A|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Edible Mushroom",
+    "string": "Hongo comestible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_EdibleRoot",
+    "form_id": "0601422C|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Edible Root",
+    "string": "Raíz comestible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_EdibleBerry",
+    "form_id": "0601422E|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Edible Berry",
+    "string": "Baya comestible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Raw_Hare",
+    "form_id": "060147A2|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Raw Rabbit Meat",
+    "string": "Carne De Conejo Cruda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Raw_Mudcrab",
+    "form_id": "06014D22|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Raw Mudcrab Meat",
+    "string": "Carne cruda de cangrejo de barro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_FoxAppleStew",
+    "form_id": "06017E0B|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Fox Apple Stew",
+    "string": "Estofado de manzana y zorro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_MudcrabChowder",
+    "form_id": "06017E13|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Mudcrab Chowder",
+    "string": "Sopa de cangrejo de barro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_FoxHerbCutlet",
+    "form_id": "06017E2F|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Fox Herb Cutlet",
+    "string": "Chuleta De Hierbas De Zorro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_DragonStuffedRabbit",
+    "form_id": "06017E47|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Dragon Stuffed Rabbit",
+    "string": "Conejo relleno de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_BoiledMudcrab",
+    "form_id": "06017E4D|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Boiled Mudcrab",
+    "string": "Cangrejo de barro hervido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_MudcrabEgg",
+    "form_id": "06017E4F|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Mudcrab Egg Scramble",
+    "string": "Revuelto de huevos de cangrejo de barro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Chaurus",
+    "form_id": "06027CE6|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Chaurus Venom",
+    "string": "Veneno de Chaurus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Spider",
+    "form_id": "06027CE7|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Spider Venom",
+    "string": "Veneno de araña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Spider_Potent",
+    "form_id": "06027CEB|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Potent Spider Venom",
+    "string": "Potente veneno de araña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Spider_Virulent",
+    "form_id": "06027CEC|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Virulent Spider Venom",
+    "string": "Veneno de araña virulento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Spider_Deadly",
+    "form_id": "06027CEE|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Deadly Spider Venom",
+    "string": "Veneno de araña mortal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Chaurus_Potent",
+    "form_id": "06027CF0|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Potent Chaurus Venom",
+    "string": "Potente veneno de chauro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Chaurus_Virulent",
+    "form_id": "06027CF2|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Virulent Chaurus Venom",
+    "string": "Veneno Virulento de Chaurus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Venom_Chaurus_Deadly",
+    "form_id": "06027CF4|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Deadly Chaurus Venom",
+    "string": "Veneno mortal de Chaurus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Raw_Spider",
+    "form_id": "06029846|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Raw Spider Meat",
+    "string": "Carne de araña cruda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Raw_Dragon",
+    "form_id": "06029849|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Raw Dragon Meat",
+    "string": "Carne De Dragón Cruda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_SpiderSoup",
+    "form_id": "06029DB9|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Spider Soup",
+    "string": "Sopa de araña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_DragonSteak",
+    "form_id": "06029DBC|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Cooked Dragon Steak",
+    "string": "Filete de dragón cocido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_SpiderFry",
+    "form_id": "060314C4|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Spider Fry",
+    "string": "Araña frita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_BoiledSpiderPaste",
+    "form_id": "060314C5|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Boiled Spider Paste",
+    "string": "Pasta de araña hervida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_DragonHeartStew",
+    "form_id": "060314D1|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Dragon Heart Stew",
+    "string": "Estofado de corazón de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_DragonBloodPudding",
+    "form_id": "060314D4|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Fiery Dragon Stew",
+    "string": "Estofado de dragón ardiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_WyrmChips",
+    "form_id": "060314D7|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wyrm and Chips",
+    "string": "Wyrm y patatas fritas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_CarrotPotatoDragon",
+    "form_id": "06031A49|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Carrot, Potato, Dragon",
+    "string": "Zanahoria, Patata, Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_TenDragons",
+    "form_id": "0603FD68|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Ten Dragons Tea",
+    "string": "Té de los diez dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_Juniper",
+    "form_id": "060402D7|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Juniper Tea",
+    "string": "Té de enebro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_Lavender",
+    "form_id": "060402DA|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Lavender Tea",
+    "string": "Té de lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_MountainFlower",
+    "form_id": "060402DC|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Mountain Flower Tea",
+    "string": "Té de flores de montaña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_MoonDance",
+    "form_id": "060402DE|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Moon Dance Tea",
+    "string": "Té de danza de la luna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_NirnSpring",
+    "form_id": "060402E0|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Nirn Spring Tea",
+    "string": "Té de primavera Nirn",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_Snowberry",
+    "form_id": "060402E2|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Snowberry Tea",
+    "string": "Té de bayas de nieve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Tea_WheatBoon",
+    "form_id": "060402E4|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wheat Boon Tea",
+    "string": "Té de bendición de trigo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_EdibleBerryBunch",
+    "form_id": "060C4E31|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Bunch of Berries",
+    "string": "Racimo de bayas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Teabag_HighKingsStew",
+    "form_id": "060ED667|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "High King's Stew",
+    "string": "Estofado del Gran Rey",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Teabag_RarebitRagout",
+    "form_id": "060ED66A|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Rarebit Ragout",
+    "string": "Ragú de Rarebit",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Teabag_SpiderSurprise",
+    "form_id": "060ED66E|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Spider Surprise",
+    "string": "Sorpresa de araña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Teabag_FishCrabSauce",
+    "form_id": "060ED674|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Fish with Crab Sauce",
+    "string": "Pescado Con Salsa De Cangrejo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Teabag_MorthalMudders",
+    "form_id": "060ED676|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Morthal Mudders",
+    "string": "Mudders mortales",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Food_Teabag_FlamingDragon",
+    "form_id": "060F2785|Hunterborn.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Flaming Dragon",
+    "string": "Dragón llameante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HB_CACO_FoodMeatJerkyHare_ExtraFood",
+    "form_id": "07000802|Hunterborn_CACO-SE_Patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Rabbit Jerky",
+    "string": "Cecina de conejo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HB_CACO_FoodMeatDragonRawPortion",
+    "form_id": "07000803|Hunterborn_CACO-SE_Patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Raw Dragon Steak",
+    "string": "Filete De Dragón Crudo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HB_CACO_FoodMeatDragonCookedWhole",
+    "form_id": "0700080C|Hunterborn_CACO-SE_Patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Cooked Dragon",
+    "string": "Dragón cocido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_DS_Hunterborn",
+    "form_id": "06003367|Hunterborn.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Hunterborn",
+    "string": "Cazador de nacimiento",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "editor_id": "RPGUI_BestiaryAddEntryOnTalkFaction",
+    "form_id": "05000803|Dragonborns Bestiary.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Bestiary Add Entry OnTalk",
+    "string": "Bestiary Add Entry OnTalk",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RPGUI_BestiaryAddEntryOnDeathUnique",
+    "form_id": "05000804|Dragonborns Bestiary.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Bestiary Add Entry OnDeath Unique",
+    "string": "Bestiary Add Entry OnDeath Unique",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HelpBestiaryShort",
+    "form_id": "05000E06|Dragonborns Bestiary.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The Codex gathers what you discover across five pages: Codex, Bestiary, Biographia, Atlas, and Factionarium. Select a category and an entry, then open its description to read more. Stars mark unread entries and clear after two seconds of reading.",
+    "string": "El códice reúne todo lo que descubres en cinco páginas: Códice, Bestiario, Biografía, Atlas y Faccionario. Selecciona una categoría y una entrada; después, abre su descripción para leer más. Las estrellas indican las entradas no leídas y desaparecen tras dos segundos de lectura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HelpBestiaryShort",
+    "form_id": "05000E06|Dragonborns Bestiary.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Codex",
+    "string": "Códice",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HelpBestiaryLong",
+    "form_id": "05000E07|Dragonborns Bestiary.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The Codex gathers what you discover across five pages. Codex records lore and other knowledge; Bestiary describes creatures; Biographia records notable people; Atlas records places; and Factionarium records factions. Exploring, talking, reading, completing quests, and encountering creatures can unlock entries. \n\nSelect a category, then an entry. Open its description to read more. Stars mark unread entries and clear after two seconds of reading. Category and page stars indicate that unread entries remain within them. The unread filter shows only unread entries. Search matches entry names and category names.\n\n Bestiary entries can show loot, resistances, weaknesses, and kill, summon, or transformation counters. Other pages can show a short note. The Legend explains the resistance icons and frames. Variants and associated entries appear beneath the image. Unlocked related entries appear below the description; selecting one opens that entry.\n\n On keyboard, Left and Right change pages, Enter selects, E opens or closes the description, Q and R change variants, U toggles the unread filter, Space starts search, and L opens the Legend. Use the mouse wheel or Page Up and Page Down to scroll text.\n\n On controller, LT and RT change pages, the left stick navigates the list, A selects, X opens or closes the description, and LB and RB change variants. The right stick scrolls the short note or description, then moves through related entries at the bottom. Moving up from the first related entry clears its selection and returns to the description. Click the left stick to toggle unread entries and the right stick to open the Legend. Search uses Space and keyboard text input.",
+    "string": "El Códice reúne lo que descubres a lo largo de cinco páginas. El Códice registra historias y otros conocimientos; el Bestiario describe criaturas; la Biografía registra personas destacadas; el Atlas registra lugares; y el Faccionario registra facciones. Explorar, hablar, leer, completar misiones y encontrarte con criaturas puede desbloquear entradas.\n\nSelecciona una categoría y luego una entrada. Abre su descripción para leer más. Las estrellas marcan las entradas no leídas y desaparecen después de dos segundos de lectura. Las estrellas de las categorías y páginas indican que aún contienen entradas no leídas. El filtro de no leídas muestra únicamente las entradas que no has leído. La búsqueda encuentra coincidencias en los nombres de las entradas y las categorías.\n\nLas entradas del Bestiario pueden mostrar botín, resistencias, debilidades y contadores de muertes, invocaciones o transformaciones. Las demás páginas pueden mostrar una nota breve. La Leyenda explica los iconos y los marcos de resistencia. Las variantes y las entradas asociadas aparecen debajo de la imagen. Las entradas relacionadas desbloqueadas aparecen debajo de la descripción; selecciona una para abrirla.\n\nEn el teclado, Izquierda y Derecha cambian de página, Enter selecciona, E abre o cierra la descripción, Q y R cambian las variantes, U activa o desactiva el filtro de no leídas, Espacio inicia la búsqueda y L abre la Leyenda. Usa la rueda del ratón o Re Pág y Av Pág para desplazarte por el texto.\n\nEn el mando, LT y RT cambian de página, el stick izquierdo navega por la lista, A selecciona, X abre o cierra la descripción y LB y RB cambian las variantes. El stick derecho desplaza la nota breve o la descripción y luego permite recorrer las entradas relacionadas de la parte inferior. Al subir desde la primera entrada relacionada, se cancela su selección y se vuelve a la descripción. Haz clic en el stick izquierdo para activar o desactivar las entradas no leídas y en el stick derecho para abrir la Leyenda. La búsqueda utiliza Espacio y la introducción de texto con el teclado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HelpBestiaryLong",
+    "form_id": "05000E07|Dragonborns Bestiary.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Codex",
+    "string": "Códice",
+    "status": "TranslationComplete"
+  }
+]

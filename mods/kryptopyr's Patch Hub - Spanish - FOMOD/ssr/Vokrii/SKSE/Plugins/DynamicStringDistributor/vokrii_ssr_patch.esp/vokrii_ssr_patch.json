@@ -1,0 +1,857 @@
+[
+  {
+    "editor_id": "VKR_Sne_ShadowWarrior_Spell_ProcOnSelf",
+    "form_id": "00026D79|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Shadow Warrior Invisibility",
+    "string": "Invisibilidad de guerrero sombrío",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery2_Perk_WasLightFingers2",
+    "form_id": "00018E6A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Pickpocket Mastery",
+    "string": "Dominio del carterista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery2_Perk_WasLightFingers2",
+    "form_id": "00018E6A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing odds increased by 40%.",
+    "string": "Las probabilidades de robo aumentan un 40%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery3_Perk_WasLightFingers3",
+    "form_id": "00018E6B|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Pickpocket Mastery",
+    "string": "Dominio del carterista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery3_Perk_WasLightFingers3",
+    "form_id": "00018E6B|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing odds increased by 60%.",
+    "string": "Las probabilidades de robo aumentan un 60%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery4_Perk_WasLightFingers4",
+    "form_id": "00018E6C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Pickpocket Mastery",
+    "string": "Dominio del carterista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery4_Perk_WasLightFingers4",
+    "form_id": "00018E6C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing odds increased by 80%.",
+    "string": "Las probabilidades de robo aumentan un 80%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery5_Perk_WasLightFingers5",
+    "form_id": "00018E6D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Pickpocket Mastery",
+    "string": "Dominio del carterista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_old_PickpocketMastery5_Perk_WasLightFingers5",
+    "form_id": "00018E6D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing odds increased by 100%.",
+    "string": "Las probabilidades de robo aumentan un 100%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Lia_050_LightArmorTraining_Perk_WasUnhindered",
+    "form_id": "00051B1C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Light Armor Training",
+    "string": "Entrenamiento en Armadura Ligera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Lia_050_LightArmorTraining_Perk_WasUnhindered",
+    "form_id": "00051B1C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Light Armor weighs nothing and doesn't slow you down when worn, and carry weight is increased by 50.",
+    "string": "La armadura ligera no pesa nada y no te ralentiza cuando la usas, y la capacidad de carga aumenta en 50.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_070_Trickster_Perk_WasMisdirection",
+    "form_id": "00058201|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Trickster",
+    "string": "Embaucador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_070_Trickster_Perk_WasMisdirection",
+    "form_id": "00058201|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Can pickpocket equipped weapons, necklaces and rings. Maximum pickpocket chance is increased to 95%.",
+    "string": "Puede robar armas, collares y anillos equipados. La probabilidad máxima de robo aumenta al 95%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_030_Oblivious_Perk_WasNightThief",
+    "form_id": "00058202|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Oblivious",
+    "string": "Inadvertido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_030_Oblivious_Perk_WasNightThief",
+    "form_id": "00058202|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing odds increased by 25% if the target is not detecting you. Maximum pickpocket chance is increased to 85%.",
+    "string": "Las probabilidades de robo aumentan en un 25 % si el objetivo no te detecta. La probabilidad máxima de robo aumenta al 85%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_020_Cutpurse_Perk_WasCutpurse",
+    "form_id": "00058204|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Cutpurse",
+    "string": "Cortar bolsa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_020_Cutpurse_Perk_WasCutpurse",
+    "form_id": "00058204|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Odds of pickpocketing gold, keys, gems and jewelry increased by 50%. Maximum pickpocket chance is increased to 80%.",
+    "string": "Las probabilidades de robar oro, llaves, gemas y joyas aumentaron en un 50%. La probabilidad máxima de robo aumenta al 80%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_100_PerfectTouch_Perk_WasPerfectTouch",
+    "form_id": "00058205|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Perfect Touch",
+    "string": "Toque perfecto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_100_PerfectTouch_Perk_WasPerfectTouch",
+    "form_id": "00058205|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Can pickpocket equipped items.  Maximum pickpocket chance is increased to 100%.",
+    "string": "Puede robar artículos equipados. La probabilidad máxima de robo aumenta al 100%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_080_LuckyGuess_Perk_WasLocksmith",
+    "form_id": "00058208|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lucky Guess",
+    "string": "Adivinanza Afortunada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_080_LuckyGuess_Perk_WasLocksmith",
+    "form_id": "00058208|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pick starts much closer to the lock opening position.",
+    "string": "La selección comienza mucho más cerca de la posición de apertura de la cerradura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Unbreakable",
+    "form_id": "00058209|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Master of Locks",
+    "string": "Maestro de cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Unbreakable",
+    "form_id": "00058209|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You can bypass lock mechanisms of Adept quality or lower without picking them or using a key.  Lockpicks never break.",
+    "string": "Puede omitir los mecanismos de bloqueo de calidad Adept o inferior sin necesidad de forzarlos ni utilizar una llave. Las ganzúas nunca se rompen.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Unbreakable",
+    "form_id": "00058209|Skyrim.esm",
+    "index": 2,
+    "type": "PERK EPF2",
+    "original": "Pick",
+    "string": "Elegir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Unbreakable",
+    "form_id": "00058209|Skyrim.esm",
+    "index": 2,
+    "type": "PERK EPF2",
+    "original": "Bypass",
+    "string": "Derivación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_020_Looter_Perk_WasGoldenTouch",
+    "form_id": "0005820A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Looter",
+    "string": "Saqueador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_020_Looter_Perk_WasGoldenTouch",
+    "form_id": "0005820A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "In most dungeons, chests contain up to 100 more gold and many other containers contain up to 10 more gold.",
+    "string": "En la mayoría de las mazmorras, los cofres contienen hasta 100 más de oro y muchos otros contenedores contienen hasta 10 más de oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_060_LightFoot_Perk_WasLightFoot",
+    "form_id": "0005820C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Light Foot",
+    "string": "Pie Ligero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_060_LightFoot_Perk_WasLightFoot",
+    "form_id": "0005820C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You won't trigger pressure plates.",
+    "string": "No activarás las placas de presión.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_020_SneakAttack_Perk_WasBackstab",
+    "form_id": "00058210|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sneak Attack",
+    "string": "Ataque Silencioso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_020_SneakAttack_Perk_WasBackstab",
+    "form_id": "00058210|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Sneak attacks with one-handed weapons deal 100% more damage.",
+    "string": "Los ataques sigilosos con armas de una mano causan un 100% más de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_030_SilentMovement1_Perk_WasMuffledMovement",
+    "form_id": "00058213|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Silent Movement",
+    "string": "Movimiento silencioso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_030_SilentMovement1_Perk_WasMuffledMovement",
+    "form_id": "00058213|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Noise from clothing and light armor is reduced up to 25%.  Wearing heavy armor reduces this effect.",
+    "string": "El ruido de la ropa y la armadura ligera se reduce hasta un 25%. Usar una armadura pesada reduce este efecto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_090_ShadowWarrior_Perk_WasShadowWarrior",
+    "form_id": "00058214|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Shadow Warrior",
+    "string": "Guerrero sombrío",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_090_ShadowWarrior_Perk_WasShadowWarrior",
+    "form_id": "00058214|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Entering sneak mode (5 second cooldown) or performing a silent roll in combat briefly makes you invisible, forcing opponents to search for you.",
+    "string": "Entrar en modo sigiloso (con un tiempo de recarga de 5 segundos) o realizar un giro silencioso en combate te hace brevemente invisible, obligando a los oponentes a buscarte. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Hea_050_HeavyArmorTraining_Perk_WasConditioning",
+    "form_id": "00058F6D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Heavy Armor Training",
+    "string": "Entrenamiento en Armadura Pesada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Hea_050_HeavyArmorTraining_Perk_WasConditioning",
+    "form_id": "00058F6D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Heavy Armor weighs nothing and doesn't slow you down when worn.",
+    "string": "La armadura pesada no pesa nada y no te ralentiza cuando la usas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_050_ExtraPockets_Perk_WasHiddenPockets",
+    "form_id": "00096590|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Extra Pockets",
+    "string": "Bolsillos adicionales",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_050_ExtraPockets_Perk_WasHiddenPockets",
+    "form_id": "00096590|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Carrying capacity is increased by 100 points.",
+    "string": "La capacidad de carga se incrementa en 100 puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_000_PickpocketMastery_Perk_WasLightFingers1",
+    "form_id": "000BE124|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Pickpocket Mastery",
+    "string": "Dominio del carterista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_000_PickpocketMastery_Perk_WasLightFingers1",
+    "form_id": "000BE124|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing odds increased by 0.5% per level of Pickpocket.",
+    "string": "Las probabilidades de carterismo aumentaron un 0,5 % por nivel de carterista.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery2_Perk_WasLocks2",
+    "form_id": "000BE125|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lockpicking Mastery",
+    "string": "Dominio de abrir cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery2_Perk_WasLocks2",
+    "form_id": "000BE125|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Locks up to Apprentice level are easier to pick.",
+    "string": "Las cerraduras hasta el nivel de Aprendiz son más fáciles de desbloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_000_SneakMastery_Perk_WasStealth1",
+    "form_id": "000BE126|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sneak Mastery",
+    "string": "Maestría en Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_000_SneakMastery_Perk_WasStealth1",
+    "form_id": "000BE126|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 0.5% harder to detect when sneaking per level of Sneak.",
+    "string": "Eres un 0.5% más difícil de detectar al agacharte por cada nivel de Sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_old_SneakMastery2_Perk_WasStealth2",
+    "form_id": "000C07C6|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sneak Mastery",
+    "string": "Maestría en Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_old_SneakMastery2_Perk_WasStealth2",
+    "form_id": "000C07C6|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 15% harder to detect when sneaking.",
+    "string": "Eres un 15% más difícil de detectar al agacharte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_old_SneakMastery4_Perk_WasStealth4",
+    "form_id": "000C07C8|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sneak Mastery",
+    "string": "Maestría en Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_old_SneakMastery4_Perk_WasStealth4",
+    "form_id": "000C07C8|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 25% harder to detect when sneaking.",
+    "string": "Eres un 25% más difícil de detectar al agacharte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_old_SneakMastery5_Perk_WasStealth5",
+    "form_id": "000C07C9|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sneak Mastery",
+    "string": "Maestría en Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_old_SneakMastery5_Perk_WasStealth5",
+    "form_id": "000C07C9|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 30% harder to detect when sneaking.",
+    "string": "Eres un 30% más difícil de detectar al agacharte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery3_Perk_WasLocks3",
+    "form_id": "000C3680|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lockpicking Mastery",
+    "string": "Dominio de abrir cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery3_Perk_WasLocks3",
+    "form_id": "000C3680|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Locks up to Adept level are easier to pick.",
+    "string": "Las cerraduras hasta el nivel de Adepto son más fáciles de desbloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery4_Perk_WasLocks4",
+    "form_id": "000C3681|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lockpicking Mastery",
+    "string": "Dominio de abrir cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery4_Perk_WasLocks4",
+    "form_id": "000C3681|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Locks up to Expert level are easier to pick.",
+    "string": "Las cerraduras hasta el nivel de Experto son más fáciles de desbloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery5_Perk_WasLocks5",
+    "form_id": "000C3682|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lockpicking Mastery",
+    "string": "Dominio de abrir cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_old_LockpickingMastery5_Perk_WasLocks5",
+    "form_id": "000C3682|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Locks up to Master level are easier to pick.",
+    "string": "Las cerraduras hasta el nivel de Maestro son más fáciles de desbloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_090_MasterThief_Perk_WasKeymaster",
+    "form_id": "000D79A0|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Master Thief",
+    "string": "Ladrón maestro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_090_MasterThief_Perk_WasKeymaster",
+    "form_id": "000D79A0|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Pickpocketing a character automatically steals all of their gold, with no chance of detection.",
+    "string": "Robar a un personaje roba automáticamente todo su oro, sin posibilidad de ser detectado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_000_LockpickingMastery_Perk_WasLocks1",
+    "form_id": "000F392A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lockpicking Mastery",
+    "string": "Dominio de abrir cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_000_LockpickingMastery_Perk_WasLocks1",
+    "form_id": "000F392A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Locks are 1% easier to pick per level of Lockpicking. Allows you to create lockpicks at a forge.",
+    "string": "Las cerraduras son un 1% más fáciles de abrir por nivel de Lockpicking. Te permite crear ganzúas en una forja.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_040_DeadlyAim_Perk_WasDeadlyAim",
+    "form_id": "001036F0|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Deadly Aim",
+    "string": "Apunte Mortal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_040_DeadlyAim_Perk_WasDeadlyAim",
+    "form_id": "001036F0|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Sneak attacks with bows deal 50% more damage.",
+    "string": "Los ataques sigilosos con arcos causan un 50% más de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_030_SilentRoll1_Perk_WasSilentRoll",
+    "form_id": "00105F23|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Silent Roll",
+    "string": "Voltereta silenciosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_030_SilentRoll1_Perk_WasSilentRoll",
+    "form_id": "00105F23|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Sprinting while sneaking executes a silent forward roll for 15 Stamina.",
+    "string": "Correr mientras te agachas ejecuta un giro silencioso hacia adelante que consume 15 de Estamina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_030_SilentMovement2_Perk_WasSilence",
+    "form_id": "00105F24|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Silent Movement",
+    "string": "Movimiento silencioso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_030_SilentMovement2_Perk_WasSilence",
+    "form_id": "00105F24|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Noise from clothing or light armor is reduced by 50%.  Noise from heavy armor is reduced up to 30%.",
+    "string": "El ruido de la ropa o armadura ligera se reduce en un 50%. El ruido del blindaje pesado se reduce hasta un 30%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_060_TreasureHunter_Perk_WasTreasureHunter",
+    "form_id": "00105F26|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Treasure Hunter",
+    "string": "Cazador de Tesoros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_060_TreasureHunter_Perk_WasTreasureHunter",
+    "form_id": "00105F26|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "In most dungeons, regular chests are 50% more likely to contain an additional weapon or armor piece.",
+    "string": "En la mayoría de las mazmorras, los cofres regulares tienen un 50% más de probabilidades de contener un arma o pieza de armadura adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_040_Poisoned_Perk_WasPoisoned",
+    "form_id": "00105F28|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Poisoned",
+    "string": "Envenenado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Pic_040_Poisoned_Perk_WasPoisoned",
+    "form_id": "00105F28|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Silently harm people by placing poisons in their pockets while pickpocketing. Maximum pickpocket chance is increased to 90%.",
+    "string": "Daña silenciosamente a las personas colocando venenos en sus bolsillos mientras roban. La probabilidad máxima de robo aumenta al 90%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_080_QuickHands_Perk_WasQuickHands",
+    "form_id": "00106259|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Quick Hands",
+    "string": "Manos rápidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_080_QuickHands_Perk_WasQuickHands",
+    "form_id": "00106259|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Able to pick locks without others realizing that you are committing a crime.",
+    "string": "Capaz de abrir cerraduras sin que los demás se den cuenta de que estás cometiendo un delito.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_050_WaxKey_Perk_WasWaxKey",
+    "form_id": "00107830|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Wax Key",
+    "string": "Llave de cera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_050_WaxKey_Perk_WasWaxKey",
+    "form_id": "00107830|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Picking a lock gives you a copy of its key if it has one. Allows you to craft lockpicks more efficiently.",
+    "string": "Al abrir una cerradura, obtendrás una copia de su llave, si la tiene. Le permite crear ganzúas de manera más eficiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_070_DungeonMaster_Perk",
+    "form_id": "0303173E|Vokrii - Minimalistic Perks of Skyrim.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Dungeon Master",
+    "string": "Amo de la mazmorra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Loc_070_DungeonMaster_Perk",
+    "form_id": "0303173E|Vokrii - Minimalistic Perks of Skyrim.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Most traps deal half damage to you, and five times as much damage to others.",
+    "string": "La mayoría de las trampas te causan la mitad de daño y cinco veces más daño a los demás.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_090_FogOfWar_Perk",
+    "form_id": "03302DBE|Vokrii - Minimalistic Perks of Skyrim.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Fog of War",
+    "string": "Niebla de la guerra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "VKR_Sne_090_FogOfWar_Perk",
+    "form_id": "03302DBE|Vokrii - Minimalistic Perks of Skyrim.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 25% harder to detect by opponents in combat.",
+    "string": "Eres un 25% más difícil de detectar por tus oponentes en combate.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_Camouflage_040",
+    "form_id": "0200086C|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Camouflaged",
+    "string": "Camuflado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_Camouflage_040",
+    "form_id": "0200086C|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Wearing a full set of dark armor or clothing will make you harder to detect at night and when indoors.",
+    "string": "Usar un conjunto completo de armadura o ropa oscura hará que sea más difícil detectarte por la noche y cuando estés en interiores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_NimbleFingers_030",
+    "form_id": "02000D63|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Nimble Fingers",
+    "string": "Prestidigitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_NimbleFingers_030",
+    "form_id": "02000D63|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You can bypass lock mechanisms of Novice quality without picking them or using a key.  You can disarm certain traps.",
+    "string": "Puede evitar los mecanismos de bloqueo de calidad principiante sin necesidad de forzarlos ni utilizar una llave. Puedes desactivar ciertas trampas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_NimbleFingers_030",
+    "form_id": "02000D63|stealth skills rebalanced.esp",
+    "index": 2,
+    "type": "PERK EPF2",
+    "original": "Pick",
+    "string": "Elegir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_NimbleFingers_030",
+    "form_id": "02000D63|stealth skills rebalanced.esp",
+    "index": 2,
+    "type": "PERK EPF2",
+    "original": "Bypass",
+    "string": "Derivación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_DerelictLocks_050",
+    "form_id": "02000D64|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Derelict Locks",
+    "string": "Cerraduras abandonadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_DerelictLocks_050",
+    "form_id": "02000D64|stealth skills rebalanced.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Locks in dungeons and uninhabited areas are significantly easier to pick.",
+    "string": "Las cerraduras de mazmorras y zonas deshabitadas son mucho más fáciles de abrir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_ShadowsEmbrace_080",
+    "form_id": "04000800|vokrii_ssr_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Shadow's Embrace",
+    "string": "El abrazo de la sombra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SSR_ShadowsEmbrace_080",
+    "form_id": "04000800|vokrii_ssr_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Reduces your visibility to opponents, allowing you to blend into your surroundings and remain concealed when sneaking in lighter areas.",
+    "string": "Reduce tu visibilidad ante los oponentes, permitiéndote mezclarte con tu entorno y permanecer oculto cuando te escabulles en áreas más claras.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVPickpocket",
+    "form_id": "00000453|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "Pickpocket",
+    "string": "Robo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVPickpocket",
+    "form_id": "00000453|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "The stealthy art of picking an unsuspecting target's pockets. The Pickpocket skill increases the chance to steal items without getting caught.",
+    "string": "El arte sigiloso de robar los bolsillos de un objetivo desprevenido. La habilidad de Robo aumenta la probabilidad de robar objetos sin ser atrapado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVLockpicking",
+    "form_id": "00000454|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "Lockpicking",
+    "string": "Abrir cerraduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVLockpicking",
+    "form_id": "00000454|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "The art of Lockpicking is used to open locked doors and containers. The Lockpicking skill enables you to open locks more easily.",
+    "string": "El arte de Lockpicking se utiliza para abrir puertas y contenedores cerrados con llave. La habilidad Lockpicking te permite abrir cerraduras más fácilmente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVSneak",
+    "form_id": "00000455|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "Sneak",
+    "string": "Discreción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVSneak",
+    "form_id": "00000455|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "Sneaking is the art of moving undetected. The Sneak skill makes you harder to be seen or heard while sneaking.",
+    "string": "El sigilo es el arte de moverse sin ser detectado. La habilidad de sigilo hace que sea más difícil que te vean o te escuchen mientras te mueves sigilosamente.",
+    "status": "TranslationComplete"
+  }
+]

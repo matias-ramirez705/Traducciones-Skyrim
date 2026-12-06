@@ -1,0 +1,1343 @@
+[
+  {
+    "editor_id": "_M_MissiveBoard_MidwoodIsle",
+    "form_id": "07000800|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Missive Board",
+    "string": "Tablón de encargos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MidwoodIsle",
+    "form_id": "05000801|Midwood Isle.esp",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Midwood Isle",
+    "string": "Isla Midwood",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MidwoodIsleMiscBountyVampiresStartTopic",
+    "form_id": "050F5CEA|Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Are there any bounties available?",
+    "string": "¿Hay alguna recompensa disponible?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050F5CEB|Midwood Isle.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "We've received word that a vampire clan attacked a local farmer's shack and turned it into their lair.",
+    "string": "Hemos recibido noticias de que un clan de vampiros atacó la choza de un granjero local y la convirtió en su guarida.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050F5CEB|Midwood Isle.esp",
+    "index": 3,
+    "type": "INFO NAM1",
+    "original": "We need someone to go and deal with their leader.",
+    "string": "Necesitamos a alguien que vaya y se ocupe de su líder.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillAnimalRewardTopic",
+    "form_id": "07000804|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
+    "string": "<Alias=Dungeon> ha sido despejado, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrLowRewardTopic",
+    "form_id": "07000805|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveWildernessRewardTopic",
+    "form_id": "07000806|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrMedRewardTopic",
+    "form_id": "07000807|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrHighRewardTopic",
+    "form_id": "07000808|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherInnRewardTopic",
+    "form_id": "07000809|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you needed.",
+    "string": "Tengo el <Alias=Item> que necesitabas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemLowRewardTopic",
+    "form_id": "0700080A|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemMedRewardTopic",
+    "form_id": "0700080B|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemHighRewardTopic",
+    "form_id": "0700080C|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterLowAcceptTopic",
+    "form_id": "0700080D|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterLowDeliverTopic",
+    "form_id": "0700080E|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponLowAcceptTopic",
+    "form_id": "0700080F|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponLowDeliverTopic",
+    "form_id": "07000810|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreLowRewardTopic",
+    "form_id": "07000811|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreMedRewardTopic",
+    "form_id": "07000812|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreHighRewardTopic",
+    "form_id": "07000813|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreVeryHighRewardTopic",
+    "form_id": "07000814|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterMedAcceptTopic",
+    "form_id": "07000815|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterMedDeliverTopic",
+    "form_id": "07000816|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterHighAcceptTopic",
+    "form_id": "07000817|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterHighDeliveryTopic",
+    "form_id": "07000818|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponMedAcceptTopic",
+    "form_id": "07000819|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponMedDeliveryTopic",
+    "form_id": "0700081A|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponHighAcceptTopic",
+    "form_id": "0700081B|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponHighDeliveryTopic",
+    "form_id": "0700081C|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillBanditRewardTopic",
+    "form_id": "0700081D|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The leader of <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El líder de <Alias=Dungeon> está muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillGiantRewardTopic",
+    "form_id": "0700081E|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The giant at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El gigante de <Alias=Dungeon> está muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillDragonRewardTopic",
+    "form_id": "0700081F|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The dragon at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El dragón de <Alias=Dungeon> está muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveHideoutRewardTopic",
+    "form_id": "07000820|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveRuinsRewardTopic",
+    "form_id": "07000821|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackFugitiveRewardTopic",
+    "form_id": "07000828|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The fugitive is dead. I'm here for the bounty.",
+    "string": "El fugitivo está muerto. Estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackVampireRewardTopic",
+    "form_id": "07000829|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The vampire terrorizing <Alias=Hold> is dead.",
+    "string": "El vampiro que aterrorizaba <Alias=Hold> está muerto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackThiefRewardTopic",
+    "form_id": "0700082A|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionLowAcceptTopic",
+    "form_id": "0700082B|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionLowDeliverTopic",
+    "form_id": "0700082D|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionHighAcceptTopic",
+    "form_id": "0700082E|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionMedAcceptTopic",
+    "form_id": "0700082F|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionHighDeliveryTopic",
+    "form_id": "07000831|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionMedDeliveryTopic",
+    "form_id": "07000833|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillAnimal",
+    "form_id": "0700088C|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata algunas cosas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillAnimal",
+    "form_id": "0700088C|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillAnimal",
+    "form_id": "0700088C|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillAnimal",
+    "form_id": "0700088C|Missives - Midwood Isle.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrLow",
+    "form_id": "0700088D|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Common Ingredients",
+    "string": "Reúne algunos ingredientes comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrLow",
+    "form_id": "0700088D|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodIngrLow>/<Global=_M_GlobalTotalMidwoodIngrLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodIngrLow>/<Global=_M_GlobalTotalMidwoodIngrLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrLow",
+    "form_id": "0700088D|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveWilderness",
+    "form_id": "0700088E|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupéralo de la naturaleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveWilderness",
+    "form_id": "0700088E|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveWilderness",
+    "form_id": "0700088E|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrMed",
+    "form_id": "0700088F|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Uncommon Ingredients",
+    "string": "Reúne algunos ingredientes poco comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrMed",
+    "form_id": "0700088F|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodIngrMed>/<Global=_M_GlobalTotalMidwoodIngrMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodIngrMed>/<Global=_M_GlobalTotalMidwoodIngrMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrMed",
+    "form_id": "0700088F|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrHigh",
+    "form_id": "07000890|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Rare Ingredients",
+    "string": "Reúne algunos ingredientes raros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrHigh",
+    "form_id": "07000890|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodIngrHigh>/<Global=_M_GlobalTotalMidwoodIngrHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodIngrHigh>/<Global=_M_GlobalTotalMidwoodIngrHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherIngrHigh",
+    "form_id": "07000890|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherInn",
+    "form_id": "07000891|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Food",
+    "string": "Recoge algo de comida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherInn",
+    "form_id": "07000891|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodInn>/<Global=_M_GlobalTotalMidwoodInn>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodInn>/<Global=_M_GlobalTotalMidwoodInn>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherInn",
+    "form_id": "07000891|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=Inn>",
+    "string": "Lleva el <Alias=Item> a <Alias=Inn>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemLow",
+    "form_id": "07000892|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Weak Soul Gems",
+    "string": "Recoge algunas gemas de alma débiles",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemLow",
+    "form_id": "07000892|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountMidwoodSoulGemLow>/<Global=_M_GlobalTotalMidwoodSoulGemLow>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountMidwoodSoulGemLow>/<Global=_M_GlobalTotalMidwoodSoulGemLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemLow",
+    "form_id": "07000892|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemMed",
+    "form_id": "07000893|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Standard Soul Gems",
+    "string": "Recoge algunas gemas de alma comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemMed",
+    "form_id": "07000893|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountMidwoodSoulGemMed>/<Global=_M_GlobalTotalMidwoodSoulGemMed>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountMidwoodSoulGemMed>/<Global=_M_GlobalTotalMidwoodSoulGemMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemMed",
+    "form_id": "07000893|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemHigh",
+    "form_id": "07000894|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Find a Powerful Soul Gem",
+    "string": "Encuentra una gema de alma poderosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemHigh",
+    "form_id": "07000894|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountMidwoodSoulGemHigh>/<Global=_M_GlobalTotalMidwoodSoulGemHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountMidwoodSoulGemHigh>/<Global=_M_GlobalTotalMidwoodSoulGemHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherSoulGemHigh",
+    "form_id": "07000894|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterLow",
+    "form_id": "07000895|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una carta cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterLow",
+    "form_id": "07000895|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterLow",
+    "form_id": "07000895|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterLow",
+    "form_id": "07000895|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponLow",
+    "form_id": "07000896|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un arma cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponLow",
+    "form_id": "07000896|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponLow",
+    "form_id": "07000896|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponLow",
+    "form_id": "07000896|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreLow",
+    "form_id": "07000897|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Common Ore",
+    "string": "Reúne mineral común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreLow",
+    "form_id": "07000897|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodOreLow>/<Global=_M_GlobalTotalMidwoodOreLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodOreLow>/<Global=_M_GlobalTotalMidwoodOreLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreLow",
+    "form_id": "07000897|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreMed",
+    "form_id": "07000898|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Uncommon Ore",
+    "string": "Reúne mineral poco común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreMed",
+    "form_id": "07000898|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodOreMed>/<Global=_M_GlobalTotalMidwoodOreMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodOreMed>/<Global=_M_GlobalTotalMidwoodOreMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreMed",
+    "form_id": "07000898|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreHigh",
+    "form_id": "07000899|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Rare Ore",
+    "string": "Reúne mineral raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreHigh",
+    "form_id": "07000899|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountMidwoodOreHigh>/<Global=_M_GlobalTotalMidwoodOreHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountMidwoodOreHigh>/<Global=_M_GlobalTotalMidwoodOreHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreHigh",
+    "form_id": "07000899|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreVeryHigh",
+    "form_id": "0700089A|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Very Rare Ore",
+    "string": "Reúne mineral muy raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreVeryHigh",
+    "form_id": "0700089A|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountMidwoodOreVeryHigh>/<Global=_M_GlobalTotalMidwoodOreVeryHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountMidwoodOreVeryHigh>/<Global=_M_GlobalTotalMidwoodOreVeryHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodGatherOreVeryHigh",
+    "form_id": "0700089A|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterMed",
+    "form_id": "0700089B|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una carta a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterMed",
+    "form_id": "0700089B|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterMed",
+    "form_id": "0700089B|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterMed",
+    "form_id": "0700089B|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterHigh",
+    "form_id": "0700089C|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una carta lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterHigh",
+    "form_id": "0700089C|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterHigh",
+    "form_id": "0700089C|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierLetterHigh",
+    "form_id": "0700089C|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponMed",
+    "form_id": "0700089D|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un arma a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponMed",
+    "form_id": "0700089D|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponMed",
+    "form_id": "0700089D|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponMed",
+    "form_id": "0700089D|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponHigh",
+    "form_id": "0700089E|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un arma lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponHigh",
+    "form_id": "0700089E|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponHigh",
+    "form_id": "0700089E|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierWeaponHigh",
+    "form_id": "0700089E|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillBandit",
+    "form_id": "0700089F|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata algunos bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillBandit",
+    "form_id": "0700089F|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the Leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillBandit",
+    "form_id": "0700089F|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillBandit",
+    "form_id": "0700089F|Missives - Midwood Isle.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillGiant",
+    "form_id": "070008A0|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Giant",
+    "string": "Mata a un gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillGiant",
+    "form_id": "070008A0|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the giant at <Alias=Dungeon>",
+    "string": "Mata al gigante de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillGiant",
+    "form_id": "070008A0|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillGiant",
+    "form_id": "070008A0|Missives - Midwood Isle.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillDragon",
+    "form_id": "070008A1|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillDragon",
+    "form_id": "070008A1|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillDragon",
+    "form_id": "070008A1|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodKillDragon",
+    "form_id": "070008A1|Missives - Midwood Isle.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveHideout",
+    "form_id": "070008A2|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupéralo de un escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveHideout",
+    "form_id": "070008A2|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveHideout",
+    "form_id": "070008A2|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveRuins",
+    "form_id": "070008A3|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupéralo de una ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveRuins",
+    "form_id": "070008A3|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodRetrieveRuins",
+    "form_id": "070008A3|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackFugitive",
+    "form_id": "070008A4|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrea al fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackFugitive",
+    "form_id": "070008A4|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Encuentra y mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackFugitive",
+    "form_id": "070008A4|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackFugitive",
+    "form_id": "070008A4|Missives - Midwood Isle.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackVampire",
+    "form_id": "070008A5|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrea al vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackVampire",
+    "form_id": "070008A5|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Encuentra y mata al vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackVampire",
+    "form_id": "070008A5|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Informa de la muerte del vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackThief",
+    "form_id": "070008A6|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrea al ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackThief",
+    "form_id": "070008A6|Missives - Midwood Isle.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al ladrón en <Alias=OtherHold> y recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackThief",
+    "form_id": "070008A6|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodTrackThief",
+    "form_id": "070008A6|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionLow",
+    "form_id": "070008A7|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una poción cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionLow",
+    "form_id": "070008A7|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionLow",
+    "form_id": "070008A7|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionLow",
+    "form_id": "070008A7|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionMed",
+    "form_id": "070008A8|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una poción a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionMed",
+    "form_id": "070008A8|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionMed",
+    "form_id": "070008A8|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionMed",
+    "form_id": "070008A8|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionHigh",
+    "form_id": "070008A9|Missives - Midwood Isle.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una poción lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionHigh",
+    "form_id": "070008A9|Missives - Midwood Isle.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionHigh",
+    "form_id": "070008A9|Missives - Midwood Isle.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestMidwoodCourierPotionHigh",
+    "form_id": "070008A9|Missives - Midwood Isle.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeMidwoodCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeMidwoodCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeMidwoodCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeMidwoodCourierPotionHigh>",
+    "status": "TranslationComplete"
+  }
+]

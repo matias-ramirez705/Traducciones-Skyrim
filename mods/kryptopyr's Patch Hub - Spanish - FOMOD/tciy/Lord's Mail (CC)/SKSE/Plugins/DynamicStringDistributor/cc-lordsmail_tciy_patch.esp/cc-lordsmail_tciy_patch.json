@@ -1,0 +1,119 @@
+[
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gift of Kynareth",
+    "string": "Regalo de Kynareth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "A letter from the Emperor pertaining to an Imperial artifact was found at Castle Dour.  I should read it and find out what it's about.",
+    "string": "En el castillo Dour se encontró una carta del Emperador relacionada con un artefacto imperial. Debería leerla y averiguar de qué se trata.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've found a letter addressed to General Tullius from the Emperor of Tamriel instructing that The Lord's Mail, a treasured Imperial relic, be found and reclaimed.  A band of Redguard mercenaries are rumored to have taken it.  I should locate their whereabouts and see if I can obtain the artifact.",
+    "string": "He encontrado una carta dirigida al general Tullius del emperador de Tamriel en la que se le ordena que encuentre y recupere la malla del Señor, una valiosa reliquia imperial. Se rumorea que una banda de mercenarios de la Guardia Roja la ha tomado. Debería localizar su paradero y ver si puedo obtener el artefacto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've confronted the Alik'r mercenaries and found a locked chest.  I just need to find the key...",
+    "string": "Me enfrenté a los mercenarios de Alik'r y encontré un cofre cerrado. Solo necesito encontrar la llave...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I've retrieved The Lord's Mail, the legendary Imperial armor.  Before it can be worn, it must be cleansed at the shrine of Kynareth in Solitude.",
+    "string": "He recuperado la malla del Señor, la legendaria armadura imperial. Antes de poder usarla, hay que purificarla en el santuario de Kynareth en Soledad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "The Lord's Mail has been retreived, blessed by Kynareth, and can now be worn safely.",
+    "string": "La cota de malla del Señor ha sido recuperada, bendecida por Kynareth, y ahora se puede usar de forma segura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 0,
+    "type": "QUST NNAM",
+    "original": "Read the Emperor's Letter",
+    "string": "Leé la carta del Emperador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Confront the Alik'r Mercenaries",
+    "string": "Enfréntate a los mercenarios de Alik'r",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Retrieve the Lord's Mail",
+    "string": "Recuperar la correspondencia del Señor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccBGSSSE021_LordsMailQuest",
+    "form_id": "01000813|ccbgssse021-lordsmail.esl",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Cleanse the Lord's Mail in Solitude",
+    "string": "Limpiar la malla del Señor en soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TCIY_ReadBookMessage_GiftofKynareth",
+    "form_id": "03000800|cc-lordsmail_tciy_patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "According to this letter, the Lord's Mail, a legendary Imperial Legion artifact, has been stolen by a band of Alik'r mercenaries.",
+    "string": "Según esta carta, el Correo del Señor, un legendario artefacto de la Legión Imperial, ha sido robado por una banda de mercenarios Alik'r.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TCIY_ReadBookMessage_GiftofKynareth",
+    "form_id": "03000800|cc-lordsmail_tciy_patch.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Ignore",
+    "string": "Ignorar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TCIY_ReadBookMessage_GiftofKynareth",
+    "form_id": "03000800|cc-lordsmail_tciy_patch.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Investigate further",
+    "string": "Investigar más a fondo",
+    "status": "TranslationComplete"
+  }
+]

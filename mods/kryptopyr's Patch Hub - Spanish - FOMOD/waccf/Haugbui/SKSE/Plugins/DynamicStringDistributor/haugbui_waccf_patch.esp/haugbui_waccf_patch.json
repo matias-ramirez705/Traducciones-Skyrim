@@ -1,0 +1,875 @@
+[
+  {
+    "editor_id": "DLC2ArmorIronShield",
+    "form_id": "0303399C|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dented Iron Shield",
+    "string": "Escudo de hierro abollado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArmorIronRustedShield",
+    "form_id": "0600082C|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Rusted Iron Reinforced Shield",
+    "string": "Escudo reforzado de hierro oxidado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorIronRustedShieldResistFire03",
+    "form_id": "0600082E|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Rusted Iron Reinforced Shield of Dwindling Flames",
+    "string": "Escudo reforzado de hierro oxidado de llamas menguantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorIronRustedShieldResistFire01",
+    "form_id": "0600082F|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Rusted Iron Reinforced Shield of Resist Fire",
+    "string": "Escudo reforzado de hierro oxidado de resistencia al fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorIronRustedShieldResistFire02",
+    "form_id": "06000830|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Rusted Iron Reinforced Shield of Waning Fire",
+    "string": "Escudo reforzado de hierro oxidado de fuego menguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorIronRustedShieldResistFire04",
+    "form_id": "06000832|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Rusted Iron Reinforced Shield of Fire Suppression",
+    "string": "Escudo reforzado de hierro oxidado de supresión del fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArmorDraugrStalhrimShield",
+    "form_id": "06000C05|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ancient Nord Stalhrim Shield",
+    "string": "Escudo de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorDraugrStalhrimShieldResistFire03",
+    "form_id": "06000C07|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ancient Nord Stalhrim Shield of Dwindling Fire",
+    "string": "Escudo de stalhrim nórdico antiguo de fuego menguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorDraugrStalhrimShieldResistFire04",
+    "form_id": "06000C08|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ancient Nord Stalhrim Shield of Fire Suppression",
+    "string": "Escudo de stalhrim nórdico antiguo de supresión del fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchArmorDraugrStalhrimShieldResistFire05",
+    "form_id": "06000C09|Haugbui.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ancient Nord Stalhrim Shield of Fire Abatement",
+    "string": "Escudo de stalhrim nórdico antiguo de reducción del fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArmorNordHeroStalhrimShield",
+    "form_id": "0800086D|haugbui_waccf_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nord Hero Stalhrim Shield",
+    "string": "Escudo del héroe nórdico Stalhrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PRUFEIChest",
+    "form_id": "01CC1111|Update.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "PRUFEI Chest",
+    "string": "Cofre PRUFEI",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ShLearnDraugr25_BriDO",
+    "form_id": "08000854|haugbui_waccf_patch.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Learn: Ancient Nordic Smithing Techniques",
+    "string": "Aprende: técnicas de herrería nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ShLearnDraugr50_BriDO",
+    "form_id": "08000855|haugbui_waccf_patch.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Learn: Ancient Nordic Smithing Techniques",
+    "string": "Aprende: técnicas de herrería nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunIronbindBarrowGathrikBattleaxe02",
+    "form_id": "00040002|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Battleaxe of Fiery Souls",
+    "string": "Hacha de combate de almas ígneas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ304DraugrBattleAxeTsun02",
+    "form_id": "0005BF16|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Tsun's Battleaxe",
+    "string": "Hacha de combate de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ304DraugrBattleAxeTsun04",
+    "form_id": "0005BF18|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Tsun's Battleaxe",
+    "string": "Hacha de combate de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ304DraugrBattleAxeTsun01",
+    "form_id": "0005BF19|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Tsun's Battleaxe",
+    "string": "Hacha de combate de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ304DraugrBattleAxeTsun03",
+    "form_id": "0005BF1A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Tsun's Battleaxe",
+    "string": "Hacha de combate de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunGeirmundSigdisBow02",
+    "form_id": "000A5DEF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackbow",
+    "string": "Arco negro de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunGeirmundSigdisBowIllusion",
+    "form_id": "000A5DF0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackbow",
+    "string": "Arco negro de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunFolgunthurMikrulSword02",
+    "form_id": "000AB702|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackblade",
+    "string": "Gauldur Espada Negra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunFolgunthurMikrulSword03",
+    "form_id": "000F5D1A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackblade",
+    "string": "Espada negra de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunFolgunthurMikrulSword04",
+    "form_id": "000F5D1B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackblade",
+    "string": "Espada negra de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunFolgunthurMikrulSword05",
+    "form_id": "000F5D1C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackblade",
+    "string": "Espada negra de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunFolgunthurMikrulSword06",
+    "form_id": "000F5D1D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackblade",
+    "string": "Espada negra de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunGeirmundSigdisBow03",
+    "form_id": "000F5D1F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackbow",
+    "string": "Arco negro de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunGeirmundSigdisBow04",
+    "form_id": "000F5D20|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackbow",
+    "string": "Arco negro de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunGeirmundSigdisBow05",
+    "form_id": "000F5D21|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackbow",
+    "string": "Arco negro de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunGeirmundSigdisBow06",
+    "form_id": "000F5D22|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Gauldur Blackbow",
+    "string": "Arco negro de Gauldur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyBattleAxe",
+    "form_id": "06000BE8|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Battleaxe",
+    "string": "Hacha de combate de ébano nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyGreatsword",
+    "form_id": "06000BE9|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Greatsword",
+    "string": "Mandoble de ébano nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonySword",
+    "form_id": "06000BEA|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Sword",
+    "string": "Espada de ébano nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyWarAxe",
+    "form_id": "06000BEB|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony War Axe",
+    "string": "Hacha de guerra de ébano nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyBow",
+    "form_id": "06000BEC|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Bow",
+    "string": "Arco de ébano nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroBow",
+    "form_id": "06000BED|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Bow",
+    "string": "Arco de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroWarAxe",
+    "form_id": "06000BEE|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony War Axe",
+    "string": "Hacha de guerra de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroBattleAxe",
+    "form_id": "06000BEF|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Battleaxe",
+    "string": "Hacha de combate de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroSword",
+    "form_id": "06000BF0|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Sword",
+    "string": "Espada de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroGreatsword",
+    "form_id": "06000BF1|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Greatsword",
+    "string": "Mandoble de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimBattleAxe",
+    "form_id": "06000BF2|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe",
+    "string": "Hacha de combate de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimGreatsword",
+    "form_id": "06000BF3|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword",
+    "string": "Mandoble de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimSword",
+    "form_id": "06000BF4|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword",
+    "string": "Espada de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimWarAxe",
+    "form_id": "06000BF5|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe",
+    "string": "Hacha de guerra de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimBow",
+    "form_id": "06000BF6|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow",
+    "string": "Arco de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroBow",
+    "form_id": "06000BF7|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Bow",
+    "string": "Arco de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroWarAxe",
+    "form_id": "06000BF8|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim War Axe",
+    "string": "Hacha de guerra de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroBattleAxe",
+    "form_id": "06000BF9|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Battleaxe",
+    "string": "Hacha de combate de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroSword",
+    "form_id": "06000BFA|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Sword",
+    "string": "Espada de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroGreatsword",
+    "form_id": "06000BFB|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Greatsword",
+    "string": "Mandoble de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimBattleaxeFrost06",
+    "form_id": "06000E0C|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Winter",
+    "string": "Hacha de combate de stalhrim nórdica antigua de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimBattleaxeFrost05",
+    "form_id": "06000E0D|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Blizzards",
+    "string": "Hacha de combate de stalhrim nórdica antigua de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimBattleaxeFrost04",
+    "form_id": "06000E0E|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Freezing",
+    "string": "Hacha de combate de stalhrim nórdica antigua de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimGreatswordFrost06",
+    "form_id": "06000E0F|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Winter",
+    "string": "Mandoble de stalhrim nórdico antiguo de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimGreatswordFrost05",
+    "form_id": "06000E10|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Blizzards",
+    "string": "Mandoble de stalhrim nórdico antiguo de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimGreatswordFrost04",
+    "form_id": "06000E11|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Freezing",
+    "string": "Mandoble de stalhrim nórdico antiguo de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimSwordFrost06",
+    "form_id": "06000E12|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Winter",
+    "string": "Espada de stalhrim nórdica antigua de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimSwordFrost05",
+    "form_id": "06000E13|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Blizzards",
+    "string": "Espada de stalhrim nórdica antigua de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimSwordFrost04",
+    "form_id": "06000E14|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Freezing",
+    "string": "Espada de stalhrim nórdica antigua de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimWarAxeFrost06",
+    "form_id": "06000E15|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Winter",
+    "string": "Hacha de guerra de stalhrim nórdica antigua de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimWarAxeFrost05",
+    "form_id": "06000E16|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Blizzards",
+    "string": "Hacha de guerra de stalhrim nórdica antigua de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimWarAxeFrost04",
+    "form_id": "06000E17|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Freezing",
+    "string": "Hacha de guerra de stalhrim nórdica antigua de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrEbonyGreatswordFire04",
+    "form_id": "06000E18|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Greatsword of Fire",
+    "string": "Mandoble de ébano nórdico antiguo de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrEbonyGreatswordFire05",
+    "form_id": "06000E19|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Greatsword of the Blaze",
+    "string": "Mandoble de ébano nórdico antiguo de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrEbonyGreatswordFire06",
+    "form_id": "06000E1A|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Greatsword of the Inferno",
+    "string": "Mandoble de ébano nórdico antiguo de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOdunIronbindBarrowGathrikBattleaxe03",
+    "form_id": "06000F4E|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Battleaxe of Fiery Souls",
+    "string": "Hacha de combate de almas ígneas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOdunIronbindBarrowGathrikBattleaxe04",
+    "form_id": "06000F4F|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Battleaxe of Fiery Souls",
+    "string": "Hacha de combate de almas ígneas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOdunIronbindBarrowGathrikBattleaxe05",
+    "form_id": "06000F50|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Battleaxe of Fiery Souls",
+    "string": "Hacha de combate de almas ígneas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOdunIronbindBarrowGathrikBattleaxe06",
+    "form_id": "06000F51|Haugbui.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Battleaxe of Fiery Souls",
+    "string": "Hacha de combate de almas ígneas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyDagger",
+    "form_id": "07000800|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Dagger",
+    "string": "Daga de ébano nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyMace",
+    "form_id": "07000801|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Mace",
+    "string": "Maza de ébano nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyWarhammer",
+    "form_id": "07000802|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Ebony Warhammer",
+    "string": "Martillo de guerra de ébano nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroDagger",
+    "form_id": "07000803|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Dagger",
+    "string": "Daga de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroMace",
+    "form_id": "07000804|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Mace",
+    "string": "Maza de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroWarhammer",
+    "form_id": "07000805|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Ebony Warhammer",
+    "string": "Martillo de guerra de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimDagger",
+    "form_id": "07000806|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger",
+    "string": "Daga de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimMace",
+    "form_id": "07000807|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace",
+    "string": "Maza de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimWarhammer",
+    "form_id": "07000808|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer",
+    "string": "Martillo de guerra de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroDagger",
+    "form_id": "07000809|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Dagger",
+    "string": "Daga de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroMace",
+    "form_id": "0700080A|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Mace",
+    "string": "Maza de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroWarhammer",
+    "form_id": "0700080B|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Warhammer",
+    "string": "Martillo de guerra de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimMaceFrost06",
+    "form_id": "0700080E|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Winter",
+    "string": "Maza de stalhrim nórdica antigua de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimMaceFrost05",
+    "form_id": "0700080F|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Blizzards",
+    "string": "Maza de stalhrim nórdica antigua de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimMaceFrost04",
+    "form_id": "07000810|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Freezing",
+    "string": "Maza de stalhrim nórdica antigua de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimWarhammerFrost06",
+    "form_id": "07000811|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Winter",
+    "string": "Martillo de guerra de stalhrim nórdico antiguo de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimWarhammerFrost05",
+    "form_id": "07000812|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Blizzards",
+    "string": "Martillo de guerra de stalhrim nórdico antiguo de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEnchDraugrStalhrimWarhammerFrost04",
+    "form_id": "07000813|Haugbui - CC Fishing Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Freezing",
+    "string": "Martillo de guerra de stalhrim nórdico antiguo de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrEbonyArrow",
+    "form_id": "06000C00|Haugbui.esp",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Ancient Nord Ebony Arrow",
+    "string": "Flecha de ébano nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOEbonyHeroArrow",
+    "form_id": "06000C01|Haugbui.esp",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Nord Hero Ebony Arrow",
+    "string": "Flecha de ébano de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDODraugrStalhrimArrow",
+    "form_id": "06000C02|Haugbui.esp",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Ancient Nord Stalhrim Arrow",
+    "string": "Flecha de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOStalhrimHeroArrow",
+    "form_id": "06000C03|Haugbui.esp",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Nord Hero Stalhrim Arrow",
+    "string": "Flecha de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArrowDraugrEbonyProjectile",
+    "form_id": "06000BFC|Haugbui.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Ancient Ebony Arrow",
+    "string": "Flecha de ébano antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArrowEbonyHeroProjectile",
+    "form_id": "06000BFD|Haugbui.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Ebony Hero Arrow",
+    "string": "Flecha de héroe de ébano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArrowDraugrStalhrimProjectile",
+    "form_id": "06000BFE|Haugbui.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Ancient Stalhrim Arrow",
+    "string": "Flecha de stalhrim antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BriDOArrowStalhrimHeroProjectile",
+    "form_id": "06000BFF|Haugbui.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Stalhrim Hero Arrow",
+    "string": "Flecha de héroe de stalhrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WarehouseCrafting",
+    "form_id": "00104871|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Warehouse Crafting",
+    "string": "Artesanía de almacén",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ShLearningMessageDraugr_BriDO",
+    "form_id": "08000856|haugbui_waccf_patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Your understanding of Ancient Nordic construction methods has increased.",
+    "string": "Tu comprensión de los métodos de construcción nórdicos antiguos ha aumentado.",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,10 +1,11 @@
 ﻿; =============================================================================
 ; Archivo de traducción PartySheet - Español
 ; =============================================================================
-; IMPORTANTE: NO elimines ni modifiques los especificadores de formato (%d, %s)
+; IMPORTANTE: NO elimines ni modifiques los especificadores de formato (%d, %s, %1, %2)
 ; Estos son marcadores para valores dinámicos:
 ;   %d = numero (por ejemplo, nivel, cantidad)
 ;   %s = texto (por ejemplo, raza, nombre de objeto)
+;   %1, %2, %3 = valores insertados por el juego; pueden reordenarse para adaptarse al orden de las palabras que prefieras
 ; Quitarlos o reordenarlos hará que el juego se BLOQUEE
 ; =============================================================================
 
@@ -47,6 +48,26 @@ Reach=Alcance
 Stagger=Tambaleo
 Defense=Defensa
 Combat=Combate
+; Desglose al pasar el cursor sobre la tarjeta del arma
+DmgBase=Daño base del arma
+DmgAmmo=Flecha
+DmgSkill=Habilidad
+DmgFortify=Fortificar
+DmgPerks=Ventajas
+DmgSetting=Configuración del juego
+DmgOther=Otros
+DmgOtherNote=temple, mods
+DmgTempering=Temple
+DmgPhysical=Físico
+DmgEnchant=Encantamiento
+DmgSpellBase=Daño base del hechizo
+DmgPerSecond=por segundo
+DmgConditional=condicional
+SpellRankNovice=Principiante
+SpellRankApprentice=Aprendiz
+SpellRankAdept=Experto
+SpellRankExpert=Maestro
+SpellRankMaster=Gran maestro
 ; AV de regeneración / multiplicadores
 HealthRegen=Regeneración de salud
 MagickaRegen=Regeneración de magia
@@ -87,6 +108,10 @@ Lockpicking=Abrir cerraduras
 Pickpocket=Robo
 Speech=Elocuencia
 Alchemy=Alquimia
+AllSkills=Todas las habilidades
+CombatSkills=Habilidades de combate
+MagicSkills=Habilidades de magia
+StealthSkills=Habilidades de sigilo
 
 [Resistances]
 Title=RESISTENCIAS
@@ -385,6 +410,7 @@ dragonpriest_mask=Máscaras de sacerdote dragón
 dragon_claw=Garras de dragón
 vale_paragon=Paragones del valle
 black_book=Libros negros
+kyne-feather=Plumas de Kyne
 
 [AI]
 AI.Aggression.Unaggressive=No agresivo
@@ -402,6 +428,11 @@ AI.Assistance.FriendsAndAllies=Amigos + Aliados
 AI.Aggression.Label=Agresión
 AI.Confidence.Label=Confianza
 AI.Assistance.Label=Asistencia
+AI.Morality.Label=Moralidad
+AI.Morality.AnyCrime=Cualquier delito
+AI.Morality.ViolenceAgainstEnemy=Violencia contra enemigos
+AI.Morality.PropertyCrimeOnly=Solo delitos contra la propiedad
+AI.Morality.NoCrime=Ningún delito
 
 [PartySheetV2]
 EffectsAndSpells=Efectos y Hechizos
@@ -428,14 +459,55 @@ SourcePotion=Poción
 SourceRace=Raza
 Vampire=Vampiro
 Werewolf=Hombre lobo
+MsgEquipped=%1 equipó %2
+MsgUnequipped=%1 desequipó %2
+MsgDrank=%1 bebió %2
+MsgAte=%1 comió %2
+MsgSent=%1 envió a %2
+MsgInCombat=%1 está en combate, se omitió el equipamiento
+SpellSkillTooLow=Habilidad demasiado baja, no se lanzará este hechizo en combate
+SpellTagFire=Fuego
+SpellTagFrost=Escarcha
+SpellTagShock=Impacto eléctrico
+SpellTagPoison=Veneno
+SpellTagDamage=Daño
+SpellTagHeal=Curación
+SpellTagBuff=Mejora
+SpellTagDebuff=Perjuicio
+SpellTagResist=Resistencia
+SpellTagControl=Control
+SpellTagSummon=Invocación
+SpellTagBound=Vinculado
+SpellTagStealth=Sigilo
+SpellTagCloak=Manto
+SpellTagRune=Runa
+SpellTagAoE=Área
+SpellTagConcentration=Canalización
+SpellTagNoMatch=Ningún hechizo coincide con las etiquetas seleccionadas
+SpellRightHandOnly=Solo mano derecha
+SpellLeftHandOnly=Solo mano izquierda
+PoisonDoses=%1 dosis
 Stage=Etapa
 SectionEquipment=Equipo
 SectionBlessings=Bendiciones
 SectionActive=Activos
+ActiveEffects=Efectos activos
+Behavior=Comportamiento
+SectionBuffs=Mejoras
+SectionDebuffs=Perjuicios
 SectionSpells=Hechizos
+GroupPowers=Poderes
+GroupShouts=Gritos
 SectionNeeds=Necesidades
 SectionVitality=Vitalidad
+PartySheetV2.SectionCondition=Supervivencia y necesidades
+PartySheetV2.AtLeast=al menos
 SectionDiseases=Enfermedades
+SectionEffects=Efectos
+SectionPerks=Ventajas
+SectionEnchantment=Encantamiento
+SectionKnowYourEnemy=Conoce a tu enemigo
+ArmorRating=%1 de armadura
 
 [Inventory]
 TypeWeapon=Arma
@@ -449,6 +521,9 @@ TypeKey=Llave
 TypeBook=Libro
 TypeScroll=Pergamino
 TypeMisc=Varios
+Summary=Inventario · %1 objetos · %2 / %3 de peso
+SpellSummary=Hechizos · %1 conocidos
+SendOk=Aceptar
 TabAll=Todo
 TabWeapons=Armas
 TabArmor=Armadura
@@ -457,6 +532,33 @@ TabFood=Comida
 TabIngredients=Ingredientes
 TabBooks=Libros
 TabMisc=Varios
+UnknownEffects=%1 desconocidos
+HintConsume=Haz clic para consumir
+HintSend=Haz clic derecho para enviar
+HintQuest=Objeto de misión
+TagOneHanded=Una mano
+TagTwoHanded=Dos manos
+TagDaggers=Dagas
+TagBows=Arcos
+TagCrossbows=Ballestas
+TagStaves=Bastones
+TagShields=Escudos
+TagTorches=Antorchas
+TagArrows=Flechas
+TagBolts=Virotes
+TagHelmets=Yelmos
+TagHoods=Capuchas
+TagCirclets=Diademas
+TagHeavy=Pesado
+TagLight=Ligero
+TagClothing=Ropa
+TagHealth=Salud
+TagMagicka=Magia
+TagStamina=Aguante
+TagFortify=Fortificar
+TagResist=Resistir
+TagCure=Curar
+TagPoison=Veneno
 ColName=Nombre
 ColType=Tipo
 ColWeight=Peso
@@ -490,3 +592,76 @@ Symptom.LoweredBy=Reducido por
 Symptom.KindDisease=Enfermedad
 Symptom.KindNeed=Necesidad
 Symptom.KindEffect=Efecto
+
+[Condition]
+Condition.Improving=mejorando
+Condition.Declining=empeorando
+Condition.Sheltered=Resguardado
+Condition.PartlySheltered=Parcialmente resguardado
+Condition.WarmArea=Zona cálida
+Condition.CoolArea=Zona fresca
+Condition.FreezingArea=Zona gélida
+Condition.Night=Noche
+Condition.GettingColder=haciendo más frío
+Condition.WarmingUp=entrando en calor
+Condition.ColdRising=el frío aumenta
+Condition.Region=Región
+Condition.MaxHealth=Salud máxima
+Condition.MaxStamina=Aguante máximo
+Condition.MaxMagicka=Magia máxima
+Condition.MagickaRegenSlowed=Regeneración de magia ralentizada
+Condition.StaminaRegenSlowed=Regeneración de aguante ralentizada
+Condition.HealthRegenSlowed=Regeneración de salud ralentizada
+Condition.Cost=Costo
+Condition.WorseIn=empeora en
+Condition.Outlook=Pronóstico
+Condition.Food=alimentos
+Condition.Drinks=bebidas
+Condition.DirtyWater=agua sucia, hiérvela primero
+Condition.Firewood=leña
+Condition.Tent=tienda de campaña
+Condition.Tents=tiendas de campaña
+Condition.WaterskinSips=tragos de odre
+Condition.Torch=antorcha
+Condition.Torches=antorchas
+Condition.Supplies=Suministros
+Condition.Slept=Durmió
+Condition.Ago=hace
+Condition.Rested=Descansado
+Condition.Left=restantes
+Condition.Rest=Descanso
+Condition.NoSurvival=No hay ningún mod de supervivencia en ejecución
+Condition.Environment=ENTORNO
+Condition.Needs=NECESIDADES
+Condition.CostHeading=COSTO
+Condition.SuppliesHeading=SUMINISTROS
+Condition.HungerGettingBad=el hambre está empeorando
+Condition.ThirstGettingBad=la sed está empeorando
+Condition.DirtyWaterShort=agua sucia
+Condition.BoilFirst=hiérvela primero
+Condition.Indoors=En interiores
+Condition.Day=Día
+Condition.FireNotEnough=no te está dando suficiente calor
+Condition.Warmth=Calor
+Condition.NearAFire=cerca de una fogata
+Condition.ShelterPartly=seco
+Condition.ShelterFull=completamente seco
+Condition.Mild=Templado
+Condition.Cool=Fresco
+Condition.Cold=Frío
+Condition.Freezing=Helado
+Condition.HeadWarming=Entrando en calor
+Condition.HeadColder=Enfriándose
+Condition.WarmingByFire=Entrando en calor junto al fuego
+Condition.ByFire=Junto al fuego
+Condition.NotWarming=No está entrando en calor
+Condition.FreezingWater=Agua helada
+
+[Supplies]
+Supplies.Food=Comida
+Supplies.Drinks=Bebidas
+Supplies.DirtyWater=Agua sucia
+Supplies.Firewood=Leña
+Supplies.Tents=Tiendas de campaña
+Supplies.Waterskin=Odre
+Supplies.Torches=Antorchas

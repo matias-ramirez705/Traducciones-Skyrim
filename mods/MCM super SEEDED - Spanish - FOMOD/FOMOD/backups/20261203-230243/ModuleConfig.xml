@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>MCM super SEEDED - Spanish</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Main">
+			<optionalFileGroups>
+				<group name="Principales" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="MCM super SEEDED - Standard version">
+							<description>Seleccione la version que descrgo
+
+Esta requiere de InfinityUI</description>
+							<files>
+								<folder source="0 - Main\MCM super SEEDED - Standard version\scripts" destination="scripts" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="MCM super SEEDED - LightSaber version">
+							<description>Seleccione la version que descrgo
+
+Esta NO requiere de InfinityUI</description>
+							<files>
+								<folder source="0 - Main\MCM super SEEDED - LightSaber version\scripts" destination="scripts" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="MCM super SEEDED - MCM MEMORY compatible">
+							<description></description>
+							<files>
+								<folder source="0 - Main\MCM super SEEDED - MCM MEMORY compatible\Scripts" destination="Scripts" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

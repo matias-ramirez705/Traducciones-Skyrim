@@ -1,0 +1,886 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/MCM-Helper/main/docs/config.schema.json",
+  "modName": "MenuVisualsEnhanced",
+  "displayName": "$Menu Visuals Enhanced",
+  "minMcmVersion": 13,
+  "customContent": {
+    "source": "MenuVisualsEnhanced/Splash.dds",
+    "x": 120,
+    "y": 95
+  },
+  "pages": [
+    {
+      "pageDisplayName": "$Base Game",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "text": "$Barter Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:BarterMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:BarterMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Book Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Book Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Book Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$TweenMenu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:TweenMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:TweenMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Console",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Console",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Console",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Container Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:ContainerMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:ContainerMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Crafting Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Crafting Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Crafting Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Dialogue Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Dialogue Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Dialogue Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Favorites Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:FavoritesMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:FavoritesMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Gift Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:GiftMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:GiftMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Inventory Menu",
+          "type": "header",
+          "position": 1
+        },
+        {
+          "id": "i1st:InventoryMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:InventoryMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Journal Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Journal Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Journal Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Lockpicking Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Lockpicking Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Lockpicking Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Magic Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:MagicMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:MagicMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Message Box Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:MessageBoxMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:MessageBoxMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Quantity Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Quantity Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Quantity Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$RaceSex Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:RaceSex Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:RaceSex Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Sleep/Wait Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Sleep/Wait Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Sleep/Wait Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Training Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Training Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Training Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "text": "$Tutorial Menu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:Tutorial Menu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:Tutorial Menu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "$Mod Support",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "text": "$BestiaryMenu",
+          "type": "header"
+        },
+        {
+          "id": "i1st:BestiaryMenu",
+          "text": "$1st Person",
+          "type": "enum",
+          "help": "$1st Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "i3rd:BestiaryMenu",
+          "text": "$3rd Person",
+          "type": "enum",
+          "help": "$3rd Person Help",
+          "valueOptions": {
+            "options": [
+              "$No Effect",
+              "$Default",
+              "$Blur",
+              "$DoF",
+              "$Desaturate",
+              "$Desaturate + Blur",
+              "$Desaturate + DoF"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "type": "empty"
+        }
+      ]
+    }
+  ]
+}

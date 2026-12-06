@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>M.I.N.T. - Mint-Issued National Tenders - Spanish</moduleName>
+	<requiredInstallFiles>
+		<folder source="00 Core" destination="" priority="0"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="M.I.N.T.">
+			<optionalFileGroups>
+				<group name="Currency Framework" type="SelectAll">
+					<plugins order="Explicit">
+						<plugin name="Core Files">
+							<description>Cada una de las nuevas monedas tiene su propio módulo independiente, seleccionable en el FOMOD. Puedes usar tantos como desees.</description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Monedas">
+			<optionalFileGroups>
+				<group name="Modulos" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Morrowind Mint">
+							<description>Tras el Año Rojo, Morrowind quedó devastada por la destrucción. En el momento en que más necesitaban ayuda, el Imperio abandonó al pueblo Dunmer, dejándolos a su suerte. Con recursos limitados y oro menguante, se acuñó una nueva moneda de hierro, el dram, para dar paso a una nueva era para la nación.</description>
+							<conditionFlags>
+								<flag name="Drams">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="01 MorrowindMint" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Skyrim Silver">
+							<description>En el corazón de la Rebelión de los Capas de la Tormenta, Windhelm busca afirmar su independencia del Imperio. Como parte de este esfuerzo, la ciudad está reemplazando gradualmente el tradicional septim por una nueva moneda: los ulfrics.</description>
+							<conditionFlags>
+								<flag name="Ulfrics">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="02 SkyrimSilver" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Elven Supremacy">
+							<description>El Dominio Aldmeri es una nueva potencia política liderada por los Thalmor, quienes creen que la supremacía élfica es el único futuro aceptable para Tamriel. Han rechazado el uso del septim y han comenzado a comerciar con sancar, una nueva moneda de oro de diseño propio.</description>
+							<conditionFlags>
+								<flag name="Sancar">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="03 ElvenSupremacy" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Gibberish">
+							<description>Las Islas Temblorosas son un plano de locura y fantasía, distinto a todo lo que se encuentra en Tamriel. Aquí, los lugareños usan una moneda peculiar, como corresponde, llamada gibber.</description>
+							<conditionFlags>
+								<flag name="Gibbers">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="04 Gibberish" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Morrowind Mint">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="Drams" value="On"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Parches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Description Framework">
+							<description>Añade compatibilidad con Description Framework.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/20851</description>
+							<files>
+								<folder source="99 Optionals\01 MorrowindMint\Patches\DescriptionFramework" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Recommended"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Quaint Raven Rock">
+							<description>Parche de compatibilidad para Quaint Raven Rock.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/20851</description>
+							<files>
+								<folder source="99 Optionals\01 MorrowindMint\Patches\QRR" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Undriel_QuaintRavenRock.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Opcionales" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="No hay oficina">
+							<description>Elimina todas las ediciones de espacio global y celdas de Raven Rock.</description>
+							<files>
+								<folder source="99 Optionals\01 MorrowindMint\Optionals\NoOffice" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Skyrim Silver">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="Ulfrics" value="On"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Parches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Capital Windhelm">
+							<description>Parche de compatibilidad para Capital Windhelm.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/42990</description>
+							<files>
+								<folder source="99 Optionals\02 SkyrimSilver\Patches\CapitalWindhelm" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="WindhelmSSE.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Description Framework">
+							<description>Añade compatibilidad con Description Framework.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/105799</description>
+							<files>
+								<folder source="99 Optionals\02 SkyrimSilver\Patches\DescriptionFramework" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Recommended"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Press H to Horse">
+							<description>Parche de compatibilidad para Press H to Horse.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/81195</description>
+							<files>
+								<folder source="99 Optionals\02 SkyrimSilver\Patches\H2Horse" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="H2Horse.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Opcionales" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="No hay puesto">
+							<description>Elimina todas las ediciones de espacio global y celdas de Windhelm.</description>
+							<files>
+								<folder source="99 Optionals\02 SkyrimSilver\Optionals\NoStall" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Elven Surpremacy">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="Sancar" value="On"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Description Framework">
+							<description>Añade compatibilidad con Description Framework.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/105799</description>
+							<files>
+								<folder source="99 Optionals\03 ElvenSupremacy\Patches\DescriptionFramework" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Recommended"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Gibberish">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="Gibbers" value="On"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Parches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Description Framework">
+							<description>Añade compatibilidad con Description Framework.
+
+
+
+https://www.nexusmods.com/skyrimspecialedition/mods/105799</description>
+							<files>
+								<folder source="99 Optionals\04 Gibberish\Patches\DescriptionFramework" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Recommended"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

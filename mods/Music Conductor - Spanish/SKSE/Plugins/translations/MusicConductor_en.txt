@@ -1,0 +1,98 @@
+[General]
+Title=Director de Musica
+Settings=Configuracion
+
+[Settings]
+Title=Configuracion
+MusicConductor=Director de Musica
+TrackNotification=Notificacion de pista
+TrackBar=Barra de pista
+Hotkey=Tecla rapida
+GlobalHotkey=Tecla rapida global
+SkipTrackHotkey=Saltar pista
+PressAnyKey=Presiona cualquier tecla...
+Cancel=Cancelar
+None=(Ninguno)
+HotkeyHint=Haz clic para reasignar. Manten un modificador (Alt/Ctrl/Shift) y luego presiona una tecla.
+Background=Fondo
+BackgroundButton=Fondo
+PauseGame=Pausar el juego
+SelectBackground=Seleccionar fondo
+NoImagesFound=No se encontraron imagenes en Data/Interface/MusicConductor/Images
+NamedBackgroundPattern=Nombre: Background-*.png
+Enable=Activar
+AlwaysVisible=Mostrar Visible
+TileStyle=Estilo de mosaico
+TileButton=Mosaico
+CustomColor=Color personalizado
+BackgroundColor=Color de fondo
+Position=Posicion
+DragNotification=Arrastra la notificacion en pantalla para reposicionar
+DragBar=Arrastra la barra en pantalla para reposicionar
+XY=X / Y
+Scale=Escala
+Width=Ancho
+Height=Alto
+TextColor=Color de texto
+IconColor=Color de icono
+LoadingScreen=Pantalla de carga
+Hide=Ocultar
+NowPlayingLabel=Etiqueta de reproduccion actual
+ArtistName=Nombre del artista
+SelectTile=Seleccionar mosaico
+NamedTilePattern=Nombre: Tile-*.png
+DebugNoteLine1=Para depuracion. Muestra nombres internos
+DebugNoteLine2=de pistas (ej. MUS_Dungeon01).
+
+[Labels]
+NowPlaying=REPRODUCIENDO
+Browser=EXPLORANDO
+
+[Buttons]
+Browse=Explorar
+
+[Browser]
+Title=Explorador de tipos de musica
+SearchHint=Buscar...
+MusicTypeColumn=Tipo de musica
+TracksColumn=Pistas
+OtherUncategorized=OTRO / SIN CLASIFICAR
+SelectType=<Seleccionar tipo>
+
+[NowPlaying]
+TitleLabel=Titulo
+TypeLabel=Tipo
+AlbumLabel=Album
+ViewTypeTooltip=Haz clic para ver pistas de este tipo
+NoType=<Sin tipo>
+
+[Track]
+Silence=Silencio
+Unknown=<Pista desconocida>
+NoActive=<Ninguna pista activa>
+
+[TrackList]
+TrackColumn=Pista
+LengthColumn=Duracion
+Moving=Movimiento
+
+[Preview]
+Track=Vista previa de pista
+Artist=Nombre del artista
+TrackBar=Vista previa de barra de progreso
+
+[Group]
+Skyrim=SKYRIM
+Dawnguard=DAWNGUARD
+Dragonborn=DRAGONBORN
+CreationClub=CREATION CLUB
+Other=OTRO
+
+[Category]
+Combat=Combate
+Exploration=Exploracion
+Dungeons=Mazmorras
+TownsAndTaverns=Pueblos y tabernas
+PlayerHomes=Hogares del jugador
+Special=Especial / Scripted
+Other=Otro

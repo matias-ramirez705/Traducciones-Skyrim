@@ -1,0 +1,2279 @@
+[
+  {
+    "editor_id": "WTSpellFaction",
+    "form_id": "040008E0|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "WT Spell Faction",
+    "string": "Facción de hechizos WT",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTLeaderFaction",
+    "form_id": "04000804|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "WT Lurius Leader Faction",
+    "string": "Facción de líder de Lurius WT",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTStewardFaction",
+    "form_id": "04000805|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "WT Theodyn Steward Faction",
+    "string": "Facción de administrador Theodyn WT",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTInnFaction",
+    "form_id": "04000807|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "WT Inn Faction",
+    "string": "Facción de posada WT",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_WT",
+    "form_id": "04000819|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Weapon to <Alias=Destination>",
+    "string": "Encargo: Entrega un arma a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_WT",
+    "form_id": "04000819|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a weapon to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting their order soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando a un mensajero para entregar un arma a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado y otro al realizar la entrega. Esperan su pedido pronto, así que asegúrate de entregarlo a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_WT",
+    "form_id": "04000809|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Clear out <Alias=Dungeon>",
+    "string": "Encargo: Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_WT",
+    "form_id": "04000809|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The animals located in <Alias=Dungeon> have been attacking and killing citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills them and clears their den.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los animales ubicados en <Alias=Dungeon> han estado atacando y matando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que los mate y despeje su guarida.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_WT",
+    "form_id": "0400080A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_WT",
+    "form_id": "0400080A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me several samples of this common ingredient, I can reward you with some gold and a potion.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme varias muestras de este ingrediente común, puedo recompensarte con algo de oro y una poción.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_WT",
+    "form_id": "0400080B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_WT",
+    "form_id": "0400080B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a handful of samples of this uncommon ingredient, I can reward you with some gold and a few potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme un puñado de muestras de este ingrediente poco común, puedo recompensarte con algo de oro y unas cuantas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_WT",
+    "form_id": "0400080C|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_WT",
+    "form_id": "0400080C|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a few samples of this rare ingredient, I can reward you with some gold and some potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme algunas muestras de este ingrediente raro, puedo recompensarte con algo de oro y algunas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_WT",
+    "form_id": "0400080D|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera reliquia familiar de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_WT",
+    "form_id": "0400080D|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI recently lost my <Alias.BaseName=Item> while traveling across <Alias=Hold>. I believe it is now in <Alias=Dungeon>. I will reward anyone who retrieves it.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nRecientemente perdí mi <Alias.BaseName=Item> mientras viajaba por <Alias=Hold>. Creo que ahora está en <Alias=Dungeon>. Recompensaré a quien lo recupere.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_WT",
+    "form_id": "0400080E|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_WT",
+    "form_id": "0400080E|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect several chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a spare weapon or armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando a alguien que recoja varios trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura de repuesto como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_WT",
+    "form_id": "0400080F|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_WT",
+    "form_id": "0400080F|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a handful of chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a decent weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando a alguien que recoja un puñado de trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura decente como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_WT",
+    "form_id": "04000810|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_WT",
+    "form_id": "04000810|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a few chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and an enchanted weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando a alguien que recoja algunos trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura encantada como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_WT",
+    "form_id": "04000811|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>",
+    "string": "Encargo: Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_WT",
+    "form_id": "04000811|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nWe're running out of supplies at <Alias=Inn>. If you can bring us some <Alias=Item>, you can expect some gold and a hearty meal.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNos estamos quedando sin suministros en <Alias=Inn>. Si puedes traernos algo de <Alias=Item>, puedes esperar algo de oro y una comida abundante.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_WT",
+    "form_id": "04000812|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_WT",
+    "form_id": "04000812|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need some <Alias=Item> to recharge an enchanted item, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algo de <Alias=Item> para recargar un objeto encantado, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme estas gemas, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_WT",
+    "form_id": "04000813|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_WT",
+    "form_id": "04000813|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a few <Alias=Item> to complete an enchantment for the guardsmen, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algunas <Alias=Item> para completar un encantamiento para los guardias, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme estas gemas, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_WT",
+    "form_id": "04000814|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_WT",
+    "form_id": "04000814|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a single  <Alias=Item> to complete an enchantment for the Jarl, and I'm sure most of you would want to get rid of such magical items. If you can bring me this gem you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito una sola <Alias=Item> para completar un encantamiento para el Jarl, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme esta gema, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_WT",
+    "form_id": "04000815|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Recover Stolen Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera reliquia familiar robada de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_WT",
+    "form_id": "04000815|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nRecently my <Alias.BaseName=Item> was stolen. I managed to track it down to <Alias=Dungeon>. I don't know what else lies within, but if you manage to recover this heirloom, I will pay you a large sum of gold.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nRecientemente robaron mi <Alias.BaseName=Item>. Logré rastrearlo hasta <Alias=Dungeon>. No sé qué más hay dentro, pero si consigues recuperar esta reliquia familiar, te pagaré una gran suma de oro.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_WT",
+    "form_id": "04000816|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Artifact From <Alias=Dungeon>",
+    "string": "Encargo: Recupera artefacto de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_WT",
+    "form_id": "04000816|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a single <Alias.BaseName=Item> to complete my work. I recently learned that one lies within <Alias=Dungeon>. If you can bring me this valuable artifact you will be paid handsomely.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe estado buscando un único <Alias.BaseName=Item> para completar mi trabajo. Recientemente descubrí que hay uno dentro de <Alias=Dungeon>. Si puedes traerme este valioso artefacto, recibirás una generosa recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_WT",
+    "form_id": "04000817|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_WT",
+    "form_id": "04000817|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI have heard of the possibilities of items made with <Alias=Item>s, and I need to try my hand at working with them. If you bring me just a few <Alias=Item>s, I can reward you with a large sum of gold, and the best enchanted weapon or armor piece I have.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe oído hablar de las posibilidades de los objetos hechos con <Alias=Item>s, y necesito probar suerte trabajando con ellos. Si me traes solo unos pocos <Alias=Item>s, puedo recompensarte con una gran suma de oro y la mejor arma o pieza de armadura encantada que tenga.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_WT",
+    "form_id": "04000818|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Letter to <Alias=Destination>",
+    "string": "Encargo: Entrega una carta a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_WT",
+    "form_id": "04000818|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a letter to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting the letter soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando a un mensajero para entregar una carta a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado y otro al realizar la entrega. Esperan la carta pronto, así que asegúrate de entregarla a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_WT",
+    "form_id": "0400081A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Kill the Leader of <Alias=Dungeon>",
+    "string": "Encargo: Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_WT",
+    "form_id": "0400081A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The marauders located in <Alias=Dungeon> have been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills their leader.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los saqueadores ubicados en <Alias=Dungeon> han estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que mate a su líder.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_WT",
+    "form_id": "0400081B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Giant at <Alias=Dungeon>",
+    "string": "Encargo: Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_WT",
+    "form_id": "0400081B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The giant located at <Alias=Dungeon> has been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. El gigante ubicado en <Alias=Dungeon> ha estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillDragon_WT",
+    "form_id": "0400081C|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Dragon at <Alias=Dungeon>",
+    "string": "Encargo: Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillDragon_WT",
+    "form_id": "0400081C|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The dragon  located at <Alias=Dungeon> has been attacking citizens and visitors, and destroying farms and villages.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. El dragón ubicado en <Alias=Dungeon> ha estado atacando a ciudadanos y visitantes, y destruyendo granjas y aldeas.\r\n\r\nSe ofrecerá una recompensa a cualquiera que lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillWerewolves_WT",
+    "form_id": "0400081D|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay Werewolves at <Alias=Den>",
+    "string": "Encargo: Mata hombres lobo en <Alias=Den>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillWerewolves_WT",
+    "form_id": "0400081D|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nCitizens of <Alias=Hold>,\r\n\r\nWe have tracked a group of werewolves to your land, which have holed themselves up in <Alias=Den>. We will slay these monsters ourselves if we must, but the Silver Hand will welcome any aid anyone can offer. If you cannot aid us, stay clear of their den. If you can aid us, meet us at their den's entrance in a few days.\r\n\r\nWe will slay these monsters",
+    "string": "<font face=\"$HandwrittenFont\">\r\nCiudadanos de <Alias=Hold>,\r\n\r\nHemos rastreado a un grupo de hombres lobo hasta sus tierras, donde se han refugiado en <Alias=Den>. Mataremos a estos monstruos nosotros mismos si es necesario, pero la Mano de Plata agradecerá cualquier ayuda que puedan ofrecer. Si no pueden ayudarnos, manténganse alejados de su guarida. Si pueden ayudarnos, reúnanse con nosotros en la entrada de su guarida dentro de unos días.\r\n\r\nMataremos a estos monstruos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_WT",
+    "form_id": "0400081E|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Potion to <Alias=Destination>",
+    "string": "Encargo: Entrega poción a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_WT",
+    "form_id": "0400081E|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver one of my potions to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They need this tonic as soon as possible, be sure to deliver it to them within the next few days.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando a un mensajero para entregar una de mis pociones a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado y otro al realizar la entrega. Necesitan este tónico lo antes posible, así que asegúrate de entregárselo durante los próximos días.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveBoard_Wyrmstooth",
+    "form_id": "040009C9|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Missive Board",
+    "string": "Tablón de encargos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothLaeniusHouse",
+    "form_id": "02124DF0|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Laenius Household",
+    "string": "Casa de Laenius",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothTheHermitCellar",
+    "form_id": "020063C5|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Handsome Hermit Cellar",
+    "string": "Sótano del Ermitaño Guapo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothBarrowRefectory",
+    "form_id": "021E4FC6|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Wyrmstooth Barrow Refectory",
+    "string": "Refectorio del Túmulo de Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothTradehouse",
+    "form_id": "0200665B|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "East Empire Company Tradehouse",
+    "string": "Casa comercial de la Compañía del Imperio Oriental",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothNalionGildanHouse",
+    "form_id": "02124D53|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Nalion And Gildan's House",
+    "string": "Casa de Nalion y Gildan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothBlindRobbersBluff",
+    "form_id": "0246DA37|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Blind Robber's Bluff",
+    "string": "Farallón del ladrón ciego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothHulgardSvenjaHouse",
+    "form_id": "020064D6|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Hulgard And Svenja's House",
+    "string": "Casa de Hulgard y Svenja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothChalureelFarm",
+    "form_id": "02114F4E|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Chalureel Farm",
+    "string": "Granja Chalureel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothKazmalgurLonghouse",
+    "form_id": "022203F2|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Kazmalgur Longhouse",
+    "string": "Casa comunal de Kazmalgur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothCommonHouse",
+    "form_id": "02220584|Wyrmstooth.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Miner's House",
+    "string": "Casa del minero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WyrmstoothWorld",
+    "form_id": "02000D62|Wyrmstooth.esp",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Wyrmstooth",
+    "string": "Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02002837|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Stonehollow",
+    "string": "Cuenca de Piedra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A53|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Bloodstone Camp",
+    "string": "Campamento Piedra de Sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A54|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Twinpeak Tower",
+    "string": "Torre Dos Picos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A55|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wreck of the Salty Knave",
+    "string": "Restos del Salado Bribón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A56|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Hunter's Shack",
+    "string": "Choza del cazador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A57|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dwemer Lift",
+    "string": "Ascensor dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A58|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Coldwave Crescent",
+    "string": "Creciente Olafría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A59|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Imperial Docks",
+    "string": "Muelles imperiales",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02163A5A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wyrmstooth Barrow",
+    "string": "Túmulo de Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02185791|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Cragwater Camp",
+    "string": "Campamento Aguas Rojas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02222979|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Fort Moonwatch",
+    "string": "Fuerte Vigilaluna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0222297A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Chillwater Mill",
+    "string": "Molino Aguafría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0222297B|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Fort Valus",
+    "string": "Fuerte Valus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0222297C|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wyrmstooth Crypt",
+    "string": "Cripta de Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0222297D|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Haetar's Cave",
+    "string": "Cueva de Haetar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02272C21|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Waylayer's Watch",
+    "string": "Vigía del salteador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02272C41|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Hag's Perch",
+    "string": "Percha de la bruja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "022FAF4C|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Tomb of Vulom",
+    "string": "Tumba de Vulom",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0234A0E0|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "023CA9AA|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dunyick's Camp",
+    "string": "Campamento de Dunyick",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02450D0E|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wanderer's Camp",
+    "string": "Campamento del viajero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02450DA7|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Chillbone Camp",
+    "string": "Campamento Huesofrío",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02450E58|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Abandoned Camp",
+    "string": "Campamento abandonado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0246DA34|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Blind Robber's Bluff",
+    "string": "Farallón del ladrón ciego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0247006D|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Stendarr's Outpost",
+    "string": "Puesto avanzado de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0247258A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Bloodfrost Burrow",
+    "string": "Madriguera Escarcha Sangrienta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02477838|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Krakevisa",
+    "string": "Krakevisa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02486508|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Gronndal Grove",
+    "string": "Arboleda de Gronndal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "024A9E92|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wulfmere's Watch",
+    "string": "Vigía de Wulfmere",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "024B9E04|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Imperial Camp",
+    "string": "Campamento imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "024D8ADF|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Herman's Holdout",
+    "string": "Escondite de Herman",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "024F97F2|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Ruined Homestead",
+    "string": "Granja en ruinas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02506C3B|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dwemer Lift",
+    "string": "Ascensor dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02527D83|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dark Brotherhood Sanctuary",
+    "string": "Santuario de la Hermandad Oscura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "026AB77D|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dimfrost",
+    "string": "Escarchaniebla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02753B7B|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Oblivion Gate",
+    "string": "Puerta de Oblivion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "027FD9BB|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wyrmstooth",
+    "string": "Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0281D497|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Frostwind Folly",
+    "string": "Locura Ventisca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0282A01A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Frostwolf Crag",
+    "string": "Risco Loboescarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0285CFEB|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dwemer Lift",
+    "string": "Ascensor dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0286DDA7|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Thalmor Camp",
+    "string": "Campamento Thalmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02872212|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Wreck of the Winter Sparrow",
+    "string": "Restos del Gorrión Invernal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02872242|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Belonir's Borg",
+    "string": "Fortaleza de Belonir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "028944C0|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dwemer Lift",
+    "string": "Ascensor dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "028B351F|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Dead Ship Point",
+    "string": "Punta del barco muerto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "028BD9FE|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Horker Isle",
+    "string": "Isla de los hórqueres",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "028D8795|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Southroad Pass",
+    "string": "Paso del camino sur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "028DA8CE|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Abandoned Lighthouse",
+    "string": "Faro abandonado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02986C18|Wyrmstooth.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Gravetender's House",
+    "string": "Casa del cuidador de tumbas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterHighAcceptTopic",
+    "form_id": "0400081F|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterHighDeliveryTopic",
+    "form_id": "04000820|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterLowAcceptTopic",
+    "form_id": "04000821|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterLowDeliveryTopic",
+    "form_id": "04000822|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterMedAcceptTopic",
+    "form_id": "04000823|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterMedDeliveryTopic",
+    "form_id": "04000824|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponHighAcceptTopic",
+    "form_id": "04000825|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponHighDeliveryTopic",
+    "form_id": "04000826|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponLowAcceptTopic",
+    "form_id": "04000827|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponLowDeliveryTopic",
+    "form_id": "04000828|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponMedAcceptTopic",
+    "form_id": "04000829|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponMedDeliveryTopic",
+    "form_id": "0400082A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrHighRewardTopic",
+    "form_id": "0400082B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrLowRewardTopic",
+    "form_id": "0400082C|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrMedRewardTopic",
+    "form_id": "0400082D|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherInnRewardTopic",
+    "form_id": "0400082E|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you needed.",
+    "string": "Tengo el <Alias=Item> que necesitabas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreHighRewardTopic",
+    "form_id": "0400082F|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreLowRewardTopic",
+    "form_id": "04000830|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreMedRewardTopic",
+    "form_id": "04000831|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreVeryHighRewardTopic",
+    "form_id": "04000832|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemHighRewardTopic",
+    "form_id": "04000833|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemLowRewardTopic",
+    "form_id": "04000834|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemMedRewardTopic",
+    "form_id": "04000835|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillAnimalRewardTopic",
+    "form_id": "04000836|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
+    "string": "<Alias=Dungeon> ha sido despejado, vengo por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillBanditRewardTopic",
+    "form_id": "04000837|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The leader of <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El líder de <Alias=Dungeon> está muerto, vengo por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillDragonRewardTopic",
+    "form_id": "04000838|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The dragon at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El dragón en <Alias=Dungeon> está muerto, vengo por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveHideoutRewardTopic",
+    "form_id": "04000839|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveRuinsRewardTopic",
+    "form_id": "0400083A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveWildernessRewardTopic",
+    "form_id": "0400083B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionLowAcceptTopic",
+    "form_id": "04000842|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionLowDeliveryTopic",
+    "form_id": "04000843|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionHighAcceptTopic",
+    "form_id": "04000845|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionMedAcceptTopic",
+    "form_id": "04000846|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionHighDeliveryTopic",
+    "form_id": "04000848|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionMedDeliveryTopic",
+    "form_id": "0400084A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterHigh",
+    "form_id": "0400089A|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una carta lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterHigh",
+    "form_id": "0400089A|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterHigh",
+    "form_id": "0400089A|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterHigh",
+    "form_id": "0400089A|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterLow",
+    "form_id": "0400089B|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una carta cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterLow",
+    "form_id": "0400089B|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterLow",
+    "form_id": "0400089B|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterLow",
+    "form_id": "0400089B|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterMed",
+    "form_id": "0400089C|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una carta media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterMed",
+    "form_id": "0400089C|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterMed",
+    "form_id": "0400089C|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierLetterMed",
+    "form_id": "0400089C|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponHigh",
+    "form_id": "0400089D|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un arma lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponHigh",
+    "form_id": "0400089D|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponHigh",
+    "form_id": "0400089D|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponHigh",
+    "form_id": "0400089D|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponLow",
+    "form_id": "0400089E|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un arma cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponLow",
+    "form_id": "0400089E|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponLow",
+    "form_id": "0400089E|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponLow",
+    "form_id": "0400089E|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponMed",
+    "form_id": "0400089F|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un arma media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponMed",
+    "form_id": "0400089F|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponMed",
+    "form_id": "0400089F|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierWeaponMed",
+    "form_id": "0400089F|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrHigh",
+    "form_id": "040008A0|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Rare Ingredients",
+    "string": "Reúne ingredientes raros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrHigh",
+    "form_id": "040008A0|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothIngrHigh>/<Global=_M_GlobalTotalWyrmstoothIngrHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothIngrHigh>/<Global=_M_GlobalTotalWyrmstoothIngrHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrHigh",
+    "form_id": "040008A0|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrLow",
+    "form_id": "040008A1|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Common Ingredients",
+    "string": "Reúne ingredientes comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrLow",
+    "form_id": "040008A1|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothIngrLow>/<Global=_M_GlobalTotalWyrmstoothIngrLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothIngrLow>/<Global=_M_GlobalTotalWyrmstoothIngrLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrLow",
+    "form_id": "040008A1|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrMed",
+    "form_id": "040008A2|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Uncommon Ingredients",
+    "string": "Reúne ingredientes poco comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrMed",
+    "form_id": "040008A2|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothIngrMed>/<Global=_M_GlobalTotalWyrmstoothIngrMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothIngrMed>/<Global=_M_GlobalTotalWyrmstoothIngrMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherIngrMed",
+    "form_id": "040008A2|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherInn",
+    "form_id": "040008A3|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Food",
+    "string": "Recoge comida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherInn",
+    "form_id": "040008A3|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothInn>/<Global=_M_GlobalTotalWyrmstoothInn>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothInn>/<Global=_M_GlobalTotalWyrmstoothInn>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherInn",
+    "form_id": "040008A3|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=Inn>",
+    "string": "Lleva el <Alias=Item> a <Alias=Inn>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreHigh",
+    "form_id": "040008A4|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Rare Ore",
+    "string": "Reúne mineral raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreHigh",
+    "form_id": "040008A4|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothOreHigh>/<Global=_M_GlobalTotalWyrmstoothOreHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothOreHigh>/<Global=_M_GlobalTotalWyrmstoothOreHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreHigh",
+    "form_id": "040008A4|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreLow",
+    "form_id": "040008A5|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Common Ore",
+    "string": "Reúne mineral común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreLow",
+    "form_id": "040008A5|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothOreLow>/<Global=_M_GlobalTotalWyrmstoothOreLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothOreLow>/<Global=_M_GlobalTotalWyrmstoothOreLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreLow",
+    "form_id": "040008A5|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreMed",
+    "form_id": "040008A6|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Uncommon Ore",
+    "string": "Reúne mineral poco común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreMed",
+    "form_id": "040008A6|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountWyrmstoothOreMed>/<Global=_M_GlobalTotalWyrmstoothOreMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountWyrmstoothOreMed>/<Global=_M_GlobalTotalWyrmstoothOreMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreMed",
+    "form_id": "040008A6|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreVeryHigh",
+    "form_id": "040008A7|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Very Rare Ore",
+    "string": "Reúne mineral muy raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreVeryHigh",
+    "form_id": "040008A7|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothOreVeryHigh>/<Global=_M_GlobalTotalWyrmstoothOreVeryHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothOreVeryHigh>/<Global=_M_GlobalTotalWyrmstoothOreVeryHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherOreVeryHigh",
+    "form_id": "040008A7|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemHigh",
+    "form_id": "040008A8|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Find a Powerful Soul Gem",
+    "string": "Encuentra una gema de alma poderosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemHigh",
+    "form_id": "040008A8|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothSoulGemHigh>/<Global=_M_GlobalTotalWyrmstoothSoulGemHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothSoulGemHigh>/<Global=_M_GlobalTotalWyrmstoothSoulGemHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemHigh",
+    "form_id": "040008A8|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemLow",
+    "form_id": "040008A9|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Weak Soul Gems",
+    "string": "Recoge gemas de alma débiles",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemLow",
+    "form_id": "040008A9|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothSoulGemLow>/<Global=_M_GlobalTotalWyrmstoothSoulGemLow>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothSoulGemLow>/<Global=_M_GlobalTotalWyrmstoothSoulGemLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemLow",
+    "form_id": "040008A9|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemMed",
+    "form_id": "040008AA|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Standard Soul Gems",
+    "string": "Recoge gemas de alma normales",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemMed",
+    "form_id": "040008AA|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothSoulGemMed>/<Global=_M_GlobalTotalWyrmstoothSoulGemMed>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountWyrmstoothSoulGemMed>/<Global=_M_GlobalTotalWyrmstoothSoulGemMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothGatherSoulGemMed",
+    "form_id": "040008AA|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillAnimal",
+    "form_id": "040008AB|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata algunas cosas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillAnimal",
+    "form_id": "040008AB|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillAnimal",
+    "form_id": "040008AB|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillAnimal",
+    "form_id": "040008AB|Missives - Wyrmstooth.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillBandit",
+    "form_id": "040008AC|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Marauders",
+    "string": "Mata algunos saqueadores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillBandit",
+    "form_id": "040008AC|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillBandit",
+    "form_id": "040008AC|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillBandit",
+    "form_id": "040008AC|Missives - Wyrmstooth.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillDragon",
+    "form_id": "040008AD|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillDragon",
+    "form_id": "040008AD|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillDragon",
+    "form_id": "040008AD|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothKillDragon",
+    "form_id": "040008AD|Missives - Wyrmstooth.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveHideout",
+    "form_id": "040008AE|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera de un escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveHideout",
+    "form_id": "040008AE|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveHideout",
+    "form_id": "040008AE|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveRuins",
+    "form_id": "040008AF|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera de una ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveRuins",
+    "form_id": "040008AF|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveRuins",
+    "form_id": "040008AF|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveWilderness",
+    "form_id": "040008B0|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera de la naturaleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveWilderness",
+    "form_id": "040008B0|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothRetrieveWilderness",
+    "form_id": "040008B0|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionLow",
+    "form_id": "040008B1|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una poción cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionLow",
+    "form_id": "040008B1|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionLow",
+    "form_id": "040008B1|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionLow",
+    "form_id": "040008B1|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionMed",
+    "form_id": "040008B2|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Med",
+    "string": "Entrega una poción media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionMed",
+    "form_id": "040008B2|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionMed",
+    "form_id": "040008B2|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionMed",
+    "form_id": "040008B2|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionHigh",
+    "form_id": "040008B3|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una poción lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionHigh",
+    "form_id": "040008B3|Missives - Wyrmstooth.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionHigh",
+    "form_id": "040008B3|Missives - Wyrmstooth.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWyrmstoothCourierPotionHigh",
+    "form_id": "040008B3|Missives - Wyrmstooth.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWyrmstoothCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWyrmstoothCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeWyrmstoothCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MissivesWyrmstoothQuest",
+    "form_id": "040009CB|Missives - Wyrmstooth.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "MissivesWyrmstoothQuest",
+    "string": "Misión de encargos de Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTStonehollowLocation",
+    "form_id": "0200B3FE|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Stonehollow",
+    "string": "Cuenca de Piedra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTBarrowLocation",
+    "form_id": "0200E53B|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Wyrmstooth Barrow",
+    "string": "Túmulo de Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTColdwaveCrescentLocation",
+    "form_id": "021B5C71|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Cragwater Cavern",
+    "string": "Caverna Aguas Rojas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTFortValusLocation",
+    "form_id": "0226557C|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Fort Valus",
+    "string": "Fuerte Valus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTChillwaterLocation",
+    "form_id": "02272C1A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Chillwater Mill",
+    "string": "Molino Aguafría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTWyrmstoothLocation",
+    "form_id": "022CEC4A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Wyrmstooth",
+    "string": "Wyrmstooth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTBloodfrostBurrowLocation",
+    "form_id": "024774C9|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Bloodfrost Burrow",
+    "string": "Madriguera Escarcha Sangrienta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTBlindRobbersBluffLocation",
+    "form_id": "02477832|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Blind Robber's Bluff",
+    "string": "Farallón del ladrón ciego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTKrakevisaLocation",
+    "form_id": "02486524|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Krakevisa",
+    "string": "Krakevisa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTBloodstoneCamp",
+    "form_id": "024984F5|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Bloodstone Camp",
+    "string": "Campamento Piedra de Sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTGronndalGroveLocation",
+    "form_id": "024AE4E6|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Gronndal Grove",
+    "string": "Arboleda de Gronndal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTHermanLocation",
+    "form_id": "024D8B1A|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Herman's Hideout",
+    "string": "Escondite de Herman",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTHaetarsCaveLocation",
+    "form_id": "024EE84E|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Haetar's Cave",
+    "string": "Cueva de Haetar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTTombOfVulomLocation",
+    "form_id": "024EE850|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Tomb of Vulom",
+    "string": "Tumba de Vulom",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTHagsPerch",
+    "form_id": "024EE861|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Hag's Perch",
+    "string": "Percha de la bruja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTWaylayerWatch",
+    "form_id": "024EE884|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Waylayer's Watch",
+    "string": "Vigía del salteador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTRuinedHomesteadLocation",
+    "form_id": "024F97F4|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Ruined Homestead",
+    "string": "Granja en ruinas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WTTwinpeakTower",
+    "form_id": "026D0194|Wyrmstooth.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Twinpeak Tower",
+    "string": "Torre Dos Picos",
+    "status": "TranslationComplete"
+  }
+]

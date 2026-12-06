@@ -1,0 +1,839 @@
+[
+  {
+    "editor_id": "ArmorNightingaleHelmet",
+    "form_id": "000487D8|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Hood",
+    "string": "Capucha de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleBootsPlayer02",
+    "form_id": "0005DB85|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Boots",
+    "string": "Botas de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleBootsPlayer02",
+    "form_id": "0005DB85|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "You are <5>% harder to detect for each Nightingale item you wear. Wearer is muffled and moves silently.",
+    "string": "Eres <5>% más difícil de detectar por cada objeto de Ruiseñor que lleves. El portador está amortiguado y se mueve en silencio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleCuirassPlayer01",
+    "form_id": "0005DB86|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Armor",
+    "string": "Armadura de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleCuirassPlayer01",
+    "form_id": "0005DB86|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Increases your Magicka and Stamina by <20> points for each Nightingale item you wear. During the night, gain a random blessing periodically while wearing matched set.",
+    "string": "Aumenta tu magia y tu resistencia en <20> puntos por cada objeto de Ruiseñor que lleves puesto. Durante la noche, obtienes una bendición aleatoria periódicamente mientras llevas puesto un conjunto igualado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleGauntletsPlayer01",
+    "form_id": "0005DB87|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Gloves",
+    "string": "Guantes de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleGauntletsPlayer01",
+    "form_id": "0005DB87|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Frost and Shock spells are <5>% stronger, and One-handed attacks do <10>% more damage for each Nightingale item you wear.",
+    "string": "Los hechizos Escarcha y Choque son <5>% más potentes, y los ataques a una mano hacen <10>% más de daño por cada objeto de Ruiseñor que lleves.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleHelmetPlayer01",
+    "form_id": "0005DB88|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Hood",
+    "string": "Capucha de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleHelmetPlayer01",
+    "form_id": "0005DB88|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Illusion spells cost <5>% less to cast, and Bows do <10>% more damage for each Nightingale item you wear.",
+    "string": "Los hechizos de Ilusión cuestan <5>% menos de lanzar, y los Arcos hacen <10>% más de daño por cada objeto de Ruiseñor que lleves.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation01",
+    "form_id": "0009DFF7|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MS11NecromancerAmulet",
+    "form_id": "000C891D|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Necromancer's Amulet",
+    "string": "Amuleto de nigromante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MS11NecromancerAmulet",
+    "form_id": "000C891D|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Increases your Magicka by <80> points. Summoned and raised undead deal +<50>% attack damage and regenerate Health. Increases undead summon limit by <1>. Health and Stamina regenerates <75>% slower.",
+    "string": "Aumenta tu Magia en <80> puntos. Los no muertos invocados y reanimados infligen +<50>% de daño de ataque y regeneran Salud. Aumenta el límite de invocación de no muertos en <1>. La Salud y la Resistencia se regeneran <75>% más lentamente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation02",
+    "form_id": "000F6904|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation03",
+    "form_id": "000F690D|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation04",
+    "form_id": "000F690E|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation05",
+    "form_id": "000F690F|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation06",
+    "form_id": "000F6910|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGAmuletofArticulation07",
+    "form_id": "000F6911|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Articulation",
+    "string": "Amuleto de expresión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleBootsPlayer01",
+    "form_id": "000FCC0C|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Boots",
+    "string": "Botas de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleBootsPlayer01",
+    "form_id": "000FCC0C|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "You are <5>% harder to detect for each Nightingale item you wear. Wearer is muffled and moves silently.",
+    "string": "Eres <5>% más difícil de detectar por cada objeto de Ruiseñor que lleves. El portador está amortiguado y se mueve en silencio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleBootsPlayer03",
+    "form_id": "000FCC0D|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Boots",
+    "string": "Botas de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleBootsPlayer03",
+    "form_id": "000FCC0D|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "You are <5>% harder to detect for each Nightingale item you wear. Wearer is muffled and moves silently.",
+    "string": "Eres <5>% más difícil de detectar por cada objeto de Ruiseñor que lleves. El portador está amortiguado y se mueve en silencio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleCuirassPlayer02",
+    "form_id": "000FCC0E|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Armor",
+    "string": "Armadura de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleCuirassPlayer02",
+    "form_id": "000FCC0E|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Increases your Magicka and Stamina by <20> points for each Nightingale item you wear. During the night, gain a random blessing periodically while wearing matched set.",
+    "string": "Aumenta tu magia y tu resistencia en <20> puntos por cada objeto de Ruiseñor que lleves puesto. Durante la noche, obtienes una bendición aleatoria periódicamente mientras llevas puesto un conjunto igualado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleCuirassPlayer03",
+    "form_id": "000FCC0F|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Armor",
+    "string": "Armadura de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleCuirassPlayer03",
+    "form_id": "000FCC0F|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Increases your Magicka and Stamina by <20> points for each Nightingale item you wear. During the night, gain a random blessing periodically while wearing matched set.",
+    "string": "Aumenta tu magia y tu resistencia en <20> puntos por cada objeto de Ruiseñor que lleves puesto. Durante la noche, obtienes una bendición aleatoria periódicamente mientras llevas puesto un conjunto igualado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleGauntletsPlayer02",
+    "form_id": "000FCC10|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Gloves",
+    "string": "Guantes de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleGauntletsPlayer02",
+    "form_id": "000FCC10|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Frost and Shock spells are <5>% stronger, and One-handed attacks do <10>% more damage for each Nightingale item you wear.",
+    "string": "Los hechizos Escarcha y Choque son <5>% más potentes, y los ataques a una mano hacen <10>% más de daño por cada objeto de Ruiseñor que lleves.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleGauntletsPlayer03",
+    "form_id": "000FCC11|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Gloves",
+    "string": "Guantes de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleGauntletsPlayer03",
+    "form_id": "000FCC11|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Frost and Shock spells are <5>% stronger, and One-handed attacks do <10>% more damage for each Nightingale item you wear.",
+    "string": "Los hechizos Escarcha y Choque son <5>% más potentes, y los ataques a una mano hacen <10>% más de daño por cada objeto de Ruiseñor que lleves.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleHelmetPlayer03",
+    "form_id": "000FCC12|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Hood",
+    "string": "Capucha de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleHelmetPlayer03",
+    "form_id": "000FCC12|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Illusion spells cost <5>% less to cast, and Bows do <10>% more damage for each Nightingale item you wear.",
+    "string": "Los hechizos de Ilusión cuestan <5>% menos de lanzar, y los Arcos hacen <10>% más de daño por cada objeto de Ruiseñor que lleves.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleHelmetPlayer02",
+    "form_id": "000FCC13|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nightingale Hood",
+    "string": "Capucha de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArmorNightingaleHelmetPlayer02",
+    "form_id": "000FCC13|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Illusion spells cost <5>% less to cast, and Bows do <10>% more damage for each Nightingale item you wear.",
+    "string": "Los hechizos de Ilusión cuestan <5>% menos de lanzar, y los Arcos hacen <10>% más de daño por cada objeto de Ruiseñor que lleves.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ClothesMGRobesArchmage1Hooded",
+    "form_id": "0010F570|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Arch-Mage's Robes",
+    "string": "Túnica de archimago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1ArmorAurielsShield",
+    "form_id": "0200284D|Dawnguard.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Auriel's Shield",
+    "string": "Escudo de Auriel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2ClothesMiraakRobes",
+    "form_id": "0402B0F7|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Robes",
+    "string": "Túnica de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2ClothesMiraakGloves",
+    "form_id": "0402B0F9|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Gloves",
+    "string": "Guantes de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakRobes1",
+    "form_id": "04039D1E|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Robes",
+    "string": "Túnica de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakRobes2",
+    "form_id": "04039D20|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Robes",
+    "string": "Túnica de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakRobes3",
+    "form_id": "04039D22|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Robes",
+    "string": "Túnica de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakMask1L",
+    "form_id": "04039D2B|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak",
+    "string": "Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakMask2L",
+    "form_id": "04039D2E|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak",
+    "string": "Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakMask3L",
+    "form_id": "04039D2F|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak",
+    "string": "Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakMask1H",
+    "form_id": "04039FA1|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak",
+    "string": "Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakMask2H",
+    "form_id": "04039FA2|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak",
+    "string": "Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakMask3H",
+    "form_id": "04039FA3|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak",
+    "string": "Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakFightMask1",
+    "form_id": "0403C0F1|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Mask",
+    "string": "Máscara de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakFightMask2",
+    "form_id": "0403C0F2|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Mask",
+    "string": "Máscara de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakFightMask3",
+    "form_id": "0403C0F3|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Mask",
+    "string": "Máscara de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakFightMask4",
+    "form_id": "0403C0F4|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Mask",
+    "string": "Máscara de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakFightMask5",
+    "form_id": "0403C0F5|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Mask",
+    "string": "Máscara de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakFightMask6",
+    "form_id": "0403C0F6|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Mask",
+    "string": "Máscara de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2ClothesMiraakBoots",
+    "form_id": "0403D2AF|Dragonborn.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Miraak's Boots",
+    "string": "Botas de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA15_ClothesJesterBoots_Armor",
+    "form_id": "072CA9AC|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Jester's Boots",
+    "string": "Botas de bufón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA15_ClothesJesterGloves_Armor",
+    "form_id": "072CA9AD|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Jester's Gloves",
+    "string": "Guantes de bufón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA15_ClothesJester_Armor",
+    "form_id": "072CA9AE|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Jester's Clothes",
+    "string": "Ropas de bufón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_DremoraArcherHood_Armor",
+    "form_id": "07353573|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Black Hood",
+    "string": "Capucha negra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA14DremoraGreatswordFire03",
+    "form_id": "00017288|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Conflagration",
+    "string": "Gran Espada de Conflagración Daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA03RuefulAxe",
+    "form_id": "0001C4E6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "The Rueful Axe",
+    "string": "Hacha del arrepentimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA07MehrunesRazor",
+    "form_id": "000240D2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Mehrunes' Razor",
+    "string": "Cuchilla de Mehrunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBlade01",
+    "form_id": "0007A917|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Blade",
+    "string": "Hoja de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBow01",
+    "form_id": "0007E5C3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Bow",
+    "string": "Arco de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ203AkaviriKatana1",
+    "form_id": "000F1AC1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbane",
+    "string": "Azote de dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBlade02",
+    "form_id": "000F6524|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Blade",
+    "string": "Hoja de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBlade03",
+    "form_id": "000F6525|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Blade",
+    "string": "Hoja de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBlade04",
+    "form_id": "000F6526|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Blade",
+    "string": "Hoja de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBlade05",
+    "form_id": "000F6527|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Blade",
+    "string": "Hoja de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBow02",
+    "form_id": "000F6529|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Bow",
+    "string": "Arco de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBow03",
+    "form_id": "000F652A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Bow",
+    "string": "Arco de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBow04",
+    "form_id": "000F652B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Bow",
+    "string": "Arco de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightingaleBow05",
+    "form_id": "000F652C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nightingale Bow",
+    "string": "Arco de Ruiseñor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ203AkaviriKatana2",
+    "form_id": "000F71CD|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbane",
+    "string": "Azote de dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ203AkaviriKatana3",
+    "form_id": "000F71CE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbane",
+    "string": "Azote de dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ203AkaviriKatana4",
+    "form_id": "000F71CF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbane",
+    "string": "Azote de dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MQ203AkaviriKatana5",
+    "form_id": "000F71D0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbane",
+    "string": "Azote de dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HarkonsSword",
+    "form_id": "020067CF|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Harkon's Sword",
+    "string": "Espada de Harkon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DawnguardRuneHammer",
+    "form_id": "02011BAD|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dawnguard Rune Hammer",
+    "string": "Martillo rúnico de la Guardia del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DawnguardRuneAxe",
+    "form_id": "0201668C|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dawnguard Rune Axe",
+    "string": "Hacha rúnica de la Guardia del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2BloodskalBlade",
+    "form_id": "0401AEA4|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Bloodskal Blade",
+    "string": "Espada de Sangreskal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakSword1",
+    "form_id": "040397F6|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Miraak's Sword",
+    "string": "Espada de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakSword2",
+    "form_id": "04039FB1|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Miraak's Sword",
+    "string": "Espada de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MKMiraakSword3",
+    "form_id": "04039FB4|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Miraak's Sword",
+    "string": "Espada de Miraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DLC1_ArrowElvenBlessed_Projectile",
+    "form_id": "02015717|Dawnguard.esm",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Sunhallowed Elven Arrow",
+    "string": "Flecha élfica bendecida por el sol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DLC1_ArrowElvenBlood_Projectile",
+    "form_id": "0201A8DF|Dawnguard.esm",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Bloodcursed Elven Arrow",
+    "string": "Flecha élfica maldita con sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedricEnch_Projectile_01",
+    "form_id": "070E9786|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Dremora Worn Arrow of Embers",
+    "string": "Flecha de ascuas desgastada Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedricEnch_Projectile_02",
+    "form_id": "070E9787|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Dremora Arrow of Scorching",
+    "string": "Flecha abrasadora Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedricEnch_Projectile_03",
+    "form_id": "070E9788|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Dremora Honed Arrow of the Blaze",
+    "string": "Flecha afilada de fuego Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedricEnch_Projectile_04",
+    "form_id": "070E9789|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Daedric Arrow of Conflagration",
+    "string": "Flecha de Conflagración Daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedric_Projectile_01",
+    "form_id": "070EE8A0|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Dremora Worn Arrow",
+    "string": "Flecha desgastada Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedric_Projectile_02",
+    "form_id": "07334F50|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Dremora Arrow",
+    "string": "Flecha Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedric_Projectile_03",
+    "form_id": "07334F51|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Dremora Honed Arrow",
+    "string": "Flecha afilada Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ROM_DA14_ArrowDaedric_Projectile_04",
+    "form_id": "07334F52|Reliquary of Myth.esp",
+    "index": 1,
+    "type": "PROJ FULL",
+    "original": "Daedric Arrow",
+    "string": "Flecha daédrica",
+    "status": "TranslationComplete"
+  }
+]

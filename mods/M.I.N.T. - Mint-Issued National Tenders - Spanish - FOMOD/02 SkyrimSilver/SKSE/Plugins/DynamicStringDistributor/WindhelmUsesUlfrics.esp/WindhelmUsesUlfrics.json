@@ -1,0 +1,1271 @@
+[
+  {
+    "editor_id": "DES_UlfricBlacksmithNote",
+    "form_id": "04000AC2|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Order of New Mint",
+    "string": "Orden de la Nueva Casa de Moneda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricBlacksmithNote",
+    "form_id": "04000AC2|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<p align='center'><font size='24'><img src='img://Textures/Interface/Books/Illuminated_Letters/O_letter.png'>rder of New Mint</p><font face=\"$HandwrittenFont\"></font><font size='18'>It is by order of the true High King, Ulfric Stromcloak, that a new mint be cast. The gold septim has served Skyrim for nearly six-hundred years, however, after the Empire's betrayal at the end of the Great War it is time to cut all ties to Cyrodiil. Skyrim will forge its own path from now on and this coinage will see us into a bright new future.\r\n\r\nThe new mint is to be called the 'ulfric' and it will carry the visage of our great leader. You are expected to have a sufficient amount of coinage ready to begin distribution amoungst the nine holds upon our victory. We aim to completely phased out the septim by 4E 203.</font>",
+    "string": "<p align='center'><font size='24'><img src='img://Textures/Interface/Books/Illuminated_Letters/O_letter.png'>rden de Nueva Moneda</p><font face=\"$HandwrittenFont\"></font><font size='18'>Es por orden del verdadero Gran Rey, Ulfric Capa de la Tormenta, que se acuñe una nueva moneda. El septim de oro ha servido a Skyrim durante casi seiscientos años, sin embargo, tras la traición del Imperio al final de la Gran Guerra, es momento de cortar todos los lazos con Cyrodiil. Skyrim forjará su propio camino de ahora en adelante y esta moneda nos llevará hacia un nuevo y brillante futuro.\r\n\r\nLa nueva moneda se llamará 'Ulfrics' y llevará el rostro de nuestro gran líder. Se espera que tengas una cantidad suficiente de monedas lista para comenzar la distribución entre los nueve feudos tras nuestra victoria. Nuestro objetivo es eliminar por completo el Septim para 4E 203.</font>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricPalaceNote",
+    "form_id": "04000AC3|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Note from Blacksmith",
+    "string": "Nota del Herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricPalaceNote",
+    "form_id": "04000AC3|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nSteward Jorleif,\r\n\r\nI am honored to have been selected to mint our new currency and I am happy to be able to contribute to your glorious cause, however, I do not think it is possibly to fulfill your order of coinage.\r\n\r\nWith Markarth firmly under Imperial control we do not have enough silver to make more than a paltry amount of coins, being able to cast enough for the entire kingdom is completely unrealistic unless the jarl has vast stores of silver that I am unaware of.\r\n\r\nI have cast a handful of coins and included it in this note, please let me know how you wish to proceed from here.\r\n\r\nOengul War-Anvil",
+    "string": "<font face=\"$HandwrittenFont\">  \r\nMayordomo Jorleif,\r\n\r\nMe honra haber sido seleccionado para acuñar nuestra nueva moneda y me complace poder contribuir a vuestra gloriosa causa. Sin embargo, no creo que sea posible cumplir con vuestro encargo de acuñación.\r\n\r\nCon Markarth firmemente bajo control imperial, no tenemos suficiente plata para fabricar más que una cantidad insignificante de monedas. Poder fundir lo suficiente para todo el reino es completamente irrealista, a menos que el jarl posea vastas reservas de plata que desconozco.\r\n\r\nHe fundido un pequeño puñado de monedas e incluido con esta nota. Por favor, hágame saber cómo desea proceder de aquí en adelante.\r\n\r\nOengul Yunque-de-Guerra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchanger",
+    "form_id": "0400005E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Eyrir",
+    "string": "Eyrir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmPalaceUpstairs02",
+    "form_id": "00097298|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Palace of the Kings, Upstairs",
+    "string": "Palacio de los reyes: piso superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmBlacksmith",
+    "form_id": "0007D033|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Blacksmith Quarters",
+    "string": "Dependencias del herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmPalaceoftheKings",
+    "form_id": "0001677C|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Palace of the Kings",
+    "string": "Palacio de los reyes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmWorld",
+    "form_id": "0001691D|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Windhelm",
+    "string": "Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DGCrimePayFine",
+    "form_id": "000267DB|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You caught me. I'll pay off my bounty. (<CrimeGold> gold)",
+    "string": "Me atrapaste. Pagare mi recompensa. (<CrimeGold> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000267E0|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Smart man. Now come along with us. We'll take any stolen goods, and you'll be free to go. After you pay the fine, of course.",
+    "string": "Hombre inteligente. Ahora ven con nosotros. Tomaremos cualquier objeto robado, y seras libre de irte. Después de pagar la multa, por supuesto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00060C89|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Smart woman. Now come along with us. We'll take any stolen goods, and you'll be free to go. After you pay the fine, of course.",
+    "string": "Mujer inteligente. Ahora ven con nosotros. Tomaremos cualquier objeto robado, y seras libre de irte. Después de pagar la multa, por supuesto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0003ADAE|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Good enough. I'll just confiscate any stolen goods you're carrying, then you're free to go.",
+    "string": "Suficiente. Solo confiscare cualquier objeto robado que lleves, luego eres libre de irte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DGCrimeForcegreetTopic",
+    "form_id": "000267DE|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What's the problem?",
+    "string": "Cual es el problema?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000267DF|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The \"problem\" is your disrespect for the laws of this land. It's time to face the Jarl's justice.",
+    "string": "El 'problema' es tu falta de respeto por las leyes de esta tierra. Es hora de enfrentar la justicia del Jarl.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0002A37C|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "By order of the Jarl, stop right there!",
+    "string": "Por orden del Jarl, detente ahí!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0002A37D|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You have committed crimes against Skyrim and her people. What say you in your defense?",
+    "string": "Has cometido crímenes contra Skyrim y su gente. Que dices en tu defensa?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor001QuestFinishTopic",
+    "form_id": "000402D9|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a delivery from <Alias.ShortName=QuestGiver>.",
+    "string": "Tengo una entrega de <Alias.ShortName=QuestGiver>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00068F29|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh dear. Darkwater Crossing needs medicines for its miners?",
+    "string": "Oh cielos. Cruce de Agua Oscura necesita medicinas para sus mineros?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00068F29|Skyrim.esm",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "I'll see about getting this order filled right away. Here, this is for you.",
+    "string": "Me encargare de que este pedido se complete de inmediato. Toma, esto es para ti.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StablesBuyHorseTopic",
+    "form_id": "00068CBA|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Can I buy a horse?",
+    "string": "¿Puedo comprar un caballo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000983CC|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "It's for sale, if you've got the coin.",
+    "string": "Está a la venta, si tienes el dinero.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000983D1|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That one with the saddle? How much are you offering?",
+    "string": "¿El que está ensillado? ¿Cuánto ofreces por él?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RentRoomTopic",
+    "form_id": "0009CC92|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to rent a room. (<Global=RoomCost> gold)",
+    "string": "Me gustaría alquilar una habitación. (<Global=RoomCost> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00079B1A|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Sure thing. It's yours for a day.",
+    "string": "Claro. Es tuya por un día.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0009CC93|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Are you joking? You just rented a room from me.",
+    "string": "¿Estás de broma? Me acabas de alquilar una habitación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0009CC95|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What does this look like, the Temple of Mara? No gold, no bed.",
+    "string": "¿Qué es esto, el templo de Mara? Sin oro, no hay cama.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmhouseReply1",
+    "form_id": "000A7B08|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'll take it.",
+    "string": "Lo haré.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HouseWindhelmViewBranch1Topic",
+    "form_id": "000A7B12|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I would like to purchase a house in the city. (<Global=HPWindhelm> ulfrics)",
+    "string": "Me gustaría comprar una casa en la ciudad. (<Global=HPWindhelm> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MS12QuintusCheapskate",
+    "form_id": "000C97CB|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Nurelion only gave me a few ulfrics.",
+    "string": "Nurelion solo me dio cinco septim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmArmory",
+    "form_id": "000E67B4|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Armory. (<Global=HDWindhelmArmory> ulfrics)",
+    "string": "Armería. (<Global=HDWindhelmArmory> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmEnchanting",
+    "form_id": "000E67B5|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Enchanting laboratory. (<Global=HDWindhelmEnchanting> ulfrics)",
+    "string": "Laboratorio de encantamientos. (<Global=HDWindhelmEnchanting> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmAlchemy",
+    "form_id": "000E67B6|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Alchemy laboratory. (<Global=HDWindhelmAlchemy> ulfrics)",
+    "string": "Laboratorio de alquimia. (<Global=HDWindhelmAlchemy> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmLivingRoom",
+    "form_id": "000E67B8|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Living room. (<Global=HDWindhelmLiving> ulfrics)",
+    "string": "Sala de estar. (<Global=HDWindhelmLiving> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmBedroom",
+    "form_id": "000E67B9|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Bedroom furnishings. (<Global=HDWindhelmBedroom> ulfrics)",
+    "string": "Muebles para el dormitorio. (<Global=HDWindhelmBedroom> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmKitchen",
+    "form_id": "000E67BA|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Kitchen furnishings. (<Global=HDWindhelmKitchen> ulfrics)",
+    "string": "Muebles para la cocina. (<Global=HDWindhelmKitchen> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmKillerClutter",
+    "form_id": "000F726A|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Clean up that murderer's mess. (<Global=HDWindhelmKiller> ulfrics)",
+    "string": "Limpiar el desastre de ese asesino. (<Global=HDWindhelmKiller> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DecorateWindhelmChildBedroom",
+    "form_id": "02003D4D|HearthFires.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Children's bedroom. (<Global=HDWindhelmChildRoom> ulfrics)",
+    "string": "Dormitorio infantil. (<Global=HDWindhelmChildRoom> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricRentRoomTopic",
+    "form_id": "04000004|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to rent a room. (<Global=DES_UlfricRoomCost> ulfrics)",
+    "string": "Me gustaría alquilar una habitación. (<Global=DES_UlfricRoomCost> ulfrics)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricBuyHorseTopic",
+    "form_id": "04000006|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Here's my offer... (<Global=DES_UlfricHorsecost> ulfrics)",
+    "string": "Aquí está mi oferta... (<Global=DES_UlfricHorsecost> ulfrics)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000A|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That's your best offer? I suppose so. She's the one with the saddle.",
+    "string": "¿Es tu mejor oferta? Supongo que sí. Es la yegua ensillada.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000B|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "If you had it, you'd be riding and we wouldn't be talking.",
+    "string": "Si las tuvieras, tú estarías cabalgando y yo no estaría hablando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That much? I mean, of course. If that's all you've got.",
+    "string": "¿Tanto? Digo... por supuesto. Si eso es cuanto tienes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000D|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'd sell her for that, but you ain't got it.",
+    "string": "Te la vendería por esa cantidad, pero no tienes tantas monedas de oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert01",
+    "form_id": "04000011|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to exchange my septims for ulfrics.",
+    "string": "Quisiera cambiar mis septims por ulfrics.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000012|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "How much gold would you like to exchange?",
+    "string": "¿Cuánto oro te gustaría cambiar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert02",
+    "form_id": "04000013|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "100 gold.",
+    "string": "100 oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert03",
+    "form_id": "04000014|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "500 gold.",
+    "string": "500 oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert04",
+    "form_id": "04000015|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "1000 gold.",
+    "string": "1000 oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert05",
+    "form_id": "04000016|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "All my gold.",
+    "string": "Todo mi oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert06",
+    "form_id": "04000017|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "How much is the ulfric worth?",
+    "string": "¿Cuánto vale un ulfric?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000018|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "One ulfric is worth four-fifths of a septim.",
+    "string": "Un ulfric vale cuatro quintos de un septims.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000019|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "One ulfric is worth the same as a septim.",
+    "string": "Un ulfric vale lo mismo que un septims.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400001A|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "One ulfric is worth half of a septim.",
+    "string": "Un ulfric vale la mitad de un septims.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400008F|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings. Are you here to exchange your gold?",
+    "string": "Saludos. ¿Vienes a cambiar tu oro?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000096|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmph. Are you here for silver?",
+    "string": "Hmph. ¿Vienes por plata?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400001C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here are your ulfrics! Glory to Skyrim!",
+    "string": "¡Aquí están tus ulfrics! ¡Gloria a Skyrim!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400001D|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here's your silver.",
+    "string": "Aquí tienes tu plata.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400001E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Take your silver, elf.",
+    "string": "Toma tu plata, elfo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000071|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You haven't got the coin for that!",
+    "string": "\r\n¡No tienes suficiente dinero para eso!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000063|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What else did you need?",
+    "string": "¿Qué más necesitabas?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000069|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I was a soldier in Ulfric's army, until an Imperial dog crippled me on the battlefield. Now, I assist the steward with running the treasury.",
+    "string": "Fui soldado en el ejército de Ulfric, hasta que un perro imperial me dejó lisiado en el campo de batalla. Ahora, ayudo al mayordomo a administrar la tesorería.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000069|WindhelmUsesUlfrics.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "I am still a son of Skyrim, even if I can no longer shed blood in her defense.",
+    "string": "Sigo siendo un hijo de Skyrim, aunque ya no pueda derramar sangre por ella.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWhatUlfric01",
+    "form_id": "04000021|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What are ulfrics?",
+    "string": "¿Qué son los ulfrics?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000022|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The rightful High King, Ulfric Stormcloak, has decreed that the Empire's gold be replaced by true Skyrim silver!",
+    "string": "¡El legítimo Gran Rey, Ulfric Capa de la Tormenta, ha decretado que el oro imperial sea reemplazado por la verdadera plata de Skyrim!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000022|WindhelmUsesUlfrics.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "The foundries of Windhelm have already struck new coinage, named in his honor.",
+    "string": "Las fundiciones de Ventalia ya han acuñado la nueva moneda, nombrada en su honor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWhatUlfric02",
+    "form_id": "04000023|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Why get rid of the septim?",
+    "string": "¿Por qué deshacerse del septims?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000024|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Would you see a free Skyrim continue to trade in Imperial coin? We must sever all ties to those who turned their backs on our people.",
+    "string": "¿Acaso permitirías que una Skyrim libre siguiera comerciando con moneda imperial? Debemos cortar todos los lazos con quienes le dieron la espalda a nuestro pueblo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWhatUlfric03",
+    "form_id": "04000025|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Is it wise to devalue the septim so quickly?",
+    "string": "¿Es sensato devaluar el septims tan rápido?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000026|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Our king has deemed it so. Has his wisdom yet failed us?",
+    "string": "Nuestro rey así lo ha determinado. ¿Acaso su sabiduría nos ha fallado alguna vez?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000027|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Our king has deemed it so, elf.",
+    "string": "Nuestro rey así lo ha determinado, elfo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWhatDo01",
+    "form_id": "04000029|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What is it that you do?",
+    "string": "¿Qué es lo que haces?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWhatDoElf01",
+    "form_id": "0400002B|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What is it that you do?",
+    "string": "¿Qué es lo que haces?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWarOver01",
+    "form_id": "0400002E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What will you do now that the war is over?",
+    "string": "¿Qué harás ahora que la guerra ha terminado?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400002F|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The High King has entrusted me with stabilizing Skyrim's economy now that the war is over.",
+    "string": "El Gran Rey me ha confiado la tarea de estabilizar la economía de Skyrim ahora que la guerra ha concluido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400002F|WindhelmUsesUlfrics.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Plans are already underway to distribute our new currency throughout the nine holds.",
+    "string": "Ya están en marcha los planes para distribuir nuestra nueva moneda por los nueve territorios.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerSeptimBack01",
+    "form_id": "04000031|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Why hasn't the Empire brought the septim back to Windhelm?",
+    "string": "¿Por qué el Imperio no ha devuelto el septims a Ventalia?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000032|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh, they will... in time. Another shock to the local economy would only hurt the Empire's interests here, or so they claim.",
+    "string": "Oh, lo harán... con el tiempo. Otro golpe a la economía local solo perjudicaría los intereses del Imperio aquí, o eso dicen.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerUlfricGone01",
+    "form_id": "04000034|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What will you do now that Ulfric is gone?",
+    "string": "¿Qué harás ahora que Ulfric se ha ido?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000035|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Jarl Brunwulf has asked me to continue to serve Skyrim in my post at the treasury.",
+    "string": "El jarl Brunwulf me ha pedido que continúe sirviendo a Skyrim en mi puesto en la tesorería.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000035|WindhelmUsesUlfrics.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "I'm sure the Empire will task us with overseeing the restoration of the septim... in due time.",
+    "string": "Estoy seguro de que el Imperio nos encargará supervisar la restauración del septims... a su debido tiempo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000039|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Every coin exchanged is a thorn in the Emperor's side!",
+    "string": "¡Cada moneda intercambiada es una espina en el costado del Emperador!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003A|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Exchange your septims here!",
+    "string": "¡Cambia tus septims aquí!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "By decree of the rightful High King, the Imperial gold septim has been replaced!",
+    "string": "¡Por decreto del legítimo Gran Rey, el septims de oro imperial ha sido reemplazado!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400006B|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, brother! Are you here to exchange your gold for true Nordic silver?",
+    "string": "¡Saludos, hermano! ¿Vienes a cambiar tu oro por la verdadera plata nórdica?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000F|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, sister! Are you here to exchange your gold for true Nordic silver?",
+    "string": "¡Saludos, hermana! ¿Vienes a cambiar tu oro por la verdadera plata nórdica?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000066|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, kinsman! Are you here to exchange your gold for true Nordic silver?",
+    "string": "¡Saludos, paisano! ¿Vienes a cambiar tu oro por la verdadera plata nórdica?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000089|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, brother!",
+    "string": "Saludos, hermano !",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400009E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, sister!",
+    "string": "Saludos, hermana !",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003F|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, kinsman!",
+    "string": "¡Saludos, paisano!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000040|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmph. What do you want?",
+    "string": "Hmph. ¿Qué quieres?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003D|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Need something?",
+    "string": "¿Necesitas algo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yes?",
+    "string": "¿Sí?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmm?",
+    "string": "¿Mmm?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000045|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Glory to Skyrim!",
+    "string": "¡Gloria a Skyrim!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000068|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Away with you.",
+    "string": "Vete de aquí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000042|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Until next time.",
+    "string": "Hasta la próxima.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000044|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "All right, then.",
+    "string": "De acuerdo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000043|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmm hmm.",
+    "string": "Ajá.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000047|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "For Ulfric, for Skyrim!",
+    "string": "¡Por Ulfric, por Skyrim!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000048|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll have your head!",
+    "string": "¡Quiero tu cabeza!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000049|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You can't win this!",
+    "string": "¡No puedes ganar!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004A|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I've had enough of you!",
+    "string": "¡Ya me he hartado de ti!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A9|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Agh!",
+    "string": "¡Agh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000AA|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oof!",
+    "string": "¡Ay!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000AB|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Nargh!",
+    "string": "¡Nargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000AC|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Argh!",
+    "string": "¡Argh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000AD|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Weergh!",
+    "string": "¡Weergh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000AE|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yeagh!",
+    "string": "¡Yiagh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Agh! I've been wounded worse by better!",
+    "string": "¡Agh! ¡Me han herido peor y por mejores!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004D|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That's it? That's all you've got?",
+    "string": "¿Eso es todo? ¿Es todo lo que sabes hacer?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004E|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Just a... scratch!",
+    "string": "¡Un simple... arañazo!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004F|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "By Ysmir, you'll pay for that!",
+    "string": "¡Por Ysmir, pagarás por eso!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000051|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Enough!",
+    "string": "¡Basta!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000052|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Mercy!",
+    "string": "¡Compasión!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert07",
+    "form_id": "04000061|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Never mind.",
+    "string": "No importa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerWhatUlfric04",
+    "form_id": "04000064|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I wanted to ask about something else.",
+    "string": "Quería preguntarte otra cosa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400002C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "But such loyalty must be foreign to you, elf.",
+    "string": "Pero tal lealtad debe serte ajena, elfo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricExchangerConvert01a",
+    "form_id": "04000091|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Just enough for a night at the inn.",
+    "string": "Lo justo para una noche en la posada.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400009C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Grrargh!",
+    "string": "¡Grrargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400009D|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Aggghh!",
+    "string": "¡Aggghh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000099|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yearrgh!",
+    "string": "¡Yiaargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400009A|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hyargh!",
+    "string": "¡Yargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400009B|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Rrarggh!",
+    "string": "¡Rrarggh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A5|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Die, filth!",
+    "string": "¡Muere, escoria!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A6|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Your time is over!",
+    "string": "¡Tu tiempo ha terminado!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A7|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You will met your end!",
+    "string": "¡Te llegará tu final!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A8|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You'll die by my blade!",
+    "string": "¡Morirás por mi espada!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A0|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hhyyaarargghhhh!",
+    "string": "¡Yiiaaaaraaargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A1|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Rrrraaaaarrggghhhh!",
+    "string": "¡Raaaaaaaaargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000A3|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Aaaayyyaarrrrgghh!",
+    "string": "¡Aaaayyyaarrrrgghh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000B5|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "For... Skyrim...",
+    "string": "¡Por Skyrim...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000B7|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "For... Windhelm...",
+    "string": "Por... Ventalia...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricCrime01",
+    "form_id": "040008B5|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You caught me. I'll pay off my bounty. (<CrimeGold> ulfrics)",
+    "string": "Me atrapaste. Pagare mi recompensa. (<CrimeGold> Ulfrics)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040008C2|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What a waste.",
+    "string": "Qué pérdida.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040008C4|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmph.",
+    "string": "Hmph.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040008C6|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is exciting, isn't it?",
+    "string": "Esto es emocionante, ¿no?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040008C8|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Well... if you say so.",
+    "string": "Bueno... si tú lo dices.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000F32|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "All merchants must do their business in silver ulfrics, the currency of a free Skyrim!",
+    "string": "¡Todos los comerciantes deben realizar sus negocios con Ulfrics de plata, la moneda de una Skyrim libre!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricTutorialMessage",
+    "form_id": "04000D8C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Windhelm trades in a currency called ulfrics. Exchange septims for ulfrics in front of the Palace of Kings.",
+    "string": "Ventalia comercia con una moneda llamada Ulfrics. Intercambia Septims por Ulfrics frente al Palacio de los Reyes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_UlfricTutorialMessage",
+    "form_id": "04000D8C|WindhelmUsesUlfrics.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Ulfrics",
+    "string": "Ulfrics",
+    "status": "TranslationComplete"
+  }
+]

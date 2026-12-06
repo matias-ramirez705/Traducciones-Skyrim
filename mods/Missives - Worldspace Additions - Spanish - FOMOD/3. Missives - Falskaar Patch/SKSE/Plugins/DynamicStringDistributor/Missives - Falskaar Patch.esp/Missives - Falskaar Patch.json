@@ -1,0 +1,1505 @@
+[
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_Falskaar",
+    "form_id": "040008CF|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_Falskaar",
+    "form_id": "040008CF|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a few <Alias=Item> to complete an enchantment for the guardsmen, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>, Court Wizard of <Alias=Hold>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algunas <Alias=Item> para completar un encantamiento para los guardias, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si pueden traerme estas gemas, pueden esperar recibir algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>, mago de la corte de <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_Falskaar",
+    "form_id": "040008C5|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Clear out <Alias=Dungeon>",
+    "string": "Encargo: Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_Falskaar",
+    "form_id": "040008C5|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The animals located in <Alias=Dungeon> have been attacking and killing citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills them and clears their den.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres capaces de <Alias=Hold>. Los animales que se encuentran en <Alias=Dungeon> han estado atacando y matando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien los mate y despeje su guarida.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_Falskaar",
+    "form_id": "040008C6|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_Falskaar",
+    "form_id": "040008C6|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me several samples of this common ingredient, I can reward you with some gold and a potion.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme varias muestras de este ingrediente común, puedo recompensarte con algo de oro y una poción.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_Falskaar",
+    "form_id": "040008C7|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_Falskaar",
+    "form_id": "040008C7|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a handful of samples of this uncommon ingredient, I can reward you with some gold and a few potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme un puñado de muestras de este ingrediente poco común, puedo recompensarte con algo de oro y algunas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_Falskaar",
+    "form_id": "040008C8|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_Falskaar",
+    "form_id": "040008C8|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a few samples of this rare ingredient, I can reward you with some gold and some potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme algunas muestras de este ingrediente raro, puedo recompensarte con algo de oro y algunas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_Falskaar",
+    "form_id": "040008C9|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera reliquia familiar de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_Falskaar",
+    "form_id": "040008C9|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI recently lost my <Alias.BaseName=Item> while traveling across <Alias=Hold>. I believe it is now in <Alias=Dungeon>. I will reward anyone who retrieves it.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHace poco perdí mi <Alias.BaseName=Item> mientras viajaba por <Alias=Hold>. Creo que ahora se encuentra en <Alias=Dungeon>. Recompensaré a quien lo recupere.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_Falskaar",
+    "form_id": "040008CA|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_Falskaar",
+    "form_id": "040008CA|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect several chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a spare weapon or armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que recoja varios trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar recibir algo de oro y un arma o pieza de armadura de repuesto que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_Falskaar",
+    "form_id": "040008CB|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_Falskaar",
+    "form_id": "040008CB|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a handful of chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a decent weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que recoja un puñado de trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar recibir algo de oro y una buena arma o pieza de armadura que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_Falskaar",
+    "form_id": "040008CC|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_Falskaar",
+    "form_id": "040008CC|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a few chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and an enchanted weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que recoja algunos trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar recibir algo de oro y un arma o pieza de armadura encantada que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_Falskaar",
+    "form_id": "040008CD|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>",
+    "string": "Encargo: Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_Falskaar",
+    "form_id": "040008CD|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nWe're running out of supplies at <Alias=Inn>. If you can bring us some <Alias=Item>, you can expect some gold and a hearty meal.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNos estamos quedando sin provisiones en <Alias=Inn>. Si puedes traernos algo de <Alias=Item>, puedes esperar recibir algo de oro y una comida abundante.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_Falskaar",
+    "form_id": "040008CE|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_Falskaar",
+    "form_id": "040008CE|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need some <Alias=Item> to recharge an enchanted item, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>, Court Wizard of <Alias=Hold>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algunas <Alias=Item> para recargar un objeto encantado, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si pueden traerme estas gemas, pueden esperar recibir algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>, mago de la corte de <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_Falskaar",
+    "form_id": "040008D9|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Potion to <Alias=Destination>",
+    "string": "Encargo: Entrega una poción a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_Falskaar",
+    "form_id": "040008D9|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver one of my potions to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They need this tonic as soon as possible, be sure to deliver it to them within the next few days.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a un mensajero para entregar una de mis pociones a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado de mi parte y otro al realizar la entrega. Necesitan este tónico lo antes posible, así que asegúrate de entregarlo durante los próximos días.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_Falskaar",
+    "form_id": "040008D0|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_Falskaar",
+    "form_id": "040008D0|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a single  <Alias=Item> to complete an enchantment for the Jarl, and I'm sure most of you would want to get rid of such magical items. If you can bring me this gem you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>, Court Wizard of <Alias=Hold>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito una sola <Alias=Item> para completar un encantamiento para el jarl, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si pueden traerme esta gema, pueden esperar recibir algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>, mago de la corte de <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_Falskaar",
+    "form_id": "040008D1|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Recover Stolen Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera reliquia familiar robada de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_Falskaar",
+    "form_id": "040008D1|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nRecently my <Alias.BaseName=Item> was stolen. I managed to track it down to <Alias=Dungeon>. I don't know what else lies within, but if you manage to recover this heirloom, I will pay you a large sum of gold.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHace poco robaron mi <Alias.BaseName=Item>. Logré rastrearlo hasta <Alias=Dungeon>. No sé qué más se oculta allí dentro, pero si consigues recuperar esta reliquia familiar, te pagaré una gran suma de oro.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_Falskaar",
+    "form_id": "040008D2|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Artifact From <Alias=Dungeon>",
+    "string": "Encargo: Recupera artefacto de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_Falskaar",
+    "form_id": "040008D2|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a single <Alias.BaseName=Item> for my studies at the Priory. I recently learned that one lies within <Alias=Dungeon>. If you can bring me this valuable artifact you will be paid handsomely.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe estado buscando un único <Alias.BaseName=Item> para mis estudios en el Priorato. Hace poco descubrí que uno se encuentra en <Alias=Dungeon>. Si puedes traerme este valioso artefacto, serás recompensado generosamente.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_Falskaar",
+    "form_id": "040008D3|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_Falskaar",
+    "form_id": "040008D3|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI have heard of the possibilities of items made with <Alias=Item>s, and I need to try my hand at working with them. If you bring me just a few <Alias=Item>s, I can reward you with a large sum of gold, and the best enchanted weapon or armor piece I have.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe oído hablar de las posibilidades de los objetos fabricados con <Alias=Item>s, y necesito intentar trabajar con ellos. Si me traes solo algunos <Alias=Item>s, puedo recompensarte con una gran suma de oro y la mejor arma o pieza de armadura encantada que poseo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_Falskaar",
+    "form_id": "040008D4|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Letter to <Alias=Destination>",
+    "string": "Encargo: Entrega una carta a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_Falskaar",
+    "form_id": "040008D4|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a letter to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting the letter soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a un mensajero para entregar una carta a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado de mi parte y otro al realizar la entrega. Están esperando la carta pronto, así que asegúrate de entregarla a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_Falskaar",
+    "form_id": "040008D5|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Weapon to <Alias=Destination>",
+    "string": "Encargo: Entrega un arma a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_Falskaar",
+    "form_id": "040008D5|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a weapon to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting their order soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a un mensajero para entregar un arma a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado de mi parte y otro al realizar la entrega. Están esperando su pedido pronto, así que asegúrate de entregarlo a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_Falskaar",
+    "form_id": "040008D6|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Kill the Leader of <Alias=Dungeon>",
+    "string": "Encargo: Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_Falskaar",
+    "form_id": "040008D6|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The bandits located in <Alias=Dungeon> have been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills their leader.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres capaces de <Alias=Hold>. Los bandidos que se encuentran en <Alias=Dungeon> han estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien mate a su líder.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_Falskaar",
+    "form_id": "040008D7|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Giant at <Alias=Dungeon>",
+    "string": "Encargo: Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_Falskaar",
+    "form_id": "040008D7|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The giant located at <Alias=Dungeon> has been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres capaces de <Alias=Hold>. El gigante que se encuentra en <Alias=Dungeon> ha estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveBoard_Falskaar",
+    "form_id": "040008DA|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Missive Board",
+    "string": "Tablón de encargos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Falskaar",
+    "form_id": "02A1CF42|Falskaar.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Falskaar",
+    "string": "Falskaar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterHighAcceptTopic",
+    "form_id": "0400086B|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterHighDeliverTopic",
+    "form_id": "0400086C|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterLowAcceptTopic",
+    "form_id": "0400086D|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterLowDeliverTopic",
+    "form_id": "0400086E|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterMedAcceptTopic",
+    "form_id": "0400086F|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterMedDeliveryTopic",
+    "form_id": "04000870|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponHighAcceptTopic",
+    "form_id": "04000871|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponHighDeliveryTopic",
+    "form_id": "04000872|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponLowAcceptTopic",
+    "form_id": "04000873|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponLowDeliveryTopic",
+    "form_id": "04000874|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponMedAcceptTopic",
+    "form_id": "04000875|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponMedDeliveryTopic",
+    "form_id": "04000876|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrHighRewardTopic",
+    "form_id": "04000877|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrLowRewardTopic",
+    "form_id": "04000878|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrMedRewardTopic",
+    "form_id": "04000879|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherInnRewardTopic",
+    "form_id": "0400087A|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you needed.",
+    "string": "Tengo el <Alias=Item> que necesitabas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreHighRewardTopic",
+    "form_id": "0400087B|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreLowRewardTopic",
+    "form_id": "0400087C|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreMedRewardTopic",
+    "form_id": "0400087D|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreVeryHighRewardTopic",
+    "form_id": "0400087E|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemHighRewardTopic",
+    "form_id": "0400087F|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemLowRewardTopic",
+    "form_id": "04000880|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemMedRewardTopic",
+    "form_id": "04000881|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillAnimalRewardTopic",
+    "form_id": "04000882|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
+    "string": "<Alias=Dungeon> ha sido despejada, vengo por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillBanditRewardTopic",
+    "form_id": "04000883|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The leader of <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El líder de <Alias=Dungeon> está muerto, vengo por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillGiantRewardTopic",
+    "form_id": "04000885|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The giant at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El gigante de <Alias=Dungeon> está muerto, vengo por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveHideoutRewardTopic",
+    "form_id": "04000886|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveRuinsRewardTopic",
+    "form_id": "04000887|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveWildernessRewardTopic",
+    "form_id": "04000888|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionLowAcceptTopic",
+    "form_id": "0400088F|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionLowDeliveryTopic",
+    "form_id": "04000890|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionHighAcceptTopic",
+    "form_id": "04000892|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionMedAcceptTopic",
+    "form_id": "04000893|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Vengo por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionHighDeliveryTopic",
+    "form_id": "04000895|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionMedDeliveryTopic",
+    "form_id": "04000897|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterHigh",
+    "form_id": "0400081F|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una carta lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterHigh",
+    "form_id": "0400081F|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterHigh",
+    "form_id": "0400081F|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterHigh",
+    "form_id": "0400081F|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterLow",
+    "form_id": "04000820|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una carta cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterLow",
+    "form_id": "04000820|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterLow",
+    "form_id": "04000820|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterLow",
+    "form_id": "04000820|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterMed",
+    "form_id": "04000821|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una carta a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterMed",
+    "form_id": "04000821|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterMed",
+    "form_id": "04000821|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierLetterMed",
+    "form_id": "04000821|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponHigh",
+    "form_id": "04000822|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un arma lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponHigh",
+    "form_id": "04000822|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponHigh",
+    "form_id": "04000822|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponHigh",
+    "form_id": "04000822|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponLow",
+    "form_id": "04000823|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un arma cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponLow",
+    "form_id": "04000823|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponLow",
+    "form_id": "04000823|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponLow",
+    "form_id": "04000823|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponMed",
+    "form_id": "04000824|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un arma a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponMed",
+    "form_id": "04000824|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponMed",
+    "form_id": "04000824|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierWeaponMed",
+    "form_id": "04000824|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrHigh",
+    "form_id": "04000825|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Rare Ingredients",
+    "string": "Reúne algunos ingredientes raros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrHigh",
+    "form_id": "04000825|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarIngrHigh>/<Global=_M_GlobalTotalFalskaarIngrHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarIngrHigh>/<Global=_M_GlobalTotalFalskaarIngrHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrHigh",
+    "form_id": "04000825|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrLow",
+    "form_id": "04000826|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Common Ingredients",
+    "string": "Reúne algunos ingredientes comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrLow",
+    "form_id": "04000826|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarIngrLow>/<Global=_M_GlobalTotalFalskaarIngrLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarIngrLow>/<Global=_M_GlobalTotalFalskaarIngrLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrLow",
+    "form_id": "04000826|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrMed",
+    "form_id": "04000827|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Uncommon Ingredients",
+    "string": "Reúne algunos ingredientes poco comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrMed",
+    "form_id": "04000827|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarIngrMed>/<Global=_M_GlobalTotalFalskaarIngrMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarIngrMed>/<Global=_M_GlobalTotalFalskaarIngrMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherIngrMed",
+    "form_id": "04000827|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherInn",
+    "form_id": "04000828|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Food",
+    "string": "Recoge algo de comida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherInn",
+    "form_id": "04000828|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarInn>/<Global=_M_GlobalTotalFalskaarInn>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarInn>/<Global=_M_GlobalTotalFalskaarInn>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherInn",
+    "form_id": "04000828|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=Inn>",
+    "string": "Lleva el <Alias=Item> a <Alias=Inn>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreHigh",
+    "form_id": "04000829|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Rare Ore",
+    "string": "Reúne mineral raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreHigh",
+    "form_id": "04000829|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarOreHigh>/<Global=_M_GlobalTotalFalskaarOreHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarOreHigh>/<Global=_M_GlobalTotalFalskaarOreHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreHigh",
+    "form_id": "04000829|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreLow",
+    "form_id": "0400082A|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Common Ore",
+    "string": "Reúne mineral común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreLow",
+    "form_id": "0400082A|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarOreLow>/<Global=_M_GlobalTotalFalskaarOreLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarOreLow>/<Global=_M_GlobalTotalFalskaarOreLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreLow",
+    "form_id": "0400082A|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreMed",
+    "form_id": "0400082B|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Uncommon Ore",
+    "string": "Reúne mineral poco común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreMed",
+    "form_id": "0400082B|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountFalskaarOreMed>/<Global=_M_GlobalTotalFalskaarOreMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountFalskaarOreMed>/<Global=_M_GlobalTotalFalskaarOreMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreMed",
+    "form_id": "0400082B|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreVeryHigh",
+    "form_id": "0400082C|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Very Rare Ore",
+    "string": "Reúne mineral muy raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreVeryHigh",
+    "form_id": "0400082C|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountFalskaarOreVeryHigh>/<Global=_M_GlobalTotalFalskaarOreVeryHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountFalskaarOreVeryHigh>/<Global=_M_GlobalTotalFalskaarOreVeryHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherOreVeryHigh",
+    "form_id": "0400082C|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemHigh",
+    "form_id": "0400082D|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Find a Powerful Soul Gem",
+    "string": "Encuentra una poderosa gema de alma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemHigh",
+    "form_id": "0400082D|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountFalskaarSoulGemHigh>/<Global=_M_GlobalTotalFalskaarSoulGemHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountFalskaarSoulGemHigh>/<Global=_M_GlobalTotalFalskaarSoulGemHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemHigh",
+    "form_id": "0400082D|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemLow",
+    "form_id": "0400082E|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Weak Soul Gems",
+    "string": "Recoge algunas gemas de alma menores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemLow",
+    "form_id": "0400082E|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountFalskaarSoulGemLow>/<Global=_M_GlobalTotalFalskaarSoulGemLow>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountFalskaarSoulGemLow>/<Global=_M_GlobalTotalFalskaarSoulGemLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemLow",
+    "form_id": "0400082E|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemMed",
+    "form_id": "0400082F|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Standard Soul Gems",
+    "string": "Recoge algunas gemas de alma comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemMed",
+    "form_id": "0400082F|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountFalskaarSoulGemMed>/<Global=_M_GlobalTotalFalskaarSoulGemMed>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountFalskaarSoulGemMed>/<Global=_M_GlobalTotalFalskaarSoulGemMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarGatherSoulGemMed",
+    "form_id": "0400082F|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillAnimal",
+    "form_id": "04000830|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata algunas cosas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillAnimal",
+    "form_id": "04000830|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillAnimal",
+    "form_id": "04000830|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillAnimal",
+    "form_id": "04000830|Missives - Falskaar Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillBandit",
+    "form_id": "04000831|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata algunos bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillBandit",
+    "form_id": "04000831|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillBandit",
+    "form_id": "04000831|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillBandit",
+    "form_id": "04000831|Missives - Falskaar Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillGiant",
+    "form_id": "04000833|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Giant",
+    "string": "Mata a un gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillGiant",
+    "form_id": "04000833|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the giant at <Alias=Dungeon>",
+    "string": "Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillGiant",
+    "form_id": "04000833|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarKillGiant",
+    "form_id": "04000833|Missives - Falskaar Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveHideout",
+    "form_id": "04000834|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupéralo de un escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveHideout",
+    "form_id": "04000834|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveHideout",
+    "form_id": "04000834|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveRuins",
+    "form_id": "04000835|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupéralo de una ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveRuins",
+    "form_id": "04000835|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveRuins",
+    "form_id": "04000835|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveWilderness",
+    "form_id": "04000836|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupéralo de la naturaleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveWilderness",
+    "form_id": "04000836|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarRetrieveWilderness",
+    "form_id": "04000836|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionLow",
+    "form_id": "04000837|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una poción cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionLow",
+    "form_id": "04000837|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionLow",
+    "form_id": "04000837|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionLow",
+    "form_id": "04000837|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionMed",
+    "form_id": "04000838|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una poción a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionMed",
+    "form_id": "04000838|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionMed",
+    "form_id": "04000838|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionMed",
+    "form_id": "04000838|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionHigh",
+    "form_id": "04000839|Missives - Falskaar Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una poción lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionHigh",
+    "form_id": "04000839|Missives - Falskaar Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionHigh",
+    "form_id": "04000839|Missives - Falskaar Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalskaarCourierPotionHigh",
+    "form_id": "04000839|Missives - Falskaar Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalskaarCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeFalskaarCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalskaarCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeFalskaarCourierPotionHigh>",
+    "status": "TranslationComplete"
+  }
+]

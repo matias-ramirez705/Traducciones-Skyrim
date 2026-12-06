@@ -1,0 +1,263 @@
+[
+  {
+    "editor_id": "ParalysisFFAimed",
+    "form_id": "0001EA6E|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Paralyze",
+    "string": "Paralizar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ParalysisFFAimed",
+    "form_id": "0001EA6E|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Targets that fail to resist are paralyzed for <dur> seconds.",
+    "string": "Los objetivos que no consigan resistir quedarán paralizados durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2PoisonRuneFFLocation",
+    "form_id": "0201D74C|Dragonborn.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Rune",
+    "string": "Runa de ponzoña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2PoisonRuneFFLocation",
+    "form_id": "0201D74C|Dragonborn.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Targets that fail to resist take <mag> points of poison damage per second for <dur> seconds.",
+    "string": "Los objetivos que no consigan resistir sufren <mag> puntos de daño de veneno por segundo durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AM_RuneParalysisFFLocation",
+    "form_id": "032B8607|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Paralysis Rune",
+    "string": "Runa de parálisis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AM_RuneParalysisFFLocation",
+    "form_id": "032B8607|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Cast on a nearby surface, it explodes when enemies are nearby, paralyzing those that fail to resist for <dur> seconds.",
+    "string": "Lanzado sobre una superficie cercana, explota cuando los enemigos están cerca, paralizando a aquellos que no logran resistir durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimed",
+    "form_id": "0351D06B|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Spray",
+    "string": "Rociada de veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimed",
+    "form_id": "0351D06B|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A stream of poison that does <mag> point of damage per second to Health for <15> seconds to targets that fail to resist. ",
+    "string": "Una corriente de veneno que causa <mag> punto de daño por segundo a la salud durante <15> segundos a los objetivos que no logran resistir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFAimed",
+    "form_id": "03531471|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Noxious Bolt",
+    "string": "Rayo nocivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFAimed",
+    "form_id": "03531471|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A charge of poison that does <mag> points of damage per second to Health for <dur> seconds to targets that fail to resist. ",
+    "string": "Una carga de veneno que inflige <mag> puntos de daño por segundo a la salud durante <dur> segundos a los objetivos que no resistan.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HazardPoisonDamageFFContact",
+    "form_id": "0354A97F|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Hazard",
+    "string": "Riesgo de veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BarrierPoisonConcAimed",
+    "form_id": "0354A985|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Barrier",
+    "string": "Barrera de veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BarrierPoisonConcAimed",
+    "form_id": "0354A985|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Sprayed on the ground, it creates a wall of poison that does <4> points of poison damage per second for <10> seconds to targets that fail to resist.",
+    "string": "Rociado en el suelo, crea una pared de veneno que causa <4> puntos de daño por veneno por segundo durante <10> segundos a los objetivos que no resistan.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimedCloak",
+    "form_id": "03554B87|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Spray",
+    "string": "Rociada de veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimedCloak",
+    "form_id": "03554B87|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A stream of poison that does <mag> point of damage per second to Health for <15> seconds. ",
+    "string": "Un chorro de veneno que causa <mag> punto de daño por segundo a la salud durante <15> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFAimedArea",
+    "form_id": "03559C94|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Sludge Bomb",
+    "string": "Bomba de lodo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFAimedArea",
+    "form_id": "03559C94|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A poisonous explosion that does <mag> points of damage per second to Health for <dur> seconds to all targets that fail to resist in a 15 foot radius. ",
+    "string": "Una explosión venenosa que causa <mag> puntos de daño por segundo a la salud durante <dur> segundos a todos los objetivos que no resisten en un radio de 15 pies.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFAimed75",
+    "form_id": "0355EDA7|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Venomous Sting",
+    "string": "Picadura venenosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFAimed75",
+    "form_id": "0355EDA7|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A powerful charge of poison that does <mag> points of damage per second to Health for <dur> seconds to targets that fail to resist. ",
+    "string": "Una poderosa carga de veneno que causa <mag> puntos de daño por segundo a la salud durante <dur> segundos a los objetivos que no logran resistir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RunePoisonFFLocation",
+    "form_id": "03563EAE|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Rune",
+    "string": "Runa de ponzoña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RunePoisonFFLocation",
+    "form_id": "03563EAE|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Cast on a nearby surface, it explodes for <mag> points of poison damage for <dur> seconds when enemies come near.",
+    "string": "Lanzado sobre una superficie cercana, explota provocando <mag> puntos de daño por veneno durante <dur> segundos cuando los enemigos se acercan.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimed50",
+    "form_id": "0356E0B9|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Toxic Surge",
+    "string": "Oleada tóxica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimed50",
+    "form_id": "0356E0B9|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A strong stream of poison that does <mag> points of damage per second to Health for <20> seconds to targets that fail to resist. ",
+    "string": "Un fuerte chorro de veneno que causa <mag> puntos de daño por segundo a la salud durante <20> segundos a los objetivos que no logran resistir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AM_ParalysisEffectFFActor",
+    "form_id": "0358761B|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Paralytic Skin",
+    "string": "Piel paralítica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AM_ParalysisEffectFFActor",
+    "form_id": "0358761B|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Targets that fail to resist are paralyzed for <dur> seconds.",
+    "string": "Los objetivos que no consigan resistir quedarán paralizados durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFActor",
+    "form_id": "035F1B2F|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poisoned",
+    "string": "Envenenado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageFFActor",
+    "form_id": "035F1B2F|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag> points of poison damage for <dur> seconds.",
+    "string": "<mag> puntos de daño por veneno durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimedDual",
+    "form_id": "035F1B37|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Spray",
+    "string": "Aerosol venenoso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PoisonDamageConcAimedDual50",
+    "form_id": "035F1B39|Elemental Destruction.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Poison Spray",
+    "string": "Aerosol venenoso",
+    "status": "TranslationComplete"
+  }
+]

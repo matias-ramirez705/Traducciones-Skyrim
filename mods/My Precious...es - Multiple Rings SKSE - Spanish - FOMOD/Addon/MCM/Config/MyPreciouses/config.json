@@ -1,0 +1,390 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/MCM-Helper/main/docs/config.schema.json",
+  "modName": "MyPreciouses",
+  "displayName": "Anillos para la mano izquierda",
+  "minMcmVersion": 13,
+  "customContent": {
+    "source": "MyPreciouses/logo.dds",
+    "x": 0,
+    "y": 11
+  },
+  "pages": [
+    {
+      "pageDisplayName": "General",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "hiddenToggle",
+          "text": "Intensidad fija seleccionada",
+          "groupControl": 1,
+          "valueOptions": {
+            "sourceType": "PropertyValueBool",
+            "propertyName": "bFixedStrengthSelected"
+          }
+        },
+        {
+          "type": "hiddenToggle",
+          "text": "Anillos extra cosméticos seleccionados",
+          "groupControl": 2,
+          "valueOptions": {
+            "sourceType": "PropertyValueBool",
+            "propertyName": "bCosmeticExtraRingsSelected"
+          }
+        },
+        {
+          "position": 0,
+          "text": "General",
+          "type": "header"
+        },
+        {
+          "position": 1,
+          "text": "Equilibrio",
+          "type": "header"
+        },
+        {
+          "position": 2,
+          "id": "bUnequipAllClearsExtraRings:General",
+          "text": "Respetar DesequiparTodo",
+          "type": "toggle",
+          "help": "Limpia los anillos adicionales cuando se ejecute DesequiparTodo y luego restáuralos después de transformaciones raciales como hombre lobo o señor vampiro",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 3,
+          "id": "iExtraRingMode:General",
+          "text": "Modo de anillos extra",
+          "type": "enum",
+          "help": "Funcional aplica los encantamientos y scripts normales del anillo. Solo cosmético muestra únicamente el modelo del anillo. Se aplica solo a anillos adicionales. El anillo del índice de la mano derecha del juego base no se ve afectado.",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "defaultValue": 0,
+            "options": [
+              "Functional",
+              "Cosmetic"
+            ]
+          }
+        },
+        {
+          "position": 5,
+          "id": "iEnchantmentStrengthMode:General",
+          "text": "Intensidad del encantamiento",
+          "type": "enum",
+          "groupCondition": {
+            "NOT": 2
+          },
+          "groupBehavior": "disable",
+          "help": "Completo mantiene la fuerza normal. Fijo usa la fuerza seleccionada. Dividido reparte el 100% de forma equitativa entre los anillos contados. Solo se cuentan los anillos equipados con al menos un efecto de encantamiento de magnitud distinta de cero, incluyendo el anillo del índice de la mano derecha del juego base.",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "defaultValue": 0,
+            "options": [
+              "Full strength",
+              "Fixed strength",
+              "Split strength"
+            ]
+          }
+        },
+        {
+          "position": 7,
+          "id": "iFixedEnchantmentStrengthPercent:General",
+          "text": "Intensidad fija",
+          "type": "slider",
+          "groupCondition": {
+            "AND": [
+              1,
+              {
+                "NOT": 2
+              }
+            ]
+          },
+          "groupBehavior": "hide",
+          "help": "Usado por el modo de fuerza Fijo. Solo se cuentan los anillos equipados con al menos un efecto de encantamiento de magnitud distinta de cero, incluyendo el anillo del índice de la mano derecha del juego base.",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "defaultValue": 50,
+            "min": 5,
+            "max": 100,
+            "step": 5,
+            "formatString": "{0}%"
+          }
+        },
+        {
+          "position": 4,
+          "id": "bDebugLogging:General",
+          "text": "Debug logging",
+          "type": "toggle",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": false
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "NPCs",
+      "content": [
+        {
+          "id": "bEnableNpcSupport:NPCs",
+          "text": "Activar compatibilidad con NPC",
+          "type": "toggle",
+          "help": "Activa la compatibilidad con anillos virtuales para actores distintos al jugador, incluidos seguidores y NPC genéricos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Anillos especiales",
+      "content": [
+        {
+          "position": 0,
+          "text": "Lazo Matrimonial en el dedo anular izquierdo",
+          "type": "header"
+        },
+        {
+          "position": 1,
+          "id": "bPlayerAlwaysEquipBondOfMatrimonyOnLeftRingFinger:SpecialRings",
+          "text": "Jugador",
+          "type": "toggle",
+          "help": "Equipa siempre el Lazo Matrimonial en el dedo anular izquierdo del jugador. Esto funciona incluso cuando esa ranura virtual está deshabilitada, y Equipar/Equipar a la izquierda no abrirá el selector de dedo para este anillo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": false
+          }
+        },
+        {
+          "position": 2,
+          "id": "bNpcAlwaysEquipBondOfMatrimonyOnLeftRingFinger:SpecialRings",
+          "text": "NPCs",
+          "type": "toggle",
+          "help": "Equipa siempre el Lazo Matrimonial en el dedo anular izquierdo de los PNJ, incluidos los seguidores, cuando el soporte para PNJ equipe anillos automáticamente. Esto funciona incluso cuando esa ranura virtual está deshabilitada.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Selector de dedo",
+      "content": [
+        {
+          "type": "hiddenToggle",
+          "text": "Entrada de control seleccionada",
+          "groupControl": 3,
+          "valueOptions": {
+            "sourceType": "PropertyValueBool",
+            "propertyName": "bControllerInputSelected"
+          }
+        },
+        {
+          "id": "bAlwaysChooseFinger:FingerSelector",
+          "text": "Elegir siempre el dedo",
+          "type": "toggle",
+          "help": "Muestra siempre el menú de selección de dedo cuando uses Equipar o Equipar a la izquierda en un anillo sin presionar una tecla modificadora.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": false
+          }
+        },
+        {
+          "id": "iFingerSelectModifierKey:FingerSelector",
+          "text": "Modificador de selección de dedo",
+          "type": "keymap",
+          "ignoreConflicts": true,
+          "groupCondition": {
+            "NOT": 3
+          },
+          "groupBehavior": "skip",
+          "help": "Mantén presionada esta tecla mientras equipas un anillo para elegir un dedo.",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "defaultValue": 42
+          }
+        },
+        {
+          "id": "iFingerSelectModifierButton:FingerSelector",
+          "text": "Modificador de selección de dedo",
+          "type": "keymap",
+          "ignoreConflicts": true,
+          "groupCondition": 3,
+          "groupBehavior": "skip",
+          "help": "Mantén presionado este botón mientras equipas un anillo para elegir un dedo.",
+          "valueOptions": {
+            "sourceType": "ModSettingInt",
+            "defaultValue": 275
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Ranuras virtuales",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "hiddenToggle",
+          "text": "Índice derecho configurable",
+          "groupControl": 4,
+          "valueOptions": {
+            "sourceType": "PropertyValueBool",
+            "propertyName": "bRightIndexSlotConfigurable"
+          }
+        },
+        {
+          "position": 0,
+          "text": "Preajuste de anillos virtuales",
+          "type": "enum",
+          "help": "Todo habilita cada ranura virtual. Solo índice izquierdo conserva una ranura adicional de anillo en la mano izquierda. Personalizado usa los interruptores individuales de ranura que aparecen abajo.",
+          "valueOptions": {
+            "sourceType": "PropertyValueInt",
+            "propertyName": "VirtualSlotPreset",
+            "defaultValue": 0,
+            "options": [
+              "All",
+              "Left index only",
+              "Custom"
+            ]
+          },
+          "action": {
+            "type": "CallFunction",
+            "function": "ApplyVirtualSlotPreset",
+            "params": [
+              "{value}"
+            ]
+          }
+        },
+        {
+          "position": 1,
+          "type": "empty"
+        },
+        {
+          "position": 2,
+          "text": "Mano izquierda",
+          "type": "header"
+        },
+        {
+          "position": 3,
+          "text": "Mano derecha",
+          "type": "header"
+        },
+        {
+          "position": 4,
+          "id": "bEnableLeftThumb:VirtualSlots",
+          "text": "Pulgar izquierdo",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el pulgar izquierdo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 6,
+          "id": "bEnableLeftIndex:VirtualSlots",
+          "text": "Índice izquierdo",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el índice izquierdo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 8,
+          "id": "bEnableLeftMiddle:VirtualSlots",
+          "text": "Medio izquierdo",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el dedo medio izquierdo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 10,
+          "id": "bEnableLeftRing:VirtualSlots",
+          "text": "Anular izquierdo",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el dedo anular izquierdo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 12,
+          "id": "bEnableLeftPinky:VirtualSlots",
+          "text": "Meñique izquierdo",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el meñique izquierdo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 5,
+          "id": "bEnableRightThumb:VirtualSlots",
+          "text": "Pulgar derecho",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el pulgar derecho.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 7,
+          "text": "Índice derecho",
+          "type": "toggle",
+          "groupCondition": 4,
+          "groupBehavior": "disable",
+          "help": "El dedo índice derecho de la versión original siempre está disponible y no puede deshabilitarse.",
+          "valueOptions": {
+            "sourceType": "PropertyValueBool",
+            "propertyName": "bRightIndexSlotDisplayed",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 9,
+          "id": "bEnableRightMiddle:VirtualSlots",
+          "text": "Medio derecho",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el dedo medio derecho.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 11,
+          "id": "bEnableRightRing:VirtualSlots",
+          "text": "Anular derecho",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el dedo anular derecho.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        },
+        {
+          "position": 13,
+          "id": "bEnableRightPinky:VirtualSlots",
+          "text": "Meñique derecho",
+          "type": "toggle",
+          "help": "Habilita la ranura virtual de anillo para el meñique derecho.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool",
+            "defaultValue": true
+          }
+        }
+      ]
+    }
+  ]
+}

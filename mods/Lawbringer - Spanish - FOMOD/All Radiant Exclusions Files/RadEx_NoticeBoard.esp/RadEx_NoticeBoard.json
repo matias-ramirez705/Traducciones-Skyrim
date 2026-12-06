@@ -1,0 +1,353 @@
+[
+  {
+    "editor_id": "manny_up_ri",
+    "form_id": "02000D62|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve Item",
+    "string": "Recupera el ítem",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ri",
+    "form_id": "02000D62|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item> at <Alias=Place>",
+    "string": "Recupera <Alias=Item> en <Alias=Place>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ri",
+    "form_id": "02000D62|notice board.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Deliver the <Alias=ItemDisplay> to <Alias.ShortName=QuestGiver>",
+    "string": "Entrega el <Alias=ItemDisplay> a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ri",
+    "form_id": "02000D62|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Check a Notice Board about <Alias=Item>",
+    "string": "Consulta un cartel sobre <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Book Collecting",
+    "string": "Recolección de Libros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 1,
+    "type": "QUST NNAM",
+    "original": "Find '<Alias=Book1>' at <Alias=Place1>",
+    "string": "Encuentra '<Alias=Book1>' en <Alias=Place1>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 2,
+    "type": "QUST NNAM",
+    "original": "Find '<Alias=Book2>' at <Alias=Place2>",
+    "string": "Encuentra '<Alias=Book2>' en <Alias=Place2>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 3,
+    "type": "QUST NNAM",
+    "original": "Find '<Alias=Book3>' at <Alias=Place3>",
+    "string": "Encuentra '<Alias=Book3>' en <Alias=Place3>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 4,
+    "type": "QUST NNAM",
+    "original": "Find '<Alias=Book4>' at <Alias=Place4>",
+    "string": "Encuentra '<Alias=Book4>' en <Alias=Place4>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 5,
+    "type": "QUST NNAM",
+    "original": "Find '<Alias=Book5>' at <Alias=Place5>",
+    "string": "Encuentra '<Alias=Book5>' en <Alias=Place5>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Bring the books to <Alias.ShortName=QuestGiver>",
+    "string": "Lleva los libros a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_cb",
+    "form_id": "020048E7|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Check a Notice Board about Book Collecting",
+    "string": "Consulta un cartel sobre la recolección de libros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_rp",
+    "form_id": "020089EE|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Rescue a Citizen",
+    "string": "Rescata a un ciudadano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_rp",
+    "form_id": "020089EE|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Save citizen <Alias.ShortName=Prisoner> at <Alias=PrisonerLocation>",
+    "string": "Salva al ciudadano <Alias.ShortName=Prisoner> en <Alias=PrisonerLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_rp",
+    "form_id": "020089EE|notice board.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Escort <Alias.ShortName=Prisoner> to <Alias.PronounPosObj=Prisoner> home",
+    "string": "Escolta a <Alias.ShortName=Prisoner> hasta su hogar <Alias.PronounPosObj=Prisoner>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_rp",
+    "form_id": "020089EE|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Get your reward from <Alias=Steward>",
+    "string": "Obtén tu recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_rp",
+    "form_id": "020089EE|notice board.esp",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Get your reward from <Alias=Jarl>",
+    "string": "Obtén tu recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bd",
+    "form_id": "0200B007|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Bounty Dragon",
+    "string": "Recompensa por Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bd",
+    "form_id": "0200B007|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the dragon located at <Alias=BountyLocation>",
+    "string": "Mata al dragón ubicado en <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bd",
+    "form_id": "0200B007|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bd",
+    "form_id": "0200B007|notice board.esp",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_dt",
+    "form_id": "0200C5CD|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dwemer Technology",
+    "string": "Tecnología Dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_dt",
+    "form_id": "0200C5CD|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the <Alias=Cube1> at <Alias=Dungeon1>",
+    "string": "Encuentra el <Alias=Cube1> en <Alias=Dungeon1>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_dt",
+    "form_id": "0200C5CD|notice board.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Find the <Alias=Cube2> at <Alias=Dungeon2>",
+    "string": "Encuentra el <Alias=Cube2> en <Alias=Dungeon2>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_dt",
+    "form_id": "0200C5CD|notice board.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Find the <Alias=Cube3> at <Alias=Dungeon3>",
+    "string": "Encuentra el <Alias=Cube3> en <Alias=Dungeon3>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_dt",
+    "form_id": "0200C5CD|notice board.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the cubes to <Alias.ShortName=QuestGiver>",
+    "string": "Lleva los cubos a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_dt",
+    "form_id": "0200C5CD|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Check a Notice Board about Dwemer Technology",
+    "string": "Consulta un cartel sobre tecnología dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_sb",
+    "form_id": "02017DAE|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Slay the Beast",
+    "string": "Elimina a la bestia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_sb",
+    "form_id": "02017DAE|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Slay the beast located at <Alias=BountyLocation>",
+    "string": "Elimina a la bestia ubicada en <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_sb",
+    "form_id": "02017DAE|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_sb",
+    "form_id": "02017DAE|notice board.esp",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ec",
+    "form_id": "0201831A|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Escaped Criminal",
+    "string": "Criminal Escapado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ec",
+    "form_id": "0201831A|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Catch the bandit leader located at <Alias=BountyLocation>",
+    "string": "Captura al líder bandido ubicado en <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ec",
+    "form_id": "0201831A|notice board.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Escort the bandit leader to <Alias=PrisonLocation>",
+    "string": "Escolta al líder bandido hasta <Alias=PrisonLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ec",
+    "form_id": "0201831A|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_ec",
+    "form_id": "0201831A|notice board.esp",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bu",
+    "form_id": "02029C7F|notice board.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Slay the Undead",
+    "string": "Elimina a los no-muertos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bu",
+    "form_id": "02029C7F|notice board.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Slay the undead located at <Alias=BountyLocation>",
+    "string": "Elimina a los no-muertos ubicados en <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "manny_up_bu",
+    "form_id": "02029C7F|notice board.esp",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=QuestGiver>",
+    "string": "Recoge la recompensa de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  }
+]

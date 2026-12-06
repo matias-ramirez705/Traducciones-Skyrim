@@ -1,0 +1,740 @@
+[
+  {
+    "editor_id": "LCO_SimpleController_HIS",
+    "form_id": "03000809|LCO_Framework.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "This Area",
+    "string": "Esta Area",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_SimpleController_HIS",
+    "form_id": "03000809|LCO_Framework.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Claim",
+    "string": "Reclamar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_SimpleController_RFIS",
+    "form_id": "0300083B|LCO_Framework.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "This Area",
+    "string": "Esta Area",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_SimpleController_RFIS",
+    "form_id": "0300083B|LCO_Framework.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Claim",
+    "string": "Reclamar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_SimpleController_VampVolkVigDG",
+    "form_id": "03000852|LCO_Framework.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "This Area",
+    "string": "Esta Area",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_SimpleController_VampVolkVigDG",
+    "form_id": "03000852|LCO_Framework.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Claim",
+    "string": "Reclamar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_RiftGuard",
+    "form_id": "03000831|LCO_Framework.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Rift Guard",
+    "string": "Guardia de la Grieta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_WhiterunHoldGuard",
+    "form_id": "03000832|LCO_Framework.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Whiterun Guard",
+    "string": "Guardia de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_WinterholdHoldGuard",
+    "form_id": "03000836|LCO_Framework.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Winterhold Guard",
+    "string": "Guardia de Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ReachGuard",
+    "form_id": "0300084B|LCO_Framework.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Reach Guard",
+    "string": "Guardia de la Cuenca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_EECGuard",
+    "form_id": "03000865|LCO_Framework.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "East Empire Warden",
+    "string": "Carcelero del Imperio Oriental",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AAAALCOStagingCell",
+    "form_id": "03000803|LCO_Framework.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "LCO Staging",
+    "string": "Base LCO",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_PinefallBridgeLocation",
+    "form_id": "03000847|LCO_Framework.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Pinefall Bridge",
+    "string": "Puente de Pino Caído",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Falkreath",
+    "form_id": "0300081B|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Falkreath",
+    "form_id": "0300081B|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Falkreath",
+    "form_id": "0300081B|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Falkreath Hold",
+    "string": "Páramo de Falkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Falkreath",
+    "form_id": "0300081B|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Falkreath",
+    "form_id": "0300081B|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Falkreath",
+    "form_id": "0300081B|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Haafingar",
+    "form_id": "0300081C|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Haafingar",
+    "form_id": "0300081C|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Haafingar",
+    "form_id": "0300081C|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Haafingar Hold",
+    "string": "Páramo de Haafingar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Haafingar",
+    "form_id": "0300081C|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Haafingar",
+    "form_id": "0300081C|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Haafingar",
+    "form_id": "0300081C|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Hjaalmarch",
+    "form_id": "0300081D|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Hjaalmarch",
+    "form_id": "0300081D|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Hjaalmarch",
+    "form_id": "0300081D|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Hjaalmarch Hold",
+    "string": "Páramo de Marca de Hjaal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Hjaalmarch",
+    "form_id": "0300081D|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Hjaalmarch",
+    "form_id": "0300081D|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Hjaalmarch",
+    "form_id": "0300081D|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Pale",
+    "form_id": "0300081E|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Pale",
+    "form_id": "0300081E|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Pale",
+    "form_id": "0300081E|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "The Pale",
+    "string": "El Pálido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Pale",
+    "form_id": "0300081E|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Pale",
+    "form_id": "0300081E|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Pale",
+    "form_id": "0300081E|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Reach",
+    "form_id": "0300081F|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Reach",
+    "form_id": "0300081F|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Reach",
+    "form_id": "0300081F|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "The Reach",
+    "string": "La Cuenca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Reach",
+    "form_id": "0300081F|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Reach",
+    "form_id": "0300081F|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Reach",
+    "form_id": "0300081F|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Rift",
+    "form_id": "03000820|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Rift",
+    "form_id": "03000820|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Rift",
+    "form_id": "03000820|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "The Rift",
+    "string": "La Grieta\r\n",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Rift",
+    "form_id": "03000820|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Rift",
+    "form_id": "03000820|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Rift",
+    "form_id": "03000820|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Whiterun",
+    "form_id": "03000821|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Whiterun",
+    "form_id": "03000821|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Whiterun",
+    "form_id": "03000821|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Whiterun Hold",
+    "string": "Páramo de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Whiterun",
+    "form_id": "03000821|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Whiterun",
+    "form_id": "03000821|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Whiterun",
+    "form_id": "03000821|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Winterhold",
+    "form_id": "03000822|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Winterhold",
+    "form_id": "03000822|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Winterhold",
+    "form_id": "03000822|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Winterhold",
+    "string": "Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Winterhold",
+    "form_id": "03000822|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Winterhold",
+    "form_id": "03000822|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Winterhold",
+    "form_id": "03000822|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "The Reach",
+    "string": "La Cuenca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The King In Rags",
+    "string": "El Rey Andrajoso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_RFIS",
+    "form_id": "0300083A|LCO_Framework.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_VampiresAndSuch",
+    "form_id": "03000853|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_VampiresAndSuch",
+    "form_id": "03000853|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_VampiresAndSuch",
+    "form_id": "03000853|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "The Volkihar Clan",
+    "string": "El Clan Volkihar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_VampiresAndSuch",
+    "form_id": "03000853|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Vigil of Stendarr",
+    "string": "La Vigilia de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_VampiresAndSuch",
+    "form_id": "03000853|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Dawnguard",
+    "string": "La Guardia del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_VampiresAndSuch",
+    "form_id": "03000853|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_QuestLocked",
+    "form_id": "03000861|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You cannot claim this area yet.",
+    "string": "No pueden reclamar esta zona todavía.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_NoClaim",
+    "form_id": "03000819|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You cannot claim this area while there are still enemies.",
+    "string": "No pueden reclamar esta zona mientras aún haya enemigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Eastmarch",
+    "form_id": "0300081A|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "By raising a banner here, you can claim this area for the faction of your choice. What banner will you raise?",
+    "string": "Al izar un estandarte aquí, pueden reclamar esta zona para la facción de su elección. ¿Qué estandarte izarán?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Eastmarch",
+    "form_id": "0300081A|LCO_Framework.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Reset",
+    "string": "Reiniciar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Eastmarch",
+    "form_id": "0300081A|LCO_Framework.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Eastmarch Hold - if you can see this something is terribly wrong",
+    "string": "Páramo de Marca Oriental - si pueden ver esto, algo anda terriblemente mal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Eastmarch",
+    "form_id": "0300081A|LCO_Framework.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "The Empire",
+    "string": "El Imperio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Eastmarch",
+    "form_id": "0300081A|LCO_Framework.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "The Stormcloaks",
+    "string": "Los Capas de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LCO_ClaimLoc_HIS_Eastmarch",
+    "form_id": "0300081A|LCO_Framework.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,0 +1,3260 @@
+[
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Shill Job",
+    "string": "El anzuelo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to plant the <Alias=Evidence> in <Alias=WealthyHome> in <Alias=City>. I need to complete this job without killing any of the location's residents or getting caught and spending time in jail. ",
+    "string": "Me han dicho que ponga una prueba (<Alias=Evidence>) en una casa (<Alias=WealthyHome>) de <Alias=City>. He de terminar el trabajo sin matar a ninguno de los residentes y sin que me pillen y pase un tiempo en prisión. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've planted the <Alias=Evidence> in <Alias=WealthyHome> in <Alias=City>.",
+    "string": "He puesto la prueba (<Alias=Evidence>) en su sitio (<Alias=WealthyHome>), en <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed the job and received my share of the pay.",
+    "string": "He completado el trabajo y he recibido mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "By killing a resident at the task's location, I've failed this job and was forced to forfeit my share of the pay.",
+    "string": "Al matar a un residente del lugar, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job and was forced to forfeit my share of the pay.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a la prisión del lugar. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Plant the <Alias=Evidence> in <Alias=WealthyHome> in <Alias=City>",
+    "string": "Pon la prueba (<Alias=Evidence>) en su sitio (<Alias=WealthyHome>), en <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRDU",
+    "form_id": "00015D24|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Vex",
+    "string": "Ve a ver a Vex",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR01",
+    "form_id": "0001CEEE|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Animal Extermination",
+    "string": "Exterminio de animales",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR01",
+    "form_id": "0001CEEE|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been tasked to clear the <Alias=Beast> out of <Alias=BeastVictim>'s home in <Alias=VictimHometown>.",
+    "string": "Tengo la tarea de limpiar la casa de <Alias=BeastVictim> (<Alias=VictimHometown>), de la alimaña (<Alias=Beast>).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR01",
+    "form_id": "0001CEEE|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've cleared the <Alias=Beast> out of <Alias=BeastVictim>'s home in <Alias=VictimHometown>.",
+    "string": "He limpiado la casa de <Alias=BeastVictim> (<Alias=VictimHometown>), de la alimaña (<Alias=Beast>).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR01",
+    "form_id": "0001CEEE|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Beast>",
+    "string": "Mata a la alimaña (<Alias=Beast>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR01",
+    "form_id": "0001CEEE|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The House of Horrors",
+    "string": "La casa de los horrores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Tyranus, a Vigilant of Stendarr, is investigating an old, abandoned house in Markarth. He believes it was once a site of Daedric worship.",
+    "string": "Tirano, un vigilante de Stendarr, está investigando una vieja casa abandonada en Markarth. Cree que antaño fue un lugar de culto daédrico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have met Molag Bal, the Lord of Domination. He has asked me to cleanse his altar in the abandoned house in Markarth by luring a priest of Boethiah to him.",
+    "string": "Me he encontrado con Molag Bal, el señor de la dominación, que me ha pedido que purifique su altar, en la casa abandonada de Markarth. Para ello, debo atraer a un monje de Boethiah hacia él.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "Logrolf is dead, and the Mace of Molag Bal is mine.",
+    "string": "Logrolf ha muerto y la Maza de Molag Bal es mía.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "Tyranus is dead. Whatever investigation he had in mind ended with him.",
+    "string": "Tirano ha muerto. Cualquier investigación que pudiera tener en mente se ha ido con él.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "Logrolf is dead. Whatever plans Molag Bal had for him are over now.",
+    "string": "Logrolf ha muerto. Los planes que Molag Bal pudiera tener para él han finalizado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Search the abandoned house",
+    "string": "Registra la casa abandonada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Find your reward",
+    "string": "Encuentra tu recompensa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Find the priest of Boethiah",
+    "string": "Encuentra al monje de Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 35,
+    "type": "QUST NNAM",
+    "original": "Free Logrolf",
+    "string": "Libera a Logrolf",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Go to the abandoned house",
+    "string": "Ve a la casa abandonada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Beat Logrolf into submission",
+    "string": "Somete a Logrolf a la fuerza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 60,
+    "type": "QUST NNAM",
+    "original": "Kill Logrolf",
+    "string": "Mata a Logrolf",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA10",
+    "form_id": "00022F08|Skyrim.esm",
+    "index": 70,
+    "type": "QUST NNAM",
+    "original": "Speak to Molag Bal",
+    "string": "Habla con Molag Bal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WICastMagic04",
+    "form_id": "00023EE4|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Shout - learn about word wall",
+    "string": "Shout - learn about word wall",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WICastMagic04",
+    "form_id": "00023EE4|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the source of power in <Alias=Dungeon>",
+    "string": "Encuentra la fuente de poder en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR02",
+    "form_id": "00025185|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Animal Extermination",
+    "string": "Exterminio de animales",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR02",
+    "form_id": "00025185|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been asked to take care of a <Alias=BeastBoss> lair in <Alias=DenHold>.",
+    "string": "Me han pedido que me ocupe de una guarida de <Alias=BeastBoss>, en <Alias=DenHold>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR02",
+    "form_id": "00025185|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I cleared a <Alias=BeastBoss> lair in <Alias=DenHold>.",
+    "string": "He despejado la guarida de <Alias=BeastBoss>, en <Alias=DenHold>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR02",
+    "form_id": "00025185|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=AnimalDen>",
+    "string": "Despeja <Alias=AnimalDen>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR02",
+    "form_id": "00025185|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Trouble in Skyrim",
+    "string": "Problemas en Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "A group of bandits has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de bandidos está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "A group of draugr has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de draugr está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "A group of Falmer has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de falmer está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "A group of the Forsworn has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de Renegados está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "A group of giants has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de gigantes está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "A group of hagravens has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de brujas cuervo está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 7,
+    "type": "QUST CNAM",
+    "original": "A group of spriggans has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de spriggan está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 8,
+    "type": "QUST CNAM",
+    "original": "A group of vampires has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de vampiros está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 9,
+    "type": "QUST CNAM",
+    "original": "A group of warlocks has been causing trouble in <Alias=LocationHold>. I've been asked to clear out <Alias=Location>.",
+    "string": "Un grupo de magos oscuros está causando problemas en <Alias=LocationHold>. Me han pedido que despeje <Alias=Location>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 10,
+    "type": "QUST CNAM",
+    "original": "I cleared out <Alias=Location>, so <Alias=LocationHold> is now a bit safer.",
+    "string": "He despejado <Alias=Location>, así que ahora <Alias=LocationHold> es un lugar más seguro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Location>",
+    "string": "Mata al líder de <Alias=Location>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR05",
+    "form_id": "0002522F|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=Questgiver>",
+    "string": "Ve a ver a <Alias=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Rescue Mission",
+    "string": "Misión de rescate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=Victim> has been kidnapped and taken to <Alias=Lair>. I need to get <Alias.PronounObj=Victim> back to <Alias=VictimHome>.",
+    "string": "Han secuestrado a <Alias=Victim> y está en <Alias=Lair>. Debo llevar a <Alias=Victim> de vuelta a su casa (<Alias=VictimHome>).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I rescued <Alias=Victim> from <Alias=Lair> and escorted <Alias.PronounObj=Victim> back to <Alias=VictimHome>.",
+    "string": "He rescatado a <Alias=Victim> de <Alias=Lair> y hemos vuelto a su casa (<Alias=VictimHome>).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I found <Alias=Victim> in <Alias=Lair> but <Alias.Pronoun=Victim> died.",
+    "string": "He encontrado a <Alias=Victim> en <Alias=Lair>, pero ha muerto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Rescue <Alias=Victim> from <Alias=Lair>",
+    "string": "Rescata a <Alias=Victim> de <Alias=Lair>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Talk to <Alias=Victim>",
+    "string": "Habla con <Alias=Victim>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 21,
+    "type": "QUST NNAM",
+    "original": "Escort <Alias=Victim> back to <Alias=VictimHome>",
+    "string": "Escolta a <Alias=Victim> hasta su casa (<Alias=VictimHome>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 22,
+    "type": "QUST NNAM",
+    "original": "Take your leave of <Alias=Victim>",
+    "string": "Despídete de <Alias=Victim>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR08",
+    "form_id": "00025251|Skyrim.esm",
+    "index": 25,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR09",
+    "form_id": "00025252|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Striking the Heart",
+    "string": "Golpear el corazón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR09",
+    "form_id": "00025252|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "We've heard rumors of a Silver Hand lieutenant camped at <Alias=Camp>. With <Alias.PronounObj=CampBoss> dead, their forces should weaken.",
+    "string": "Hemos oído rumores sobre un teniente de la Mano de Plata acampado en <Alias=Camp>. Si muere, sus fuerzas deberían debilitarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR09",
+    "form_id": "00025252|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I killed the Silver Hand leader at <Alias=Camp>. ",
+    "string": "He matado al líder de la Mano de Plata en <Alias=Camp>. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR09",
+    "form_id": "00025252|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Assassinate the Silver Hand leader",
+    "string": "Asesina al líder de la Mano de Plata",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR09",
+    "form_id": "00025252|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Fishing Job",
+    "string": "La pesca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to pickpocket <Alias=ItemToGet> from <Alias=Mark> in <Alias=City>. I need to complete this job without killing the mark or getting caught and spending time in jail. ",
+    "string": "Me han dicho que le robe algo (<Alias=ItemToGet>) a <Alias=Mark> en <Alias=City>. He de terminar el trabajo sin matar a ningún residente y sin que me pillen y pase un tiempo en prisión. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've retrieved <Alias=ItemToGet> from <Alias=Mark> in <Alias=City>.",
+    "string": "He recuperado: <Alias=ItemToGet> a <Alias=Mark>, en <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed the job and received my share of the pay.",
+    "string": "He completado el trabajo y he recibido mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "By killing a resident at the task's location, I've failed this job and was forced to forfeit my share of the pay.",
+    "string": "Al matar a un residente del lugar, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job and was forced to forfeit my share of the pay.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a la prisión del lugar. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=ItemToGet> from <Alias=Mark> in <Alias=City>",
+    "string": "Recupera: <Alias=ItemToGet> de <Alias=Mark>, en <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRGF",
+    "form_id": "00028922|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=ItemToGet> to Delvin",
+    "string": "Devuelve <Alias=ItemToGet> a Delvin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Sweep Job",
+    "string": "La limpieza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to clear <Alias=WealthyHome> in <Alias=City> of valuables. I need to complete this job without killing any of the location's residents or getting caught and spending time in jail.",
+    "string": "Me han dicho que limpie una casa de <Alias=City> (<Alias=WealthyHome>) de todos sus bienes valiosos. He de terminar el trabajo sin matar a ninguno de los residentes y sin que me pillen y pase un tiempo en prisión.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've cleared <Alias=WealthyHome> in <Alias=City> of valuables.",
+    "string": "He limpiado: <Alias=WealthyHome>, en <Alias=City>, de objetos de valor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed the job and received my share of the pay.",
+    "string": "He completado el trabajo y he recibido mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "By killing a resident at the task's location, I've failed this job and was forced to forfeit my share of the pay.",
+    "string": "Al matar a un residente del lugar, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job and was forced to forfeit my share of the pay.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a la prisión del lugar. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Clear <Alias=WealthyHome> in <Alias=City> of valuables (<Global=TGRHCValuablesStolen>/<Global=TGRHCValuablesTotal>)",
+    "string": "Limpia: <Alias=WealthyHome>, en <Alias=City>, de objetos de valor (<Global=TGRHCValuablesStolen>/<Global=TGRHCValuablesTotal>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRHC",
+    "form_id": "00028936|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return the valuables to Vex",
+    "string": "Lleva los objetos de valor a Vex",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Burglary Job",
+    "string": "El robo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to retrieve the <Alias=ItemToGet> from <Alias=WealthyHome> in <Alias=City>. I need to complete this job without killing any of the location's residents or getting caught and spending time in jail. ",
+    "string": "Me han dicho que recupere un objeto (<Alias=ItemToGet>) de una casa (<Alias=WealthyHome>) de <Alias=City>. He de terminar el trabajo sin matar a ninguno de los residentes y sin que me pillen y pase un tiempo en prisión. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've retrieved the <Alias=ItemToGet> from <Alias=WealthyHome> in <Alias=City>.",
+    "string": "He recuperado: <Alias=ItemToGet> (<Alias=WealthyHome>), en <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed the job and received my share of the pay.",
+    "string": "He completado el trabajo y he recibido mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "By killing a resident at the task's location, I've failed this job and was forced to forfeit my share of the pay.",
+    "string": "Al matar a un residente del lugar, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job and was forced to forfeit my share of the pay.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a la prisión del lugar. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=ItemToGet> from <Alias=WealthyHome> in <Alias=City>",
+    "string": "Recupera: <Alias=ItemToGet> (<Alias=WealthyHome>), en <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRBE",
+    "form_id": "0002893B|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return the <Alias=ItemtoGet> to Vex",
+    "string": "Lleva: <Alias=ItemToGet> a Vex",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Heist Job",
+    "string": "El atraco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to retrieve the <Alias=ItemToGet> from <Alias=Business> in <Alias=City>. I need to complete this job without killing any of the location's residents or getting caught and spending time in jail.",
+    "string": "Me han dicho que recupere un objeto (<Alias=ItemToGet>) de un lugar (<Alias=Business>) de <Alias=City>. He de terminar el trabajo sin matar a ninguno de los residentes y sin que me pillen y pase un tiempo en prisión.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've been told to retrieve the <Alias=ItemToGet> from <Alias=Business> in <Alias=City>.",
+    "string": "Me han dicho que robe: <Alias=ItemToGet> (<Alias=Business>), en <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed the job and received my share of the pay.",
+    "string": "He completado el trabajo y he recibido mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "By killing a resident at the task's location, I've failed this job and was forced to forfeit my share of the pay.",
+    "string": "Al matar a un residente del lugar, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job and was forced to forfeit my share of the pay.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a la prisión del lugar. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=ItemToGet> from <Alias=Business> in <Alias=City>",
+    "string": "Recupera: <Alias=ItemToGet> (<Alias=Business>), en <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRSL",
+    "form_id": "0002893E|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return the <Alias=ItemtoGet> to Vex",
+    "string": "Lleva: <Alias=ItemToGet> a Vex",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR20",
+    "form_id": "00028A24|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Fetch me that Book!",
+    "string": "¡Tráeme ese libro!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR20",
+    "form_id": "00028A24|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the copy of <Alias=Book>",
+    "string": "Encuentra la copia de <Alias=Book>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR20",
+    "form_id": "00028A24|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return the book to Urag gro-Shub",
+    "string": "Lleva el libro a Urag gro-Shub",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Break of Dawn",
+    "string": "Al alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "An otherworldly voice coming from Mount Kilkreath is commanding me to find a beacon and return it.",
+    "string": "Una voz ultraterrena que proviene del monte Kilkreath me ordena que busque una luz y la devuelva.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've found a strange gem. An otherworldly voice is commanding me to bring it to Mount Kilkreath.",
+    "string": "He encontrado una extraña gema. Una voz ultraterrena me ordena que la lleve al monte Kilkreath.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "Meridia has commanded me to enter Kilkreath Ruins, destroy Malkoran, and retrieve the artifact Dawnbreaker. I will need to guide a beam of light through the ruins which will open the way for me.",
+    "string": "Meridia me ha ordenado que entre en las ruinas de Kilkreath, acabe con Malkoran y recupere el artefacto Quebrantadora del amanecer. Tendré que llevar un haz de luz por las ruinas para abrirme camino.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I have entered Kilkreath Ruins, destroyed Malkoran, and retrieved the artifact Dawnbreaker, which Meridia has bestowed upon me for my service.",
+    "string": "He entrado en las Ruinas Kilkreath, destruido a Malkoran y recuperado el artefacto Dawnbreaker, que Meridia me ha concedido por mi servicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 5,
+    "type": "QUST NNAM",
+    "original": "Find Meridia's beacon",
+    "string": "Encuentra la Luz de Meridia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Bring Meridia's beacon to Mount Kilkreath",
+    "string": "Lleva la Luz de Meridia al monte Kilkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Replace the beacon",
+    "string": "Sustituye la Luz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Guide Meridia's Light through the temple",
+    "string": "Lleva la Luz de Meridia por el templo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Destroy Malkoran",
+    "string": "Acaba con Malkoran",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA09",
+    "form_id": "0004E4E1|Skyrim.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Retrieve Dawnbreaker",
+    "string": "Recupera la Quebrantadora del amanecer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Numbers Job",
+    "string": "Los números",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to forge false entries in the ledger at <Alias=Business> in <Alias=City>. I need to complete this job without killing any of the location's residents or getting caught and spending time in jail.",
+    "string": "Me han dicho que anote entradas falsas en el libro de cuentas de <Alias=Business>, en <Alias=City>. He de terminar el trabajo sin matar a ninguno de los residentes y sin que me pillen y pase un tiempo en prisión.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've forged false entries in the ledger at <Alias=Business> in <Alias=City>.",
+    "string": "He anotado entradas falsas en el libro de cuentas de <Alias=Business>, en <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed the job and received my share of the pay.",
+    "string": "He completado el trabajo y he recibido mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "By killing a resident at the task's location, I've failed this job and was forced to forfeit my share of the pay.",
+    "string": "Al matar a un residente del lugar, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job and was forced to forfeit my share of the pay.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a la prisión del lugar. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Make changes in the ledger at <Alias=Business> in <Alias=City>",
+    "string": "Haz cambios en el libro de cuentas de <Alias=Business>, en <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRFO",
+    "form_id": "0006098E|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Delvin",
+    "string": "Ve a ver a Delvin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Bedlam Job",
+    "string": "El alboroto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've been told to steal <Global=TGRNGold> gold in goods from <Alias=City> without witnesses. Items I'm seen stealing won't count towards my total, so I need to keep out of sight. I need to complete this job without getting caught and spending time in jail. ",
+    "string": "Me han pedido que robe <Global=TGRNGold> de oro en bienes en <Alias=City>, sin testigos. Los objetos que me vean robar no contarán, así que debo mantener la discreción. Tengo que completar este trabajo sin que me atrapen y me obliguen a pasar tiempo en prisión. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've stolen <Global=TGRNGold> gold in goods from <Alias=City>.",
+    "string": "He robado <Global=TGRNGold> de oro en bienes en <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed this job and been allowed to keep everything I've stolen.",
+    "string": "He conseguido completar este trabajo y se me ha permitido quedarme con todo lo que había robado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "During the course of this task, I was arrested and sent to the local jail. I've therefore failed the job.",
+    "string": "En el transcurso de este trabajo, me han detenido y enviado a prisión. Por tanto, he fallado el trabajo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "Before the task could be completed, I decided to quit. I've therefore failed the job and forfeited any pay I might have received.",
+    "string": "He decidido dejarlo antes de terminar el encargo. Por tanto, he fallado el trabajo y me han obligado a renunciar a mi parte del pago.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Steal <Global=TGRNGold> gold in goods from <Alias=City>",
+    "string": "Roba <Global=TGRNGold> de oro en bienes en <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TGRNT",
+    "form_id": "00060990|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Delvin",
+    "string": "Ve a ver a Delvin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformOldHroldanB",
+    "form_id": "0006819A|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Ghost of Old Hroldan",
+    "string": "El fantasma de Viejo Hroldan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformOldHroldanB",
+    "form_id": "0006819A|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Bring Hjalti's Sword to the Ghost of Old Hroldan",
+    "string": "Lleva la espada de Hjalti al fantasma de Viejo Hroldan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Arniel's Endeavor",
+    "string": "La empresa de Arniel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Arniel has asked for more help with his project, though this time the request is very different. Enthir is apparently refusing to follow through on a trade; something Arniel needs for his work. He's asked that I go speak with Enthir on his behalf.",
+    "string": "Arniel me ha pedido que lo ayude más con su proyecto, aunque esta vez la petición es muy distinta. Al parecer, Enthir se niega a cumplir un trato, algo que Arniel necesita para su trabajo. Me ha pedido que vaya a hablar con Enthir de su parte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "Arniel asked me to deal with Enthir, who was supposedly refusing to complete a business arrangement. Enthir insists that he hasn't been paid, but will consider the deal done if I acquire a staff for him from <Alias=Dungeon>.",
+    "string": "Arniel me pidió que negociara con Enthir, que al parecer se negaba a cumplir un trato. Enthir insiste en que no le han pagado, pero considerará cumplido el contrato si le consigo un bastón de cierto lugar (<Alias=Dungeon>).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've managed to complete the trade agreement between Enthir and Arniel, and have the object Arniel was interested in. It's some sort of soul gem, though Enthir believes it to be useless. I should deliver it to Arniel.",
+    "string": "He conseguido cumplir el acuerdo entre Enthir y Arniel, y tengo el objeto que a Arniel le interesa. Es una especie de gema de alma, aunque Enthir cree que no sirve para nada. Debo llevársela a Arniel.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I've successfully completed a deal between Enthir and Arniel that is somehow related to Arniel's special project. He claims to be making progress, though I have no idea what that means.",
+    "string": "He conseguido que se cumpliera un trato entre a Enthir y Arniel que está de algún modo relacionado con el proyecto especial de Arniel. Dice que está haciendo progresos, aunque no tengo ni idea de a qué se refiere.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Speak to Enthir",
+    "string": "Habla con Enthir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Acquire the Staff",
+    "string": "Hazte con el bastón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Deliver the staff to Enthir",
+    "string": "Entrega el bastón a Enthir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel02",
+    "form_id": "0006A08D|Skyrim.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Talk to Arniel",
+    "string": "Habla con Arniel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Arniel's Endeavor",
+    "string": "La empresa de Arniel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Arniel has once again asked me to speak to Enthir, who was supposed to deliver something else relating to Arniel's project.",
+    "string": "Arniel me ha vuelto a pedir que hable con Enthir, quien se supone que debía darle algo relacionado con su proyecto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "Arniel was convinced that Enthir was refusing to complete the trade the two of them had arranged, but it turns out that this time Enthir never received the item in question. The courier bringing the item never arrived. If I want to help Arniel finish his work, I'll need to find the courier myself.",
+    "string": "Arniel estaba convencido de que Enthir rehusaba completar el trato que los dos habían acordado, pero resulta que esta vez Enthir no recibió nunca el objeto en cuestión. El mensajero que lo traía nunca llegó. Si quiero ayudar a Arniel a terminar su trabajo, tendré que encontrar al mensajero.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "Arniel was distraught over being unable to finish his project, believing that Enthir was refusing to complete a trade the two of them had agreed upon. Instead, the courier that was supposed to deliver the item never arrived. I've tracked him down (sadly he did not survive) and have the package Arniel wanted. I should make sure it gets to Arniel as soon as possible.",
+    "string": "Arniel estaba afligido al no poder terminar su proyecto y creía que Enthir se negaba a concluir el acuerdo al que habían llegado. En lugar de eso, el mensajero que debía entregar el objeto no llegó nunca. He seguido su rastro (lamentablemente, no sobrevivió) y tengo el paquete que quería Arniel. Me aseguraré de que lo reciba tan pronto como sea posible.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I've helped Arniel with the final piece of his project, by tracking down a missing courier who was supposed to be delivering an item from Morrowind. That item is Keening, a dwarven dagger that Arniel claims is very important. With it, he says he's able to finish his experiment and has asked that I observe what happens.",
+    "string": "He ayudado a Arniel con la última pieza de su proyecto, al encontrar a un mensajero perdido que debía entregar un objeto de Morrowind. Ese objeto es Afiladura, una daga enana que Arniel afirma que es muy importante. Con ella, dice, podrá concluir su experimento, y me ha pedido que observe lo que sucede.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "Arniel's experiment is over, but I'm not entirely sure what has happened. He has vanished, leaving behind the dagger Keening. I may never know whether he succeeded in his work.",
+    "string": "El experimento de Arniel ha terminado, pero no sabría decir muy bien qué ha sucedido. Él se ha esfumado y ha dejado tras de sí la daga Afiladura. Puede que nunca sepa si consiguió lo que quería.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Talk to Enthir",
+    "string": "Habla con Enthir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Find the courier",
+    "string": "Encuentra al mensajero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Deliver the package to Arniel",
+    "string": "Entrega el paquete a Arniel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRArniel04",
+    "form_id": "0006A119|Skyrim.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Observe Arniel's experiment",
+    "string": "Observa el experimento de Arniel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Onmund's Request",
+    "string": "Solicitud de Onmund",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Onmund has asked me to help him get an amulet with sentimental value back from Enthir.",
+    "string": "Onmund me ha pedido que lo ayude a recuperar un amuleto con un valor sentimental de manos de Enthir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "Enthir insists that Onmund sold him the amulet in question, and he will not go back on a trade. If, however, I can recover a particular staff for Enthir, he'll give me the amulet. I'll need to search <Alias=StaffLocation> for the staff.",
+    "string": "Enthir insiste en que Onmund le vendió el amuleto en cuestión, y que no piensa deshacer el trato. No obstante, si recupero para él un bastón en concreto, me dará el amuleto. He de registrar <Alias=StaffLocation> en busca del bastón.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I have found the staff that Enthir wanted, and need to deliver it to him so that he'll exchange it for Onmund's amulet.",
+    "string": "He encontrado el bastón que Enthir quiere, y he de llevárselo para poder cambiárselo por el amuleto de Onmund.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "Enthir agreed to return Onmund's amulet to him, and has given it to me. I need to make sure it gets back to Onmund.",
+    "string": "Enthir ha accedido a devolverme el amuleto de Onmund, y me lo ha dado. He de asegurarme de que Onmund lo reciba.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "Onmund is grateful that I was able to deal with Enthir and return his amulet.",
+    "string": "Onmund está agradecido de que haya podido hablar con Enthir y devolverle su amuleto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Speak with Enthir",
+    "string": "Habla con Enthir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Find the staff for Enthir",
+    "string": "Encuentra el bastón para Enthir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Deliver the staff to Enthir",
+    "string": "Entrega el bastón a Enthir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRAppOnmund01",
+    "form_id": "0006BC33|Skyrim.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver the amulet to Onmund",
+    "string": "Entrega el amuleto a Onmund",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor151",
+    "form_id": "0006C824|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill the Forsworn Leader (Jarl)",
+    "string": "Mata al líder de los Renegados (jarl).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor151",
+    "form_id": "0006C824|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor151",
+    "form_id": "0006C824|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor104",
+    "form_id": "0006FD35|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill the Bandit Leader",
+    "string": "Matar al líder de los bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor104",
+    "form_id": "0006FD35|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor104",
+    "form_id": "0006FD35|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Tell <Alias.ShortName=Questgiver> the bandit is dead",
+    "string": "Cuéntale a <Alias.ShortName=Questgiver> que el bandido ha muerto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor205",
+    "form_id": "0006FE37|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dungeon Delving (Caves)",
+    "string": "Adentrarse en la mazmorra (cuevas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor205",
+    "form_id": "0006FE37|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find <Alias=QuestItem> inside <Alias=Dungeon>",
+    "string": "Busca un objeto (<Alias=QuestItem>) dentro de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor205",
+    "form_id": "0006FE37|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=QuestItem> to <Alias.ShortName=QuestGiver>",
+    "string": "Entrega el objeto (<Alias=QuestItem>) a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor204",
+    "form_id": "0007105B|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dungeon Delving (Bandits)",
+    "string": "Adentrarse en la mazmorra (bandidos)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor204",
+    "form_id": "0007105B|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find <Alias=QuestItem> inside <Alias=Dungeon>",
+    "string": "Busca un objeto (<Alias=QuestItem>) dentro de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor204",
+    "form_id": "0007105B|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=QuestItem> to <Alias.ShortName=QuestGiver>",
+    "string": "Entrega el objeto (<Alias=QuestItem>) a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor154",
+    "form_id": "0007172A|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill the Bandit Leader (Jarl)",
+    "string": "Matar al líder de los bandidos (jarl)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor154",
+    "form_id": "0007172A|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=BanditCamp>",
+    "string": "Mata al líder de <Alias=BanditCamp>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor154",
+    "form_id": "0007172A|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformMarkarthE",
+    "form_id": "000753A1|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Lisbet's Missing Shipment",
+    "string": "El envío perdido de Lisbet",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformMarkarthE",
+    "form_id": "000753A1|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve Lisbet's shipment from <Alias=ForswornCamp>",
+    "string": "Recupera el envío de Lisbet de donde está (<Alias=ForswornCamp>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformMarkarthE",
+    "form_id": "000753A1|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Bring the Dibella Statue to Lisbet",
+    "string": "Lleva la estatua de Libella a Lisbet",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FavorOrcsIntro",
+    "form_id": "00076335|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Forgemaster's Fingers",
+    "string": "Los Dedos del herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FavorOrcsIntro",
+    "form_id": "00076335|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Forgemaster's Fingers",
+    "string": "Encuentra los Dedos del herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FavorOrcsIntro",
+    "form_id": "00076335|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Bring the Forgemaster's Fingers to <Alias.ShortName=Chief>",
+    "string": "Lleva los Dedos del herrero a <Alias.ShortName=Chief>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor153",
+    "form_id": "00090E36|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill the Giant (Jarl)",
+    "string": "Matar al gigante (jarl)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor153",
+    "form_id": "00090E36|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the giant in <Alias=GiantCamp>",
+    "string": "Mata al gigante en <Alias=GiantCamp>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor153",
+    "form_id": "00090E36|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor158",
+    "form_id": "000940D0|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dungeon Delving (Jarl - Caves)",
+    "string": "Adentrarse en la mazmorra (jarl: cuevas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor158",
+    "form_id": "000940D0|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find <Alias=QuestItem> inside <Alias=Dungeon>",
+    "string": "Busca un objeto (<Alias=QuestItem>) dentro de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor158",
+    "form_id": "000940D0|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=QuestItem> to <Alias.ShortName=QuestGiver>",
+    "string": "Entrega el objeto (<Alias=QuestItem>) a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformShipsDawnstar",
+    "form_id": "00094152|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Salty Sea-Dogs",
+    "string": "Lobos de mar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformShipsDawnstar",
+    "form_id": "00094152|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the <Alias=QuestItem> for <Alias.ShortName=QuestGiver>",
+    "string": "Encuentra un objeto (<Alias=QuestItem>) para <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformShipsDawnstar",
+    "form_id": "00094152|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=QuestItem> to <Alias.ShortName=QuestGiver>",
+    "string": "Tienes que llevar un objeto (<Alias=QuestItem>) a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformShipsWindhelm",
+    "form_id": "00094158|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Harsh Master",
+    "string": "Amo riguroso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformShipsWindhelm",
+    "form_id": "00094158|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=BanditCamp>",
+    "string": "Mata al líder de <Alias=BanditCamp>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformShipsWindhelm",
+    "form_id": "00094158|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias.ShortName=Questgiver>",
+    "string": "Ve a ver a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ01",
+    "form_id": "00095125|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Bounty: Bandit Boss",
+    "string": "Recompensa: jefe bandido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ01",
+    "form_id": "00095125|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the bandit leader located at <Alias=BountyLocation>",
+    "string": "Mata al líder bandido de <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ01",
+    "form_id": "00095125|Skyrim.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ01",
+    "form_id": "00095125|Skyrim.esm",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR10",
+    "form_id": "0009D6FC|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Stealing Plans",
+    "string": "Robar planos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR10",
+    "form_id": "0009D6FC|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "We've heard rumors of a Silver Hand lieutenant camped at <Alias=Camp>. If I can steal their plans, we could track down their chief hideout.",
+    "string": "Se rumorea que hay un teniente de la Mano de Plata acampado en <Alias=Camp>. Si consigo robar los planos, podríamos localizar la guarida de su jefe.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR10",
+    "form_id": "0009D6FC|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I stole Silver Hand documents from <Alias=Camp>.",
+    "string": "He robado documentos de la Mano de Plata en <Alias=Camp>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR10",
+    "form_id": "0009D6FC|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Steal the plans from <Alias=Camp>",
+    "string": "Roba los planos de <Alias=Camp>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR10",
+    "form_id": "0009D6FC|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Aela",
+    "string": "Ve a ver a Aela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR11",
+    "form_id": "0009D700|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieval",
+    "string": "Recuperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR11",
+    "form_id": "0009D700|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Aela has heard that the Silver Hand are holding a fragment of Wuuthrad at <Alias=Camp>. I'm going to retrieve it.",
+    "string": "Aela ha oído que la Mano de Plata tiene un fragmento de Wuuthrad en <Alias=Camp>. Voy a recuperarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR11",
+    "form_id": "0009D700|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I retrieved a fragment of Wuuthrad from <Alias=Camp>.",
+    "string": "He recuperado un fragmento de Wuuthrad en <Alias=Camp>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR11",
+    "form_id": "0009D700|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the fragment of Wuuthrad",
+    "string": "Recupera el fragmento de Wuuthrad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR11",
+    "form_id": "0009D700|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Aela",
+    "string": "Ve a ver a Aela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor157",
+    "form_id": "000A3504|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dungeon Delving (Jarl - Hagravens)",
+    "string": "Adentrarse en la mazmorra (jarl: brujas cuervo)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor157",
+    "form_id": "000A3504|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find <Alias=QuestItem> for <Alias.ShortName=QuestGiver>",
+    "string": "Encuentra un objeto (<Alias=QuestItem>) para <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Favor157",
+    "form_id": "000A3504|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Bring <Alias=QuestItem> to <Alias.ShortName=QuestGiver>",
+    "string": "Llévale un objeto (<Alias=QuestItem>) a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR20B",
+    "form_id": "000BC096|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Fetch me that Book!",
+    "string": "¡Tráeme ese libro!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR20B",
+    "form_id": "000BC096|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the copy of <Alias=Book>",
+    "string": "Encuentra la copia de <Alias=Book>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR20B",
+    "form_id": "000BC096|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return the book to Urag gro-Shub",
+    "string": "Lleva el libro a Urag gro-Shub",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ02",
+    "form_id": "000BD77F|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Bounty: Forsworn",
+    "string": "Recompensa: perjuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ02",
+    "form_id": "000BD77F|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=BountyLocation>",
+    "string": "Mata al líder de <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ02",
+    "form_id": "000BD77F|Skyrim.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect the bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ02",
+    "form_id": "000BD77F|Skyrim.esm",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect the bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ03",
+    "form_id": "000BD78C|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Bounty: Giant",
+    "string": "Recompensa: gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ03",
+    "form_id": "000BD78C|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the giant located at <Alias=BountyLocation>",
+    "string": "Mata al gigante de <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ03",
+    "form_id": "000BD78C|Skyrim.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ03",
+    "form_id": "000BD78C|Skyrim.esm",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR06",
+    "form_id": "000C18E1|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Family Heirloom",
+    "string": "Herencia familiar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR06",
+    "form_id": "000C18E1|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "A family in <Alias=LocationHold> had a valuable stolen. They believe the culprits took it to <Alias=Location>, and I'm to retrieve it for them.",
+    "string": "En <Alias=LocationHold>, han robado a una familia un objeto precioso. Creen que los culpables se lo han llevado a otro lugar (<Alias=Location>), y yo he de hacerles el favor de recuperarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR06",
+    "form_id": "000C18E1|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I recovered a stolen <Alias=Gewgaw> from <Alias=Location> for a noble family in <Alias=LocationHold>.",
+    "string": "He recuperado un objeto robado (<Alias=Gewgaw>) en <Alias=Location> para una noble familia de <Alias=LocationHold>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR06",
+    "form_id": "000C18E1|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Gewgaw> from <Alias=Location>",
+    "string": "Tienes que recuperar  <Alias=Gewgaw> de <Alias=Location>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR06",
+    "form_id": "000C18E1|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=Questgiver>",
+    "string": "Ve a ver a <Alias=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR30",
+    "form_id": "000C1E72|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Aftershock",
+    "string": "Réplica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR30",
+    "form_id": "000C1E72|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "There have been reports of some sort of magical anomaly in Skyrim. Tolfdir fears it is a side-effect of Ancano's meddling with the Eye of Magnus, and has asked that I look into it. He suggested I take the Staff of Magnus with me, just in case.",
+    "string": "Hay informes de una especie de anomalía mágica en Skyrim. Tolfdir teme que sea un efecto secundario de que Ancano jugara con el Ojo de Magnus, y me ha pedido que indague. Le he sugerido que debía llevarme el Bastón de Magnus, solo por si acaso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR30",
+    "form_id": "000C1E72|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have found and shut down the magical anomaly Tolfdir was worried about. I should return to him and let him know it's been dealt with.",
+    "string": "He encontrado y arreglado la anomalía que le preocupaba a Tolfdir. Debería ir a verlo y decirle que el asunto está solucionado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR30",
+    "form_id": "000C1E72|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "A magical anomaly was reported in Skyrim; it seems to have been connected to Ancano's meddling with the Eye of Magnus. I successfully shut it down before it could become a greater problem.",
+    "string": "Hay informes de una especie de anomalía mágica en Skyrim que parece estar relacionada con que Ancano jugara con el Ojo de Magnus. He conseguido arreglarla antes de que la cosa pasara a mayores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR30",
+    "form_id": "000C1E72|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Close the Rupture",
+    "string": "Cierra la fractura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR30",
+    "form_id": "000C1E72|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Tolfdir",
+    "string": "Ve a ver a Tolfdir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ04",
+    "form_id": "000CBA9A|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Bounty: Dragon",
+    "string": "Recompensa: dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ04",
+    "form_id": "000CBA9A|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the dragon located at <Alias=BountyLocation>",
+    "string": "Mata al dragón de <Alias=BountyLocation>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ04",
+    "form_id": "000CBA9A|Skyrim.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BQ04",
+    "form_id": "000CBA9A|Skyrim.esm",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRitual05",
+    "form_id": "000D0755|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Alteration Ritual Spell",
+    "string": "Hechizo ritual de alteración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRitual05",
+    "form_id": "000D0755|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Tolfdir is working on a new Master Alteration spell, and has asked for my help. He wants to study dragon heartscales, but in order to collect them I'll first need to obtain a special dagger known as Kahvozein's Fang.",
+    "string": "Tolfdir está trabajando en un nuevo hechizo maestro de alteración, y me ha pedido ayuda. Quiere estudiar las escamas de corazón de dragón, pero, para recogerlas, necesito un objeto llamado Colmillo de Kahvozein.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRitual05",
+    "form_id": "000D0755|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "At Tolfdir's request, I've used Kahvozein's Fang to collect dragon heartscales. Hopefully this will help him to create the new Alteration spell he's been working on.",
+    "string": "A instancias de Tolfdir, he utilizado a Colmillo de Kahvozein para recoger escamas de corazón de dragón. Espero que esto lo ayude a crear el nuevo hechizo de alteración en el que ha estado trabajando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRitual05",
+    "form_id": "000D0755|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've assisted Tolfdir in his research by collecting dragon heartscales, which he needed to figure out a new Alteration spell. As a reward for helping him, he's given me the first copy of the tome.",
+    "string": "He ayudado a Tolfdir en su investigación recogiendo las escamas de corazón de dragón que necesitaba para un nuevo hechizo de alteración. Como recompensa por ayudarlo, me ha dado el primer ejemplar de la obra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRitual05",
+    "form_id": "000D0755|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Use Kahvozein's Fang to collect Heartscales",
+    "string": "Usa el Colmillo de Kahvozein para recolectar Escamas de Corazon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGRitual05",
+    "form_id": "000D0755|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Bring Dragon Heartscales to Tolfdir",
+    "string": "Llévale escamas de corazón de dragón a Tolfdir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformCaravansA",
+    "form_id": "000D9393|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Amulet of the Moon",
+    "string": "Amuleto de la luna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformCaravansA",
+    "form_id": "000D9393|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the <Alias=QuestItem> inside <Alias=Dungeon>",
+    "string": "Encuentra un objeto (<Alias=QuestItem>) dentro de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformCaravansA",
+    "form_id": "000D9393|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Return the <Alias=QuestItem> to <Alias.ShortName=QuestGiver>",
+    "string": "Tienes que devolverle un objeto (<Alias=QuestItem>) a <Alias.ShortName=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR21",
+    "form_id": "000E0E04|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Shalidor's Insights",
+    "string": "Revelaciones de Shalidor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR21",
+    "form_id": "000E0E04|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Urag gro-Shub is looking for writings by the Arch-Mage Shalidor, so that he can translate them into something useful for the College. He's asked that I attempt to find another copy for him.",
+    "string": "Urag gro-Shub está buscando escritos del archimago Shalidor para poder traducirlos y que resulten útiles para el Colegio. Me ha pedido que intente encontrarle otra copia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR21",
+    "form_id": "000E0E04|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've managed to find the writings of the Arch-Mage Shalidor that Urag gro-Shub was looking for. I should take them to him at the Arcanaeum so that he can translate them.",
+    "string": "He conseguido encontrar los escritos del archimago Shalidor que Urag gro-Shub estaba buscando. Debo llevárselos al arcaneum para que los traduzca.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR21",
+    "form_id": "000E0E04|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "Urag gro-Shub asked me to bring him more of the writings of the Arch-Mage Shalidor. I was able to find another copy, and have brought it to him. He will translate it as soon as he's able, and then we'll see what we can learn from it.",
+    "string": "Urag gro-Shub me ha pedido que le lleve más escritos del archimago Shalidor. He podido encontrar otra copia y se la he llevado. La traducirá en cuanto pueda, y entonces veremos qué podemos sacar de ella.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR21",
+    "form_id": "000E0E04|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find Shalidor's writings",
+    "string": "Encuentra las escrituras de Shalidor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR21",
+    "form_id": "000E0E04|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Talk to Urag",
+    "string": "Habla con Urag",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR12",
+    "form_id": "000E3145|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Totems of Hircine",
+    "string": "Ídolos de Hircine",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR12",
+    "form_id": "000E3145|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Aela has tracked one of the Totems of Hircine to <Alias=Dungeon>, and has come with me to retrieve it.",
+    "string": "Aela ha localizado uno de los ídolos de Hircine en <Alias=Dungeon> y ha venido conmigo para recuperarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR12",
+    "form_id": "000E3145|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "Aela and I retrieved a Totem of Hircine from <Alias=Dungeon>.",
+    "string": "Aela y yo hemos recuperado un ídolo de Hircine en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR12",
+    "form_id": "000E3145|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the Totem of Hircine",
+    "string": "Recupera el ídolo de Hircine",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR12",
+    "form_id": "000E3145|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Take the Totem to the Underforge",
+    "string": "Lleva el ídolo a la Forja Interior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR14",
+    "form_id": "000E3156|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dragon Seekers",
+    "string": "Buscadores de dragones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR14",
+    "form_id": "000E3156|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=Questgiver> has heard the rumors of dragons and wants to defeat one for himself. I'm going to accompany him to <Alias=Den> to slay the beast there.",
+    "string": "<Alias=Questgiver> ha oído rumores de que hay dragones y quiere matar uno. He de acompañarlo a <Alias=Den> para que mate al monstruo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR14",
+    "form_id": "000E3156|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=Questgiver> and I killed a dragon at <Alias=Den>.",
+    "string": "<Alias=Questgiver> y yo hemos matado a un dragón en <Alias=Den>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR14",
+    "form_id": "000E3156|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the dragon at <Alias=Den>",
+    "string": "Mata al dragón de <Alias=Den>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CR14",
+    "form_id": "000E3156|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Talk to <Alias.ShortName=Questgiver>",
+    "string": "Habla con <Alias.ShortName=Questgiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformSkyHavenTempleB",
+    "form_id": "000E3E67|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Dragon Hunting",
+    "string": "Caza del dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformSkyHavenTempleB",
+    "form_id": "000E3E67|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the Dragon in <Alias=DragonLair>",
+    "string": "Mata al dragón de <Alias=DragonLair>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformSkyHavenTempleB",
+    "form_id": "000E3E67|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Esbern",
+    "string": "Ve a ver a Esbern",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformHighHrothgarA",
+    "form_id": "000E76DE|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Words of Power",
+    "string": "Las palabras de poder",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FreeformHighHrothgarA",
+    "form_id": "000E76DE|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Word of Power in <Alias=Dungeon>",
+    "string": "Encuentra la palabra de poder en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV01",
+    "form_id": "02004C1B|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Hunt",
+    "string": "La caza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV01",
+    "form_id": "02004C1B|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to <Alias=Habitation>. I am to find and kill the Dawnguard member masquerading as a <Alias=Target>. I am to do so discreetly.",
+    "string": "<Alias=QuestGiver> me ha enviado a <Alias=Habitation>. He de encontrar y matar al miembro de la Guardia del Alba que se hace pasar por <Alias=Target>. Y debo hacerlo con discreción.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV01",
+    "form_id": "02004C1B|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to <Alias=Habitation> where I found the Dawnguard masquerading as a <Alias=Target> and killed him.",
+    "string": "<Alias=QuestGiver> me envió a <Alias=Habitation>, donde encontré y di muerte al miembro de la Guardia del Alba que se hacía pasar por <Alias=Target>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV01",
+    "form_id": "02004C1B|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill <Alias=Target>",
+    "string": "Mata a <Alias=Target>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV01",
+    "form_id": "02004C1B|Dawnguard.esm",
+    "index": 11,
+    "type": "QUST NNAM",
+    "original": "(Optional) Make it a discreet kill",
+    "string": "(Opcional) Mata a tu objetivo discretamente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV01",
+    "form_id": "02004C1B|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV02",
+    "form_id": "020050B9|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Culling the Beast",
+    "string": "La bestia debe morir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV02",
+    "form_id": "020050B9|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to destroy the <Alias=Boss> at <Alias=Dungeon>.",
+    "string": "<Alias=QuestGiver> me ha encomendado que destruya al <Alias=Boss> en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV02",
+    "form_id": "020050B9|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to <Alias=Dungeon> where I destroyed the <Alias=Boss>.",
+    "string": "<Alias=QuestGiver> me encomendó que fuese a <Alias=Dungeon>, donde destruí al <Alias=Boss>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV02",
+    "form_id": "020050B9|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Boss> at <Alias=Dungeon>",
+    "string": "Tienes que matar al <Alias=Boss> en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV02",
+    "form_id": "020050B9|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deceiving the Herd",
+    "string": "Engañar al rebaño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> wishes to sow confusion and anger amongst the people of <Alias=City>. I am to kill a citizen out in the streets while impersonating a member of the Dawnguard. Then I am to place an incriminating letter on the corpse. The higher the profile of my victim the better.",
+    "string": "<Alias=QuestGiver> desea sembrar la confusión y la ira entre los habitantes de <Alias=City>. Debo matar a un ciudadano en las calles haciéndome pasar por un miembro de la Guardia del Alba. Después he de dejar una carta incriminatoria en el cadáver. Cuanto más conocida sea mi víctima, mejor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Kill someone out in the streets of <Alias=City>",
+    "string": "Mata a alguien en las calles de <Alias=City>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 110,
+    "type": "QUST NNAM",
+    "original": "(Optional) Make it a public kill while wearing Dawnguard armor",
+    "string": "(Opcional) Ponte una armadura de la Guardia del Alba y mata a tu víctima delante de testigos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 111,
+    "type": "QUST NNAM",
+    "original": "(Optional) Choose a high profile victim",
+    "string": "(Opcional) Escoge una víctima que sea muy conocida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 200,
+    "type": "QUST NNAM",
+    "original": "Plant letter on <Alias=Victim>'s corpse",
+    "string": "Deja la carta en el cadáver de <Alias=Victim>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV03",
+    "form_id": "020050BD|Dawnguard.esm",
+    "index": 220,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV04",
+    "form_id": "020056FD|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Protecting the Bloodline",
+    "string": "Protege el linaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV04",
+    "form_id": "020056FD|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver>, concerned that additional vampires in the area will cause problems for the Court, has sent me to <Alias=Dungeon> where I am to destroy the <Alias=Vampire> before it turns its allies into vampires.",
+    "string": "Debido a que le preocupa que más vampiros puedan causarle problemas a la corte por la zona, <Alias=QuestGiver> me ha enviado a <Alias=Dungeon>, donde debo destruir a <Alias=Vampire> antes de que convierta a sus aliados en vampiros.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV04",
+    "form_id": "020056FD|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver>, concerned that additional vampires in the area would cause problems for the Court, sent me to <Alias=Dungeon> where I destroyed the <Alias=Vampire> before it turned its allies into vampires.",
+    "string": "Debido a que le preocupaba que más vampiros pudieran causarle problemas a la corte por la zona, <Alias=QuestGiver>, me envió a <Alias=Dungeon>, donde he destruido a <Alias=Vampire> antes de que convierta a sus aliados en vampiros.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV04",
+    "form_id": "020056FD|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Vampire> at <Alias=Dungeon>",
+    "string": "Mata a <Alias=Vampire> en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV04",
+    "form_id": "020056FD|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV05",
+    "form_id": "02005702|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Ancient Power",
+    "string": "Antiguo poder",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV05",
+    "form_id": "02005702|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to retrieve the <Alias=Remains> from <Alias=Dungeon>. After infusing the magical essence lingering in the remains into the Bloodstone Chalice, the power granted to us from drinking it will last longer.",
+    "string": "<Alias=QuestGiver> me ha enviado a recuperar algo (<Alias=Remains>) de <Alias=Dungeon>. Tras infundir en el cáliz de heliotropo la esencia mágica que aún quedaba en los restos, el poder obtenido al beber de él durará más.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV05",
+    "form_id": "02005702|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to retrieve the <Alias=Remains> from <Alias=Dungeon>. After infusing the magical essence lingering in the remains into the Bloodstone Chalice, the power granted to us from drinking it will last longer.",
+    "string": "<Alias=QuestGiver> me envió a recuperar algo (<Alias=Remains>) de <Alias=Dungeon>. Tras infundir en el cáliz de heliotropo la esencia mágica que aún quedaba en los restos, el poder obtenido al beber de él durará más.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV05",
+    "form_id": "02005702|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Remains> from <Alias=Dungeon>",
+    "string": "Tienes que recuperar <Alias=Remains> de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV05",
+    "form_id": "02005702|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH01",
+    "form_id": "02005E4A|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Hide and Seek",
+    "string": "Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH01",
+    "form_id": "02005E4A|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to <Alias=Habitation>. I am to find and kill the vampire masquerading as a <Alias=Target>. I am to do so discreetly as the law is unaware of the threat and will assume I have murdered a citizen.",
+    "string": "<Alias=QuestGiver> me ha enviado a <Alias=Habitation>. He de encontrar y matar al vampiro que se hace pasar por <Alias=Target>. Debo hacerlo discretamente, pues las fuerzas del orden ignoran la presencia de esta amenaza y creerán que he asesinado a un ciudadano inocente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH01",
+    "form_id": "02005E4A|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I found and killed the vampire masquerading as a <Alias=Target> in <Alias=Habitation>.",
+    "string": "He matado al vampiro que se hacía pasar por <Alias=Target> en <Alias=Habitation>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH01",
+    "form_id": "02005E4A|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Discreetly kill the <Alias=Target>",
+    "string": "Mata discretamente al <Alias=Target>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH01",
+    "form_id": "02005E4A|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH02",
+    "form_id": "02005E53|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Cleansing Light",
+    "string": "Luz purificadora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH02",
+    "form_id": "02005E53|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to destroy the <Alias=Boss> at <Alias=Dungeon>.",
+    "string": "<Alias=QuestGiver> me ha encomendado que destruya al <Alias=Boss> en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH02",
+    "form_id": "02005E53|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to <Alias=Dungeon> where I destroyed the <Alias=Boss>.",
+    "string": "<Alias=QuestGiver> me encomendó que fuese a <Alias=Dungeon>, donde destruí al <Alias=Boss>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH02",
+    "form_id": "02005E53|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Boss> at <Alias=Dungeon>",
+    "string": "Tienes que matar al <Alias=Boss> en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH02",
+    "form_id": "02005E53|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH03",
+    "form_id": "02005E58|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Preemptive Strike",
+    "string": "Ataque preventivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH03",
+    "form_id": "02005E58|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to <Alias=Dungeon> where I am to destroy the <Alias=Vampire> before it turns its allies into vampires.",
+    "string": "<Alias=QuestGiver> me ha enviado a <Alias=Dungeon>, donde he de destruir a <Alias=Vampire> antes de que convierta en vampiros a sus aliados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH03",
+    "form_id": "02005E58|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to <Alias=Dungeon> where I destroyed the <Alias=Vampire> before it could turn its allies into vampires.",
+    "string": "<Alias=QuestGiver> me envió a <Alias=Dungeon>, donde destruí a <Alias=Vampire> antes de que pudiera convertir en vampiros a sus aliados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH03",
+    "form_id": "02005E58|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Vampire> at <Alias=Dungeon>",
+    "string": "Mata a <Alias=Vampire> en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH03",
+    "form_id": "02005E58|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Hunting the Monster",
+    "string": "La caza del monstruo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to <Alias=Habitation> where I am to learn the current whereabouts of the <Alias=Vampire>. I will learn this through interrogation of his last known contact <Alias=Friend>, or searching for evidence. Once its location is obtained, I am to destroy the beast in its lair.",
+    "string": "<Alias=QuestGiver> me ha enviado a <Alias=Habitation>, donde he de averiguar el paradero actual de <Alias=Vampire>. Para ello debo interrogar a su último contacto, o registrar <Alias=Dwelling>. Cuando sepa dónde está, debo destruir a la bestia en su guarida.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to <Alias=Habitation> where I have learned from <Alias=Friend> the whereabouts of the <Alias=Vampire>. I am now to journey to <Alias=Dungeon> and destroy the beast.",
+    "string": "<Alias=QuestGiver> me ha enviado a <Alias=Habitation>, donde <Alias=Friend> me ha dicho dónde se encuentra <Alias=Vampire>. Ahora he de viajar a <Alias=Dungeon> y destruir a la bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to <Alias=Habitation> where I have learned from <Alias=Friend> the whereabouts of the <Alias=Vampire>. I then journeyed to <Alias=Dungeon> and destroyed the beast.",
+    "string": "<Alias=QuestGiver> me envió a <Alias=Habitation>, donde <Alias=Friend> me dijo dónde encontrar a <Alias=Vampire>. A continuación viajé a <Alias=Dungeon> y destruí a la bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find evidence of the vampire's whereabouts",
+    "string": "Busca indicios del paradero del vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Vampire> at <Alias=Dungeon>",
+    "string": "Mata a <Alias=Vampire> en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH04",
+    "form_id": "02006952|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH05",
+    "form_id": "02006BAC|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Ancient Technology",
+    "string": "Tecnología antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH05",
+    "form_id": "02006BAC|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to retrieve the <Alias=Item> from <Alias=Dungeon>. <Alias.PronounCap=QuestGiver> will be able to use it to master new technology to provide to the Dawnguard members.",
+    "string": "<Alias=QuestGiver> me ha enviado a recuperar algo (<Alias=Item>) de <Alias=Dungeon>. Lo usará para investigar nuevas tecnologías con las que pertrechar mejor a los miembros de la Guardia del Alba.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH05",
+    "form_id": "02006BAC|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> sent me to retrieve the <Alias=Item> from <Alias=Dungeon>. <Alias.PronounCap=QuestGiver> will be able to use it to master new technology to provide to the Dawnguard members.",
+    "string": "<Alias=QuestGiver> me envió a recuperar algo (<Alias=Item>) de <Alias=Dungeon>. Lo usará para investigar nuevas tecnologías con las que pertrechar mejor a los miembros de la Guardia del Alba.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH05",
+    "form_id": "02006BAC|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item> from <Alias=Dungeon>",
+    "string": "Tienes que recuperar algo (<Alias=Item>) de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH05",
+    "form_id": "02006BAC|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH06",
+    "form_id": "02007201|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Rescue",
+    "string": "Rescate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH06",
+    "form_id": "02007201|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has learned that a <Alias=Vampire> has kidnapped <Alias=Prisoner> and is keeping <Alias.PronounObj=Prisoner> prisoner in <Alias=Dungeon>.",
+    "string": "<Alias=QuestGiver> ha descubierto que <Alias=Vampire> ha secuestrado a <Alias=Prisoner>, a quien ha encerrado en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH06",
+    "form_id": "02007201|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> learned that a <Alias=Vampire> kidnapped <Alias=Prisoner>. I rescued <Alias.PronounObj=Prisoner> from in <Alias=Dungeon>.",
+    "string": "<Alias=QuestGiver> ha averiguado que <Alias=Vampire> ha secuestrado a <Alias=Prisoner>. He rescatado a <Alias=Prisoner> en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH06",
+    "form_id": "02007201|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Rescue <Alias=Prisoner> from <Alias=Dungeon>",
+    "string": "Rescata a <Alias=Prisoner> de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH06",
+    "form_id": "02007201|Dawnguard.esm",
+    "index": 11,
+    "type": "QUST NNAM",
+    "original": "Kill the <Alias=Vampire>",
+    "string": "Mata a <Alias=Vampire>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH06",
+    "form_id": "02007201|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "A Jarl's Justice",
+    "string": "La justicia de un jarl",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to <Alias=Capital> to warn <Alias=Jarl> of a vampire masquerading as a visiting advisor to <Alias.PronounPosObj=Jarl> court. I am to destroy the beast. If I fail to secure <Alias=Jarl>'s permission first, the guards will consider it a murder.",
+    "string": "<Alias=QuestGiver> me ha enviado a <Alias=Capital> para advertir a <Alias=Jarl> de que hay un vampiro haciéndose pasar por consejero invitado en su corte. Debo destruir a la abominación. Si no consigo que <Alias=Jarl> me dé su beneplácito primero, los guardias lo considerarán un asesinato.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've destroyed the vampire in <Alias=Capital> masquerading as a visiting advisor to <Alias=Jarl>'s court.",
+    "string": "He destruido al vampiro de <Alias=Capital> que se hacía pasar por consejero invitado en la corte de <Alias=Jarl>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "<Alias=Jarl> is no longer the Jarl of <Alias=Capital> and the vampire no longer poses a threat.",
+    "string": "<Alias=Jarl> ya no es jarl de <Alias=Capital> y el vampiro ya no supone una amenaza.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Warn <Alias=Jarl> about the vampire threat",
+    "string": "Advierte a <Alias=Jarl> de la amenaza vampírica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Find evidence linked to the vampire",
+    "string": "Busca pruebas que delaten al vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Bring evidence to <Alias=Jarl>",
+    "string": "Llévale las pruebas a <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Destroy the vampire masquerading as a <Alias=Vampire>",
+    "string": "Destruye al vampiro que se hace pasar por <Alias=Vampire>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH07",
+    "form_id": "02007EC5|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV08",
+    "form_id": "0200CE06|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Rings of Blood Magic",
+    "string": "Anillos de magia de sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV08",
+    "form_id": "0200CE06|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to retrieve the Rings of Blood Magic.",
+    "string": "<Alias=QuestGiver> me ha enviado a recuperar los anillos de magia de la sangre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV08",
+    "form_id": "0200CE06|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have retrieved the Rings of Blood Magic.",
+    "string": "He recuperado los anillos de magia de la sangre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV08",
+    "form_id": "0200CE06|Dawnguard.esm",
+    "index": 110,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item1> from <Alias=Location1>",
+    "string": "Tienes que recuperar algo (<Alias=Item1>) de <Alias=Location1>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV08",
+    "form_id": "0200CE06|Dawnguard.esm",
+    "index": 120,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item2> from <Alias=Location2>",
+    "string": "Tienes que recuperar algo (<Alias=Item2>) de <Alias=Location2>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV08",
+    "form_id": "0200CE06|Dawnguard.esm",
+    "index": 200,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Amulets of Night Power",
+    "string": "Amuletos de poder de la noche",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to retrieve the Amulets of Night Power.",
+    "string": "<Alias=QuestGiver> me ha enviado a recuperar los amuletos de magia de la noche.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have retrieved the Amulets of Night Power.",
+    "string": "He recuperado los anillos de poder de la sangre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 110,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item1> from <Alias=Location1>",
+    "string": "Tienes que recuperar algo (<Alias=Item1>) de <Alias=Location1>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 120,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item2> from <Alias=Location2>",
+    "string": "Tienes que recuperar algo (<Alias=Item2>) de <Alias=Location2>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 130,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item3> from <Alias=Location3>",
+    "string": "Tienes que recuperar algo (<Alias=Item3>) de <Alias=Location3>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RV09",
+    "form_id": "0200CE0B|Dawnguard.esm",
+    "index": 200,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH08",
+    "form_id": "02015017|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Lost Relic",
+    "string": "Reliquia perdida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH08",
+    "form_id": "02015017|Dawnguard.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "<Alias=QuestGiver> has sent me to retrieve the <Alias=Item> from <Alias=Dungeon>.",
+    "string": "<Alias=QuestGiver> me ha encomendado que recupere algo (<Alias=Item>) en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH08",
+    "form_id": "02015017|Dawnguard.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have retrieved the <Alias=Item> from <Alias=Dungeon>.",
+    "string": "He recuperado un objeto (<Alias=Item>) en <Alias=Dungeon>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH08",
+    "form_id": "02015017|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item> from <Alias=Dungeon>",
+    "string": "Tienes que recuperar algo (<Alias=Item>) de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RH08",
+    "form_id": "02015017|Dawnguard.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to <Alias=QuestGiver>",
+    "string": "Ve a ver a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseBanditAttack2",
+    "form_id": "030008A8|HearthFires.esm",
+    "index": 5,
+    "type": "QUST NNAM",
+    "original": "Read the bandit's ransom note for <Alias=Spouse>",
+    "string": "Lee la nota de los bandidos sobre el rescate de <Alias=Spouse>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseBanditAttack2",
+    "form_id": "030008A8|HearthFires.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Rescue <Alias=Spouse> from <Alias=BanditDungeon>",
+    "string": "Rescata a <Alias=Spouse> de <Alias=BanditDungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3b",
+    "form_id": "0401D8D1|Dragonborn.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Wind and Sand",
+    "string": "Viento y arena",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3b",
+    "form_id": "0401D8D1|Dragonborn.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "Neloth has asked me to get a copy Wind and Sand from inside <Alias=Dungeon>. He needs it for his spell research.",
+    "string": "Neloth me ha pedido que consiga una copia de Viento y arena en el interior de <Alias=Dungeon>. La necesita para investigar un hechizo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3b",
+    "form_id": "0401D8D1|Dragonborn.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I found a copy of Wind and Sand from inside <alias=dungeon>. Neloth needs it for his spell research.",
+    "string": "He encontrado una copia de Viento y arena en el interior de <alias=dungeon>. Neloth la necesita para investigar un hechizo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3b",
+    "form_id": "0401D8D1|Dragonborn.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I found a copy of Wind and Sand from inside <alias=dungeon>. Neloth needed it for his spell research. I should be able to buy the spell from Talvas.",
+    "string": "He encontrado una copia de Viento y arena en el interior de <alias=dungeon>. Neloth la necesitaba para investigar un hechizo. Ya debería poder comprarle ese hechizo a Talvas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3b",
+    "form_id": "0401D8D1|Dragonborn.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Get the Wind and Sand book",
+    "string": "Consigue el libro Viento y arena",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3b",
+    "form_id": "0401D8D1|Dragonborn.esm",
+    "index": 200,
+    "type": "QUST NNAM",
+    "original": "Talk to Neloth",
+    "string": "Habla con Neloth",
+    "status": "TranslationComplete"
+  }
+]

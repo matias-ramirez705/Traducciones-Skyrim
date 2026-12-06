@@ -1,0 +1,389 @@
+[
+  {
+    "editor_id": "MM_ResistPhysicalDamageEff",
+    "form_id": "0010DE19|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Physical Damage",
+    "string": "Resistir daño fisico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistPhysicalDamageEff",
+    "form_id": "0010DE19|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Increases Physical Damage resistance by <mag> points.",
+    "string": "Aumenta la resistencia al daño fisico en <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_FortifySpeedEff",
+    "form_id": "02000001|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Speed",
+    "string": "Fortificar velocidad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_FortifySpeedEff",
+    "form_id": "02000001|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Movement speed is increased by <mag>%.",
+    "string": "La velocidad de movimiento aumenta un <mag>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistDiseaseEff",
+    "form_id": "02000002|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Disease Resist",
+    "string": "Resistencia a enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistDiseaseEff",
+    "form_id": "02000002|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% Disease resistance.",
+    "string": "<mag>% de resistencia a Enfermedad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistFrostPoisonEff",
+    "form_id": "02000004|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Physique Male",
+    "string": "Fisico masculino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistFrostPoisonEff",
+    "form_id": "02000004|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% Frost and Poison resistance.",
+    "string": "<mag>% de resistencia a Escarcha y Veneno.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistDisRegenEff",
+    "form_id": "02000005|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Physique Female",
+    "string": "Fisico femenino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistDisRegenEff",
+    "form_id": "02000005|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% Disease resistance and Health recovery.",
+    "string": "<mag>% de resistencia a Enfermedad y recuperacion de Salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ColdWarmthEff",
+    "form_id": "02000008|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Warmth",
+    "string": "Fortificar calor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ColdWarmthEff",
+    "form_id": "02000008|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Warmth is increased by <mag> points due to your Frost resistance.",
+    "string": "El calor aumenta en <mag> puntos debido a tu resistencia a la Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_UnarmedMuscleEff",
+    "form_id": "0200000A|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Unarmed Muscle",
+    "string": "Musculo sin armas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_UnarmedMuscleEff",
+    "form_id": "0200000A|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Strikes without weapons inflict <mag> additional damage. Additionally increases the carried weight.",
+    "string": "Los golpes sin armas infligen <mag> de daño adicional. Ademas aumenta el peso que puedes cargar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistDisFrostEff",
+    "form_id": "0200000B|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Immunity",
+    "string": "Inmunidad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ResistDisFrostEff",
+    "form_id": "0200000B|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% Disease and Frost reistance.",
+    "string": "<mag>% de resistencia a Enfermedad y Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_EnergyRateEff",
+    "form_id": "02000800|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Muscle Energy",
+    "string": "Energia muscular",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_EnergyRateEff",
+    "form_id": "02000800|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka and Stamina regenerate <mag>% faster.",
+    "string": "La magia y la resistencia se regeneran un <mag>% mas rapido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_AttackStrengthEff",
+    "form_id": "02000D63|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Muscle Mass",
+    "string": "Masa muscular",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_AttackStrengthEff",
+    "form_id": "02000D63|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your physical attacks deal <mag>% more damage.",
+    "string": "Tus ataques fisicos infligen un <mag>% mas de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_WeaponSpeedEff",
+    "form_id": "02000D64|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Weapon Speed",
+    "string": "Velocidad de arma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_WeaponSpeedEff",
+    "form_id": "02000D64|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You swing your weapon <mag>% faster.",
+    "string": "Blandes tu arma un <mag>% mas rapido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ControllerNPCEff",
+    "form_id": "02000D65|MuscleMatters.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Muscle Matters NPC Controller",
+    "string": "Controlador de Musculo NPC",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_PhysiqueFemaleAb",
+    "form_id": "02000003|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Physique Female",
+    "string": "Fisico femenino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_PhysiqueFemaleAb",
+    "form_id": "02000003|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Your female physiology increases your Disease resistance and Health regen by <10>%, Energy regen by <10>%, and movement speed by <5>%.",
+    "string": "Tu fisiologia femenina aumenta tu resistencia a Enfermedad y la regeneracion de Salud en <10>%, la regeneracion de energia en <10>% y la velocidad de movimiento en <5>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_PhysiqueMaleAb",
+    "form_id": "02000006|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Physique Male",
+    "string": "Fisico masculino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_PhysiqueMaleAb",
+    "form_id": "02000006|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Your male physiology increases your Frost and Poison resistance by <10>%, Physical damage resistance by <10> points, and unarmed damage by <5> points.",
+    "string": "Tu fisiologia masculina aumenta tu resistencia a Escarcha y Veneno en <10>%, la resistencia al daño fisico en <10> puntos y el daño sin armas en <5> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ColdWarmthAb",
+    "form_id": "02000007|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Fortify Warmth",
+    "string": "Fortificar calor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_StrongAb",
+    "form_id": "02000D66|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Strong",
+    "string": "Fuerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_StrongAb",
+    "form_id": "02000D66|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You have gained significant muscle mass. Your physical damage and weapon wielding speed are increased by <20>%. Physical damage resistance is increased by <20> points. Energy regeneration is increased by <10>%, and movement speed by <5>%.",
+    "string": "Has ganado una masa muscular significativa. Tu daño fisico y la velocidad al blandir armas aumentan un <20>%. La resistencia al daño fisico aumenta en <20> puntos. La regeneracion de energia aumenta un <10>%, y la velocidad de movimiento un <5>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_MightyAb",
+    "form_id": "02000D69|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Mighty",
+    "string": "Poderoso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_MightyAb",
+    "form_id": "02000D69|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You've reached peak muscle development. Your physical damage and weapon wielding speed are increased by <25>%. Physical damage resistance is increased by <25> points. Disease and Frost resistance are increased by <25>%.",
+    "string": "Has alcanzado el maximo desarrollo muscular. Tu daño fisico y la velocidad al blandir armas aumentan un <25>%. La resistencia al daño fisico aumenta en <25> puntos. La resistencia a Enfermedad y Escarcha aumenta un <25>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_AthleticAb",
+    "form_id": "02000D6B|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Athletic",
+    "string": "Atletico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_AthleticAb",
+    "form_id": "02000D6B|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You have an athletic muscle build. Your physical damage and weapon speed are increased by <15>%. Physical damage resistance is increased by <15> points. Energy regeneration is increased by <20>%, and movement speed is increased by <10>%.",
+    "string": "Tienes una constitucion muscular atletica. Tu daño fisico y la velocidad de arma aumentan un <15>%. La resistencia al daño fisico aumenta en <15> puntos. La regeneracion de energia aumenta un <20>%, y la velocidad de movimiento aumenta un <10>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ShapelyAb",
+    "form_id": "02000D6D|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Shapely",
+    "string": "Curvilineo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ShapelyAb",
+    "form_id": "02000D6D|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You possess an optimal muscle mass ratio. Your physical damage and weapon wielding speed are increased by <10>%. Physical damage resistance is increased by <10> points. Energy regeneration is increased by <30>%, and movement speed by <15>%.",
+    "string": "Posees una proporcion optima de masa muscular. Tu daño fisico y la velocidad al blandir armas aumentan un <10>%. La resistencia al daño fisico aumenta en <10> puntos. La regeneracion de energia aumenta un <30>%, y la velocidad de movimiento un <15>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_SubtleAb",
+    "form_id": "02000D6F|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Subtle",
+    "string": "Sutil",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_SubtleAb",
+    "form_id": "02000D6F|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You are slender but possess some muscle mass. Your physical damage and weapon wielding speed are increased by <5>%. Physical damage resistance is increased by <5> points. Energy regeneration is increased by <40>%, and movement speed by <20>%.",
+    "string": "Eres esbelto pero posees algo de masa muscular. Tu daño fisico y la velocidad al blandir armas aumentan un <5>%. La resistencia al daño fisico aumenta en <5> puntos. La regeneracion de energia aumenta un <40>%, y la velocidad de movimiento un <20>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_SkinnyAb",
+    "form_id": "02000D71|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Skinny",
+    "string": "Delgado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_SkinnyAb",
+    "form_id": "02000D71|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You have minimal muscle mass. Your speed is increased by <25>% and your Energy regeneration rate is increased by <50>%.",
+    "string": "Tienes una masa muscular minima. Tu velocidad aumenta un <25>% y tu regeneracion de energia aumenta un <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MM_ControllerNPCAb",
+    "form_id": "02000D73|MuscleMatters.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "NPC Mass Controller",
+    "string": "Controlador de Masa NPC",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PumpingIronQuest",
+    "form_id": "01000800|PumpingIron.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "PumpingIronQuest",
+    "string": "PumpingIronQuest",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PumpingIronSleepQuest",
+    "form_id": "010022ED|PumpingIron.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "PumpingIronSleepQuest",
+    "string": "PumpingIronSleepQuest",
+    "status": "TranslationComplete"
+  }
+]

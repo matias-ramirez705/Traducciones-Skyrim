@@ -1,0 +1,596 @@
+[
+  {
+    "editor_id": "Tamriel",
+    "form_id": "0000003C|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OCSMarkarthMapMarkerREF",
+    "form_id": "040033B3|open cities skyrim.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Markarth",
+    "string": "Markarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OCSWhiterunMapMarkerREF",
+    "form_id": "0400433F|open cities skyrim.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Whiterun",
+    "string": "Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SolitudeMapmarkerRefOCS",
+    "form_id": "0400C4D0|open cities skyrim.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Solitude",
+    "string": "Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmMapMarkerRefOCS",
+    "form_id": "04017137|open cities skyrim.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Windhelm",
+    "string": "Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHomeBreezhomeOCS",
+    "form_id": "030009AB|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Breezehome",
+    "string": "Hogar de la Brisa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHomeHoneysideOCS",
+    "form_id": "030009C5|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Honeyside",
+    "string": "Villa Melosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHomeProudspireManorOCS",
+    "form_id": "030009C8|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Proudspire Manor",
+    "string": "Mansión Espira Orgullosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHomeHjerimOCS",
+    "form_id": "030009C9|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Hjerim",
+    "string": "Hjerim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHomeVlindrelHallOCS",
+    "form_id": "030009CC|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Vlindrel Hall",
+    "string": "Salón de Vlindrel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMMarketWhiterunOCS",
+    "form_id": "030009D2|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Whiterun Market",
+    "string": "Mercado de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMMarketRiftenOCS",
+    "form_id": "030009D4|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Riften Market",
+    "string": "Mercado de Riften",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMMarketWindhelmOCS",
+    "form_id": "030009D6|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Windhelm Market",
+    "string": "Mercado de Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesJorrvaskrOCS",
+    "form_id": "030009E7|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Jorrvaskr",
+    "string": "Jorrvaskr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesBardsCollegeOCS",
+    "form_id": "030009E9|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Bards College",
+    "string": "Colegio de Bardos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesCastleDourOCS",
+    "form_id": "030009EA|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Castle Dour",
+    "string": "Castillo Severo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShrineTalosRiftenOCS",
+    "form_id": "030009EB|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Shrine of Talos",
+    "string": "Capilla de Talos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTempleOfMaraOCS",
+    "form_id": "030009EC|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Temple of Mara",
+    "string": "Templo de Mara",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTempleOfDibellaOCS",
+    "form_id": "030009F4|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Temple of Dibella",
+    "string": "Templo de Dibella",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMMineCidhnaOCS",
+    "form_id": "030009F5|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Cidhna Silver Mine",
+    "string": "Mina de plata de Cidhna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShrineTalosMarkarthOCS",
+    "form_id": "030009F6|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Shrine of Talos",
+    "string": "Capilla de Talos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShrineTalosWhiterunOCS",
+    "form_id": "030009F7|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Shrine of Talos",
+    "string": "Capilla de Talos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTempleOfKynarethOCS",
+    "form_id": "030009F8|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Temple of Kynareth",
+    "string": "Templo de Kynareth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTempleOfTheDivinesOCS",
+    "form_id": "030009FB|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Temple of the Divines",
+    "string": "Templo de los Divinos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMMarketSolitudeOCS",
+    "form_id": "03000A0D|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Solitude Market",
+    "string": "Mercado de la Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHallSolitudeOCS",
+    "form_id": "03000A0E|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Solitude Hall of the Dead",
+    "string": "Salón de los Muertos de Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHallWhiterunOCS",
+    "form_id": "03000A10|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Whiterun Hall of the Dead",
+    "string": "Salón de los Muertos de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHallWindhelmOCS",
+    "form_id": "03000A11|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Windhelm Hall of the Dead",
+    "string": "Salón de los Muertos de Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTempleOfTalosOCS",
+    "form_id": "03000A12|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Temple of Talos",
+    "string": "Templo de Talos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMMillMarkarthOCS",
+    "form_id": "03000A13|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Markarth Forge",
+    "string": "Fragua de Markarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHallMarkarthOCS",
+    "form_id": "03000A1A|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Markarth Hall of the Dead",
+    "string": "Salón de los Muertos de Markarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTavernWinkingSkeeverOCS",
+    "form_id": "03000A24|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Winking Skeever",
+    "string": "El skeever travieso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTavernBeeAndBarbOCS",
+    "form_id": "03000A25|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Bee and Barb",
+    "string": "La abeja y el dardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTavernCandlehearthHallOCS",
+    "form_id": "03000A26|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Candlehearth Hall",
+    "string": "Salón El calor de la vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTavernSilverBloodInnOCS",
+    "form_id": "03000A27|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Silver-Blood Inn",
+    "string": "Posada de Sangre Argéntea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTavernBanneredMareOCS",
+    "form_id": "03000A28|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Bannered Mare",
+    "string": "La yegua abanderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesSkyforgeOCS",
+    "form_id": "03000A29|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Skyforge",
+    "string": "Forja del Cielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesNewGnisisCornerclubOCS",
+    "form_id": "03000A2E|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "New Gnisis Cornerclub",
+    "string": "Garito de la esquina de Nueva Gnisis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopWarmaidensOCS",
+    "form_id": "03000A36|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Warmaidens",
+    "string": "Doncellas guerreras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopDrunkenHuntsmanOCS",
+    "form_id": "03000A37|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Drunken Huntsman",
+    "string": "Cazador Ebrio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopElgrimsElixirsOCS",
+    "form_id": "03000A4F|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Elgrim's Elixirs",
+    "string": "Elixires de Elgrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesHonorhallOrphanageOCS",
+    "form_id": "03000A50|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Honorhall Orphanage",
+    "string": "Orfanato Salón de Honor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopSadrisUsedWaresOCS",
+    "form_id": "03000A51|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Sadri's Used Wares",
+    "string": "Artículos Usados de Sadri",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopAngelinesAromaticsOCS",
+    "form_id": "03000AE9|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Angeline's Aromatics",
+    "string": "Perfumes de Angeline",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopRadiantRaimentOCS",
+    "form_id": "03000AEA|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Radiant Raiment",
+    "string": "Ropajes Radiantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopBitsAndPiecesOCS",
+    "form_id": "03000AED|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Bits and Pieces",
+    "string": "Piezas y Recambios",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesThalmorHQOCS",
+    "form_id": "03000AEF|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Thalmor Headquarters",
+    "string": "Cuartel general Thalmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopSolitudeBlacksmithOCS",
+    "form_id": "03000AF0|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Solitude Blacksmith",
+    "string": "Herrero de Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopFletcherFihadaOCS",
+    "form_id": "03000AF3|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Fletcher Fihada",
+    "string": "El Flechero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopBlacksmithQuartersWindhelmOCS",
+    "form_id": "03000AF4|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Blacksmith Quarters",
+    "string": "Dependencias del herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopWhitePhialOCS",
+    "form_id": "03000AF7|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The White Phial",
+    "string": "Blanco Vial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesCalixtoOCS",
+    "form_id": "03000AF9|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Calixto's House of Curiosities",
+    "string": "Casa de las curiosidades de Calixto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopBelethorsGenerGoodsOCS",
+    "form_id": "03000AFA|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Belethor's General Goods",
+    "string": "Almacén de Belethor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopArcadiasCauldronOCS",
+    "form_id": "03000AFB|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Arcadia's Cauldron",
+    "string": "Caldero de Arcadia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopScorchedHammerOCS",
+    "form_id": "03000AFD|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Scorched Hammer",
+    "string": "El martillo quemado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopPawnedPrawnOCS",
+    "form_id": "03000B00|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Pawned Prawn",
+    "string": "Gamba empeñada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopArnleifAndSonsTradingCompanyOCS",
+    "form_id": "03000B02|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Arnleif and Sons Trading Company",
+    "string": "Compañía comercial Arnleif e Hijos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMPlacesTreasuryHouseOCS",
+    "form_id": "03000B05|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Treasury House",
+    "string": "La sala del tesoro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMHallRiftenOCS",
+    "form_id": "03000B07|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Hall of the Dead",
+    "string": "Salón de los Muertos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMShopHagsCureOCS",
+    "form_id": "03000B0F|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Hag's Cure",
+    "string": "Cura de la Arpía",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SLMMTavernHaelgasBunkhouseOCS",
+    "form_id": "03000B18|atlas map markers.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Haelga's Bunkhouse",
+    "string": "Albergue de Haelga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmWorld",
+    "form_id": "0001691D|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Windhelm",
+    "string": "Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RiftenWorld",
+    "form_id": "00016BB4|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Riften",
+    "string": "Riften",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MarkarthWorld",
+    "form_id": "00016D71|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Markarth",
+    "string": "Markarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunWorld",
+    "form_id": "0001A26F|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Whiterun",
+    "string": "Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SolitudeWorld",
+    "form_id": "00037EDF|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Solitude",
+    "string": "Soledad",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,0 +1,2018 @@
+[
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_BeyondReach",
+    "form_id": "08000806|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_BeyondReach",
+    "form_id": "08000806|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a handful of samples of this uncommon ingredient, I can reward you with some gold and a few potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco algo de <Alias=Item> para completar mi próxima tanda de pociones. Si puedes traerme un puñado de muestras de este ingrediente poco común, puedo recompensarte con algo de oro y unas cuantas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_BeyondReach",
+    "form_id": "08000814|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Weapon to <Alias=Destination>",
+    "string": "Encargo: Entrega arma a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_BeyondReach",
+    "form_id": "08000814|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a weapon to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting their order soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco un mensajero para entregar un arma a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado y otro al realizar la entrega. Están esperando su pedido pronto, así que asegúrate de entregarlo a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_BeyondReach",
+    "form_id": "08000810|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Recover Stolen Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera la reliquia robada de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_BeyondReach",
+    "form_id": "08000810|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nRecently my <Alias.BaseName=Item> was stolen. I managed to track it down to <Alias=Dungeon>. I don't know what else lies within, but if you manage to recover this heirloom, I will pay you a large sum of gold.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nRecientemente me robaron mi <Alias.BaseName=Item>. Logré seguirle el rastro hasta <Alias=Dungeon>. No sé qué más habrá allí dentro, pero si consigues recuperar esta reliquia familiar, te pagaré una gran suma de oro.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_BeyondReach",
+    "form_id": "08000804|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Clear out <Alias=Dungeon>",
+    "string": "Encargo: Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_BeyondReach",
+    "form_id": "08000804|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of the <Alias=Hold>. The animals located in <Alias=Dungeon> have been attacking and killing citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills them and clears their den.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los animales que se encuentran en <Alias=Dungeon> han estado atacando y matando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien los mate y despeje su guarida.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_BeyondReach",
+    "form_id": "08000805|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_BeyondReach",
+    "form_id": "08000805|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me several samples of this common ingredient, I can reward you with some gold and a potion.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco algo de <Alias=Item> para completar mi próxima tanda de pociones. Si puedes traerme varias muestras de este ingrediente común, puedo recompensarte con algo de oro y una poción.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_BeyondReach",
+    "form_id": "08000807|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_BeyondReach",
+    "form_id": "08000807|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a few samples of this rare ingredient, I can reward you with some gold and some potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco algo de <Alias=Item> para completar mi próxima tanda de pociones. Si puedes traerme unas pocas muestras de este ingrediente raro, puedo recompensarte con algo de oro y algunas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_BeyondReach",
+    "form_id": "08000808|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera reliquia de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_BeyondReach",
+    "form_id": "08000808|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI recently lost my <Alias.BaseName=Item> while traveling across the <Alias=Hold>. I believe it is now in <Alias=Dungeon>. I will reward anyone who retrieves it.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nRecientemente perdí mi <Alias.BaseName=Item> mientras viajaba por <Alias=Hold>. Creo que ahora se encuentra en <Alias=Dungeon>. Recompensaré a quien lo recupere.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_BeyondReach",
+    "form_id": "08000809|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_BeyondReach",
+    "form_id": "08000809|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect several chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a spare weapon or armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que recoja varios trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura de repuesto que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_BeyondReach",
+    "form_id": "0800080A|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_BeyondReach",
+    "form_id": "0800080A|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a handful of chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a decent weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que recoja un puñado de trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura decente que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_BeyondReach",
+    "form_id": "0800080B|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_BeyondReach",
+    "form_id": "0800080B|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a few chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and an enchanted weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que recoja unos pocos trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura encantada que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_BeyondReach",
+    "form_id": "0800080C|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>",
+    "string": "Encargo: Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_BeyondReach",
+    "form_id": "0800080C|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nWe're running out of supplies at <Alias=Inn>. If you can bring us some <Alias=Item>, you can expect some gold and a hearty meal.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNos estamos quedando sin suministros en <Alias=Inn>. Si puedes traernos algo de <Alias=Item>, puedes esperar algo de oro y una comida abundante.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_BeyondReach",
+    "form_id": "0800080D|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_BeyondReach",
+    "form_id": "0800080D|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need some <Alias=Item> to recharge an enchanted item, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>, Court Wizard of the <Alias=Hold>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algo de <Alias=Item> para recargar un objeto encantado, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme estas gemas, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>, Mago de la corte de <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_BeyondReach",
+    "form_id": "0800080E|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_BeyondReach",
+    "form_id": "0800080E|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a few <Alias=Item> to complete an enchantment for the guardsmen, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>, Court Wizard of the <Alias=Hold>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito unas cuantas <Alias=Item> para completar un encantamiento para los guardias, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme estas gemas, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>, Mago de la corte de <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_BeyondReach",
+    "form_id": "0800080F|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_BeyondReach",
+    "form_id": "0800080F|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a single  <Alias=Item> to complete an enchantment for the Jarl, and I'm sure most of you would want to get rid of such magical items. If you can bring me this gem you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito una sola <Alias=Item> para completar un encantamiento para el Jarl, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme esta gema, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_BeyondReach",
+    "form_id": "08000811|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Artifact From <Alias=Dungeon>",
+    "string": "Encargo: Recupera artefacto de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_BeyondReach",
+    "form_id": "08000811|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a single <Alias.BaseName=Item> to complete my work. I recently learned that one lies within <Alias=Dungeon>. If you can bring me this valuable artifact you will be paid handsomely.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe estado buscando un único <Alias.BaseName=Item> para completar mi trabajo. Recientemente descubrí que uno se encuentra en <Alias=Dungeon>. Si puedes traerme este valioso artefacto, serás recompensado generosamente.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_BeyondReach",
+    "form_id": "08000812|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_BeyondReach",
+    "form_id": "08000812|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI have heard of the possibilities of items made with <Alias=Item>s, and I need to try my hand at working with them. If you bring me just a few <Alias=Item>s, I can reward you with a large sum of gold, and the best enchanted weapon or armor piece I have.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe oído hablar de las posibilidades de los objetos hechos con <Alias=Item>s, y necesito probar suerte trabajando con ellos. Si me traes solo unos pocos <Alias=Item>s, puedo recompensarte con una gran suma de oro y la mejor arma o pieza de armadura encantada que tengo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_BeyondReach",
+    "form_id": "08000813|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Letter to <Alias=Destination>",
+    "string": "Encargo: Entrega carta a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_BeyondReach",
+    "form_id": "08000813|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a letter to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting the letter soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco un mensajero para entregar una carta a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado y otro al realizar la entrega. Están esperando la carta pronto, así que asegúrate de entregarla a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_BeyondReach",
+    "form_id": "0800081A|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Potion to <Alias=Destination>",
+    "string": "Encargo: Entrega poción a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_BeyondReach",
+    "form_id": "0800081A|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver one of my potions to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They need this tonic as soon as possible, be sure to deliver it to them within the next few days.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco un mensajero para entregar una de mis pociones a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado y otro al realizar la entrega. Necesitan este tónico lo antes posible, así que asegúrate de entregárselo dentro de los próximos días.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_BeyondReach",
+    "form_id": "08000815|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Kill the Leader of <Alias=Dungeon>",
+    "string": "Encargo: Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_BeyondReach",
+    "form_id": "08000815|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of the <Alias=Hold>. The bandits located in <Alias=Dungeon> have been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills their leader.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los bandidos que se encuentran en <Alias=Dungeon> han estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien mate a su líder.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_BeyondReach",
+    "form_id": "08000816|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Giant at <Alias=Dungeon>",
+    "string": "Encargo: Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_BeyondReach",
+    "form_id": "08000816|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of the <Alias=Hold>. The giant located at <Alias=Dungeon> has been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. El gigante que se encuentra en <Alias=Dungeon> ha estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillDragon_BeyondReach",
+    "form_id": "08000817|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Dragon at <Alias=Dungeon>",
+    "string": "Encargo: Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillDragon_BeyondReach",
+    "form_id": "08000817|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of the <Alias=Hold>. The dragon located at <Alias=Dungeon> has been attacking citizens and visitors, and destroying farms and villages.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. El dragón que se encuentra en <Alias=Dungeon> ha estado atacando a ciudadanos y visitantes, y destruyendo granjas y aldeas.\r\n\r\nSe ofrecerá una recompensa a quien lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillForsworn_BeyondReach",
+    "form_id": "08000818|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Kill the Leader of <Alias=Dungeon>",
+    "string": "Encargo: Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillForsworn_BeyondReach",
+    "form_id": "08000818|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of the <Alias=Hold>. The Witchmen located in <Alias=Dungeon> have been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills their leader.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los Hombres Bruja que se encuentran en <Alias=Dungeon> han estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a quien mate a su líder.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillWerewolves_BeyondReach",
+    "form_id": "08000819|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay Werewolves at <Alias=Den>",
+    "string": "Encargo: Mata a los hombres lobo en <Alias=Den>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillWerewolves_BeyondReach",
+    "form_id": "08000819|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nCitizens of <Alias=Hold>,\r\n\r\nWe have tracked a group of werewolves to your land, which have holed themselves up in <Alias=Den>. We will slay these monsters ourselves if we must, but the Silver Hand will welcome any aid anyone can offer. If you cannot aid us, stay clear of their den. If you can aid us, meet us at their den's entrance in a few days.\r\n\r\nWe will slay these monsters",
+    "string": "<font face=\"$HandwrittenFont\">\r\nCiudadanos de <Alias=Hold>,\r\n\r\nHemos rastreado a un grupo de hombres lobo hasta sus tierras, donde se han atrincherado en <Alias=Den>. Mataremos a estos monstruos nosotros mismos si es necesario, pero la Mano de Plata agradecerá cualquier ayuda que puedan ofrecer. Si no pueden ayudarnos, manténganse alejados de su guarida. Si pueden ayudarnos, reúnanse con nosotros en la entrada de su guarida dentro de unos días.\r\n\r\nMataremos a estos monstruos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveBoard_BeyondReach",
+    "form_id": "080008E0|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Missive Board",
+    "string": "Tablón de encargos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Arnimabridgehouse5",
+    "form_id": "0600A209|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Brennin's House",
+    "string": "Casa de Brennin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimafarmhouseINN",
+    "form_id": "06007AAA|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Drowned Land Inn",
+    "string": "Posada Tierra Ahogada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ARNIMAAximandsAilments",
+    "form_id": "06014477|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Aximand's Ailments",
+    "string": "Remedios de Aximand",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimabridgeINN",
+    "form_id": "060140B8|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Troll's Tollhouse Inn",
+    "string": "Posada Peaje del Trol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimanordoutpost",
+    "form_id": "0602C758|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Nord's Reach",
+    "string": "Alcance Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaabellashouse",
+    "form_id": "0602DD7E|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Abella's House",
+    "string": "Casa de Abella",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaevermorecityinn",
+    "form_id": "0610797A|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Rockside Inn",
+    "string": "Posada Rocalado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaadistairhouse",
+    "form_id": "0602DC85|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Adistair's House",
+    "string": "Casa de Adistair",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimafarmhouse2",
+    "form_id": "06007928|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Agrane's Farmhouse",
+    "string": "Granja de Agrane",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimafarmhouseblacksmithDUPLICATE001",
+    "form_id": "0600781B|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Mordyval's Smithing House",
+    "string": "Casa de Forja de Mordyval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaleonardshouse",
+    "form_id": "0602C5AE|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Leonard's House",
+    "string": "Casa de Leonard",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Arnimafarmouseshop",
+    "form_id": "060079C1|arnima.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dunane's Spoils",
+    "string": "Botines de Dunane",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaDUPLICATE003",
+    "form_id": "06000D62|arnima.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "The Reach",
+    "string": "La Cuenca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B1D|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Nord's Reach",
+    "string": "Alcance Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B1E|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Karim's Spire",
+    "string": "Aguja de Karim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B26|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Remnants of Sabbat",
+    "string": "Restos del Sabbat",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B27|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "The Bog",
+    "string": "El Pantano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B2A|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Abandoned House",
+    "string": "Casa Abandonada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B2B|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Grey Belmor",
+    "string": "Belmor Gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B30|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Castaway Camp",
+    "string": "Campamento del Náufrago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06019B40|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Zealots Zenith",
+    "string": "Cenit del Fanático",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0603885E|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Lonesome Edge",
+    "string": "Borde Solitario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0605D3D5|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Maw Stone",
+    "string": "Piedra de Maw",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0605D3D8|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Lake Stone",
+    "string": "Piedra del Lago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "060670D9|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Karthgran Vale",
+    "string": "Valle de Karthgran",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BelmorWestMM",
+    "form_id": "06069CDF|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Belmor West Watch",
+    "string": "Vigía Oeste de Belmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IvrianRavine",
+    "form_id": "060AC0E0|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Ivrian Ravine",
+    "string": "Barranco Ivrian",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "QuarryMapMarkerRef",
+    "form_id": "060C009C|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Gavoudon Lowlands Penal Quarry",
+    "string": "Cantera Penal de las Tierras Bajas de Gavoudon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MosbaneFarmMM",
+    "form_id": "060C009F|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Mosbane Farms",
+    "string": "Granjas Mosbane",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RavenFlankMM",
+    "form_id": "06156A53|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Raven's Flank",
+    "string": "Flanco del Cuervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0615A8DC|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Azra's Crossing",
+    "string": "Cruce de Azra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06198107|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Seereach Main Stone",
+    "string": "Piedra Principal de Seereach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "061A0230|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Ladylake Main Stone",
+    "string": "Piedra Principal de Ladylake",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "061A8357|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Lowland Soul Stone",
+    "string": "Piedra de Alma de las Tierras Bajas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaEvermore",
+    "form_id": "060D9829|arnima.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Evermore",
+    "string": "Evermore",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "06028F78|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Evermore",
+    "string": "Evermore",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GriffonPerchMapMarker",
+    "form_id": "060F1FD4|arnima.esm",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Griffon's Perch",
+    "string": "La Posada del Grifo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterHighAcceptTopic",
+    "form_id": "0800081B|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterHighDeliveryTopic",
+    "form_id": "0800081C|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterLowAcceptTopic",
+    "form_id": "0800081D|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterLowDeliveryTopic",
+    "form_id": "0800081E|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterMedAcceptTopic",
+    "form_id": "0800081F|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterMedDeliveryTopic",
+    "form_id": "08000820|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponHighAcceptTopic",
+    "form_id": "08000821|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponHighDeliveryTopic",
+    "form_id": "08000822|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponLowAcceptTopic",
+    "form_id": "08000823|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponLowDeliveryTopic",
+    "form_id": "08000824|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponMedAcceptTopic",
+    "form_id": "08000825|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponMedDeliveryTopic",
+    "form_id": "08000826|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrHighRewardTopic",
+    "form_id": "08000827|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrLowRewardTopic",
+    "form_id": "08000828|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrMedRewardTopic",
+    "form_id": "08000829|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherInnRewardTopic",
+    "form_id": "0800082A|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you needed.",
+    "string": "Tengo el <Alias=Item> que necesitabas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreHighRewardTopic",
+    "form_id": "0800082B|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreLowRewardTopic",
+    "form_id": "0800082C|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreMedRewardTopic",
+    "form_id": "0800082D|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreVeryHighRewardTopic",
+    "form_id": "0800082E|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemHighRewardTopic",
+    "form_id": "0800082F|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemLowRewardTopic",
+    "form_id": "08000830|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemMedRewardTopic",
+    "form_id": "08000831|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillAnimalRewardTopic",
+    "form_id": "08000832|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
+    "string": "<Alias=Dungeon> ha sido despejado, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillForswornRewardTopic",
+    "form_id": "08000833|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The leader of <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El líder de <Alias=Dungeon> ha muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillDragonRewardTopic",
+    "form_id": "08000834|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The dragon at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El dragón de <Alias=Dungeon> ha muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveHideoutRewardTopic",
+    "form_id": "08000835|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveRuinsRewardTopic",
+    "form_id": "08000836|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveWildernessRewardTopic",
+    "form_id": "08000837|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionLowAcceptTopic",
+    "form_id": "0800083E|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionLowDeliverTopic",
+    "form_id": "08000840|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionHighAcceptTopic",
+    "form_id": "08000841|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionMedAcceptTopic",
+    "form_id": "08000842|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionHighDeliveryTopic",
+    "form_id": "08000844|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionMedDeliveryTopic",
+    "form_id": "08000846|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterHigh",
+    "form_id": "08000896|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una carta a larga distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterHigh",
+    "form_id": "08000896|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterHigh",
+    "form_id": "08000896|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterHigh",
+    "form_id": "08000896|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterLow",
+    "form_id": "08000897|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una carta cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterLow",
+    "form_id": "08000897|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterLow",
+    "form_id": "08000897|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterLow",
+    "form_id": "08000897|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterMed",
+    "form_id": "08000898|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una carta a distancia media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterMed",
+    "form_id": "08000898|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterMed",
+    "form_id": "08000898|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierLetterMed",
+    "form_id": "08000898|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponHigh",
+    "form_id": "08000899|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un arma a larga distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponHigh",
+    "form_id": "08000899|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponHigh",
+    "form_id": "08000899|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponHigh",
+    "form_id": "08000899|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponLow",
+    "form_id": "0800089A|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un arma cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponLow",
+    "form_id": "0800089A|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponLow",
+    "form_id": "0800089A|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponLow",
+    "form_id": "0800089A|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponMed",
+    "form_id": "0800089B|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un arma a distancia media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponMed",
+    "form_id": "0800089B|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponMed",
+    "form_id": "0800089B|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierWeaponMed",
+    "form_id": "0800089B|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrHigh",
+    "form_id": "0800089C|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Rare Ingredients",
+    "string": "Reúne ingredientes raros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrHigh",
+    "form_id": "0800089C|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachIngrHigh>/<Global=_M_GlobalTotalBeyondReachIngrHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachIngrHigh>/<Global=_M_GlobalTotalBeyondReachIngrHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrHigh",
+    "form_id": "0800089C|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrLow",
+    "form_id": "0800089D|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Common Ingredients",
+    "string": "Reúne ingredientes comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrLow",
+    "form_id": "0800089D|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachIngrLow>/<Global=_M_GlobalTotalBeyondReachIngrLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachIngrLow>/<Global=_M_GlobalTotalBeyondReachIngrLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrLow",
+    "form_id": "0800089D|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrMed",
+    "form_id": "0800089E|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Uncommon Ingredients",
+    "string": "Reúne ingredientes poco comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrMed",
+    "form_id": "0800089E|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachIngrMed>/<Global=_M_GlobalTotalBeyondReachIngrMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachIngrMed>/<Global=_M_GlobalTotalBeyondReachIngrMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherIngrMed",
+    "form_id": "0800089E|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherInn",
+    "form_id": "0800089F|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Food",
+    "string": "Recoge comida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherInn",
+    "form_id": "0800089F|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachInn>/<Global=_M_GlobalTotalBeyondReachInn>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachInn>/<Global=_M_GlobalTotalBeyondReachInn>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherInn",
+    "form_id": "0800089F|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=Inn>",
+    "string": "Lleva el <Alias=Item> a <Alias=Inn>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreHigh",
+    "form_id": "080008A0|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Rare Ore",
+    "string": "Reúne mineral raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreHigh",
+    "form_id": "080008A0|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachOreHigh>/<Global=_M_GlobalTotalBeyondReachOreHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachOreHigh>/<Global=_M_GlobalTotalBeyondReachOreHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreHigh",
+    "form_id": "080008A0|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreLow",
+    "form_id": "080008A1|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Common Ore",
+    "string": "Reúne mineral común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreLow",
+    "form_id": "080008A1|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachOreLow>/<Global=_M_GlobalTotalBeyondReachOreLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachOreLow>/<Global=_M_GlobalTotalBeyondReachOreLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreLow",
+    "form_id": "080008A1|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreMed",
+    "form_id": "080008A2|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Uncommon Ore",
+    "string": "Reúne mineral poco común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreMed",
+    "form_id": "080008A2|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountBeyondReachOreMed>/<Global=_M_GlobalTotalBeyondReachOreMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountBeyondReachOreMed>/<Global=_M_GlobalTotalBeyondReachOreMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreMed",
+    "form_id": "080008A2|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreVeryHigh",
+    "form_id": "080008A3|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Very Rare Ore",
+    "string": "Reúne mineral muy raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreVeryHigh",
+    "form_id": "080008A3|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountBeyondReachOreVeryHigh>/<Global=_M_GlobalTotalBeyondReachOreVeryHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountBeyondReachOreVeryHigh>/<Global=_M_GlobalTotalBeyondReachOreVeryHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherOreVeryHigh",
+    "form_id": "080008A3|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemHigh",
+    "form_id": "080008A4|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Find a Powerful Soul Gem",
+    "string": "Encuentra una gema de alma poderosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemHigh",
+    "form_id": "080008A4|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountBeyondReachSoulGemHigh>/<Global=_M_GlobalTotalBeyondReachSoulGemHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountBeyondReachSoulGemHigh>/<Global=_M_GlobalTotalBeyondReachSoulGemHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemHigh",
+    "form_id": "080008A4|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemLow",
+    "form_id": "080008A5|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Weak Soul Gems",
+    "string": "Recoge gemas de alma débiles",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemLow",
+    "form_id": "080008A5|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountBeyondReachSoulGemLow>/<Global=_M_GlobalTotalBeyondReachSoulGemLow>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountBeyondReachSoulGemLow>/<Global=_M_GlobalTotalBeyondReachSoulGemLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemLow",
+    "form_id": "080008A5|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemMed",
+    "form_id": "080008A6|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Standard Soul Gems",
+    "string": "Recoge gemas de alma comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemMed",
+    "form_id": "080008A6|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountBeyondReachSoulGemMed>/<Global=_M_GlobalTotalBeyondReachSoulGemMed>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountBeyondReachSoulGemMed>/<Global=_M_GlobalTotalBeyondReachSoulGemMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachGatherSoulGemMed",
+    "form_id": "080008A6|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillAnimal",
+    "form_id": "080008A7|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata algunas cosas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillAnimal",
+    "form_id": "080008A7|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillAnimal",
+    "form_id": "080008A7|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillAnimal",
+    "form_id": "080008A7|Missives - Beyond Reach.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillForsworn",
+    "form_id": "080008A8|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Witchmen",
+    "string": "Mata a algunos hombres bruja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillForsworn",
+    "form_id": "080008A8|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillForsworn",
+    "form_id": "080008A8|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillForsworn",
+    "form_id": "080008A8|Missives - Beyond Reach.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillDragon",
+    "form_id": "080008A9|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillDragon",
+    "form_id": "080008A9|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillDragon",
+    "form_id": "080008A9|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachKillDragon",
+    "form_id": "080008A9|Missives - Beyond Reach.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveHideout",
+    "form_id": "080008AA|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera de un escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveHideout",
+    "form_id": "080008AA|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveHideout",
+    "form_id": "080008AA|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveRuins",
+    "form_id": "080008AB|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera de una ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveRuins",
+    "form_id": "080008AB|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveRuins",
+    "form_id": "080008AB|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveWilderness",
+    "form_id": "080008AC|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera de la naturaleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveWilderness",
+    "form_id": "080008AC|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachRetrieveWilderness",
+    "form_id": "080008AC|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionLow",
+    "form_id": "080008AD|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una poción cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionLow",
+    "form_id": "080008AD|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionLow",
+    "form_id": "080008AD|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionLow",
+    "form_id": "080008AD|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionMed",
+    "form_id": "080008AE|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una poción a distancia media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionMed",
+    "form_id": "080008AE|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionMed",
+    "form_id": "080008AE|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionMed",
+    "form_id": "080008AE|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionHigh",
+    "form_id": "080008AF|Missives - Beyond Reach.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una poción lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionHigh",
+    "form_id": "080008AF|Missives - Beyond Reach.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionHigh",
+    "form_id": "080008AF|Missives - Beyond Reach.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestBeyondReachCourierPotionHigh",
+    "form_id": "080008AF|Missives - Beyond Reach.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeBeyondReachCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeBeyondReachCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeBeyondReachCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeBeyondReachCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimawesttownlocation",
+    "form_id": "06007AAB|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Raven's Flank",
+    "string": "Flanco del Cuervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaevermorecitylocation",
+    "form_id": "06013F30|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Evermore",
+    "string": "Evermore",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaEvermoreVillageLocation",
+    "form_id": "06060E68|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Lonesome Edge",
+    "string": "Borde Solitario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BeyondReachLocation",
+    "form_id": "0606797E|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Kingdom of Evermore",
+    "string": "Reino de Evermore",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaswamphouselocation",
+    "form_id": "060679C5|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Abandoned House",
+    "string": "Casa Abandonada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaGreyBelmorLocation",
+    "form_id": "060679C9|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Grey Belmor",
+    "string": "Belmor Gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaZealotsZenith",
+    "form_id": "06086AC4|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Zealot's Zenith",
+    "string": "Cenit del Fanático",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaBelmorWestWatch",
+    "form_id": "060A6E73|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Belmor West Watch",
+    "string": "Vigía Oeste de Belmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaSabbatLocation",
+    "form_id": "060F43AC|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Sabbat",
+    "string": "Sabbat",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimacastawaycamp",
+    "form_id": "06111965|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Castaway Camp",
+    "string": "Campamento del Náufrago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaAfflictedRavineLocation",
+    "form_id": "06505C54|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Imrian Ravine",
+    "string": "Barranco Imrian",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaPlagueVillageLocation",
+    "form_id": "06505C57|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Azra's Crossing",
+    "string": "Cruce de Azra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaBogTownExterior",
+    "form_id": "0651D362|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "The Bog",
+    "string": "El Pantano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "arnimaQuarryLocation",
+    "form_id": "0666FA86|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Mosbane Quarry",
+    "string": "Cantera Mosbane",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArnimaLowlandFarmLocation",
+    "form_id": "0666FA87|arnima.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Mosbane Farm",
+    "string": "Granja Mosbane",
+    "status": "TranslationComplete"
+  }
+]

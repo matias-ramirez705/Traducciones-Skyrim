@@ -1,0 +1,731 @@
+[
+  {
+    "editor_id": "SSDRocksplinterPickaxe",
+    "form_id": "0006A707|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Rocksplinter",
+    "string": "Pico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "weapPickaxe",
+    "form_id": "000E3C16|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Iron Pickaxe",
+    "string": "Pico de hierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2dunKolbjornRalisPickaxe",
+    "form_id": "030179C9|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Hoarfrost",
+    "string": "Escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2dunKolbjornRalisPickaxe",
+    "form_id": "030179C9|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP DESC",
+    "original": "Targets take <15> points of frost damage to Health and Stamina, and have a small chance of being frozen solid.",
+    "string": "Los objetivos reciben <15> puntos de daño por escarcha a salud y aguante y tienen una pequeña posibilidad de quedarse congelados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RR03NordPickaxe",
+    "form_id": "030206F2|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Honed Pickaxe",
+    "string": "Pico nórdico antiguo afilado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2AncientNordPickaxe",
+    "form_id": "030398E6|Dragonborn.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Pickaxe",
+    "string": "Pico nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapMalaPickaxe",
+    "form_id": "06002F9A|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Glass Pickaxe",
+    "string": "Pico de cristal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapDBonePickaxe",
+    "form_id": "0600A678|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Pickaxe",
+    "string": "Pico de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapDwarvenPickaxe",
+    "form_id": "0600A68A|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dwarven Pickaxe",
+    "string": "Pico enano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapDaedricPickaxe",
+    "form_id": "0600A68B|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Pickaxe",
+    "string": "Pico daédrico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapElvenPickaxe",
+    "form_id": "0600A68C|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Elven Pickaxe",
+    "string": "Pico élfico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapEbonyPickaxe",
+    "form_id": "0600A68D|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ebony Pickaxe",
+    "string": "Pico de ébano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapOrcishPickaxe",
+    "form_id": "0600A68E|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Orcish Pickaxe",
+    "string": "Pico orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapStalhrimPickaxe",
+    "form_id": "0600A68F|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Stalhrim Pickaxe",
+    "string": "Pico de stalhrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapSteelPickaxe",
+    "form_id": "0600A690|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Steel Pickaxe",
+    "string": "Pico de acero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "JL_weapSilverPickaxe",
+    "form_id": "0600A691|JLCraftablePickaxesUsingOres.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Silver Pickaxe",
+    "string": "Pico de plata",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2AncientNordPickaxeHoned_WAF",
+    "form_id": "07000800|customcraftablepickaxes_waccf_patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Honed Pickaxe",
+    "string": "Pico nórdico antiguo afilado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Oglub",
+    "form_id": "00013B80|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Oglub",
+    "string": "Oglub",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MulGroLargash",
+    "form_id": "0001B07A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mul gro-Largash",
+    "string": "Mul gro-Largash",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MulGroLargash",
+    "form_id": "0001B07A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Mul",
+    "string": "Mul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GadbaGroLargash",
+    "form_id": "0001B09A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Gadba gro-Largash",
+    "string": "Gadba gro-Largash",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GadbaGroLargash",
+    "form_id": "0001B09A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Gadba",
+    "string": "Gadba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Mahk",
+    "form_id": "000C78BE|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mahk",
+    "string": "Mahk",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Dulug",
+    "form_id": "000C78C0|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dulug",
+    "string": "Dulug",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ghak",
+    "form_id": "000C78C2|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ghak",
+    "string": "Ghak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Gul",
+    "form_id": "000C78CA|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Gul",
+    "string": "Gul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ghamorz",
+    "form_id": "000C78CC|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ghamorz",
+    "string": "Ghamorz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Mogdurz",
+    "form_id": "000C78DF|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mogdurz",
+    "string": "Mogdurz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Bor",
+    "form_id": "000C78E1|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Bor",
+    "string": "Bor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRMinerTolenos",
+    "form_id": "03039D18|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Tolenos Omoren",
+    "string": "Tolenos Omoren",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRMinerTolenos",
+    "form_id": "03039D18|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Tolenos",
+    "string": "Tolenos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmHouseofClanShatterShield",
+    "form_id": "0001677E|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "House of Clan Shatter-Shield",
+    "string": "Casa del clan Escudo Quebrado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmNiranyesHouse",
+    "form_id": "00016788|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Niranye's House",
+    "string": "Casa de Niranye",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HunterCave02",
+    "form_id": "020181C8|Dawnguard.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dead Drop Mine",
+    "string": "Mina de la Caída Letal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2KolbjornBarrow01",
+    "form_id": "030142EE|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Kolbjorn Barrow",
+    "string": "Túmulo de Kolbjorn",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2FortFrostmoth01",
+    "form_id": "030142F8|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Fort Frostmoth",
+    "string": "Fuerte Polilla Helada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Bthardamz01",
+    "form_id": "000361FA|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bthardamz Upper District",
+    "string": "Distrito superior de Bthardamz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Mzulft01",
+    "form_id": "0001523F|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Mzulft",
+    "string": "Mzulft",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HunterCave01",
+    "form_id": "02009BDE|Dawnguard.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dead Drop Falls",
+    "string": "Cataratas de la Caída Letal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkwaterCrossingGoldenrockMine",
+    "form_id": "00013A8A|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Goldenrock Mine",
+    "string": "Mina de Roca Dorada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmBelynHlaalusHouse",
+    "form_id": "00016780|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Belyn Hlaalu's House",
+    "string": "Casa de Belyn Hlaalu",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Mzulft02",
+    "form_id": "00054B70|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Mzulft Boilery",
+    "string": "Destilería mágica Mzulft",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DawnstarFrukisHouse",
+    "form_id": "00013A81|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Fruki's House",
+    "string": "Casa de Fruki",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LeftHandMine",
+    "form_id": "000161F5|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Left Hand Mine",
+    "string": "Mina Izquierda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Alftand01",
+    "form_id": "000152C3|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Alftand Glacial Ruins",
+    "string": "Ruinas glaciales de Alftand",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StonehillsMine",
+    "form_id": "0002E760|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Rockwallow Mine",
+    "string": "Mina del Lecho de Rocas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KolskeggrMine01",
+    "form_id": "000161F6|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Kolskeggr Mine",
+    "string": "Mina de Kolskeggr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LostProspectMine01",
+    "form_id": "0005554A|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Lost Prospect Mine",
+    "string": "Mina de la Posibilidad Fugaz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GloomboundMine01",
+    "form_id": "00016200|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Gloombound Mine",
+    "string": "Mina de la Melancolía",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FrostflowLighthouse",
+    "form_id": "00015274|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Frostflow Lighthouse",
+    "string": "Faro del Flujo Helado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Ruunvald01",
+    "form_id": "02003BF0|Dawnguard.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Ruunvald Excavation",
+    "string": "Excavación de Ruunvald",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Harmugstahl01",
+    "form_id": "0005F536|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Harmugstahl",
+    "string": "Harmugstahl",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NarzulburMauhulakhsLonghouse",
+    "form_id": "00015238|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Mauhulakh's Longhouse",
+    "string": "Casa comunal de Mauhulakh",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2BloodskalBarrow01",
+    "form_id": "030142FC|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Raven Rock Mine",
+    "string": "Mina de Roca del Cuervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SoljundsSinkhole01",
+    "form_id": "000151F3|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Soljund's Sinkhole",
+    "string": "Sumidero de Soljund",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WinterholdCollegeMidden01",
+    "form_id": "0002BCD7|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Midden",
+    "string": "El podridero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1RedwaterDen01",
+    "form_id": "02005EAB|Dawnguard.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Redwater Den",
+    "string": "Guarida de Aguas Rojas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Alftand02",
+    "form_id": "00056C1B|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Alftand Animonculory",
+    "string": "Animacultorio de Alftand",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MarkarthSmelterOverseersHouse",
+    "form_id": "00016DF5|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Smelter Overseer's House",
+    "string": "Casa del supervisor del horno de fundición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MarkarthWizardsQuarters01",
+    "form_id": "00030313|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dwemer Museum",
+    "string": "Museo dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2DamphallMine01",
+    "form_id": "0301C080|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Damphall Mine",
+    "string": "Mina de Humedal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DawnstarIronBreakerMine",
+    "form_id": "0002C778|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Iron-Breaker Mine",
+    "string": "Mina Rompedor de Hierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DushnikhYalMine",
+    "form_id": "0001528A|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dushnikh Mine",
+    "string": "Mina de Dushnikh",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NorthwindMine01",
+    "form_id": "00015294|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Northwind Mine",
+    "string": "Mina del Viento del Norte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DawnstarIrgnirsHouse",
+    "form_id": "00013A85|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Irgnir's House",
+    "string": "Casa de Irgnir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2SVBaldorIronShapersHouse",
+    "form_id": "03018F49|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Baldor Iron-Shaper's House",
+    "string": "Casa de Baldor Hierro Forjado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DawnstarQuicksilverMine",
+    "form_id": "0002C779|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Quicksilver Mine",
+    "string": "Mina de azogue",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MorKhazgurLaraksLonghouse",
+    "form_id": "0005B5DD|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Larak's Longhouse",
+    "string": "Casa comunal de Larak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KolskeggrMinePavosHouse",
+    "form_id": "0001F7B3|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Pavo's House",
+    "string": "Casa de Pavo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ShorsStoneRedbellyMine",
+    "form_id": "0001382E|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Redbelly Mine",
+    "string": "Mina Panza Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KarthwastenEnmonsHouse",
+    "form_id": "000139D2|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Enmon's House",
+    "string": "Casa de Enmon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KarthwastenFennsGulchMine",
+    "form_id": "00013978|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Fenn's Gulch Mine",
+    "string": "Mina del barranco de Fenn",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2HighpointTower01",
+    "form_id": "030184F0|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Highpoint Tower",
+    "string": "Torre de la Cúspide",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MorKhazgurMine",
+    "form_id": "0001523C|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Mor Khazgur Mine",
+    "string": "Mina de Mor Khazgur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BilegulchMine",
+    "form_id": "0001B147|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bilegulch Mine",
+    "string": "Mina del Barranco de Bilis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MovarthsLair01",
+    "form_id": "0001526F|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Movarth's Lair",
+    "string": "Guarida de Movarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KarthwastenMinersBarracks",
+    "form_id": "00013979|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Miner's Barracks",
+    "string": "Alojamientos de los mineros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SoljundsSinkholeMinersHouse",
+    "form_id": "000198DD|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Miner's House",
+    "string": "Casa del minero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2WhiteRidgeBarrow01",
+    "form_id": "030142ED|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "White Ridge Barrow",
+    "string": "Túmulo de Risco Blanco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Tamriel",
+    "form_id": "0000003C|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2SolstheimWorld",
+    "form_id": "03000800|Dragonborn.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Solstheim",
+    "string": "Solstheim",
+    "status": "TranslationComplete"
+  }
+]

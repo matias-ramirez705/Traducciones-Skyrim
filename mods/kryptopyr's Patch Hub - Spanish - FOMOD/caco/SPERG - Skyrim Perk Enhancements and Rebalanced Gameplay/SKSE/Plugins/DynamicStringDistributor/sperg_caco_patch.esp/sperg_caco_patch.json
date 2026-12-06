@@ -1,0 +1,920 @@
+[
+  {
+    "editor_id": "SPEPSArtisanAlchemyPerk01",
+    "form_id": "05057B1D|SPERG-SSE.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "AlchemyPerk01",
+    "string": "AlquimiaPerk01",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEPSArtisanAlchemyPerk02",
+    "form_id": "05057B1E|SPERG-SSE.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "AlchemyPerk02",
+    "string": "AlquimiaPerk02",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEPSArtisanAlchemyPerk03",
+    "form_id": "05057B1F|SPERG-SSE.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "AlchemyPerk03",
+    "string": "AlquimiaPerk03",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEPSArtisanAlchemyPerk04",
+    "form_id": "05057B20|SPERG-SSE.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "AlchemyPerk04",
+    "string": "AlquimiaPerk04",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEPSArtisanAlchemyPerk05",
+    "form_id": "05057B21|SPERG-SSE.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "AlchemyPerk05",
+    "string": "AlquimiaPerk05",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantTrolBloodPerkEffect",
+    "form_id": "07000805|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Grant Perk: Troll Blood",
+    "string": "Beneficio de concesión: sangre de troll",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantEnvenomPerkEffect",
+    "form_id": "07000806|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Grant Perk: Envenom",
+    "string": "Beneficio de concesión: veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantPhysician2PerkEffect",
+    "form_id": "07000807|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Grant Perk: Physician L2",
+    "string": "Beneficio de subvención: Médico L2",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantPurity2PerkEffect",
+    "form_id": "07000808|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Grant Perk: Purity L2",
+    "string": "Beneficio de concesión: Pureza L2",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantWortcraftPerkEffect",
+    "form_id": "0700080E|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Grant Perk: Wortcraft",
+    "string": "Beneficio de concesión: Wortcraft",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyMasterScrollEffect1",
+    "form_id": "07000812|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Artisan Alchemy Master Scoll Effect 1",
+    "string": "Efecto Scoll Maestro de Alquimia Artesanal 1",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyMasterScrollEffect2",
+    "form_id": "07000813|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Artisan Alchemy Master Scoll Effect 2",
+    "string": "Maestro de Alquimia Artesano Efecto Scoll 2",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyExpertScrollEffect1",
+    "form_id": "07000815|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Artisan Alchemy Expert Scoll Effect 1",
+    "string": "Experto en alquimia artesanal Efecto Scoll 1",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyExpertScrollEffect2",
+    "form_id": "07000816|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Artisan Alchemy Expert Scoll Effect 2",
+    "string": "Experto en alquimia artesanal Efecto Scoll 2",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEPerkTrollBlood",
+    "form_id": "0500448C|SPERG-SSE.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Troll Blood",
+    "string": "Sangre de trol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEPerkFortifier",
+    "form_id": "0505FCBB|SPERG-SSE.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Natural Fortification",
+    "string": "Fortificación Natural",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_PerkPhysicianHealRateAb",
+    "form_id": "0655D810|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Physician",
+    "string": "Médico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantTrollBloodPerkAb",
+    "form_id": "07000809|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Grant Perk: Troll Blood",
+    "string": "Beneficio de concesión: sangre de troll",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantEnvenomPerkAb",
+    "form_id": "0700080A|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Grant Perk: Envenom",
+    "string": "Beneficio de concesión: veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantPhysician2PerkAb",
+    "form_id": "0700080B|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Grant Perk: Physician L2",
+    "string": "Beneficio de subvención: Médico L2",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantPurity2PerkAb",
+    "form_id": "0700080C|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Grant Perk: Purity L2",
+    "string": "Beneficio de concesión: Pureza L2",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOGrantWortcraftPerkAb",
+    "form_id": "0700080F|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Grant Perk: Wortcraft",
+    "string": "Beneficio de concesión: Wortcraft",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyMasterScrollAb",
+    "form_id": "07000814|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Artisan Alchemy Master Scroll Ability",
+    "string": "Habilidad de desplazamiento del maestro de alquimia artesanal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyExpertScrollAb",
+    "form_id": "07000817|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Artisan Alchemy Expert Scroll Ability",
+    "string": "Pergamino de habilidad de experto en alquimia artesanal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientBear",
+    "form_id": "05052E04|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bear Ribs",
+    "string": "Costillas De Oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientChaurus",
+    "form_id": "05052E05|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Chaurus Venom Sac",
+    "string": "Bolsa de veneno de Chaurus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientChicken",
+    "form_id": "05052E07|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Chicken Beak",
+    "string": "Pico de pollo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientCow",
+    "form_id": "05052E09|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Cow Tongue",
+    "string": "Lengua de vaca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientDeer",
+    "form_id": "05052E0B|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Powdered Deer Hoof",
+    "string": "Pezuña de ciervo en polvo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientDog",
+    "form_id": "05052E0C|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Dog's Teeth",
+    "string": "Dientes de perro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientDragon",
+    "form_id": "05052E0F|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Dragon's Eye",
+    "string": "Ojo de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientDraugr",
+    "form_id": "05052E11|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Desiccated Flesh",
+    "string": "Carne desecada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientDremora",
+    "form_id": "05052E13|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Dremora Horn",
+    "string": "Cuerno de Dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientDwarven",
+    "form_id": "05052E15|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Burnt-out Fuse",
+    "string": "Fusible quemado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientElk",
+    "form_id": "05052E17|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Elk Liver",
+    "string": "Hígado de alce",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientFalmer",
+    "form_id": "05052E19|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Falmer Claws",
+    "string": "Garras Falmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientFlame",
+    "form_id": "05052E1B|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Flame Essence",
+    "string": "Esencia de llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientFrost",
+    "form_id": "05052E1D|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Frost Essence",
+    "string": "Esencia de escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientStorm",
+    "form_id": "05052E1F|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Storm Essence",
+    "string": "Esencia de tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientGiant",
+    "form_id": "05052E21|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Giant Capillaries",
+    "string": "Capilares gigantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientFox",
+    "form_id": "05052E23|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Fox Heart",
+    "string": "Corazón de zorro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientSpider",
+    "form_id": "05052E25|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Giant Spider Leg",
+    "string": "Pata de araña gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientGhost",
+    "form_id": "05052E27|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Translucent Film",
+    "string": "Película translúcida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientGoat",
+    "form_id": "05052E29|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Goat Horn",
+    "string": "Cuerno de Cabra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientHargraven",
+    "form_id": "05052E2B|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Hargraven Intestines",
+    "string": "Intestinos Hargraven",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientRabbit",
+    "form_id": "05052E2D|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Rabbit Hide",
+    "string": "Piel de conejo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientHorker",
+    "form_id": "05052E2F|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Powdered Horker Tusk",
+    "string": "Colmillo de Horker en polvo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientHorse",
+    "form_id": "05052E31|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Powdered Horse Hoof",
+    "string": "Pezuña de caballo en polvo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientMammoth",
+    "form_id": "05052E33|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Mammoth Eye",
+    "string": "Ojo de mamut",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientMudcrab",
+    "form_id": "05052E35|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Mudcrab Legs",
+    "string": "Patas de cangrejo del barro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientSabrecat",
+    "form_id": "05052E37|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Sabrecat Claw",
+    "string": "Garra de gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientSkeever",
+    "form_id": "05052E39|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Skeever Tongue",
+    "string": "Lengua de skeever",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientSkeleton",
+    "form_id": "05052E3B|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Blackened Bone Chip",
+    "string": "Trozo de hueso ennegrecido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientSlaughterfish",
+    "form_id": "05052E3D|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Slaughterfish Eye",
+    "string": "Ojo de pez matador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientSpriggan",
+    "form_id": "05052E3F|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Petrified Spriggan Bark",
+    "string": "Corteza de Spriggan petrificada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientTroll",
+    "form_id": "05052E41|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Mysterious Troll Organ",
+    "string": "Órgano troll misterioso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientVampire",
+    "form_id": "05052E43|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Congealed Eldritch Blood",
+    "string": "Sangre sobrenatural congelada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientWisp",
+    "form_id": "05052E45|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Luminescent Core",
+    "string": "Núcleo luminiscente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPESurgeonIngredientWolf",
+    "form_id": "05052E47|SPERG-SSE.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Wolf's Teeth",
+    "string": "Dientes de lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPatchInit",
+    "form_id": "07000D62|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "SPERG-CACO Patch Init Quest",
+    "string": "Misión de inicio del parche SPERG-CACO",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Physician",
+    "form_id": "00058215|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Physician",
+    "string": "Médico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Physician",
+    "form_id": "00058215|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Create poultices, tonics, and healing salves. Health regenerates 30% faster. Potions you make that benefit health, stamina, or magicka are 15% stronger.",
+    "string": "Crea cataplasmas, tónicos y ungüentos curativos. La salud se regenera un 30 % más rápido. Las pociones que hagas que beneficien la salud, la resistencia o la magia son un 15 % más fuertes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Benefactor",
+    "form_id": "00058216|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Benefactor",
+    "string": "Benefactor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Benefactor",
+    "form_id": "00058216|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Potions you mix with beneficial effects are 25% more effective. 33% chance to gain beneficial side effects when drinking potions or eating ingredients.",
+    "string": "Las pociones que mezclas con efectos beneficiosos son un 25% más efectivas. 33% de posibilidades de obtener efectos secundarios beneficiosos al beber pociones o comer ingredientes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Poisoner",
+    "form_id": "00058217|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Poisoner",
+    "string": "Envenenador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Poisoner",
+    "form_id": "00058217|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Poisons you mix are 25% more effective. You suffer no negative effects from eating ingredients, and positive effects are substantially improved.",
+    "string": "Los venenos que mezclas son un 25% más efectivos. No sufre efectos negativos al comer ingredientes y los efectos positivos mejoran sustancialmente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Purity",
+    "form_id": "0005821D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Purity",
+    "string": "Pureza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Purity",
+    "form_id": "0005821D|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Removes all unwanted effects from created potions and poisons, doubles the doses you create, and reduces their weight. Improves enchantments on jewelry.",
+    "string": "Elimina todos los efectos no deseados de las pociones y venenos creados, duplica las dosis que creas y reduce su peso. Mejora los encantamientos en joyas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Alchemist00",
+    "form_id": "000BE127|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Alchemist (Novice)",
+    "string": "Alquimista (novato)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Alchemist00",
+    "form_id": "000BE127|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your Alchemy skill increases the strength of the potions and poisons you make.",
+    "string": "Tu habilidad de Alquimia aumenta la fuerza de las pociones y venenos que elaboras.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FieldAlchemist",
+    "form_id": "000C07CA|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Field Alchemist (Adept)",
+    "string": "Alquimista de campo (Adepto)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FieldAlchemist",
+    "form_id": "000C07CA|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Create 50% more effective potions in the field using just a mortar and pestle.",
+    "string": "Crea pociones un 50% más efectivas en el campo usando solo un mortero.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AlchAnatomist",
+    "form_id": "000C07CC|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Anatomist (Expert)",
+    "string": "Anatomista (Experto)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AlchAnatomist",
+    "form_id": "000C07CC|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Extract and preserve the potent properties available in blood and organs allowing you to tap the hidden essences of other beings.",
+    "string": "Extraiga y conserve las potentes propiedades disponibles en la sangre y los órganos, lo que le permitirá aprovechar las esencias ocultas de otros seres.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Snakeblood",
+    "form_id": "00105F2C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Venom-Blooded",
+    "string": "Sangre venenosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Snakeblood",
+    "form_id": "00105F2C|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Consuming ingredients gradually improves your ability to detect their subtle properties and your resistance to poisons. When your health is below 50%, you have a 20% chance to poison nearby enemies when hit.",
+    "string": "El consumo de ingredientes mejora gradualmente tu capacidad para detectar sus propiedades sutiles y tu resistencia a los venenos. Cuando tu salud está por debajo del 50 %, tienes un 20 % de posibilidades de envenenar a los enemigos cercanos al ser golpeado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GreenThumb",
+    "form_id": "00105F2E|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Naturalist (Apprentice)",
+    "string": "Naturalista (aprendiz)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GreenThumb",
+    "form_id": "00105F2E|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Increased chance of harvesting additional ingredients from flora. Clothing/armor made of leather or fur gain armor rating based on your Alchemy skill.",
+    "string": "Mayor probabilidad de recolectar ingredientes adicionales de la flora. La ropa/armadura hecha de cuero o piel gana calificación de armadura según tu habilidad de Alquimia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ConcentratedPoison",
+    "form_id": "00105F2F|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Envenom",
+    "string": "Envenenar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ConcentratedPoison",
+    "form_id": "00105F2F|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "All poisons you create now weigh less, and poisons applied to weapons last for twice as many hits. Gain additional charges (max 9) of applied poisons as your Alchemy skill improves.  ",
+    "string": "Todos los venenos que creas ahora pesan menos y los venenos aplicados a las armas duran el doble de golpes. Obtén cargas adicionales (máximo 9) de venenos aplicados a medida que mejora tu habilidad de Alquimia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEKnowledgeSeeker",
+    "form_id": "05002968|SPERG-SSE.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Great Work (Master)",
+    "string": "La Gran Obra (Maestro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEKnowledgeSeeker",
+    "form_id": "05002968|SPERG-SSE.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Allows you to create the Philosopher's Stone, which unlocks the ability to transmute metal ingots.",
+    "string": "Te permite crear la Piedra Filosofal, que desbloquea la capacidad de transmutar lingotes de metal.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEKnowledgeSeeker",
+    "form_id": "05002968|SPERG-SSE.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Transmute Ingots",
+    "string": "Transmutar lingotes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEKnowledgeSeeker",
+    "form_id": "05002968|SPERG-SSE.esp",
+    "index": 2,
+    "type": "PERK EPF2",
+    "original": "Brew Potions",
+    "string": "Preparar pociones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPETrollBlood",
+    "form_id": "0500448D|SPERG-SSE.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Troll Blood",
+    "string": "Sangre de trol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPETrollBlood",
+    "form_id": "0500448D|SPERG-SSE.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "When your health is below 50%, you have a 20% chance to poison enemies in melee range every time you get hit.",
+    "string": "Cuando tu salud está por debajo del 50%, tienes un 20% de posibilidades de envenenar a los enemigos en el rango cuerpo a cuerpo cada vez que te golpean.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEEnvenom",
+    "form_id": "0503A167|SPERG-SSE.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Envenom",
+    "string": "Envenenar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPEEnvenom",
+    "form_id": "0503A167|SPERG-SSE.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Poisons applied to weapons last longer the higher your Alchemy skill (max 9 additional charges).",
+    "string": "Los venenos aplicados a las armas duran más cuanto mayor sea tu habilidad de Alquimia (máximo 9 cargas adicionales).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPhysician2",
+    "form_id": "0700080D|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Physician",
+    "string": "Médico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPhysician2",
+    "form_id": "0700080D|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Potions you make that restore, fortify, or enhance the regeneration of health, stamina, or magicka are 20% stronger.",
+    "string": "Las pociones que haces que restauran, fortalecen o mejoran la regeneración de salud, resistencia o magia son un 20% más fuertes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPurity2",
+    "form_id": "07000810|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Purity",
+    "string": "Pureza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPurity2",
+    "form_id": "07000810|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You create two potions or poisons instead of one. Enchantments you cast are 15% more effective on regular jewelry and 25% more effective on high quality jewelry.",
+    "string": "Creas dos pociones o venenos en lugar de uno. Los encantamientos que lanzas son un 15% más efectivos en joyería normal y un 25% más efectivos en joyería de alta calidad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyMasterScrollPerk",
+    "form_id": "07000811|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Artisan Alchemy Master Scoll Perk",
+    "string": "Beneficio Scoll de maestro de alquimia artesanal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyMasterScrollPerk",
+    "form_id": "07000811|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Grants \"Concentrated Poisons\" and \"Purity\" for the limited duration of the scroll.",
+    "string": "Otorga \"Venenos concentrados\" y \"Pureza\" durante la duración limitada del pergamino.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyExpertScrollPerk",
+    "form_id": "07000818|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Artisan Alchemy Expert Scoll Perk",
+    "string": "Beneficio Scoll de experto en alquimia artesanal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOArtisanAlchemyExpertScrollPerk",
+    "form_id": "07000818|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Grants \"Poisoner\" and \"Benefactor\" for the limited duration of the scroll.",
+    "string": "Otorga \"Envenenador\" y \"Benefactor\" durante la duración limitada del pergamino.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPurityDUPLICATE003",
+    "form_id": "07000819|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Purity",
+    "string": "Pureza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPurityDUPLICATE003",
+    "form_id": "07000819|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You create two potions or poisons instead of one. Enchantments you cast are 15% more effective on regular jewelry and 25% more effective on high quality jewelry.",
+    "string": "Creas dos pociones o venenos en lugar de uno. Los encantamientos que lanzas son un 15% más efectivos en joyería normal y un 25% más efectivos en joyería de alta calidad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPhysicianDUPLICATE003",
+    "form_id": "0700081A|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Physician",
+    "string": "Médico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SPECACOPhysicianDUPLICATE003",
+    "form_id": "0700081A|sperg_caco_patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Potions you make that restore, fortify, or enhance the regeneration of health, stamina, or magicka are 20% stronger.",
+    "string": "Las pociones que haces que restauran, fortalecen o mejoran la regeneración de salud, resistencia o magia son un 20% más fuertes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVAlchemy",
+    "form_id": "00000456|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "Alchemy",
+    "string": "Alquimia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVAlchemy",
+    "form_id": "00000456|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "An alchemist can create beneficial potions and deadly poisons.",
+    "string": "Un alquimista puede crear pociones beneficiosas y venenos mortales.",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,0 +1,2963 @@
+[
+  {
+    "editor_id": "MTSE_Faction_Alliance",
+    "form_id": "04051947|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Alliance Faction",
+    "string": "Facción de la Alianza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Faction_CompanionsAlly",
+    "form_id": "042A715F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Companions Ally Faction",
+    "string": "Facción Compañeros Aliados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Magic_NightEye",
+    "form_id": "04135710|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Night Eye Magic",
+    "string": "Magia de vision nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Magic_NightEye",
+    "form_id": "04135710|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Improved night vision for <dur> seconds.",
+    "string": "Visión nocturna mejorada durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Magic_Rejuvenation",
+    "form_id": "0419095E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Rejuvenation Magic",
+    "string": "Magia de rejuvenecimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Magic_Disease",
+    "form_id": "04241D02|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Health",
+    "string": "Salud reducida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Magic_Disease",
+    "form_id": "04241D02|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Reduces Health by <mag>. Progresses to Lycanthropy.",
+    "string": "Reduce la salud en <mag>. Progresa hacia la licantropía.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Spell_NightEye",
+    "form_id": "0427475B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Night Eye",
+    "string": "Ojo nocturno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Spell_Rejuvenation",
+    "form_id": "0427475C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rejuvenation",
+    "string": "Rejuvenecimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_AncientRing",
+    "form_id": "04005901|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ancient Ring",
+    "string": "Anillo Antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P001",
+    "form_id": "040383A0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P001",
+    "string": "MTSE Hombre oso P001",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P002",
+    "form_id": "040425DE|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P002",
+    "string": "MTSE Hombre oso P002",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P003",
+    "form_id": "040425DF|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P003",
+    "string": "MTSE Hombre oso P003",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P004",
+    "form_id": "040425E0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P004",
+    "string": "MTSE Hombre oso P004",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P005",
+    "form_id": "040425E1|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P005",
+    "string": "MTSE Hombre oso P005",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P006",
+    "form_id": "040425E2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P006",
+    "string": "MTSE Hombre oso P006",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P007",
+    "form_id": "040425E3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P007",
+    "string": "MTSE Hombre oso P007",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P008",
+    "form_id": "040425E4|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P008",
+    "string": "MTSE Hombre oso P008",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P009",
+    "form_id": "040425E5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P009",
+    "string": "MTSE Hombre oso P009",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P010",
+    "form_id": "040425E6|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P010",
+    "string": "MTSE Hombre oso P010",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P011",
+    "form_id": "040425E7|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P011",
+    "string": "MTSE Hombre oso P011",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P012",
+    "form_id": "040425E8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P012",
+    "string": "MTSE Hombre oso P012",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P013",
+    "form_id": "040425E9|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P013",
+    "string": "MTSE Hombre oso P013",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_P014",
+    "form_id": "040425EA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear P014",
+    "string": "MTSE Hombre oso P014",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP001",
+    "form_id": "04047723|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P001",
+    "string": "MTSE Trans Hombre oso P001",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP002",
+    "form_id": "0404C837|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P002",
+    "string": "MTSE Trans Hombre oso P002",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP003",
+    "form_id": "0404C838|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P003",
+    "string": "MTSE Trans Hombre oso P003",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP004",
+    "form_id": "0404C839|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P004",
+    "string": "MTSE Trans Hombre oso P004",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP005",
+    "form_id": "0404C83A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P005",
+    "string": "MTSE Trans Hombre oso P005",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP006",
+    "form_id": "0404C83B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P006",
+    "string": "MTSE Trans Hombre oso P006",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP007",
+    "form_id": "0404C83C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P007",
+    "string": "MTSE Trans Hombre oso P007",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP008",
+    "form_id": "0404C83D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P008",
+    "string": "MTSE Trans Hombre oso P008",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP009",
+    "form_id": "0404C83E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P009",
+    "string": "MTSE Trans Hombre oso P009",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP010",
+    "form_id": "0404C83F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P010",
+    "string": "MTSE Trans Hombre oso P010",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP011",
+    "form_id": "0404C840|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P011",
+    "string": "MTSE Trans Hombre oso P011",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP012",
+    "form_id": "0404C841|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P012",
+    "string": "MTSE Trans Hombre oso P012",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP013",
+    "form_id": "0404C842|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P013",
+    "string": "MTSE Trans Hombre oso P013",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Wb_TP014",
+    "form_id": "0404C843|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Werebear Trans P014",
+    "string": "MTSE Trans Hombre oso P014",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P001",
+    "form_id": "0421E5D8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P001",
+    "string": "MTSE Rugido P001",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P002",
+    "form_id": "0421E5D9|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P002",
+    "string": "MTSE Rugido P002",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P003",
+    "form_id": "0421E5DA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P003",
+    "string": "MTSE Rugido P003",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P004",
+    "form_id": "0421E5DB|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P004",
+    "string": "MTSE Rugido P004",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P005",
+    "form_id": "0421E5DC|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P005",
+    "string": "MTSE Rugido P005",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P006",
+    "form_id": "0421E5DD|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P006",
+    "string": "MTSE Rugido P006",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P007",
+    "form_id": "0421E5DE|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P007",
+    "string": "MTSE Rugido P007",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P008",
+    "form_id": "0421E5DF|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P008",
+    "string": "MTSE Rugido P008",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P009",
+    "form_id": "0421E5E0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P009",
+    "string": "MTSE Rugido P009",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P010",
+    "form_id": "0421E5E1|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P010",
+    "string": "MTSE Rugido P010",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P011",
+    "form_id": "0421E5E2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P011",
+    "string": "MTSE Rugido P011",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P012",
+    "form_id": "0421E5E3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P012",
+    "string": "MTSE Rugido P012",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P013",
+    "form_id": "0421E5E4|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P013",
+    "string": "MTSE Rugido P013",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P014",
+    "form_id": "0421E5E5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P014",
+    "string": "MTSE Rugido P014",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P015",
+    "form_id": "0421E5E6|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P015",
+    "string": "MTSE Rugido P015",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P016",
+    "form_id": "0421E5E7|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P016",
+    "string": "MTSE Rugido P016",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P017",
+    "form_id": "0421E5E8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P017",
+    "string": "MTSE Rugido P017",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P018",
+    "form_id": "0421E5E9|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P018",
+    "string": "MTSE Rugido P018",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P019",
+    "form_id": "0421E5EA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P019",
+    "string": "MTSE Rugido P019",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P020",
+    "form_id": "0421E5EB|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P020",
+    "string": "MTSE Rugido P020",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P021",
+    "form_id": "0421E5EC|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P021",
+    "string": "MTSE Rugido P021",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P022",
+    "form_id": "0421E5ED|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P022",
+    "string": "MTSE Rugido P022",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P023",
+    "form_id": "0421E5EE|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P023",
+    "string": "MTSE Rugido P023",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P024",
+    "form_id": "0421E5EF|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P024",
+    "string": "MTSE Rugido P024",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P025",
+    "form_id": "0421E5F0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P025",
+    "string": "MTSE Rugido P025",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P026",
+    "form_id": "0421E5F1|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P026",
+    "string": "MTSE Rugido P026",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P027",
+    "form_id": "0421E5F2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P027",
+    "string": "MTSE Rugido P027",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Armor_Howling_P028",
+    "form_id": "0421E5F3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "MTSE Howling P028",
+    "string": "MTSE Rugido P028",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin02",
+    "form_id": "0430238F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin12",
+    "form_id": "043023A6|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin11",
+    "form_id": "043023A5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin10",
+    "form_id": "043023A4|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin09",
+    "form_id": "043023A3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin08",
+    "form_id": "043023A2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin07",
+    "form_id": "043023A1|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin06",
+    "form_id": "043023A0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin05",
+    "form_id": "0430239F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin04",
+    "form_id": "0430239E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin03",
+    "form_id": "0430239D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin02",
+    "form_id": "0430239C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf02_Skin01",
+    "form_id": "0430239B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Savage",
+    "string": "Moonlight Salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin03",
+    "form_id": "04302390|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin12",
+    "form_id": "04302399|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin11",
+    "form_id": "04302398|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin10",
+    "form_id": "04302397|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin09",
+    "form_id": "04302396|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin08",
+    "form_id": "04302395|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin07",
+    "form_id": "04302394|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin06",
+    "form_id": "04302393|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin05",
+    "form_id": "04302392|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin04",
+    "form_id": "04302391|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf01_Skin01",
+    "form_id": "0430238E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Werewolf",
+    "string": "Moonlight Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin02",
+    "form_id": "0430C5A9|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin12",
+    "form_id": "0430C5CB|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin11",
+    "form_id": "0430C5CA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin10",
+    "form_id": "0430C5C9|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin09",
+    "form_id": "0430C5C8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin08",
+    "form_id": "0430C5C7|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin07",
+    "form_id": "0430C5C6|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin06",
+    "form_id": "0430C5C5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin05",
+    "form_id": "0430C5C4|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin04",
+    "form_id": "0430C5C3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin03",
+    "form_id": "0430C5C2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin02",
+    "form_id": "0430C5C1|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf05_Skin01",
+    "form_id": "0430C5C0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Beastmaster",
+    "string": "Moonlight Maestro de bestias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin12",
+    "form_id": "0430C5B3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin11",
+    "form_id": "0430C5B2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin10",
+    "form_id": "0430C5B1|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin09",
+    "form_id": "0430C5B0|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin08",
+    "form_id": "0430C5AF|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin07",
+    "form_id": "0430C5AE|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin06",
+    "form_id": "0430C5AD|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin05",
+    "form_id": "0430C5AC|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin04",
+    "form_id": "0430C5AB|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin03",
+    "form_id": "0430C5AA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Actor_EncWerewolf03_Skin01",
+    "form_id": "0430C5A8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Moonlight Brute",
+    "string": "Moonlight Bruto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE01",
+    "form_id": "042D9B65|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 01",
+    "string": "Moonlight Hombre lobo 01",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE02",
+    "form_id": "042D9B68|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 02",
+    "string": "Moonlight Hombre lobo 02",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE03",
+    "form_id": "042D9B69|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 03",
+    "string": "Moonlight Hombre lobo 03",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE04",
+    "form_id": "042D9B6A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 04",
+    "string": "Moonlight Hombre lobo 04",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE05",
+    "form_id": "042D9B6B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 05",
+    "string": "Moonlight Hombre lobo 05",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_Main",
+    "form_id": "04005900|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Tales SE Quest",
+    "string": "Moonlight Tales SE Busqueda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE08",
+    "form_id": "043116DA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 08",
+    "string": "Moonlight Hombre lobo 08",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE07",
+    "form_id": "043116D9|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 07",
+    "string": "Moonlight Hombre lobo 07",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_WE06",
+    "form_id": "043116D8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Werewolves 06",
+    "string": "Moonlight Hombre lobo 06",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_RingGiver",
+    "form_id": "04051945|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Tales SE Ring Giver",
+    "string": "Moonlight Tales SE Dador de anillos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_LunarTransform",
+    "form_id": "04060C6C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Tales SE Lunar Transformations",
+    "string": "Moonlight Tales SE Transformaciones lunares",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Quest_LunarTransformBack",
+    "form_id": "04060C6D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Moonlight Tales SE Lunar Transformation Back",
+    "string": "Moonlight Tales SE Transformación lunar de regreso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaningGibbous",
+    "form_id": "0405BB5E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moon phase is waning gibbous tonight",
+    "string": "La fase lunar menguante esta noche",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaningGibbous",
+    "form_id": "0405BB5E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Waning Gibbous",
+    "string": "Gibosa menguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AlmostFullMoon",
+    "form_id": "0405BB5D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The moon is almost full tonight",
+    "string": "La luna está casi llena esta noche.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AlmostFullMoon",
+    "form_id": "0405BB5D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Almost Full Moon",
+    "string": "Luna Casi Llena",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WolfNPC",
+    "form_id": "042D9B67|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Moonlight Wolf",
+    "string": "Moonlight Lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Lunar Transformation Presets\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "Ajustes preestablecidos de transformación lunar\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Lunar Transformation Presets",
+    "string": "Ajustes preestablecidos de transformación lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: Full Moon Fever Preset (only full moons)",
+    "string": "Seleccionar: Preajuste de fiebre de luna llena (solo lunas llenas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: Warg Preset (low chances)",
+    "string": "Seleccionar: Preajuste de huargos (bajas posibilidades)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: Skinwalker Preset (balanced chances)",
+    "string": "Seleccionar: Preajuste de Skinwalker (posibilidades equilibradas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: Cursed Blood Preset (high chances)",
+    "string": "Seleccionar: Preajuste de sangre maldita (altas posibilidades)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: Nightmare Preset (every night)",
+    "string": "Seleccionar: Preajuste de pesadilla (cada noche)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformPresets",
+    "form_id": "0406AE6F|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformExtend",
+    "form_id": "0412B4FA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Bloodlust extended under the influence of the moon",
+    "string": "La sed de sangre se extendió bajo la influencia de la luna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformExtend",
+    "form_id": "0412B4FA|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Lunar Transformation Extended",
+    "string": "Transformación lunar extendida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Initialized",
+    "form_id": "04051946|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moonlight Tales Initialized",
+    "string": "Cuentos a la luz de la luna inicializados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Initialized",
+    "form_id": "04051946|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Initialized",
+    "string": "Inicializado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "General Settings\r\nCycle with the next and previous buttons.\r\nBack will save your selections.",
+    "string": "Configuración general\r\nCiclo con los botones siguiente y anterior.\r\nAtrás guardará sus selecciones.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "General Settings",
+    "string": "Configuración general",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Toggle: Wolfkin Alliance (Current Status: ON)",
+    "string": "Toggle: Alianza Wolfkin (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Toggle: Wolfkin Alliance (Current Status: OFF)",
+    "string": "Toggle: Alianza Wolfkin (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow Sanies Lupinus Disease (Current Status: ON)",
+    "string": "Toggle: Permitir la enfermedad de Sanies Lupinus (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow Sanies Lupinus Disease (Current Status: OFF)",
+    "string": "Toggle: Permitir la enfermedad de Sanies Lupinus (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Toggle: Transformation Back Stagger (Current Status: ON)",
+    "string": "Toggle: Transformación retrospectiva (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Toggle: Transformation Back Stagger (Current Status: OFF)",
+    "string": "Toggle: Transformación retrospectiva (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_001_003",
+    "form_id": "04051949|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Tools\r\nCycle with the next and previous buttons.",
+    "string": "Herramientas\r\nCiclo con los botones siguiente y anterior.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Tools",
+    "string": "Herramientas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Infect Player with Sanies Lupinus",
+    "string": "Infectar al jugador con Sanies Lupinus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Become a Werewolf",
+    "string": "Conviértete en un hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Cure Lycanthropy ",
+    "string": "Curar Lycanthropy ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Tools",
+    "form_id": "0405BB4B|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_BecomeWerewolf",
+    "form_id": "0405BB4C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Become a werewolf with the same attributes as you would be with the Companion's guild. This will not interfere with the Companion questline. You will have to close the menus and return to the game. Wait a few seconds for the changes to take place. Are you sure?",
+    "string": "Conviértete en un hombre lobo con los mismos atributos que lo serías en el gremio de Compañeros. Esto no interferirá con la línea de misiones del Compañero. Tendrás que cerrar los menús y volver al juego. Espere unos segundos a que se realicen los cambios. ¿Está seguro?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_BecomeWerewolf",
+    "form_id": "0405BB4C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Become a Werewolf",
+    "string": "Conviértete en un hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_BecomeWerewolf",
+    "form_id": "0405BB4C|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_BecomeWerewolf",
+    "form_id": "0405BB4C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Cure",
+    "form_id": "0405BB4D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You will be cured from being a werewolf. This does not interfere with the Companion questline. You will have to close the menus and return to the game. Wait a few seconds for the changes to take place. Are you sure?",
+    "string": "Conviértete en un hombre lobo con los mismos atributos que lo serían en el gremio de Compañeros. Esto no interferirá con la línea de misiones del Compañero. Tendrás que cerrar los menús y volver al juego. Espere unos segundos a que se realicen los cambios. ¿Está seguro?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Cure",
+    "form_id": "0405BB4D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Cure",
+    "string": "Curar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Cure",
+    "form_id": "0405BB4D|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Cure",
+    "form_id": "0405BB4D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_FullMoon",
+    "form_id": "0405BB5B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "It's a full moon tonight",
+    "string": "Esta noche hay Luna Llena",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_FullMoon",
+    "form_id": "0405BB5B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Full Moon",
+    "string": "Luna llena",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransform",
+    "form_id": "0405BB5C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You shift into a beast under the influence of the moon",
+    "string": "Te conviertes en una bestia bajo la influencia de la luna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransform",
+    "form_id": "0405BB5C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Lunar Transformation",
+    "string": "Transformación lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "General Settings\r\nCycle with the next and previous buttons.\r\nBack will save your selections.",
+    "string": "Configuración general\r\nCiclo con los botones siguiente y anterior.\r\nAtrás guardará sus selecciones.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "General Settings",
+    "string": "Configuración general",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow Combat Menu (Current Status: ON)",
+    "string": "Toggle: Permitir menú de combate (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow Combat Menu (Current Status: OFF)",
+    "string": "Toggle: Permitir menú de combate (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow Howl Animation (Current Status: ON)",
+    "string": "Toggle: Permitir animación de aullidos (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow Howl Animation (Current Status: OFF)",
+    "string": "Toggle: Permitir animación de aullidos (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow NPC World Encounters (Current Status: ON)",
+    "string": "Toggle: Permitir encuentros mundiales de NPC (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Toggle: Allow NPC World Encounters (Current Status: OFF)",
+    "string": "Toggle: Permitir encuentros mundiales de NPC (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_GeneralSettings_004_006",
+    "form_id": "042B6463|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Disease",
+    "form_id": "04283A5E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You have contracted Sanies Lupinus.",
+    "string": "Has contraído Sanies Lupinus.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision2b",
+    "form_id": "0426F65A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You leap! Thick blood runs down your throat, your mouth full of flesh as you hold the terrified fawn in a deadly grip. Your face and hands are entirely covered in blood. You howl in triumph! The vision fades away in a blink of an eye as you gasp for air violently.",
+    "string": "¡Saltas! Sangre espesa corre por tu garganta, tu boca llena de carne mientras sostienes al aterrorizado cervatillo con un agarre mortal. Tu cara y tus manos están completamente cubiertas de sangre. ¡Aúllas de triunfo! La visión se desvanece en un abrir y cerrar de ojos mientras respiras violentamente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision2b",
+    "form_id": "0426F65A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Strange Vision",
+    "string": "Visión extraña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision3b",
+    "form_id": "04241D0B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The sudden burst of violence is terrifying and unrelenting. The four remaining children are brutaly murdered. You close your eyes and bite down on your teeth. Silence! You open your eyes once again, and in a blink claws from the darkness slit your throat! Blood is gashing out as you grab towards your neck, you gasp for air! The vision disappears as you cough harshly on your knees.",
+    "string": "El repentino estallido de violencia es aterrador e implacable. Los cuatro niños restantes son brutalmente asesinados. Cierras los ojos y te muerdes los dientes. ¡Silencio! ¡Abres los ojos una vez más y, en un abrir y cerrar de ojos, unas garras de la oscuridad te cortan la garganta! La sangre sale a borbotones mientras te agarras el cuello, ¡jadeas por aire! La visión desaparece mientras tose fuertemente de rodillas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision3b",
+    "form_id": "04241D0B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Strange Vision",
+    "string": "Visión extraña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision3",
+    "form_id": "04241CF8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You open your eyes calmly as the warmth of a far away fireplace gently lights the outline of a civilized interior. In the distance five children dance around in a circle, their singing and laughter is serene. Four boys and a girl! As the singing was childish and incomprehensible from where you were standing, so it took a minute for you to realize that the sound you were hearing was not singing, but screaming. The girl's body was suddenly torn inside out as it gave away for fur, teeth and claws. You try to act but you are unable...",
+    "string": "Abres los ojos con calma mientras el calor de una chimenea lejana ilumina suavemente el contorno de un interior civilizado. A lo lejos, cinco niños bailan en círculo, sus cantos y risas son serenos. ¡Cuatro niños y una niña! Como el canto era infantil e incomprensible desde donde estabas, te tomó un minuto darte cuenta de que el sonido que escuchabas no era un canto, sino un grito. El cuerpo de la niña de repente se desgarró del revés mientras dejaba pelaje, dientes y garras. Intentas actuar pero no lo consigues...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision3",
+    "form_id": "04241CF8|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Strange Vision",
+    "string": "Visión extraña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision2",
+    "form_id": "04241CF7|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You run fast and gracefully through dense woods naked. Heavy breathing and the sound of crashing foliage beat on your ears like hammers. You stop suddenly near a tree. Silence! Tense, alert, listening. Strange irresistable and alluring tastes flicker around you with the breeze. You start running even faster, taking long strides. The exhilaration is overwhelming, as you spot the frightened deer.",
+    "string": "Corres desnudo y rápido a través de densos bosques. La respiración agitada y el sonido del follaje chocando golpean tus oídos como martillos. Te detienes de repente cerca de un árbol. ¡Silencio! Tenso, alerta, escuchando. Sabores extraños, irresistibles y seductores parpadean a tu alrededor con la brisa. Empiezas a correr aún más rápido, dando zancadas largas. La euforia es abrumadora cuando ves al ciervo asustado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision2",
+    "form_id": "04241CF7|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Strange Vision",
+    "string": "Visión extraña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision1",
+    "form_id": "04241CF6|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You are sprinting furiously through a dense forest without any clothes. The sound of footfalls and heavy breathing overwhelm your senses. The breaths get even louder and harder, suddenly the vision flashes away in an instant! You open your eyes, as the silence and the whiteness contrast sharply with the experience.",
+    "string": "Estás corriendo furiosamente a través de un denso bosque sin ropa. El sonido de las pisadas y la respiración agitada abruman tus sentidos. Las respiraciones se vuelven aún más fuertes y fuertes, ¡de repente la visión se desvanece en un instante! Abres los ojos, mientras el silencio y la blancura contrastan marcadamente con la experiencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_Vision1",
+    "form_id": "04241CF6|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Strange Vision",
+    "string": "Visión extraña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceModel",
+    "form_id": "0422D8F5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your model!\r\nAll of them include glowing eyes.",
+    "string": "¡Elige tu modelo!\r\nTodos ellos incluyen ojos brillantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceModel",
+    "form_id": "0422D8F5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werewolf 000 006",
+    "string": "Hombre lobo 000 006",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceModel",
+    "form_id": "0422D8F5|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Vanilla Werewolf",
+    "string": "Hombre lobo vanilla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceModel",
+    "form_id": "0422D8F5|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "The Howling Werewolf by Brevi",
+    "string": "El hombre lobo aullador de Brevi",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceModel",
+    "form_id": "0422D8F5|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "La Femme Lycana Werewolf by MadCat221",
+    "string": "La Femme Lycana Hombre Lobo de MadCat221",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceModel",
+    "form_id": "0422D8F5|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Vanilla Werebear",
+    "string": "Hombre oso vainilla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Combat Menu",
+    "string": "Menú de combate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Combat Menu",
+    "string": "Menú de combate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Toggle Night Vision",
+    "string": "Alternar visión nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Howl of the Hunt",
+    "string": "Aullido de la caza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Howl of Brotherhood",
+    "string": "Aullido de hermandad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Howl of Fear",
+    "string": "Aullido de miedo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_CombatMenu",
+    "form_id": "0413F918|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Revert Form",
+    "string": "Recuperar forma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_014_014",
+    "form_id": "040383A3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your werewolf's appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige la apariencia de tu hombre lobo!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_014_014",
+    "form_id": "040383A3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werebear 014 014",
+    "string": "Hombre oso 014 014",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_014_014",
+    "form_id": "040383A3|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_014_014",
+    "form_id": "040383A3|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: 14/14 Bad Panda Werebear by KnErBSE73 with Dark Eyes",
+    "string": "Seleccionar: 14/14 Hombre Oso Panda Malo de KnErBSE73 con Ojos Oscuros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_014_014",
+    "form_id": "040383A3|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_014_014",
+    "form_id": "040383A3|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige tu apariencia!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werebear 007 013",
+    "string": "Hombre oso 007 013",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: 7/14 Polar Werebear by KnErBSE73 with Blue Eyes",
+    "string": "Seleccionar: 7/14 Hombre oso polar de KnErBSE73 con ojos azules",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: 8/14 Ursus Thibetanus - Brown Werebear by KnErBSE73 with Dark Eyes",
+    "string": "Seleccionar: 8/14 Ursus Thibetanus - Hombre oso marrón de KnErBSE73 con ojos oscuros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: 9/14 Ursus Thibetanus - Black Werebear by KnErBSE73 with Blind Eyes",
+    "string": "Seleccionar: 9/14 Ursus Thibetanus - Hombre oso negro de KnErBSE73 con ojos ciegos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: 10/14 Grizzly Werebear by KnErBSE73 with Brown Eyes",
+    "string": "Seleccionar: 10/14 Hombre oso grizzly de KnErBSE73 con ojos marrones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: 11/14 Black (First Appearance Edition) Werebear by KnErBSE73 with Red Eyes",
+    "string": "Seleccionar: 14/11 Black (Edición de primera aparición) Werebear de KnErBSE73 con ojos rojos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Select: 12/14 Grey (First Appearance Edition) Werebear by KnErBSE73 with Orange Eyes",
+    "string": "Seleccionar: 12/14 Gris (Edición de primera aparición) Hombre oso de KnErBSE73 con ojos naranjas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: 13/14 Light Grey (First Appearance Edition) Werebear by KnErBSE73 with Green Eyes",
+    "string": "Seleccionar: 13/14 Gris claro (Edición de primera aparición) Hombre oso de KnErBSE73 con ojos verdes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_007_013",
+    "form_id": "040383A2|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige tu apariencia!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werebear 000 006",
+    "string": "Hombre oso 000 006",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: Disable appearance system",
+    "string": "Seleccionar: Desactivar sistema de apariencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: 1/14 Vanilla Werebear by Bethesda",
+    "string": "Seleccionar: 1/14 Hombre oso vanilla de Bethesda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: 2/14 Black Werebear by KnErBSE73 with Brown Eyes",
+    "string": "Seleccionar: 2/14 Hombre oso negro de KnErBSE73 con ojos marrones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: 3/14 Brown Werebear by KnErBSE73 with Yellow Eyes",
+    "string": "Seleccionar: 3/14 Hombre oso marrón de KnErBSE73 con ojos amarillos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: 4/14 Light Brown Werebear by KnErBSE73 with Orange Eyes",
+    "string": "Seleccionar: 4/14 Hombre oso marrón claro de KnErBSE73 con ojos naranjas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Select: 5/14 Grey Werebear by KnErBSE73 with Green Eyes",
+    "string": "Seleccionar: 5/14 Hombre oso gris de KnErBSE73 con ojos verdes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: 6/14 Light Grey Werebear by KnErBSE73 with Dark Eyes",
+    "string": "Seleccionar: 6/14 Hombre oso gris claro de KnErBSE73 con ojos oscuros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerebear_000_006",
+    "form_id": "0403839F|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_028_028",
+    "form_id": "0402E19E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your werewolf's appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige la apariencia de tu hombre lobo!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_028_028",
+    "form_id": "0402E19E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werewolf 028 028",
+    "string": "Hombre lobo 028 028",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_028_028",
+    "form_id": "0402E19E|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_028_028",
+    "form_id": "0402E19E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: 28/28 White Timber by Fiszi (base by KrittaKitty) with Snow Eyes",
+    "string": "Seleccionar: 28/28 White Timber de Fiszi (base de KrittaKitty) con ojos de nieve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_028_028",
+    "form_id": "0402E19E|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_028_028",
+    "form_id": "0402E19E|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your werewolf's appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige la apariencia de tu hombre lobo!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werewolf 021 027",
+    "string": "Hombre lobo 021 027",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: 21/28 Light Grey by Fiszi (base by KrittaKitty) with Brown Eyes",
+    "string": "Seleccionar: 21/28 Gris Claro de Fiszi (base de KrittaKitty) con Ojos Marrones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: 22/28 Maned Wolf by Fiszi (base by KrittaKitty) with Blind Eyes by Xenius",
+    "string": "Seleccionar: 22/28 Lobo de crin de Fiszi (base de KrittaKitty) con Blind Eyes de Xenius",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: 23/28 Masked by Fiszi (base by KrittaKitty) with Black Eyes",
+    "string": "Seleccionar: 23/28 Enmascarado por Fiszi (base por KrittaKitty) con Ojos Negros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: 24/28 Spotted Hyena by Fiszi (base by KrittaKitty) with Black Eyes",
+    "string": "Seleccionar: 24/28 Hiena manchada de Fiszi (base de KrittaKitty) con ojos negros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: 25/28 Striped Hyena by Fiszi (base by KrittaKitty) with Black Eyes",
+    "string": "Seleccionar: 25/28 Hiena rayada de Fiszi (base de KrittaKitty) con ojos negros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Select: 26/28 Dark Timber by Fiszi (base by KrittaKitty) with Yellow Eyes",
+    "string": "Seleccionar: 26/28 Dark Timber de Fiszi (base de KrittaKitty) con ojos amarillos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: 27/28 Light Timber by Fiszi (base by KrittaKitty) with Grey Eyes",
+    "string": "Seleccionar: 27/28 Light Timber de Fiszi (base de KrittaKitty) con ojos grises",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_021_027",
+    "form_id": "0402E19D|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige tu apariencia!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werewolf 014 020",
+    "string": "Hombre lobo 014 020",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: 14/28 Nord (Ginger) by KrittaKitty with Green Eyes",
+    "string": "Seleccionar: 14/28 Nord (Ginger) de KrittaKitty con ojos verdes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: 15/28 Orc & Agronian (Greenish) by KrittaKitty with Grey Eyes",
+    "string": "Seleccionar: 15/28 Orco y Agroniano (Verdoso) de KrittaKitty con Ojos Grises",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: 16/28 Redguard (Dark Brown) by KrittaKitty with Yellow Eyes",
+    "string": "Seleccionar: 16/28 Guardia Rojo (Marrón oscuro) de KrittaKitty con ojos amarillos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: 17/28 Darker White by Fiszi (base by KrittaKitty) with Dark Blue Eyes",
+    "string": "Seleccionar: 17/28 Darker White de Fiszi (base de KrittaKitty) con ojos azul oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: 18/28 Himalayan by Fiszi (base by KrittaKitty) with Blue Eyes",
+    "string": "Seleccionar: 18/28 Himalayan de Fiszi (base de KrittaKitty) con ojos azules",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Select: 19/28 Golden Husky by Fiszi (base by KrittaKitty) with Green Eyes",
+    "string": "Seleccionar: 19/28 Golden Husky de Fiszi (base de KrittaKitty) con Ojos Verdes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: 20/28 Lighter Black by Fiszi (base by KrittaKitty) with Red Eyes",
+    "string": "Seleccionar: 20/28 Lighter Black de Fiszi (base de KrittaKitty) con Ojos rojos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_014_020",
+    "form_id": "0402E19C|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige tu apariencia!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werewolf 007 013",
+    "string": "Hombre lobo 007 013",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: 7/28 Altmer (Light Blonde) by KrittaKitty with Amber Eyes",
+    "string": "Seleccionar: 7/28 Altmer (Rubio Claro) de KrittaKitty con Ojos Ámbar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: 8/28 Bosmer (Light Brown) by KrittaKitty with Yellow Variation Eyes",
+    "string": "Seleccionar: 8/28 Bosmer (marrón claro) de KrittaKitty con ojos de variación amarilla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: 9/28 Breton (Timber Wolf) by KrittaKitty with Snow Eyes",
+    "string": "Seleccionar: 9/28 Breton (Timber Wolf) de KrittaKitty con Snow Eyes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: 10/28 Dunmer (Dark Grey) by KrittaKitty with Red Variation Eyes",
+    "string": "Seleccionar: 10/28 Dunmer (gris oscuro) de KrittaKitty con ojos rojos variados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: 11/28 Husky (Black and White) by KrittaKitty with Blue Eyes",
+    "string": "Seleccionar: 28/11 Husky (Blanco y Negro) de KrittaKitty con ojos azules",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Select: 12/28 Imperial (Light Grey) by KrittaKitty with Brown Eyes",
+    "string": "Seleccione: 12/28 Imperial (gris claro) de KrittaKitty con ojos marrones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: 13/28 Khajiit (Leopard Spotted) by KrittaKitty with Lilac Eyes",
+    "string": "Seleccionar: 13/28 Khajiit (Leopard Spotted) de KrittaKitty con ojos lilas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_007_013",
+    "form_id": "0402E19B|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your appearance!\r\nCycle with the next and previous buttons.\r\nBack will cancel your selection. Hit select to save.",
+    "string": "¡Elige tu apariencia!\r\nCiclo con los botones siguiente y anterior.\r\nAtrás cancelará su selección. Pulsa seleccionar para guardar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Werewolf 000 006",
+    "string": "Hombre lobo 000 006",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: Disable appearance system",
+    "string": "Seleccionar: Desactivar sistema de apariencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: 1/28 Vanilla Werewolf by Bethesda",
+    "string": "Seleccionar: 1/28 Hombre lobo vanilla de Bethesda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: 2/28 Alpha (Black) Werewolf by NsJones with Red Eyes",
+    "string": "Seleccionar: 2/28 Hombre lobo alfa (negro) de NsJones con ojos rojos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: 3/28 Beta (Brown) Werewolf by NsJones with Yellow Eyes",
+    "string": "Seleccionar: 3/28 Beta (Marrón) Hombre lobo de NsJones con ojos amarillos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Select: 4/28 Omega (Grey) Werewolf by NsJones with Green Eyes",
+    "string": "Seleccionar: 4/28 Hombre lobo Omega (gris) de NsJones con ojos verdes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Select: 5/28 Natural Werewolf by Jeremy Hamilton with Brown Eyes by Xenius",
+    "string": "Seleccionar: 5/28 Hombre lobo natural de Jeremy Hamilton con ojos marrones de Xenius",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: 6/28 Albino (White) by KrittaKitty with Albino Eyes",
+    "string": "Seleccionar: 6/28 Albino (Blanco) de KrittaKitty con Albino Eyes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_AppearanceWerewolf_000_006",
+    "form_id": "0402E19A|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Welcome to Moonlight Tales Mini!\r\nVersion: 1.25\r\nCycle with the next and previous buttons.",
+    "string": "¡Bienvenido a Moonlight Tales Mini!\r\nVersión: 1.25\r\nCiclo con los botones siguiente y anterior.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Main Menu",
+    "string": "Menú principal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Select: General Settings",
+    "string": "Seleccione: Configuración general",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Select: Appearance Customization",
+    "string": "Seleccione: Personalización de apariencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Select: Lunar Transformations",
+    "string": "Seleccionar: Transformaciones Lunares",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Select: Tools",
+    "string": "Seleccionar: Herramientas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_MainMenu",
+    "form_id": "0400AA02|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Exit",
+    "string": "Salir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Lunar Transformations\r\nCycle with the next and previous buttons.\r\nBack will save your selections.",
+    "string": "Transformaciones lunares\r\nCiclo con los botones siguiente y anterior.\r\nAtrás guardará sus selecciones.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Lunar Transformation Menu",
+    "string": "Menú de transformación lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Previous",
+    "string": "Anterior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Toggle: Lunar Transformations (Current Status: ON)",
+    "string": "Toggle: Transformaciones lunares (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Toggle: Lunar Transformations (Current Status: OFF)",
+    "string": "Toggle: Transformaciones lunares (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Toggle: Randomize Time between 8PM and 9PM (Current Status: ON)",
+    "string": "Toggle:  Hora aleatoria entre las 8 p. m. y las 9 p. m. (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Toggle: Randomize Time between 8PM and 9PM (Current Status: OFF)",
+    "string": "Toggle:  Hora aleatoria entre las 8 p. m. y las 9 p. m. (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Toggle: Warning Sequence (Current Status: ON)",
+    "string": "Toggle: Secuencia de advertencia (Current Status: ON)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 6,
+    "type": "MESG ITXT",
+    "original": "Toggle: Warning Sequence (Current Status: OFF)",
+    "string": "Toggle: Secuencia de advertencia (Current Status: OFF)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 7,
+    "type": "MESG ITXT",
+    "original": "Select: Choose Lunar Transformation Presets",
+    "string": "Seleccione: Elija ajustes preestablecidos de transformación lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 8,
+    "type": "MESG ITXT",
+    "original": "Next",
+    "string": "Siguiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LunarTransformMenu",
+    "form_id": "04065D6E|Moonlight Tales Mini.esp",
+    "index": 9,
+    "type": "MESG ITXT",
+    "original": "Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaxingGibbous",
+    "form_id": "0405BB64|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moon phase is waxing gibbous tonight",
+    "string": "La fase lunar se vuelve gibosa esta noche",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaxingGibbous",
+    "form_id": "0405BB64|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Waxing Gibbous",
+    "string": "Luna menguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_FirstQuarter",
+    "form_id": "0405BB63|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moon phase is first quarter tonight",
+    "string": "La fase lunar es el primer cuarto esta noche.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_FirstQuarter",
+    "form_id": "0405BB63|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "First Quarter",
+    "string": "Primer cuarto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaxingCrescent",
+    "form_id": "0405BB62|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moon phase is waxing crescent tonight",
+    "string": "La fase lunar está en cuarto creciente esta noche",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaxingCrescent",
+    "form_id": "0405BB62|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Waxing Crescent",
+    "string": "Luna creciente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_NewMoon",
+    "form_id": "0405BB61|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "It's a new moon tonight",
+    "string": "Es luna nueva esta noche",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_NewMoon",
+    "form_id": "0405BB61|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "New Moon",
+    "string": "Luna nueva",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaningCrescent",
+    "form_id": "0405BB60|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moon phase is waning crescent tonight",
+    "string": "Esta noche la fase lunar está en cuarto creciente menguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_WaningCrescent",
+    "form_id": "0405BB60|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Waning Crescent",
+    "string": "Creciente menguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LastQuarter",
+    "form_id": "0405BB5F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Moon phase is last quarter tonight",
+    "string": "La fase lunar es el último cuarto esta noche.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MTSE_Message_LastQuarter",
+    "form_id": "0405BB5F|Moonlight Tales Mini.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Last Quarter",
+    "string": "Último cuarto",
+    "status": "TranslationComplete"
+  }
+]

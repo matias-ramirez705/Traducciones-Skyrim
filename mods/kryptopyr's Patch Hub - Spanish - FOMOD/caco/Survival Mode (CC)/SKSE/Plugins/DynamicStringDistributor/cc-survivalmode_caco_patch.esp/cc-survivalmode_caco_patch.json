@@ -1,0 +1,2117 @@
+[
+  {
+    "editor_id": "DisDamageStamina",
+    "form_id": "000B8776|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Stamina",
+    "string": "Aguante reducido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DisDamageStamina",
+    "form_id": "000B8776|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <mag> points from Stamina.",
+    "string": "Consume <mag> puntos de aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DisDamageMagicka",
+    "form_id": "000B8777|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka",
+    "string": "Dañar magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DisDamageMagicka",
+    "form_id": "000B8777|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <mag> points from Magicka.",
+    "string": "Consume <mag> puntos de magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DisDamageMagickaRegen",
+    "form_id": "000B877B|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Magicka Regen",
+    "string": "Regeneración de magia reducida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DisDamageMagickaRegen",
+    "form_id": "000B877B|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka regenerates <50>% slower than normal.",
+    "string": "La magia se regenera <mag> puntos más despacio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FoodRestoreHealth",
+    "form_id": "000F33CB|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Health",
+    "string": "Restaurar salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FoodRestoreHealth",
+    "form_id": "000F33CB|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> points of Health.",
+    "string": "Restaura <mag> puntos de salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FoodRestoreHealthDuration",
+    "form_id": "001058A2|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Health",
+    "string": "Restaurar salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FoodRestoreHealthDuration",
+    "form_id": "001058A2|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> points of Health per second for <dur> seconds.",
+    "string": "Restaura <mag> puntos de salud por segundo durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDisDamageMagickaRegen",
+    "form_id": "0010A252|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Magicka Regen",
+    "string": "Regeneración de magia reducida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDisDamageMagickaRegen",
+    "form_id": "0010A252|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka regenerates <50>% slower than normal.",
+    "string": "La magia se regenera un <mag>% más despacio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerVerySmall",
+    "form_id": "01002EE1|Update.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Hunger Very Small",
+    "string": "Restaurar el hambre muy pequeña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerVerySmall",
+    "form_id": "01002EE1|Update.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "[SURV=Reduces Hunger by <2> points.]",
+    "string": "[SURV=Reduce el hambre en <2> puntos.]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerSmall",
+    "form_id": "01002EE2|Update.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Hunger Small",
+    "string": "Restaurar el hambre pequeño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerSmall",
+    "form_id": "01002EE2|Update.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "[SURV=Reduces Hunger by <18> points.]",
+    "string": "[SURV=Reduce <18> points of Hunger.]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerMedium",
+    "form_id": "01002EE3|Update.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Hunger Medium",
+    "string": "Restaurar el hambre medio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerMedium",
+    "form_id": "01002EE3|Update.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "[SURV=Reduces Hunger by <220> points.]",
+    "string": "[SURV=Reduce <220> points of Hunger.]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerLarge",
+    "form_id": "01002EE4|Update.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Hunger Large",
+    "string": "Restaurar el hambre a gran escala",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreHungerLarge",
+    "form_id": "01002EE4|Update.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "[SURV=Reduces Hunger by <380> points.]",
+    "string": "[SURV=Reduce <380> points of Hunger.]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreCold",
+    "form_id": "01002EE5|Update.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Cold",
+    "string": "Restaurar el frío",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodRestoreCold",
+    "form_id": "01002EE5|Update.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "[SURV=Reduces Cold by <mag> points.]",
+    "string": "[SURV=Reduce el frío en <mag> puntos.]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodFortifyWarmth",
+    "form_id": "01002EE6|Update.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Warmth",
+    "string": "Fortalecer el calor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodFortifyWarmth",
+    "form_id": "01002EE6|Update.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "[SURV=Warmth is increased by <mag> points for <dur> seconds.]",
+    "string": "[SURV=Warmth is increased by <mag> points for <dur> seconds.]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageSpeechcraft",
+    "form_id": "05000900|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Speech",
+    "string": "Habla reducida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageSpeechcraft",
+    "form_id": "05000900|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Prices are <25>% worse. Persuasion and intimidation is <25>% harder. Progresses to Severe Greenspore.",
+    "string": "Los precios son un <25>% peores. Persuadir e intimidar es un <25>% más difícil. Progresa a Espora verde grave.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStaminaRate",
+    "form_id": "05000904|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Gutworm",
+    "string": "Lombriz intestinal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStaminaRate",
+    "form_id": "05000904|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Stamina regeneration is decreased by <25>%. Food reduces <25>% less hunger. Progresses to Severe Gutworm.",
+    "string": "La regeneración de Aguante se reduce un <25>%. La comida reduce un <25>% menos el hambre. Progresa a Lombriz intestinal grave.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageLightArmorHeavyArmor",
+    "form_id": "05000905|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Brown Rot",
+    "string": "Podredumbre parda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageLightArmorHeavyArmor",
+    "form_id": "05000905|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Light and heavy armor prevents <25>% less damage. Sleeping is <25>% less restful. Progresses to Severe Brown Rot.",
+    "string": "La armadura ligera y pesada protege un <25>% menos. Dormir es un <25>% menos reparador. Progresa a Podredumbre parda grave.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStamina2",
+    "form_id": "05000966|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Stamina",
+    "string": "Aguante reducido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStamina2",
+    "form_id": "05000966|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <50> points from Stamina. Progresses to Crippling Bone Break Fever.",
+    "string": "Drena <50> puntos de Aguante. Progresa a Fiebre quebrantahuesos incapacitante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStamina3",
+    "form_id": "05000967|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Stamina",
+    "string": "Aguante reducido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStamina3",
+    "form_id": "05000967|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <75> points from Stamina.",
+    "string": "Drena <75> puntos de Aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStamina",
+    "form_id": "05000968|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Stamina",
+    "string": "Aguante reducido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageStamina",
+    "form_id": "05000968|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <25> points from Stamina. Progresses to Severe Bone Break Fever.",
+    "string": "Drena <25> puntos de Aguante. Progresa a Fiebre quebrantahuesos grave.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageMagicka",
+    "form_id": "05000973|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka",
+    "string": "Daño a la Magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageMagicka",
+    "form_id": "05000973|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <25> points from Magicka. Progresses to Severe Brain Rot.",
+    "string": "Drena <25> puntos de Magia. Progresa a Pudrir cerebro grave.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageMagicka2",
+    "form_id": "05000974|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka",
+    "string": "Daño a la Magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageMagicka2",
+    "form_id": "05000974|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <50> points from Magicka. Progresses to Crippling Brain Rot.",
+    "string": "Drena <50> puntos de Magia. Progresa a Pudrir cerebro incapacitante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageMagicka3",
+    "form_id": "05000975|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka",
+    "string": "Daño a la Magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DisDamageMagicka3",
+    "form_id": "05000975|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains <75> points from Magicka.",
+    "string": "Drena <75> puntos de Magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_TrapDisDamageStaminaRegen",
+    "form_id": "05000981|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Stamina Regen",
+    "string": "Regeneración de aguante reducido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_TrapDisDamageStaminaRegen",
+    "form_id": "05000981|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Stamina recovers half as fast. Progresses to Severe Rattles.",
+    "string": "La resistencia se recupera la mitad de rápido. Progresa a estertores severos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_PenaltyMagickaEffect",
+    "form_id": "050009FF|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Magicka",
+    "string": "Magia reducida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_PenaltyMagickaEffect",
+    "form_id": "050009FF|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Reduce Magicka by <mag> points.",
+    "string": "Reduce la Magia en <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_PenaltyHealthEffect",
+    "form_id": "05000A00|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Health",
+    "string": "Salud reducida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_PenaltyHealthEffect",
+    "form_id": "05000A00|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Reduce Health by <mag> points.",
+    "string": "Reduce la Salud en <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_PenaltyStaminaEffect",
+    "form_id": "05000A01|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Reduced Stamina",
+    "string": "Aguante reducido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_PenaltyStaminaEffect",
+    "form_id": "05000A01|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Reduce Stamina by <mag> points.",
+    "string": "Reduce el Aguante en <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseAtaxia",
+    "form_id": "000B877C|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Ataxia",
+    "string": "Ataxia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseBoneBreakFever",
+    "form_id": "000B877E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bone Break Fever",
+    "string": "Fiebre quebrantahuesos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseBrainRot",
+    "form_id": "000B877F|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Brain Rot",
+    "string": "Pudrir cerebro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseRattles",
+    "form_id": "000B8781|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rattles",
+    "string": "Estertores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseRattles",
+    "form_id": "000B8781|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Stamina recovers half as fast.",
+    "string": "El aguante se recupera la mitad de rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseRockjoint",
+    "form_id": "000B8782|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rockjoint",
+    "string": "Anquilosamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseWitbane",
+    "form_id": "000B8783|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Witbane",
+    "string": "Atontamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DiseaseWitbane",
+    "form_id": "000B8783|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Magicka recovers half as fast.",
+    "string": "La magia se recupera la mitad de rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Rested",
+    "form_id": "000FB981|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rested",
+    "string": "Descansado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseAtaxia",
+    "form_id": "0010A24A|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Ataxia",
+    "string": "Ataxia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseBoneBreakFever",
+    "form_id": "0010A24C|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bone Break Fever",
+    "string": "Fiebre quebrantahuesos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseBrainRot",
+    "form_id": "0010A24D|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Brain Rot",
+    "string": "Pudrir cerebro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseRattles",
+    "form_id": "0010A24E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rattles",
+    "string": "Estertores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseRattles",
+    "form_id": "0010A24E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Stamina recovers half as fast.",
+    "string": "El aguante se recupera la mitad de rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseRockjoint",
+    "form_id": "0010A24F|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rockjoint",
+    "string": "Anquilosamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseWitbane",
+    "form_id": "0010A250|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Witbane",
+    "string": "Atontamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrapDiseaseWitbane",
+    "form_id": "0010A250|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Magicka recovers half as fast.",
+    "string": "La magia se recupera la mitad de rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2DiseaseDroops",
+    "form_id": "040285C1|Dragonborn.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Droops",
+    "string": "Marchitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBrainRot1",
+    "form_id": "0500082E|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Brain Rot",
+    "string": "Pudrir cerebro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBoneBreakFever1",
+    "form_id": "05000830|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bone Break Fever",
+    "string": "Fiebre quebrantahuesos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage2",
+    "form_id": "05000879|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Drained",
+    "string": "Agotado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage2",
+    "form_id": "05000879|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina regenerate <25>% slower. Beneficial potions are <20>% less effective.",
+    "string": "La Magia total se reduce. La Magia y el Aguante se regeneran un <25>% más lento. Las pociones beneficiosas son un <20>% menos efectivas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage3",
+    "form_id": "0500087A|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Tired",
+    "string": "Cansado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage3",
+    "form_id": "0500087A|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina regenerate <50>% slower. Beneficial potions are <40>% less effective. You are <10>% less resistant to disease.",
+    "string": "La Magia total se reduce. La Magia y el Aguante se regeneran un <50>% más lento. Las pociones beneficiosas son un <40>% menos efectivas. Eres un <10>% menos resistente a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage4",
+    "form_id": "0500087B|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Weary",
+    "string": "Fatigado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage4",
+    "form_id": "0500087B|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina regenerate <75>% slower. Beneficial potions are <60>% less effective. You are <20>% less resistant to disease.",
+    "string": "La Magia total se reduce. La Magia y el Aguante se regeneran un <75>% más lento. Las pociones beneficiosas son un <60>% menos efectivas. Eres un <20>% menos resistente a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage5",
+    "form_id": "0500087D|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Debilitated",
+    "string": "Debilitado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage5",
+    "form_id": "0500087D|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina no longer recover. Beneficial potions are <80>% less effective. You are <40>% less resistant to disease.",
+    "string": "La Magia total se reduce. La Magia y el Aguante ya no se recuperan. Las pociones beneficiosas son un <80>% menos efectivas. Eres un <40>% menos resistente a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage2",
+    "form_id": "05000880|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Peckish",
+    "string": "Hambriento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage2",
+    "form_id": "05000880|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Stamina is reduced. Attacks with weapons are <10>% slower. You are <30>% less effective with using shields and sneaking.",
+    "string": "El Aguante total se reduce. Los ataques con armas son un <10>% más lentos. Eres un <30>% menos eficaz al usar escudos y al moverte en sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage3",
+    "form_id": "05000881|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Hungry",
+    "string": "Muy hambriento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage3",
+    "form_id": "05000881|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Stamina is reduced. Attacks with weapons are <20>% slower. You are <50>% less effective with using shields and sneaking.",
+    "string": "El Aguante total se reduce. Los ataques con armas son un <20>% más lentos. Eres un <50>% menos eficaz al usar escudos y al moverte en sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage5",
+    "form_id": "05000885|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Starving",
+    "string": "Hambriento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage5",
+    "form_id": "05000885|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Stamina is reduced. Attacks with weapons are <40>% slower. You are <90>% less effective with using shields and sneaking.",
+    "string": "La resistencia total se reduce. Los ataques con armas son <40>% más lentos. Eres <90>% menos efectivo usando escudos y Sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage4",
+    "form_id": "05000886|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Famished",
+    "string": "Famélico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_HungerStage4",
+    "form_id": "05000886|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Stamina is reduced. Attacks with weapons are <30>% slower. You are <70>% less effective with using shields and sneaking.",
+    "string": "El Aguante total se reduce. Los ataques con armas son un <30>% más lentos. Eres un <70>% menos eficaz al usar escudos y al moverte en sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage4NoDisease",
+    "form_id": "0500090C|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Weary",
+    "string": "Fatigado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage4NoDisease",
+    "form_id": "0500090C|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina regenerate <75>% slower. Beneficial potions are <60>% less effective.",
+    "string": "La Magia total se reduce. La Magia y el Aguante se regeneran un <75>% más lento. Las pociones beneficiosas son un <60>% menos efectivas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage5NoDisease",
+    "form_id": "0500090D|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Debilitated",
+    "string": "Debilitado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage5NoDisease",
+    "form_id": "0500090D|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina no longer recover. Beneficial potions are <80>% less effective.",
+    "string": "La Magia total se reduce. La Magia y el Aguante ya no se recuperan. Las pociones beneficiosas son un <80>% menos efectivas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage3NoDisease",
+    "form_id": "0500090F|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Tired",
+    "string": "Cansado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_ExhaustionStage3NoDisease",
+    "form_id": "0500090F|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Total Magicka is reduced. Magicka and Stamina regenerate <50>% slower. Beneficial potions are <40>% less effective.",
+    "string": "La Magia total se reduce. La Magia y el Aguante se regeneran un <50>% más lento. Las pociones beneficiosas son un <40>% menos efectivas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_AfflictionAddled",
+    "form_id": "05000911|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Addled",
+    "string": "Aturdido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_AfflictionAddled",
+    "form_id": "05000911|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Magicka and Stamina regenerate <30>% slower for <24> hours.",
+    "string": "La Magia y el Aguante se regeneran un <30>% más lento durante <24> horas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGreenspore",
+    "form_id": "05000912|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Greenspore",
+    "string": "Espora verde",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBrownRot",
+    "form_id": "05000914|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Brown Rot",
+    "string": "Pudrición marrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGutworm",
+    "form_id": "05000915|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Gutworm",
+    "string": "Gusano intestinal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGutworm",
+    "form_id": "05000915|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Stamina regeneration is decreased by <25>%. Food restores <25>% less hunger.",
+    "string": "La regeneración de resistencia disminuye un <25>%. La comida restaura <25>% menos de hambre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseFoodPoisoning",
+    "form_id": "05000918|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Food Poisoning",
+    "string": "Intoxicación alimentaria",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseFoodPoisoning",
+    "form_id": "05000918|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Magicka and Stamina recover <50>% slower, and food no longer restores Health for <3> days.",
+    "string": "La magia y la resistencia se recuperan <50>% más despacio, y la comida ya no restaura la salud durante <3> días.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBoneBreakFever2",
+    "form_id": "05000984|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Bone Break Fever",
+    "string": "Fiebre por rotura ósea grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBoneBreakFever3",
+    "form_id": "05000985|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Bone Break Fever",
+    "string": "Fiebre paralizante por rotura de huesos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBrownRot3",
+    "form_id": "05000986|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Brown Rot",
+    "string": "Pudrición parda paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGreenspore2",
+    "form_id": "05000987|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Greenspore",
+    "string": "Espora verde severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGreenspore3",
+    "form_id": "05000988|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Greenspore",
+    "string": "Espora verde paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGutworm2",
+    "form_id": "05000989|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Gutworm",
+    "string": "Gusano intestinal severo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGutworm2",
+    "form_id": "05000989|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Stamina regeneration is decreased by <50>%. Food restores <50>% less hunger.",
+    "string": "La regeneración de resistencia disminuye un <50>%. La comida restaura <50>% menos de hambre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGutworm3",
+    "form_id": "0500098A|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Gutworm",
+    "string": "Gusano intestinal paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseGutworm3",
+    "form_id": "0500098A|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Stamina regeneration is decreased by <75>%. Food restores <75>% less hunger.",
+    "string": "La regeneración de resistencia disminuye un <75>%. La comida restaura <75>% menos de hambre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBrownRot2",
+    "form_id": "0500098B|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Brown Rot",
+    "string": "Podredumbre parda severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseRattles2",
+    "form_id": "0500098C|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Rattles",
+    "string": "Traqueteos graves",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseRattles3",
+    "form_id": "0500098D|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Rattles",
+    "string": "Cascabeles paralizantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseRockjoint2",
+    "form_id": "0500098E|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Rockjoint",
+    "string": "Articulación Rocosa severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseRockjoint3",
+    "form_id": "0500098F|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Rockjoint",
+    "string": "Articulación Rocosa paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBrainRot2",
+    "form_id": "05000990|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Brain Rot",
+    "string": "Pudrición cerebral grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseBrainRot3",
+    "form_id": "05000991|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Brain Rot",
+    "string": "Pudrición cerebral paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseAtaxia2",
+    "form_id": "05000992|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Ataxia",
+    "string": "Ataxia severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseAtaxia3",
+    "form_id": "05000993|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Ataxia",
+    "string": "Ataxia paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseWitbane2",
+    "form_id": "05000994|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Witbane",
+    "string": "Witbane severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseWitbane2",
+    "form_id": "05000994|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Magicka recovers <25>% as fast.",
+    "string": "La Magia se recupera <25>% mas rapido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseWitbane3",
+    "form_id": "05000995|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Witbane",
+    "string": "Witbane paralizante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DiseaseWitbane3",
+    "form_id": "05000995|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Magicka no longer recovers.",
+    "string": "La magia ya no se recupera.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DLC2DiseaseDroops2",
+    "form_id": "05000996|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Droops",
+    "string": "Caídas severas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DLC2DiseaseDroops3",
+    "form_id": "05000997|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crippling Droops",
+    "string": "Gotas paralizantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsHungerLvl00",
+    "form_id": "0646A34E|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Hunger - Not Hungry (CACO)",
+    "string": "Hambre - No Hambre (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsHungerLvl02",
+    "form_id": "064FD2B7|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Hunger - Famished (CACO)",
+    "string": "Hambre - Hambrientos (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsHungerLvl01",
+    "form_id": "064FD2BA|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Hunger - Hungry (CACO)",
+    "string": "Hambre - Hambriento (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsHungerLvl03",
+    "form_id": "064FD2BC|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Hunger - Starving (CACO)",
+    "string": "Hambre - Morir de hambre (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired01",
+    "form_id": "065D2185|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": "Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired02",
+    "form_id": "065D2186|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": "Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested01",
+    "form_id": "065D2188|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested02",
+    "form_id": "065D2192|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested03",
+    "form_id": "065D2194|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested04",
+    "form_id": "065D2196|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested05",
+    "form_id": "065D2198|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested06",
+    "form_id": "065D219A|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested07",
+    "form_id": "065D219C|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepRested08",
+    "form_id": "065D219E|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": "Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired03",
+    "form_id": "065D21A0|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": "Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired04",
+    "form_id": "065D21A2|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": " Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired05",
+    "form_id": "065D21A4|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": " Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired06",
+    "form_id": "065D21A6|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": " Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired07",
+    "form_id": "065D21A8|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": " Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsSleepNotTired08",
+    "form_id": "065D21AA|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Not Tired (CACO)",
+    "string": " Fatiga - No cansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsFatigueLvl01",
+    "form_id": "065D72AF|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Tired (CACO)",
+    "string": "Fatiga - Cansancio (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsFatigueLvl02",
+    "form_id": "065DC3C0|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Fatigued (CACO)",
+    "string": "Fatiga - Fatigado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsFatigueLvl03",
+    "form_id": "065DC3C2|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Exhausted (CACO)",
+    "string": "Fatiga - Agotamiento (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsFatigueLvl00",
+    "form_id": "065E14C8|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Fatigue - Rested (CACO)",
+    "string": " Fatiga - Descansado (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBasicNeedsHungerLvl00End",
+    "form_id": "0673499B|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": " Hunger - Not Hungry (CACO)",
+    "string": " Hambre - No Hambre (CACO)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotCabbagePotatoSoup",
+    "form_id": "050009E0|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Cabbage Potato Soup",
+    "string": "Sopa caliente de col y patata",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotCabbageSoup",
+    "form_id": "050009E1|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Cabbage Soup",
+    "string": "Sopa de repollo caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotPotatoSoup",
+    "form_id": "050009E2|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Potato Soup",
+    "string": "Sopa de patata caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotTomatoSoup",
+    "form_id": "050009E3|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Tomato Soup",
+    "string": "Sopa de tomate caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotVegetableSoup",
+    "form_id": "050009E4|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Vegetable Soup",
+    "string": "Sopa caliente de verduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_DLC2FoodHotHorkerAshYamStew",
+    "form_id": "050009E5|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Horker and Ash Yam Stew",
+    "string": "Estofado caliente de corzo y ñame",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotAppleCabbageStew",
+    "form_id": "050009E6|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Apple Cabbage Stew",
+    "string": "Estofado caliente de manzana y col",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotBeefStew",
+    "form_id": "050009E7|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef Stew",
+    "string": "Estofado de ternera picante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotHorkerStew",
+    "form_id": "050009E8|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Horker Stew",
+    "string": "Estofado caliente Horker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotVenisonStew",
+    "form_id": "050009E9|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Venison Stew",
+    "string": "Estofado caliente de venado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_BYOHFoodHotClamChowder",
+    "form_id": "050009EA|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Clam Chowder",
+    "string": "Sopa de almejas picante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_FoodHotElsweyrFondue",
+    "form_id": "05000A08|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Elsweyr Fondue",
+    "string": "Fondue caliente Elsweyr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBrothLight_HOT",
+    "form_id": "07000909|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Light Broth",
+    "string": "Caldo ligero caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBrothBrown_HOT",
+    "form_id": "0700090A|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Brown Broth",
+    "string": "Caldo Marrón Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodBrothSea_HOT",
+    "form_id": "0700090B|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Seafood Broth",
+    "string": "Caldo De Mariscos Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewWoodsman_HOC_HOT",
+    "form_id": "0700090F|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Woodsman Stew",
+    "string": "Estofado de leñador caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewSabreCat_HOC_HOT",
+    "form_id": "07000910|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Sabre Stew",
+    "string": "Estofado De Sable Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewHorker_RWS_HOT",
+    "form_id": "07000911|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Hearty Horker Stew",
+    "string": "Estofado caliente y abundante de Horker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewGourd_Nernie_HOT",
+    "form_id": "07000912|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Squash and Onion Stew",
+    "string": "Guiso picante de calabaza y cebolla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewFish_Nernie_HOT",
+    "form_id": "07000913|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Slaughterfish Stew",
+    "string": "Guiso Caliente De Matadero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2PorridgeWheat_Nernie_HOT",
+    "form_id": "07000914|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Wheat Porridge",
+    "string": "Gachas De Trigo Calientes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food5SoupBouillabaisse_BF_HOT",
+    "form_id": "07000915|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Wayrest Bouillabaisse",
+    "string": "Bullabesa Caliente Wayrest",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food5SoupVichyssoise_BF_HOT",
+    "form_id": "07000916|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Jehannoise",
+    "string": "Jehannoise caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupClamChowder_BF_HOT",
+    "form_id": "07000917|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Haafingar Clam Chowder",
+    "string": "Sopa de almejas Haafingar caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food5SoupCoqAuVin_BF_HOT",
+    "form_id": "07000918|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Coq Au Vin",
+    "string": "Coq au vin caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food5SoupeAuPistou_BF_HOT",
+    "form_id": "07000919|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Soupe Au Pistou",
+    "string": "Sopa Caliente Al Pistou",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food5MealBeefStroganoff_BF_HOT",
+    "form_id": "0700091A|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef Stroganius",
+    "string": "Stroganius de carne caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewRabbit_Wolfs_HOT",
+    "form_id": "0700091B|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Rabbit Stew",
+    "string": "Guiso De Conejo Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupBread_CookingExpanded_HOT",
+    "form_id": "0700091C|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Bread Soup",
+    "string": "Sopa De Pan Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupMushroom_CookingExpanded_HOT",
+    "form_id": "0700091D|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Mushroom Soup",
+    "string": "Sopa De Champiñones Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupMammothFondue_CookingExpanded_HOT",
+    "form_id": "0700091E|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Mammoth Fondue",
+    "string": "Fondue de mamut caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewPheasant_HOT",
+    "form_id": "0700091F|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Pheasant Stew",
+    "string": "Estofado De Faisán Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupChicken_CookingExpanded_HOT",
+    "form_id": "07000920|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Chicken Soup",
+    "string": "Sopa de pollo caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewDog_HOT",
+    "form_id": "07000921|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Dogmeat Stew",
+    "string": "Estofado De Carne De Perro Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewHorse_HOT",
+    "form_id": "07000922|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Equine Stew",
+    "string": "Guiso De Equino Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupRabbit_CookingExpanded_HOT",
+    "form_id": "07000923|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Rabbit Soup",
+    "string": "Sopa de conejo caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewGoat_CookingExpanded_HOT",
+    "form_id": "07000924|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Goat Stew",
+    "string": "Guiso De Cabra Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewAshHopper_HOT",
+    "form_id": "07000925|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Ash Hopper Stew",
+    "string": "Guiso De Saltador de cenizas Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupYam_CookingExpanded_HOT",
+    "form_id": "07000926|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Yam Soup",
+    "string": "Sopa de ñame picante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupBeefVeg_Nernie_HOT",
+    "form_id": "07000927|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef Cabbage Soup",
+    "string": "Sopa caliente de repollo y carne",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewVenisonVeg_Nernie_HOT",
+    "form_id": "07000928|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Venison Vegetable Stew",
+    "string": "Guiso de verduras y carne de venado caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupPotageMagnifique01_SL00_HOT",
+    "form_id": "07000929|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Potage le Magnifique",
+    "string": "Potaje caliente le Magnifique",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4StewReachBriarHeart_SL00_HOT",
+    "form_id": "0700092A|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Reachman's Stew",
+    "string": "Estofado picante de Reachman",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewChickenVeg_HOT",
+    "form_id": "0700092B|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Chicken and Vegetable Stew",
+    "string": "Guiso Caliente De Pollo Y Verduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupSalmonPotato_HOT",
+    "form_id": "0700092C|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Salmon and Potato Soup",
+    "string": "Sopa Caliente De Salmón Y Patatas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupSeafoodMedley_HOT",
+    "form_id": "0700092D|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Seafood Medley Soup",
+    "string": "Sopa caliente de combinación de mariscos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food5StewPulledPork_HOT",
+    "form_id": "0700092E|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Pulled Pork Ragout",
+    "string": "Ragú De Cerdo Desmenuzado Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4StewSlowCookedPork_HOT",
+    "form_id": "0700092F|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Slow Cooked Pork",
+    "string": "Cerdo caliente cocido a fuego lento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewBoarVeg_HOT",
+    "form_id": "07000930|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Boar and Vegetable Stew",
+    "string": "Guiso Caliente De Jabalí Y Verduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodSoup3SabreCat_HOT",
+    "form_id": "07000931|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Sabre Cat Soup",
+    "string": "Sopa de gato sable caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupHamVegetable_HOT",
+    "form_id": "07000932|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Ham and Vegetable Soup",
+    "string": "Sopa Caliente De Jamón Y Verduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupSquashBacon_HOT",
+    "form_id": "07000933|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Squash and Bacon Soup",
+    "string": "Sopa picante de calabaza y tocino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupMeatBall_HOT",
+    "form_id": "07000934|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Meat Ball Soup",
+    "string": "Sopa Caliente De Albóndigas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3StewBeefMushroom_HOT",
+    "form_id": "07000936|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef and Mushroom Stew",
+    "string": "Estofado Caliente De Carne Y Champiñones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupChickenMushroom_HOT",
+    "form_id": "07000937|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Chicken Mushroom Soup",
+    "string": "Sopa Caliente De Pollo Y Champiñones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupSlaughterfish_HOT",
+    "form_id": "07000938|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Slaughterfish Soup",
+    "string": "Sopa de pez asesino caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewGourdCarrot_HOT",
+    "form_id": "07000939|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Squash Stew",
+    "string": "Estofado De Calabaza Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewBeefVeg_HOT",
+    "form_id": "0700093A|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef and Vegetable Stew",
+    "string": "Estofado Caliente De Carne Y Verduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupBeefEgg_HOT",
+    "form_id": "0700093B|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef and Egg Soup",
+    "string": "Sopa Caliente De Carne Y Huevo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupLeek_HOT",
+    "form_id": "0700093C|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Creamy Leek Soup",
+    "string": "Sopa Cremosa De Puerros Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupChickenSavory_HOT",
+    "form_id": "0700093D|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Savory Chicken Soup",
+    "string": "Sopa De Pollo Caliente Y Salada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupSalmonCreamy_HOT",
+    "form_id": "0700093E|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Salmon Cream Soup",
+    "string": "Sopa De Crema De Salmón Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4SoupSalmonSpicy_HOT",
+    "form_id": "0700093F|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Savory Salmon Soup",
+    "string": "Sopa De Salmón Caliente Y Salada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food4StewBeefEgg_HOT",
+    "form_id": "07000940|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Beef and Egg Stew",
+    "string": "Estofado Caliente De Carne Y Huevo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food3SoupBaconCheese_HOT",
+    "form_id": "07000941|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Bacon Cheese Soup",
+    "string": "Sopa Caliente De Queso Y Tocino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewHuman_Wolfs_HOT",
+    "form_id": "07000942|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Human Stew",
+    "string": "Guiso humano caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewBear_HOT",
+    "form_id": "07000943|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Bear Stew",
+    "string": "Guiso De Oso Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewMammoth_HOT",
+    "form_id": "07000944|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Mammoth Stew",
+    "string": "Guiso De Mamut Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewTroll_HOT",
+    "form_id": "07000945|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Trollmeat Stew",
+    "string": "Estofado de carne de trol caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_FoodIngrMarinade_HOT",
+    "form_id": "07000946|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Marinade",
+    "string": "Adobo caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2PorridgeRice_Nernie_HOT",
+    "form_id": "07000947|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Saltrice Porridge",
+    "string": "Gachas de avena picantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewSheep_HOT",
+    "form_id": "07000948|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Mutton Stew",
+    "string": "Estofado De Cordero Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewPorkVeg_HOT",
+    "form_id": "07000949|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Pork and Vegetable Stew",
+    "string": "Guiso Caliente De Cerdo Y Verduras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2SoupPea_SF_HOT",
+    "form_id": "0700094A|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Pea Soup",
+    "string": "Sopa De Guisantes Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2PorridgeBarley_Nernie_HOT",
+    "form_id": "0700094B|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Barley Porridge",
+    "string": "Gachas De Cebada Calientes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewChicken_HOT",
+    "form_id": "0700094C|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Chicken Stew",
+    "string": "Guiso De Pollo Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food1StewVegetable_SF_HOT",
+    "form_id": "0700094D|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Vegetable Stew",
+    "string": "Guiso De Verduras Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_Food2StewAshHopperFire_HOT",
+    "form_id": "0700094E|cc-survivalmode_caco_patch.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Hot Fire Hopper Stew",
+    "string": "Estofado De Tolva De Fuego Caliente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_NeedExhaustionQuest",
+    "form_id": "05000899|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Exhaustion",
+    "string": "Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Exhaustion02",
+    "form_id": "05000920|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "If you become tired, you won't be able to recover Magicka or Stamina as easily.",
+    "string": "Si te cansas, no podrás recuperar Magia ni Aguante con la misma facilidad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Hunger4MessageDecreasing",
+    "form_id": "050008BC|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel better, but you're still Famished.",
+    "string": "Te sientes mejor, pero todavía estás hambriento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Hunger3MessageDecreasing",
+    "form_id": "050008C2|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel better, but you're still Hungry.",
+    "string": "Te sientes mejor, pero todavía tienes hambre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Cold3MessageDecreasing",
+    "form_id": "050008CA|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel warmer, but you're still Very Cold.",
+    "string": "Te sientes más cálido, pero todavía tienes mucho frío.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Cold2MessageDecreasing",
+    "form_id": "050008D4|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel warmer, but you're still Chilly.",
+    "string": "Te sientes más cálido, pero todavía tienes frío.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Cold4MessageDecreasing",
+    "form_id": "050008D6|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel warmer, but you're still Freezing.",
+    "string": "Te sientes más cálido, pero todavía estás congelado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Survival_Hunger2MessageDecreasing",
+    "form_id": "050008BA|ccqdrsse001-survivalmode.esl",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel better, but you're still Peckish.",
+    "string": "Te sientes mejor, pero todavía tienes hambre.",
+    "status": "TranslationComplete"
+  }
+]

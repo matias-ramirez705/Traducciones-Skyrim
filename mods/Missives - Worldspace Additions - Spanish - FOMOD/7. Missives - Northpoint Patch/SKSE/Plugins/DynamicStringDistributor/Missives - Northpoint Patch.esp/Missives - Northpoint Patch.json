@@ -1,0 +1,2072 @@
+[
+  {
+    "editor_id": "_M_MissiveKillAnimal_Northpoint",
+    "form_id": "060008C9|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Clear out <Alias=Dungeon>",
+    "string": "Encargo: Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillAnimal_Northpoint",
+    "form_id": "060008C9|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The animals located in <Alias=Dungeon> have been attacking and killing citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills them and clears their den.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los animales ubicados en <Alias=Dungeon> han estado atacando y matando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que los mate y despeje su guarida.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_Northpoint",
+    "form_id": "060008CA|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrLow_Northpoint",
+    "form_id": "060008CA|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me several samples of this common ingredient, I can reward you with some gold and a potion.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme varias muestras de este ingrediente común, puedo recompensarte con algo de oro y una poción.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_Northpoint",
+    "form_id": "060008CB|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrMed_Northpoint",
+    "form_id": "060008CB|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a handful of samples of this uncommon ingredient, I can reward you with some gold and a few potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme un puñado de muestras de este ingrediente poco común, puedo recompensarte con algo de oro y unas cuantas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_Northpoint",
+    "form_id": "060008CC|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherIngrHigh_Northpoint",
+    "form_id": "060008CC|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for some <Alias=Item> to complete my next batch of potions. If you can bring me a few samples of this rare ingredient, I can reward you with some gold and some potions.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nEstoy buscando algo de <Alias=Item> para completar mi próximo lote de pociones. Si puedes traerme unas pocas muestras de este ingrediente raro, puedo recompensarte con algo de oro y algunas pociones.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_Northpoint",
+    "form_id": "060008CD|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera una reliquia familiar de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveWilderness_Northpoint",
+    "form_id": "060008CD|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI recently lost my <Alias.BaseName=Item> while traveling across <Alias=Hold>. I believe it is now in <Alias=Dungeon>. I will reward anyone who retrieves it.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nRecientemente perdí mi <Alias.BaseName=Item> mientras viajaba por <Alias=Hold>. Creo que ahora se encuentra en <Alias=Dungeon>. Recompensaré a cualquiera que lo recupere.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_Northpoint",
+    "form_id": "060008CE|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreLow_Northpoint",
+    "form_id": "060008CE|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect several chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a spare weapon or armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que reúna varios trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura de repuesto que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_Northpoint",
+    "form_id": "060008CF|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreMed_Northpoint",
+    "form_id": "060008CF|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a handful of chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and a decent weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que reúna un puñado de trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y una buena arma o pieza de armadura que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_Northpoint",
+    "form_id": "060008D0|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Gather <Alias=Item>",
+    "string": "Encargo: Reúne <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreHigh_Northpoint",
+    "form_id": "060008D0|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for someone to collect a few chunks of <Alias=Item> to complete a project I'm working on. You can expect some gold and an enchanted weapon armor piece I have as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco a alguien que reúna unos pocos trozos de <Alias=Item> para completar un proyecto en el que estoy trabajando. Puedes esperar algo de oro y un arma o pieza de armadura encantada que tengo como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_Northpoint",
+    "form_id": "060008D1|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>",
+    "string": "Encargo: Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherInn_Northpoint",
+    "form_id": "060008D1|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nWe're running out of supplies at <Alias=Inn>. If you can bring us some <Alias=Item>, you can expect some gold and a hearty meal.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNos estamos quedando sin suministros en <Alias=Inn>. Si puedes traernos algo de <Alias=Item>, puedes esperar algo de oro y una comida abundante.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_Northpoint",
+    "form_id": "060008D2|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemLow_Northpoint",
+    "form_id": "060008D2|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need some <Alias=Item> to recharge an enchanted item, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algo de <Alias=Item> para recargar un objeto encantado, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme estas gemas, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_Northpoint",
+    "form_id": "060008D3|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemMed_Northpoint",
+    "form_id": "060008D3|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a few <Alias=Item> to complete an enchantment for the bannermen, and I'm sure most of you would want to get rid of such magical items. If you can bring me these gems you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito algunas <Alias=Item> para completar un encantamiento para los abanderados, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme estas gemas, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_Northpoint",
+    "form_id": "060008D4|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherSoulGemHigh_Northpoint",
+    "form_id": "060008D4|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI need a single  <Alias=Item> to complete an enchantment for the baron, and I'm sure most of you would want to get rid of such magical items. If you can bring me this gem you can expect some scrolls and some gold as a reward.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nNecesito una sola <Alias=Item> para completar un encantamiento para el barón, y estoy seguro de que la mayoría de ustedes querría deshacerse de esos objetos mágicos. Si puedes traerme esta gema, puedes esperar algunos pergaminos y algo de oro como recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_Northpoint",
+    "form_id": "060008D5|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Recover Stolen Heirloom From <Alias=Dungeon>",
+    "string": "Encargo: Recupera una reliquia familiar robada de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveHideout_Northpoint",
+    "form_id": "060008D5|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nRecently my <Alias.BaseName=Item> was stolen. I managed to track it down to <Alias=Dungeon>. I don't know what else lies within, but if you manage to recover this heirloom, I will pay you a large sum of gold.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nRecientemente me robaron mi <Alias.BaseName=Item>. Logré rastrearlo hasta <Alias=Dungeon>. No sé qué más se oculta allí dentro, pero si consigues recuperar esta reliquia familiar, te pagaré una gran suma de oro.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_Northpoint",
+    "form_id": "060008D6|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Retrieve Artifact From <Alias=Dungeon>",
+    "string": "Encargo: Recupera un artefacto de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveRetrieveRuins_Northpoint",
+    "form_id": "060008D6|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI've been looking for a single <Alias.BaseName=Item> to complete my work. I recently learned that one lies within <Alias=Dungeon>. If you can bring me this valuable artifact you will be paid handsomely.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe estado buscando un único <Alias.BaseName=Item> para completar mi trabajo. Recientemente descubrí que uno se encuentra dentro de <Alias=Dungeon>. Si puedes traerme este valioso artefacto, recibirás una generosa recompensa.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_Northpoint",
+    "form_id": "060008D7|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Collect <Alias=Item>s",
+    "string": "Encargo: Recoge <Alias=Item>s",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveGatherOreVeryHigh_Northpoint",
+    "form_id": "060008D7|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI have heard of the possibilities of items made with <Alias=Item>s, and I need to try my hand at working with them. If you bring me just a few <Alias=Item>s, I can reward you with a large sum of gold, and the best enchanted weapon or armor piece I have.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nHe oído hablar de las posibilidades de los objetos fabricados con <Alias=Item>s, y necesito probar suerte trabajando con ellos. Si me traes solo unos pocos <Alias=Item>s, puedo recompensarte con una gran suma de oro y la mejor arma o pieza de armadura encantada que tengo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_Northpoint",
+    "form_id": "060008D8|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Letter to <Alias=Destination>",
+    "string": "Encargo: Entrega una carta a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierLetter_Northpoint",
+    "form_id": "060008D8|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a letter to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting the letter soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco un mensajero para entregar una carta a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado de mi parte y otro al realizar la entrega. Están esperando la carta pronto, así que asegúrate de entregarla a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_Northpoint",
+    "form_id": "060008D9|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Weapon to <Alias=Destination>",
+    "string": "Encargo: Entrega un arma a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierWeapon_Northpoint",
+    "form_id": "060008D9|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver a weapon to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They're expecting their order soon, so be sure to deliver it on time.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco un mensajero para entregar un arma a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado de mi parte y otro al realizar la entrega. Están esperando su pedido pronto, así que asegúrate de entregarlo a tiempo.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_Northpoint",
+    "form_id": "060008DA|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Kill the Leader of <Alias=Dungeon>",
+    "string": "Encargo: Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillBandit_Northpoint",
+    "form_id": "060008DA|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The bandits located in <Alias=Dungeon> have been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills their leader.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los bandidos ubicados en <Alias=Dungeon> han estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que mate a su líder.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_Northpoint",
+    "form_id": "060008DB|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Giant at <Alias=Dungeon>",
+    "string": "Encargo: Mata al gigante de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillGiant_Northpoint",
+    "form_id": "060008DB|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The giant located at <Alias=Dungeon> has been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. El gigante ubicado en <Alias=Dungeon> ha estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillDragon_Northpoint",
+    "form_id": "060008DC|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay the Dragon at <Alias=Dungeon>",
+    "string": "Encargo: Mata al dragón de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillDragon_Northpoint",
+    "form_id": "060008DC|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The dragon  located at <Alias=Dungeon> has been attacking citizens and visitors, and destroying farms and villages.\r\n\r\nA reward will be offered to anyone who slays it.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. El dragón ubicado en <Alias=Dungeon> ha estado atacando a ciudadanos y visitantes, y destruyendo granjas y aldeas.\r\n\r\nSe ofrecerá una recompensa a cualquiera que lo mate.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillForsworn_Northpoint",
+    "form_id": "060008DD|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Kill the Leader of <Alias=Dungeon>",
+    "string": "Encargo: Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillForsworn_Northpoint",
+    "form_id": "060008DD|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of <Alias=Jarl>:\r\n\r\nTo all able bodied men and women of <Alias=Hold>. The forsworn located in <Alias=Dungeon> have been harassing, robbing, and attacking citizens and visitors.\r\n\r\nA reward will be offered to anyone who kills their leader.\r\n\r\n--<Alias=Steward>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden de <Alias=Jarl>:\r\n\r\nA todos los hombres y mujeres aptos de <Alias=Hold>. Los Renegados ubicados en <Alias=Dungeon> han estado acosando, robando y atacando a ciudadanos y visitantes.\r\n\r\nSe ofrecerá una recompensa a cualquiera que mate a su líder.\r\n\r\n--<Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillWerewolves_Northpoint",
+    "form_id": "060008E1|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Slay Werewolves at <Alias=Den>",
+    "string": "Encargo: Mata a los hombres lobo de <Alias=Den>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveKillWerewolves_Northpoint",
+    "form_id": "060008E1|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nCitizens of <Alias=Hold>,\r\n\r\nWe have tracked a group of werewolves to your land, which have holed themselves up in <Alias=Den>. We will slay these monsters ourselves if we must, but the Silver Hand will welcome any aid anyone can offer. If you cannot aid us, stay clear of their den. If you can aid us, meet us at their den's entrance in a few days.\r\n\r\nWe will slay these monsters",
+    "string": "<font face=\"$HandwrittenFont\">\r\nCiudadanos de <Alias=Hold>,\r\n\r\nHemos rastreado a un grupo de hombres lobo hasta sus tierras, donde se han atrincherado en <Alias=Den>. Mataremos a estos monstruos nosotros mismos si es necesario, pero la Mano de Plata agradecerá cualquier ayuda que se nos pueda ofrecer. Si no pueden ayudarnos, manténganse alejados de su guarida. Si pueden ayudarnos, reúnanse con nosotros en la entrada de su guarida dentro de unos días.\r\n\r\nMataremos a estos monstruos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_Northpoint",
+    "form_id": "060008E2|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Missive: Deliver Potion to <Alias=Destination>",
+    "string": "Encargo: Entrega una poción a <Alias=Destination>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveCourierPotion_Northpoint",
+    "form_id": "060008E2|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\nI'm looking for a courier to deliver one of my potions to <Alias=Recipient> of <Alias=Destination>. You will receive an up front payment from me and payment on delivery. They need this tonic as soon as possible, be sure to deliver it to them within the next few days.\r\n\r\n--<Alias=QuestGiver>",
+    "string": "<font face=\"$HandwrittenFont\">\r\nBusco un mensajero para entregar una de mis pociones a <Alias=Recipient> de <Alias=Destination>. Recibirás un pago por adelantado de mi parte y otro al realizar la entrega. Necesitan este tónico lo antes posible, así que asegúrate de entregárselo dentro de los próximos días.\r\n\r\n--<Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_MissiveBoard_Northpoint",
+    "form_id": "060008E3|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Missive Board",
+    "string": "Tablón de encargos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointHouse05Int",
+    "form_id": "04004010|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Thorsten's House",
+    "string": "Casa de Thorsten",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointBlacksmithInt",
+    "form_id": "0400401A|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Blacksmith's House",
+    "string": "Casa del herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointHouse02Int",
+    "form_id": "04004006|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Lanthwaite House",
+    "string": "Casa Lanthwaite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointShamarsShopInt",
+    "form_id": "04004011|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Shamar's Herbal Remedies",
+    "string": "Remedios herbales de Shamar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownRhegwharfeInt02",
+    "form_id": "04004007|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Rhegwharfe Keep, Private Quarters",
+    "string": "Fortaleza Rhegwharfe, aposentos privados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointManorInt02",
+    "form_id": "04004012|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dorell Manor, Bedrooms",
+    "string": "Mansión Dorell, dormitorios",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownGrimbeckInt02",
+    "form_id": "0400401C|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Grimbeck Keep, Private Quarters",
+    "string": "Fortaleza Grimbeck, aposentos privados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointGeneralShopInt",
+    "form_id": "04004008|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Winter-Wind Supplies",
+    "string": "Suministros Viento Invernal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointManorInt03",
+    "form_id": "0400884C|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dorell Manor, Servant Quarters",
+    "string": "Mansión Dorell, aposentos de los sirvientes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownThreeNooksInt",
+    "form_id": "0400401D|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Three Nooks",
+    "string": "Los tres rincones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointPlayerHomeInt",
+    "form_id": "040094AF|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Waterside",
+    "string": "Ribera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointTempleOfJulianosInt",
+    "form_id": "04004009|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Temple of Julianos",
+    "string": "Templo de Julianos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointStablesInt",
+    "form_id": "04004014|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Northpoint Stables",
+    "string": "Establos de Northpoint",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOldgateIntCaves",
+    "form_id": "040111E2|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Windgate, Cavern",
+    "string": "Puerta del Viento, caverna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointHouse01Int",
+    "form_id": "0400400A|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Ashana's House",
+    "string": "Casa de Ashana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointManorInt01",
+    "form_id": "04004015|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dorell Manor",
+    "string": "Mansión Dorell",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOldgateIntAbbey",
+    "form_id": "040111E3|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Windgate, Abbey of Auri-El",
+    "string": "Puerta del Viento, abadía de Auri-El",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOrdmereJettyInt",
+    "form_id": "0400400B|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Ordmere Jetty",
+    "string": "Muelle de Ordmere",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointInnInt",
+    "form_id": "04004016|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Ponky's Tavern",
+    "string": "Taberna de Ponky",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOldgateIntEastWing",
+    "form_id": "040100F0|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Windgate, East Wing",
+    "string": "Puerta del Viento, ala este",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointHouseOfHallsInt01",
+    "form_id": "04004017|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "House of Halls",
+    "string": "Casa de los Salones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOldgateIntWestWing",
+    "form_id": "040100F1|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Windgate, West Wing",
+    "string": "Puerta del Viento, ala oeste",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownAlbrowFarmInt",
+    "form_id": "0400400D|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Albrow Farm",
+    "string": "Granja Albrow",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointHouse03Int",
+    "form_id": "04004022|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Elswyn Snowdale's House",
+    "string": "Casa de Elswyn Snowdale",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOldgateInt",
+    "form_id": "040100F2|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Windgate, Great Hall",
+    "string": "Puerta del Viento, gran salón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownWulfgillFarmInt",
+    "form_id": "0400400E|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Wulfgill Farm",
+    "string": "Granja Wulfgill",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownNorthpointHouse04Int",
+    "form_id": "04004019|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Aeshred's House",
+    "string": "Casa de Aeshred",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownRhegwharfeInt01",
+    "form_id": "04004023|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Rhegwharfe Keep",
+    "string": "Fortaleza Rhegwharfe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownSkyshipInnInt",
+    "form_id": "0400400F|Northpoint.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Skyship Inn",
+    "string": "Posada Nave del Cielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NorthpointWorld",
+    "form_id": "04C25F60|Northpoint.esp",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "High Rock",
+    "string": "Roca Alta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillAnimalRewardTopic",
+    "form_id": "06000868|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "<Alias=Dungeon> has been cleared, I'm here for the bounty.",
+    "string": "<Alias=Dungeon> ha sido despejado, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrLowRewardTopic",
+    "form_id": "06000869|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveWildernessRewardTopic",
+    "form_id": "0600086A|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrMedRewardTopic",
+    "form_id": "0600086B|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrHighRewardTopic",
+    "form_id": "0600086C|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherInnRewardTopic",
+    "form_id": "0600086D|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you needed.",
+    "string": "Tengo el <Alias=Item> que necesitabas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemLowRewardTopic",
+    "form_id": "0600086E|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemMedRewardTopic",
+    "form_id": "0600086F|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemHighRewardTopic",
+    "form_id": "06000870|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterLowAcceptTopic",
+    "form_id": "06000871|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterLowDeliverTopic",
+    "form_id": "06000872|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponLowAcceptTopic",
+    "form_id": "06000873|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponLowDeliverTopic",
+    "form_id": "06000874|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreLowRewardTopic",
+    "form_id": "06000875|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreMedRewardTopic",
+    "form_id": "06000876|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreHighRewardTopic",
+    "form_id": "06000877|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreVeryHighRewardTopic",
+    "form_id": "06000878|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item>s that you were looking for.",
+    "string": "Tengo los <Alias=Item>s que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterMedAcceptTopic",
+    "form_id": "06000879|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterMedDeliverTopic",
+    "form_id": "0600087A|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterHighAcceptTopic",
+    "form_id": "0600087B|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterHighDeliveryTopic",
+    "form_id": "0600087C|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a letter for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una carta para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponMedAcceptTopic",
+    "form_id": "0600087D|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponMedDeliveryTopic",
+    "form_id": "0600087E|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponHighAcceptTopic",
+    "form_id": "0600087F|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponHighDeliveryTopic",
+    "form_id": "06000880|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a weapon for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo un arma para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillBanditRewardTopic",
+    "form_id": "06000881|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The leader of <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El líder de <Alias=Dungeon> está muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillGiantRewardTopic",
+    "form_id": "06000882|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The giant at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El gigante de <Alias=Dungeon> está muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillDragonRewardTopic",
+    "form_id": "06000883|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "The dragon at <Alias=Dungeon> is dead, I'm here for the bounty.",
+    "string": "El dragón de <Alias=Dungeon> está muerto, estoy aquí por la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveHideoutRewardTopic",
+    "form_id": "06000884|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have your <Alias.BaseName=Item>.",
+    "string": "Tengo tu <Alias.BaseName=Item>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveRuinsRewardTopic",
+    "form_id": "06000885|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the <Alias=Item> that you were looking for.",
+    "string": "Tengo el <Alias=Item> que estabas buscando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionLowAcceptTopic",
+    "form_id": "0600088F|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionLowDeliverTopic",
+    "form_id": "06000891|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionHighAcceptTopic",
+    "form_id": "06000892|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionMedAcceptTopic",
+    "form_id": "06000893|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here for the delivery job you posted.",
+    "string": "Estoy aquí por el trabajo de entrega que publicaste.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionHighDeliveryTopic",
+    "form_id": "06000895|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionMedDeliveryTopic",
+    "form_id": "06000897|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a potion for you from <Alias=QuestGiver> of <Alias=City>.",
+    "string": "Tengo una poción para ti de <Alias=QuestGiver> de <Alias=City>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillAnimal",
+    "form_id": "0600084A|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata algunas cosas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillAnimal",
+    "form_id": "0600084A|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Despeja <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillAnimal",
+    "form_id": "0600084A|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillAnimal",
+    "form_id": "0600084A|Missives - Northpoint Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrLow",
+    "form_id": "0600084B|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Common Ingredients",
+    "string": "Reúne algunos ingredientes comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrLow",
+    "form_id": "0600084B|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointIngrLow>/<Global=_M_GlobalTotalNorthpointIngrLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointIngrLow>/<Global=_M_GlobalTotalNorthpointIngrLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrLow",
+    "form_id": "0600084B|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveWilderness",
+    "form_id": "0600084C|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupéralo de la naturaleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveWilderness",
+    "form_id": "0600084C|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveWilderness",
+    "form_id": "0600084C|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrMed",
+    "form_id": "0600084D|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Uncommon Ingredients",
+    "string": "Reúne algunos ingredientes poco comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrMed",
+    "form_id": "0600084D|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointIngrMed>/<Global=_M_GlobalTotalNorthpointIngrMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointIngrMed>/<Global=_M_GlobalTotalNorthpointIngrMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrMed",
+    "form_id": "0600084D|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrHigh",
+    "form_id": "0600084E|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Some Rare Ingredients",
+    "string": "Reúne algunos ingredientes raros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrHigh",
+    "form_id": "0600084E|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointIngrHigh>/<Global=_M_GlobalTotalNorthpointIngrHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointIngrHigh>/<Global=_M_GlobalTotalNorthpointIngrHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherIngrHigh",
+    "form_id": "0600084E|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherInn",
+    "form_id": "0600084F|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Food",
+    "string": "Recoge algo de comida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherInn",
+    "form_id": "0600084F|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointInn>/<Global=_M_GlobalTotalNorthpointInn>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointInn>/<Global=_M_GlobalTotalNorthpointInn>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherInn",
+    "form_id": "0600084F|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=Inn>",
+    "string": "Lleva el <Alias=Item> a <Alias=Inn>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemLow",
+    "form_id": "06000850|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Weak Soul Gems",
+    "string": "Recoge algunas gemas de alma débiles",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemLow",
+    "form_id": "06000850|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountNorthpointSoulGemLow>/<Global=_M_GlobalTotalNorthpointSoulGemLow>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountNorthpointSoulGemLow>/<Global=_M_GlobalTotalNorthpointSoulGemLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemLow",
+    "form_id": "06000850|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemMed",
+    "form_id": "06000851|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Collect Some Standard Soul Gems",
+    "string": "Recoge algunas gemas de alma comunes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemMed",
+    "form_id": "06000851|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountNorthpointSoulGemMed>/<Global=_M_GlobalTotalNorthpointSoulGemMed>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountNorthpointSoulGemMed>/<Global=_M_GlobalTotalNorthpointSoulGemMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemMed",
+    "form_id": "06000851|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemHigh",
+    "form_id": "06000852|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Find a Powerful Soul Gem",
+    "string": "Encuentra una gema de alma poderosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemHigh",
+    "form_id": "06000852|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountNorthpointSoulGemHigh>/<Global=_M_GlobalTotalNorthpointSoulGemHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountNorthpointSoulGemHigh>/<Global=_M_GlobalTotalNorthpointSoulGemHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherSoulGemHigh",
+    "form_id": "06000852|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterLow",
+    "form_id": "06000853|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una carta cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterLow",
+    "form_id": "06000853|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterLow",
+    "form_id": "06000853|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterLow",
+    "form_id": "06000853|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponLow",
+    "form_id": "06000854|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un arma cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponLow",
+    "form_id": "06000854|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponLow",
+    "form_id": "06000854|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponLow",
+    "form_id": "06000854|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreLow",
+    "form_id": "06000855|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Common Ore",
+    "string": "Reúne mineral común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreLow",
+    "form_id": "06000855|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointOreLow>/<Global=_M_GlobalTotalNorthpointOreLow>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointOreLow>/<Global=_M_GlobalTotalNorthpointOreLow>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreLow",
+    "form_id": "06000855|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreMed",
+    "form_id": "06000856|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Uncommon Ore",
+    "string": "Reúne mineral poco común",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreMed",
+    "form_id": "06000856|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointOreMed>/<Global=_M_GlobalTotalNorthpointOreMed>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointOreMed>/<Global=_M_GlobalTotalNorthpointOreMed>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreMed",
+    "form_id": "06000856|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreHigh",
+    "form_id": "06000857|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Rare Ore",
+    "string": "Reúne mineral raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreHigh",
+    "form_id": "06000857|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Gather <Alias=Item> (<Global=_M_GlobalCountNorthpointOreHigh>/<Global=_M_GlobalTotalNorthpointOreHigh>)",
+    "string": "Reúne <Alias=Item> (<Global=_M_GlobalCountNorthpointOreHigh>/<Global=_M_GlobalTotalNorthpointOreHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreHigh",
+    "form_id": "06000857|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreVeryHigh",
+    "form_id": "06000858|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Gather Very Rare Ore",
+    "string": "Reúne mineral muy raro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreVeryHigh",
+    "form_id": "06000858|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>s (<Global=_M_GlobalCountNorthpointOreVeryHigh>/<Global=_M_GlobalTotalNorthpointOreVeryHigh>)",
+    "string": "Recoge <Alias=Item>s (<Global=_M_GlobalCountNorthpointOreVeryHigh>/<Global=_M_GlobalTotalNorthpointOreVeryHigh>)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointGatherOreVeryHigh",
+    "form_id": "06000858|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item>s to <Alias=QuestGiver>",
+    "string": "Lleva los <Alias=Item>s a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterMed",
+    "form_id": "06000859|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una carta a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterMed",
+    "form_id": "06000859|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterMed",
+    "form_id": "06000859|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterMed",
+    "form_id": "06000859|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterHigh",
+    "form_id": "0600085A|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una carta lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterHigh",
+    "form_id": "0600085A|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterHigh",
+    "form_id": "0600085A|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierLetterHigh",
+    "form_id": "0600085A|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponMed",
+    "form_id": "0600085B|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un arma a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponMed",
+    "form_id": "0600085B|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponMed",
+    "form_id": "0600085B|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponMed",
+    "form_id": "0600085B|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponHigh",
+    "form_id": "0600085C|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un arma lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponHigh",
+    "form_id": "0600085C|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recoge <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponHigh",
+    "form_id": "0600085C|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierWeaponHigh",
+    "form_id": "0600085C|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillBandit",
+    "form_id": "0600085D|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata algunos bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillBandit",
+    "form_id": "0600085D|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the Leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillBandit",
+    "form_id": "0600085D|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillBandit",
+    "form_id": "0600085D|Missives - Northpoint Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillGiant",
+    "form_id": "0600085E|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Giant",
+    "string": "Mata a un gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillGiant",
+    "form_id": "0600085E|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the giant at <Alias=Dungeon>",
+    "string": "Mata al gigante de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillGiant",
+    "form_id": "0600085E|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillGiant",
+    "form_id": "0600085E|Missives - Northpoint Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillDragon",
+    "form_id": "0600085F|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillDragon",
+    "form_id": "0600085F|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillDragon",
+    "form_id": "0600085F|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Recoge la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointKillDragon",
+    "form_id": "0600085F|Missives - Northpoint Patch.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Recoge la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveHideout",
+    "form_id": "06000860|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupéralo de un escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveHideout",
+    "form_id": "06000860|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveHideout",
+    "form_id": "06000860|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Devuelve <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveRuins",
+    "form_id": "06000861|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupéralo de una ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveRuins",
+    "form_id": "06000861|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointRetrieveRuins",
+    "form_id": "06000861|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Lleva el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionLow",
+    "form_id": "06000865|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una poción cerca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionLow",
+    "form_id": "06000865|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionLow",
+    "form_id": "06000865|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionLow",
+    "form_id": "06000865|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionMed",
+    "form_id": "06000866|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una poción a media distancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionMed",
+    "form_id": "06000866|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionMed",
+    "form_id": "06000866|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionMed",
+    "form_id": "06000866|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionHigh",
+    "form_id": "06000867|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una poción lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionHigh",
+    "form_id": "06000867|Missives - Northpoint Patch.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recoge <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionHigh",
+    "form_id": "06000867|Missives - Northpoint Patch.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestNorthpointCourierPotionHigh",
+    "form_id": "06000867|Missives - Northpoint Patch.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeNorthpointCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeNorthpointCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeNorthpointCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeNorthpointCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NorthpointMissivesQuest",
+    "form_id": "06000915|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "NorthpointMissivesQuest",
+    "string": "NorthpointMissivesQuest",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPSkyshipInnLocation",
+    "form_id": "0408A077|Northpoint.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Skyship Inn",
+    "string": "Posada Nave del Cielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPAlbrowFarmLocation",
+    "form_id": "040917CC|Northpoint.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Albrow Farm",
+    "string": "Granja Albrow",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPGrimbeckKeepLocation",
+    "form_id": "040917CE|Northpoint.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Grimbeck Keep",
+    "string": "Fortaleza Grimbeck",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPRhegwharfeKeepLocation",
+    "form_id": "0600091A|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Rhegwharfe Keep",
+    "string": "Fortaleza Rhegwharfe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointStablesLocation",
+    "form_id": "0600091B|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Northpoint Stables",
+    "string": "Establos de Northpoint",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPDorellManorLocation",
+    "form_id": "0600091C|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Dorell Manor",
+    "string": "Mansión Dorell",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownLanthwaiteHouseLocation",
+    "form_id": "0600091D|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Lanthwaite House",
+    "string": "Casa Lanthwaite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownTempleOfJulianosLocation",
+    "form_id": "0600091E|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Temple of Julianos",
+    "string": "Templo de Julianos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownAshanasHouseLocation",
+    "form_id": "0600091F|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Ashana's House",
+    "string": "Casa de Ashana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownOrdmereJettyLocation",
+    "form_id": "06000920|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Ordmere Jetty",
+    "string": "Muelle de Ordmere",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPTownWulfgillFarmLocation",
+    "form_id": "06000921|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Wulfgill Farm",
+    "string": "Granja Wulfgill",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownThorstensHouseLocation",
+    "form_id": "06000922|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Thorsten's House",
+    "string": "Casa de Thorsten",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownHouseOfHallsLocation",
+    "form_id": "06000923|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "House of Halls",
+    "string": "Casa de los Salones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownAeshredsHouseLocation",
+    "form_id": "06000924|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Aeshred's House",
+    "string": "Casa de Aeshred",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownElswynSnowdalesHouseLocation",
+    "form_id": "06000925|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Elswyn Snowdale's House",
+    "string": "Casa de Elswyn Snowdale",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPWindgateEastWingLocation",
+    "form_id": "06000926|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Windgate, East Wing",
+    "string": "Puerta del Viento, ala este",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPWindgateWestWingLocation",
+    "form_id": "06000927|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Windgate, West Wing",
+    "string": "Puerta del Viento, ala oeste",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPWindgateGreatHallLocation",
+    "form_id": "06000928|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Windgate, Great Hall",
+    "string": "Puerta del Viento, gran salón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPWindgateCavernLocation",
+    "form_id": "06000929|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Windgate, Cavern",
+    "string": "Puerta del Viento, caverna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPWindgateAbbeyofAuriElLocation",
+    "form_id": "0600092A|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Windgate, Abbey of Auri-El",
+    "string": "Puerta del Viento, abadía de Auri-El",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPWindgateLocation",
+    "form_id": "0600092B|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Windgate",
+    "string": "Puerta del Viento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IANPNorthpointTownWatersideLocation",
+    "form_id": "0600092C|Missives - Northpoint Patch.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Waterside",
+    "string": "Ribera",
+    "status": "TranslationComplete"
+  }
+]

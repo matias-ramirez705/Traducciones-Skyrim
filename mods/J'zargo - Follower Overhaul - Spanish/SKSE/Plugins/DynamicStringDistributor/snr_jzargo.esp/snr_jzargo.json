@@ -1,0 +1,1613 @@
+[
+  {
+    "editor_id": "SNR_HeadJzargo",
+    "form_id": "040008E8|snr_jzargo.esp",
+    "index": 1,
+    "type": "HDPT FULL",
+    "original": "MaleHeadKhajiit",
+    "string": "MaleHeadKhajiit",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoCandlelightEffectScript",
+    "form_id": "04000950|snr_jzargo.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Candlelight Effect Script",
+    "string": "Script de efecto de luz de vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoLightFFSelf",
+    "form_id": "0400094E|snr_jzargo.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Candlelight",
+    "string": "Luz de vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoLightFFSelf",
+    "form_id": "0400094E|snr_jzargo.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Creates a hovering light that lasts for <dur> seconds.",
+    "string": "Crea una luz flotante que dura <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoCandlelight",
+    "form_id": "0400094B|snr_jzargo.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Candlelight",
+    "string": "Luz de vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoCandlelightAbility",
+    "form_id": "0400094C|snr_jzargo.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Candlelight Spell Ability",
+    "string": "Habilidad del Hechizo Luz de Vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Jzargo",
+    "form_id": "0001C195|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "J'zargo",
+    "string": "J'zargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFrostbite",
+    "form_id": "04000803|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Frostbite",
+    "string": "Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_TalkStart",
+    "form_id": "04000806|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "J'zargo, listen...",
+    "string": "J'zargo, escucha...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_TalkSpellsUsage",
+    "form_id": "0400080B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Can we talk about the spells you use?",
+    "string": "¿Podemos hablar sobre los hechizos que usas?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400080D|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "As you wish.",
+    "string": "Como desees.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000956|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "J'zargo understands.",
+    "string": "J'zargo lo entiende.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000808|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yes?",
+    "string": "¿Sí?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000822|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmm hmm.",
+    "string": "Ajá.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400095A|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "J'zargo is listening.",
+    "string": "J'zargo te escucha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeSparks",
+    "form_id": "04000812|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Sparks",
+    "string": "Chispas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFlames",
+    "form_id": "04000814|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Flames",
+    "string": "Llamas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFlames",
+    "form_id": "04000817|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Flames.",
+    "string": "Deja de lanzar Llamas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400081B|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Flames again.",
+    "string": "Empieza a lanzar Llamas de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFrostbite",
+    "form_id": "04000818|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Frostbite.",
+    "string": "Deja de lanzar Mordisco de Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400081D|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Frostbite again.",
+    "string": "Empieza a lanzar Mordisco de Escarcha de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlSparks",
+    "form_id": "04000819|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Sparks.",
+    "string": "Deja de lanzar Chispas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400081F|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Sparks again.",
+    "string": "Empieza a lanzar Chispas de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_TalkSpellTome",
+    "form_id": "04000820|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a spell tome for you.",
+    "string": "Tengo un tomo de hechizo para ti.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFirebolt",
+    "form_id": "04000854|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Firebolt.",
+    "string": "Deja de lanzar Rayo de Fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000930|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Firebolt again.",
+    "string": "Empieza a lanzar Rayo de Fuego de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlIceSpike",
+    "form_id": "04000855|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Ice Spike.",
+    "string": "Deja de lanzar Púa de Hielo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000936|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Ice Spike again.",
+    "string": "Empieza a lanzar Púa de Hielo de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlLightningBolt",
+    "form_id": "04000856|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Lightning Bolt.",
+    "string": "Deja de lanzar Rayo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400093C|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Lightning Bolt again.",
+    "string": "Empieza a lanzar Rayo de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFireball",
+    "form_id": "04000857|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Fireball.",
+    "string": "Deja de lanzar Bola de Fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400092F|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Fireball again.",
+    "string": "Empieza a lanzar Bola de Fuego de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlIceStorm",
+    "form_id": "04000858|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Ice Storm.",
+    "string": "Deja de lanzar Tormenta de Hielo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000937|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Ice Storm again.",
+    "string": "Empieza a lanzar Tormenta de Hielo de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlChainLightning",
+    "form_id": "04000859|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Chain Lightning.",
+    "string": "Deja de lanzar Rayo en Cadena.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400091B|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Chain Lightning again.",
+    "string": "Empieza a lanzar Rayo en Cadena de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFlameCloak",
+    "form_id": "0400085A|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Flame Cloak.",
+    "string": "Deja de lanzar Capa de Llamas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000931|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Flame Cloak again.",
+    "string": "Empieza a lanzar Capa de Llamas de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFrostCloak",
+    "form_id": "0400085B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Frost Cloak.",
+    "string": "Deja de lanzar Capa de Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000932|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Frost Cloak again.",
+    "string": "Empieza a lanzar Capa de Escarcha de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlLightningCloak",
+    "form_id": "0400085C|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Lightning Cloak.",
+    "string": "Deja de lanzar Capa de Rayo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400093D|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Lightning Cloak again.",
+    "string": "Empieza a lanzar Capa de Rayo de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC2WhirlwindCloak",
+    "form_id": "0400085D|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Whirlwind Cloak.",
+    "string": "Deja de lanzar Capa de Torbellino.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400092A|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Whirlwind Cloak again.",
+    "string": "Empieza a lanzar Capa de Torbellino de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlIncinerate",
+    "form_id": "0400085E|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Incinerate.",
+    "string": "Deja de lanzar Incinerar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000939|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Incinerate again.",
+    "string": "Empieza a lanzar Incinerar de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlIcySpear",
+    "form_id": "0400085F|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Icy Spear.",
+    "string": "Deja de lanzar Lanza de Hielo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000938|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Icy Spear again.",
+    "string": "Empieza a lanzar Lanza de Hielo de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlThunderbolt",
+    "form_id": "04000860|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Thunderbolt.",
+    "string": "Deja de lanzar Rayo Fulminante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000947|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Thunderbolt again.",
+    "string": "Empieza a lanzar Rayo Fulminante de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlConjureFamiliar",
+    "form_id": "04000861|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Familiar.",
+    "string": "Deja de lanzar Invocar Familiar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400091E|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Familiar again.",
+    "string": "Empieza a lanzar Invocar Familiar de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlRaiseZombie",
+    "form_id": "04000862|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Raise Zombie.",
+    "string": "Deja de lanzar Levantar Zombi.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000940|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Raise Zombie again.",
+    "string": "Empieza a lanzar Levantar Zombi de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC1ConjureBoneman",
+    "form_id": "04000863|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Boneman.",
+    "string": "Deja de lanzar Invocar Boneman.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000922|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Boneman again.",
+    "string": "Empieza a lanzar Invocar Boneman de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlConjureFlameAtronach",
+    "form_id": "04000864|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Flame Atronach.",
+    "string": "Deja de lanzar Invocar Atronach de Fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400091F|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Flame Atronach again.",
+    "string": "Empieza a lanzar Invocar Atronach de Fuego de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlReanimateCorpse",
+    "form_id": "04000865|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Reanimate Corpse.",
+    "string": "Deja de lanzar Reanimar Cadáver.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000941|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Reanimate Corpse again.",
+    "string": "Empieza a lanzar Reanimar Cadáver de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlBanishDaedra",
+    "form_id": "04000866|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Banish Daedra.",
+    "string": "Deja de lanzar Desterrar Daedra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400091A|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Banish Daedra again.",
+    "string": "Empieza a lanzar Desterrar Daedra de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC2ConjureAshSpawn",
+    "form_id": "04000867|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Ash Spawn.",
+    "string": "Deja de lanzar Invocar Engendro de Ceniza.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000928|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Ash Spawn again.",
+    "string": "Empieza a lanzar Invocar Engendro de Ceniza de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlConjureFrostAtronach",
+    "form_id": "04000868|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Frost Atronach.",
+    "string": "Deja de lanzar Invocar Atronach de Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000920|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Frost Atronach again.",
+    "string": "Empieza a lanzar Invocar Atronach de Escarcha de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC1ConjureMistman",
+    "form_id": "04000869|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Mistman.",
+    "string": "Deja de lanzar Invocar Mistman.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000923|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Mistman again.",
+    "string": "Empieza a lanzar Invocar Mistman de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC2ConjureSeeker",
+    "form_id": "0400086A|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Seeker.",
+    "string": "Deja de lanzar Invocar Buscador.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000929|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Seeker again.",
+    "string": "Empieza a lanzar Invocar Buscador de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlRevenant",
+    "form_id": "0400086B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Revenant.",
+    "string": "Deja de lanzar Reanimado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000944|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Revenant again.",
+    "string": "Empieza a lanzar Reanimado de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlConjureDremoraLord",
+    "form_id": "0400086C|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Dremora Lord.",
+    "string": "Deja de lanzar Invocar Señor Dremora.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400091D|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Dremora Lord again.",
+    "string": "Empieza a lanzar Invocar Señor Dremora de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC1ConjureWrathman",
+    "form_id": "0400086D|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Wrathman.",
+    "string": "Deja de lanzar Invocar Wrathman.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000924|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Wrathman again.",
+    "string": "Empieza a lanzar Invocar Wrathman de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlConjureStormAtronach",
+    "form_id": "0400086E|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Conjure Storm Atronach.",
+    "string": "Deja de lanzar Invocar Atronach de Tormenta.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000921|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Conjure Storm Atronach again.",
+    "string": "Empieza a lanzar Invocar Atronach de Tormenta de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDreadZombie",
+    "form_id": "0400086F|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Dread Zombie.",
+    "string": "Deja de lanzar Zombi Espantoso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400092B|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Dread Zombie again.",
+    "string": "Empieza a lanzar Zombi Espantoso de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlExpelDaedra",
+    "form_id": "04000870|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Expel Daedra.",
+    "string": "Deja de lanzar Expulsar Daedra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400092D|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Expel Daedra again.",
+    "string": "Empieza a lanzar Expulsar Daedra de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlHealing",
+    "form_id": "04000871|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Healing.",
+    "string": "Deja de lanzar Sanación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000935|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Healing again.",
+    "string": "Empieza a lanzar Sanación de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlLesserWard",
+    "form_id": "04000872|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Lesser Ward.",
+    "string": "Deja de lanzar Protección Menor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400093B|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Lesser Ward again.",
+    "string": "Empieza a lanzar Protección Menor de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlFastHealing",
+    "form_id": "04000873|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Fast Healing.",
+    "string": "Deja de lanzar Sanación Rápida.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400092E|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Fast Healing again.",
+    "string": "Empieza a lanzar Sanación Rápida de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlSteadfastWard",
+    "form_id": "04000874|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Steadfast Ward.",
+    "string": "Deja de lanzar Protección Firme.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000945|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Steadfast Ward again.",
+    "string": "Empieza a lanzar Protección Firme de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC1SunFire",
+    "form_id": "04000875|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Sun Fire.",
+    "string": "Deja de lanzar Fuego Solar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000926|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Sun Fire again.",
+    "string": "Empieza a lanzar Fuego Solar de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlTurnLesserUndead",
+    "form_id": "04000876|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Turn Lesser Undead.",
+    "string": "Deja de lanzar Ahuyentar No-Muertos Menores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000949|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Turn Lesser Undead again.",
+    "string": "Empieza a lanzar Ahuyentar No-Muertos Menores de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlCloseWounds",
+    "form_id": "04000877|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Close Wounds.",
+    "string": "Deja de lanzar Cerrar Heridas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400091C|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Close Wounds again.",
+    "string": "Empieza a lanzar Cerrar Heridas de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlGreaterWard",
+    "form_id": "04000878|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Greater Ward.",
+    "string": "Deja de lanzar Protección Superior.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000934|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Greater Ward again.",
+    "string": "Empieza a lanzar Protección Superior de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlRepelLesserUndead",
+    "form_id": "04000879|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Repel Lesser Undead.",
+    "string": "Deja de lanzar Rechazar No-Muertos Menores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000942|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Repel Lesser Undead again.",
+    "string": "Empieza a lanzar Rechazar No-Muertos Menores de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC1StendarrsAura",
+    "form_id": "0400087A|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Stendarr's Aura.",
+    "string": "Deja de lanzar Aura de Stendarr.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000925|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Stendarr's Aura again.",
+    "string": "Empieza a lanzar Aura de Stendarr de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlTurnUndead",
+    "form_id": "0400087B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Turn Undead.",
+    "string": "Deja de lanzar Ahuyentar No-Muertos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400094A|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Turn Undead again.",
+    "string": "Empieza a lanzar Ahuyentar No-Muertos de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlDLC1VampiresBane",
+    "form_id": "0400087C|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Vampire's Bane.",
+    "string": "Deja de lanzar Perdición del Vampiro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000927|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Vampire's Bane again.",
+    "string": "Empieza a lanzar Perdición del Vampiro de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlGrandHealing",
+    "form_id": "0400087D|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Grand Healing.",
+    "string": "Deja de lanzar Gran Sanación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000933|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Grand Healing again.",
+    "string": "Empieza a lanzar Gran Sanación de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlRepelUndead",
+    "form_id": "0400087E|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Repel Undead.",
+    "string": "Deja de lanzar Rechazar No-Muertos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000943|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Repel Undead again.",
+    "string": "Empieza a lanzar Rechazar No-Muertos de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlTurnGreaterUndead",
+    "form_id": "0400087F|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Turn Greater Undead.",
+    "string": "Deja de lanzar Ahuyentar No-Muertos Mayores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000948|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Turn Greater Undead again.",
+    "string": "Empieza a lanzar Ahuyentar No-Muertos Mayores de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlOakflesh",
+    "form_id": "04000880|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Oakflesh.",
+    "string": "Deja de lanzar Piel de Roble.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400093E|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Oakflesh again.",
+    "string": "Empieza a lanzar Piel de Roble de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlStoneflesh",
+    "form_id": "04000881|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Stoneflesh.",
+    "string": "Deja de lanzar Piel de Piedra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000946|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Stoneflesh again.",
+    "string": "Empieza a lanzar Piel de Piedra de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlIronflesh",
+    "form_id": "04000882|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Ironflesh.",
+    "string": "Deja de lanzar Piel de Hierro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400093A|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Ironflesh again.",
+    "string": "Empieza a lanzar Piel de Hierro de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlEbonyflesh",
+    "form_id": "04000883|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Ebonyflesh.",
+    "string": "Deja de lanzar Piel de Ébano.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400092C|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Ebonyflesh again.",
+    "string": "Empieza a lanzar Piel de Ébano de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellControlParalyze",
+    "form_id": "04000884|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stop casting Paralyze.",
+    "string": "Deja de lanzar Parálisis.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400093F|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Start casting Paralyze again.",
+    "string": "Empieza a lanzar Parálisis de nuevo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFirebolt",
+    "form_id": "04000885|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Firebolt",
+    "string": "Proyectil ígneo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeIceSpike",
+    "form_id": "04000886|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Ice Spike",
+    "string": "Estaca de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeLightningBolt",
+    "form_id": "04000887|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Lightning Bolt",
+    "string": "Relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFireball",
+    "form_id": "04000888|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Fireball",
+    "string": "Bola de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeIceStorm",
+    "form_id": "04000889|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Ice Storm",
+    "string": "Tormenta de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeChainLightning",
+    "form_id": "0400088A|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Chain Lightning",
+    "string": "Relámpagos encadenados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFlameCloak",
+    "form_id": "0400088B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Flame Cloak",
+    "string": "Manto de llamas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFrostCloak",
+    "form_id": "0400088C|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Frost Cloak",
+    "string": "Manto de escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeLightningCloak",
+    "form_id": "0400088D|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Lightning Cloak",
+    "string": "Manto de relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC2WhirlwindCloak",
+    "form_id": "0400088E|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Whirlwind Cloak",
+    "string": "Capa del torbellino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeIncinerate",
+    "form_id": "0400088F|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Incinerate",
+    "string": "Incinerar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeIcySpear",
+    "form_id": "04000890|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Icy Spear",
+    "string": "Lanza helada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeThunderbolt",
+    "form_id": "04000891|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Thunderbolt",
+    "string": "Rayo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeConjureFamiliar",
+    "form_id": "04000892|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Familiar",
+    "string": "Conjurar familiar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeRaiseZombie",
+    "form_id": "04000893|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Raise Zombie",
+    "string": "Alzar zombi",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC1ConjureBoneman",
+    "form_id": "04000894|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Boneman",
+    "string": "Conjurar osamentero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeConjureFlameAtronach",
+    "form_id": "04000895|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Flame Atronach",
+    "string": "Conjurar atronach de las llamas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeReanimateCorpse",
+    "form_id": "04000896|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Reanimate Corpse",
+    "string": "Reanimar cadáver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeBanishDaedra",
+    "form_id": "04000897|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Banish Daedra",
+    "string": "Desterrar daedra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC2ConjureAshSpawn",
+    "form_id": "04000898|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Ash Spawn",
+    "string": "Conjurar engendro de ceniza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeConjureFrostAtronach",
+    "form_id": "04000899|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Frost Atronach",
+    "string": "Conjurar atronach de la escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC1ConjureMistman",
+    "form_id": "0400089A|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Mistman",
+    "string": "Conjurar brumoso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC2ConjureSeeker",
+    "form_id": "0400089B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Seeker",
+    "string": "Conjurar buscador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeRevenant",
+    "form_id": "0400089C|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Revenant",
+    "string": "Aparecido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeConjureDremoraLord",
+    "form_id": "0400089D|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Dremora Lord",
+    "string": "Conjurar a un señor dremora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC1ConjureWrathman",
+    "form_id": "0400089E|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Wrathman",
+    "string": "Conjurar colérico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeConjureStormAtronach",
+    "form_id": "0400089F|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Conjure Storm Atronach",
+    "string": "Conjurar atronach de la tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDreadZombie",
+    "form_id": "040008A0|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Dread Zombie",
+    "string": "Zombi terrorífico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeExpelDaedra",
+    "form_id": "040008A1|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Expel Daedra",
+    "string": "Exiliar daedra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeHealing",
+    "form_id": "040008A2|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Healing",
+    "string": "Curación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeLesserWard",
+    "form_id": "040008A3|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Lesser Ward",
+    "string": "Custodia inferior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeFastHealing",
+    "form_id": "040008A4|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Fast Healing",
+    "string": "Curación rápida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeSteadfastWard",
+    "form_id": "040008A5|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Steadfast Ward",
+    "string": "Custodia inquebrantable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC1SunFire",
+    "form_id": "040008A6|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Sun Fire",
+    "string": "Fuego solar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeTurnLesserUndead",
+    "form_id": "040008A7|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Turn Lesser Undead",
+    "string": "Expulsar no muertos inferior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeCloseWounds",
+    "form_id": "040008A8|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Close Wounds",
+    "string": "Cerrar heridas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeGreaterWard",
+    "form_id": "040008A9|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Greater Ward",
+    "string": "Custodia superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeRepelLesserUndead",
+    "form_id": "040008AA|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Repel Lesser Undead",
+    "string": "Rechazar no muerto inferior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC1StendarrsAura",
+    "form_id": "040008AB|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stendarr's Aura",
+    "string": "Aura de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeTurnUndead",
+    "form_id": "040008AC|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Turn Undead",
+    "string": "Expulsar no muertos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeDLC1VampiresBane",
+    "form_id": "040008AD|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Vampire's Bane",
+    "string": "Perdición del vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeGrandHealing",
+    "form_id": "040008AE|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Grand Healing",
+    "string": "Gran curación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeRepelUndead",
+    "form_id": "040008AF|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Repel Undead",
+    "string": "Rechazar no muerto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeTurnGreaterUndead",
+    "form_id": "040008B0|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Turn Greater Undead",
+    "string": "Expulsar no muertos superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeOakflesh",
+    "form_id": "040008B1|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Oakflesh",
+    "string": "Piel robliza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeStoneflesh",
+    "form_id": "040008B2|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Stoneflesh",
+    "string": "Piel pétrea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeIronflesh",
+    "form_id": "040008B3|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Ironflesh",
+    "string": "Piel férrea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeEbonyflesh",
+    "form_id": "040008B4|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Ebonyflesh",
+    "string": "Piel de ébano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SpellTomeParalyze",
+    "form_id": "040008B5|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Paralyze",
+    "string": "Paralizar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_UtilityCandlelight",
+    "form_id": "04000952|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Can you light the way for us?",
+    "string": "¿Puedes iluminar el camino para nosotros?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000955|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "You don't need to light the way anymore.",
+    "string": "Ya no necesitas iluminar el camino.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_TalkNevermind",
+    "form_id": "0400095B|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Never mind.",
+    "string": "No importa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_Jzargo_SettingsProtectionToggle",
+    "form_id": "0400095D|snr_jzargo.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You're too important to me.",
+    "string": "Eres demasiado importante para mí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400095F|snr_jzargo.esp",
+    "index": 1,
+    "type": "INFO RNAM",
+    "original": "Whatever happens, it's been an honor.",
+    "string": "Pase lo que pase, ha sido un honor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoStealth",
+    "form_id": "04000957|snr_jzargo.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Stealth",
+    "string": "Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoEfficientCasting",
+    "form_id": "04000958|snr_jzargo.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Efficient Casting",
+    "string": "Lanzamiento Eficiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SNR_JzargoRecovery",
+    "form_id": "04000960|snr_jzargo.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Recovery",
+    "string": "Recuperación",
+    "status": "TranslationComplete"
+  }
+]

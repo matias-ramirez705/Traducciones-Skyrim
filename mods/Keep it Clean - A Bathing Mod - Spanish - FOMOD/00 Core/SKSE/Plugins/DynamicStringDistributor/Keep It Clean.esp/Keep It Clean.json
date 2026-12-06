@@ -1,0 +1,3323 @@
+[
+  {
+    "editor_id": "AARiftPoolEffect",
+    "form_id": "05025141|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "RiftPoolEffect",
+    "string": "RiftPoolEffect",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchResistDisease",
+    "form_id": "0505B831|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Disease",
+    "string": "Resistencia a la enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchResistDisease",
+    "form_id": "0505B831|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% resistant to disease.",
+    "string": "<mag>% de resistencia a la enfermedad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifyStaminaRate",
+    "form_id": "0505B832|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Regenerate Stamina",
+    "string": "Regenerar aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifyStaminaRate",
+    "form_id": "0505B832|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Stamina regenerates <mag>% faster.",
+    "string": "El aguante se regenera un <mag>% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifyHealRate",
+    "form_id": "0505B833|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Regenerate Health",
+    "string": "Regenerar salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifyHealRate",
+    "form_id": "0505B833|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Health regenerates <mag>% faster.",
+    "string": "La salud se regenera un <mag>% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathFailMGEF",
+    "form_id": "050BB82A|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathFailMGEF",
+    "form_id": "050BB82A|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You try to wash yourself without success",
+    "string": "Intentas lavarte sin éxito",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainSoapSuccessMGEF",
+    "form_id": "050CD0EC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a Bath",
+    "string": "Éxito al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainSoapSuccessMGEF",
+    "form_id": "050CD0EC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap with a neutral scent. Slightly raises your sneak ability by masking your scent.",
+    "string": "Jabón con aroma neutro. Aumenta ligeramente tu sigilo al ocultar tu olor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainSoapSuccessMGEF",
+    "form_id": "050CD0F2|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a Bath Blue Mountain",
+    "string": "Éxito al bañarte Montaña Azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainSoapSuccessMGEF",
+    "form_id": "050CD0F2|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap scented with Blue Mountain Flowers. Slightly increases health regeneration.",
+    "string": "Jabón con aroma a Flores de Montaña Azul. Aumenta ligeramente la regeneración de salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerSoapSuccessMGEF",
+    "form_id": "050CD0F7|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a Bath Red Mountain",
+    "string": "Éxito al bañarte Montaña Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerSoapSuccessMGEF",
+    "form_id": "050CD0F7|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap scented with Red Mountain Flowers. Slightly increases magika regeneration.",
+    "string": "Jabón con aroma a Flores de Montaña Roja. Aumenta ligeramente la regeneración de magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainSoapFailMGEF",
+    "form_id": "050CD0FA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainSoapFailMGEF",
+    "form_id": "050CD0FB|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerSoapFailMGEF",
+    "form_id": "050CD0FC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerSoapFailMGEF",
+    "form_id": "050CD101|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerSoapSuccessMGEF",
+    "form_id": "050CD102|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a Bath Purple Mountain",
+    "string": "Éxito al bañarte Montaña Púrpura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerSoapSuccessMGEF",
+    "form_id": "050CD102|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap scented with Purple Mountain Flowers. Slightly increases stamina regeneration.",
+    "string": "Jabón con aroma a Flores de Montaña Púrpura. Aumenta ligeramente la regeneración de resistencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerSoapSuccessMGEF",
+    "form_id": "050CD107|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a Bath Superior Mountain",
+    "string": "Éxito al bañarte Montaña Superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerSoapSuccessMGEF",
+    "form_id": "050CD107|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap scented with Mountain Flowers. Slightly increases health, magicka and stamina regeneration.",
+    "string": "Jabón con aroma a Flores de Montaña. Aumenta ligeramente la regeneración de salud, magia y resistencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerSoapFailMGEF",
+    "form_id": "050CFFD3|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifyMagickaRate",
+    "form_id": "050D8C30|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Regenerate Magicka",
+    "string": "Regenerar magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifyMagickaRate",
+    "form_id": "050D8C30|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka regenerates <mag>% faster.",
+    "string": "Magia regenera <mag>% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifySneak",
+    "form_id": "050D8C31|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Sneak",
+    "string": "Reforzar discreción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifySneak",
+    "form_id": "050D8C31|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% harder to detect.",
+    "string": "<mag>% más difícil de detectar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageResistDisease",
+    "form_id": "050DBAFE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Resist Disease",
+    "string": "Resistencia dañada a enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageResistDisease",
+    "form_id": "050DBAFE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% less resistant to disease.",
+    "string": "<mag>% menos resistencia a enfermedad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDirtyMonitorEffect",
+    "form_id": "050DE9C8|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Keep It Clean Dirty Monitor",
+    "string": "Keep It Clean Monitor de suciedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDirtyMonitorEffect",
+    "form_id": "050DE9C8|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dirty monitor",
+    "string": "Monitor de suciedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifySpeechcraft",
+    "form_id": "050FBDB0|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Speechcraft",
+    "string": "Reforzar elocuencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifySpeechcraft",
+    "form_id": "050FBDB0|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Speechcraft is <mag>% better.",
+    "string": "La elocuencia mejora en un <mag>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBbathDispelAllMGEF",
+    "form_id": "050FBDB3|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dispell all",
+    "string": "Disipar todo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBbathDispelAllMGEF",
+    "form_id": "050FBDB3|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dispel all spell bound to clean state",
+    "string": "Disipa todos los hechizos vinculados al estado limpio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageSpeechCraftLookDirty",
+    "form_id": "050FBDB6|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Decrease Speechcraft",
+    "string": "Disminuir Elocuencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageSpeechCraftLookDirty",
+    "form_id": "050FBDB6|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Speechcraft is <mag>% lower.",
+    "string": "La elocuencia es <mag>% menor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageSneak",
+    "form_id": "050FBDB7|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Sneak",
+    "string": "Daño al sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageSneak",
+    "form_id": "050FBDB7|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% less to sneaking",
+    "string": "<mag>% menos al sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNotSoDirtyMGEF",
+    "form_id": "050FBDBA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Not Dirty",
+    "string": "No sucio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNotSoDirtyMGEF",
+    "form_id": "050FBDBA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dirt is coming back - will need to wash soon.",
+    "string": "La suciedad está regresando - necesitarás lavarte pronto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderSoapSuccessMGEF",
+    "form_id": "0510D674|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a Bath Lavender",
+    "string": "Éxito al bañarte Lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderSoapSuccessMGEF",
+    "form_id": "0510D674|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap scented with Lavender. Slightly increases your magic resistance and your speechcraft.",
+    "string": "Jabón con aroma a Lavanda. Aumenta ligeramente tu resistencia mágica y tu elocuencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderSoapFailMGEF",
+    "form_id": "0510D675|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchResistMagic",
+    "form_id": "0510D678|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Magic",
+    "string": "Resistir magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchResistMagic",
+    "form_id": "0510D678|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% resistant to magic.",
+    "string": "<mag>% de resistencia a la magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueSoapFailMGEF",
+    "form_id": "0510D67D|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fail to take a Bath",
+    "string": "Fallar al bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueSoapSuccessMGEF",
+    "form_id": "0510D67E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to take a bath Dragon's Tongue",
+    "string": "Éxito al bañarte Lengua de Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueSoapSuccessMGEF",
+    "form_id": "0510D67E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Soap scented with Dragon's Tongue Flowers. Slightly increases your fire resistance and your speechcraft.",
+    "string": "Jabón con aroma a Flores de Lengua de Dragón. Aumenta ligeramente tu resistencia al fuego y tu elocuencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchResistFire",
+    "form_id": "0510D67F|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Fire",
+    "string": "Resistencia al fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchResistFire",
+    "form_id": "0510D67F|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<mag>% resistant to Fire.",
+    "string": "<mag>% de resistencia al Fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainWashWaterMGEF",
+    "form_id": "05110550|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with Blue Mountain wash water",
+    "string": "Éxito al refrescarte con agua de lavado Montaña Azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainWashWaterMGEF",
+    "form_id": "05110550|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash water scented with Blue Mountain Flowers. Slightly increases health regeneration.",
+    "string": "Agua de lavado con aroma a Flores de Montaña Azul. Aumenta ligeramente la regeneración de salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueWashWaterMGEF",
+    "form_id": "0511341E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with DragonsTongue wash water",
+    "string": "Éxito al refrescarte con agua de lavado Lengua de Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueWashWaterMGEF",
+    "form_id": "0511341E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash water scented with Dragon's Tongue Flowers. Slightly increases your fire resistance and your speechcraft.",
+    "string": "Agua de lavado con aroma a Flores de Lengua de Dragón. Aumenta ligeramente tu resistencia al fuego y tu elocuencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderWashWaterMGEF",
+    "form_id": "05113426|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with Lavender wash water",
+    "string": "Éxito al refrescarte con agua de lavado Lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderWashWaterMGEF",
+    "form_id": "05113426|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash Water scented with Lavender. Slightly increases your magic resistance and your speechcraft.",
+    "string": "Agua de lavado con aroma a Lavanda. Aumenta ligeramente tu resistencia mágica y tu elocuencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainWashWaterMGEF",
+    "form_id": "0511342B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with basic wash water",
+    "string": "Éxito al refrescarte con agua de lavado básica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainWashWaterMGEF",
+    "form_id": "0511342B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash Water with a neutral scent. Slightly raises your sneak ability by masking your scent.",
+    "string": "Agua de lavado con aroma neutro. Aumenta ligeramente tu sigilo al ocultar tu olor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerWashWaterMGEF",
+    "form_id": "0511342E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with Purple Mountain Flower wash water",
+    "string": "Éxito al refrescarte con agua de lavado Flor Montaña Púrpura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerWashWaterMGEF",
+    "form_id": "0511342E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash Water scented with Purple Mountain Flowers. Slightly increases stamina regeneration.",
+    "string": "Agua de lavado con aroma a Flores de Montaña Púrpura. Aumenta ligeramente la regeneración de resistencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerWashWaterMGEF",
+    "form_id": "05113431|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with Red Mountain Flower wash water",
+    "string": "Éxito al refrescarte con agua de lavado Flor Montaña Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerWashWaterMGEF",
+    "form_id": "05113431|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash Water scented with Red Mountain Flowers. Slightly increases magika regeneration.",
+    "string": "Agua de lavado con aroma a Flores de Montaña Roja. Aumenta ligeramente la regeneración de magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerWashWaterMGEF",
+    "form_id": "05113438|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Success to refresh yourself with Superior Mountain Flowers wash water",
+    "string": "Éxito al refrescarte con agua de lavado Flores Montaña Superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerWashWaterMGEF",
+    "form_id": "05113438|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Wash Water scented with Mountain Flowers. Slightly increases health, magicka and stamina regeneration.",
+    "string": "Agua de lavado con aroma a Flores de Montaña. Aumenta ligeramente la regeneración de salud, magia y resistencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCleanRelaxSkillEffect",
+    "form_id": "0511EF71|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Well Relaxed",
+    "string": "Bien relajado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCleanRelaxSkillEffect",
+    "form_id": "0511EF71|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your disease resistance, your speechcraft and your learning skill are increased.",
+    "string": "Tu resistencia a enfermedades, tu elocuencia y tu habilidad de aprendizaje están aumentadas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCFGMenuEFFECT",
+    "form_id": "051336FC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Keep It Clean Configuration menu",
+    "string": "Keep It Clean menú de configuración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageSpeechCraftLookVeryDirty",
+    "form_id": "051564EE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Decrease Speechcraft",
+    "string": "Disminuir Elocuencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchDamageSpeechCraftLookVeryDirty",
+    "form_id": "051564EE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Speechcraft is <mag>% lower.",
+    "string": "La elocuencia es <mag>% menor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHSoapyEffectAnimated",
+    "form_id": "051606F1|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Get Soapy",
+    "string": "Enjabónate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHSoapyEffectAnimated",
+    "form_id": "051606F1|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Speechcraft is <mag>% lower.",
+    "string": "La elocuencia es <mag>% menor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHSoapyEffect",
+    "form_id": "051A7500|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Get Soapy",
+    "string": "Enjabónate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHSoapyEffect",
+    "form_id": "051A7500|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Speechcraft is <mag>% lower.",
+    "string": "La elocuencia es <mag>% menor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBanneredMareMGEF",
+    "form_id": "0520C919|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBanneredMareMGEF",
+    "form_id": "0520C919|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBeeAndBardMGEF",
+    "form_id": "05225E33|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBeeAndBardMGEF",
+    "form_id": "05225E33|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBraidwoodMGEF",
+    "form_id": "05225E34|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBraidwoodMGEF",
+    "form_id": "05225E34|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedCandleHearthMGEF",
+    "form_id": "05225E39|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedCandleHearthMGEF",
+    "form_id": "05225E39|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedRetchingnetchMGEF",
+    "form_id": "05225E3C|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedRetchingnetchMGEF",
+    "form_id": "05225E3C|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSVGreatHallMGEF",
+    "form_id": "05225E3F|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSVGreatHallMGEF",
+    "form_id": "05225E3F|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedThirskMeadHallMGEF",
+    "form_id": "05225E42|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedThirskMeadHallMGEF",
+    "form_id": "05225E42|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedDeadMansDrinkMGEF",
+    "form_id": "05225E43|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedDeadMansDrinkMGEF",
+    "form_id": "05225E43|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFourShieldsMGEF",
+    "form_id": "05225E48|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFourShieldsMGEF",
+    "form_id": "05225E48|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrostFruitMGEF",
+    "form_id": "05225E4B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrostFruitMGEF",
+    "form_id": "05225E4B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrozenHearthMGEF",
+    "form_id": "05225E4E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrozenHearthMGEF",
+    "form_id": "05225E4E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedMoorSideMGEF",
+    "form_id": "05225E51|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedMoorSideMGEF",
+    "form_id": "05225E51|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNewGnisisMGEF",
+    "form_id": "05225E54|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNewGnisisMGEF",
+    "form_id": "05225E54|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNightgateMGEF",
+    "form_id": "05225E57|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNightgateMGEF",
+    "form_id": "05225E57|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedOldHroldanMGEF",
+    "form_id": "05225E5A|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedOldHroldanMGEF",
+    "form_id": "05225E5A|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSilverBloodMGEF",
+    "form_id": "05225E5D|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSilverBloodMGEF",
+    "form_id": "05225E5D|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSleepingGiantMGEF",
+    "form_id": "0522AF60|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSleepingGiantMGEF",
+    "form_id": "0522AF60|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWinkingSkeeverMGEF",
+    "form_id": "0522AF63|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWinkingSkeeverMGEF",
+    "form_id": "0522AF63|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedVilemyrMGEF",
+    "form_id": "0522AF66|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedVilemyrMGEF",
+    "form_id": "0522AF66|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWindpeakMGEF",
+    "form_id": "0522AF69|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bath Access Granted",
+    "string": "Acceso al baño concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWindpeakMGEF",
+    "form_id": "0522AF69|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifySpeechcraftClean",
+    "form_id": "0524957F|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Speechcraft",
+    "string": "Reforzar elocuencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBAlchFortifySpeechcraftClean",
+    "form_id": "0524957F|Keep It Clean.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Speechcraft is <mag>% better.",
+    "string": "La elocuencia mejora en un <mag>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFourShieldsSpell",
+    "form_id": "05225E46|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFourShieldsSpell",
+    "form_id": "05225E46|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainSoapEffect",
+    "form_id": "050CD0F3|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Blue Mountain Flower",
+    "string": "Jabón - Flor Montaña Azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrostFruitSpell",
+    "form_id": "05225E49|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrostFruitSpell",
+    "form_id": "05225E49|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSoapAnimationSpell",
+    "form_id": "051606EF|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap Effect",
+    "string": "Efecto de jabón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSoapAnimationSpell",
+    "form_id": "051606EF|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You are soapy !",
+    "string": "Estás enjabonado !",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrozenHearthSpell",
+    "form_id": "05225E4C|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedFrozenHearthSpell",
+    "form_id": "05225E4C|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainSoapEffect",
+    "form_id": "050CD0ED|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Plain",
+    "string": "Jabón - Básico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedMoorSideSpell",
+    "form_id": "05225E4F|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedMoorSideSpell",
+    "form_id": "05225E4F|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AARiftPoolSpell",
+    "form_id": "05025142|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "RiftPoolSpell",
+    "string": "RiftPoolSpell",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNewGnisisSpell",
+    "form_id": "05225E52|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNewGnisisSpell",
+    "form_id": "05225E52|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgMenuPower",
+    "form_id": "051336FB|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Keep It Clean Configuration Menu",
+    "string": "Keep It Clean menú de configuración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNightgateSpell",
+    "form_id": "05225E55|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedNightgateSpell",
+    "form_id": "05225E55|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCleanRelaxSpell",
+    "form_id": "0511C0A3|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Clean & relaxed",
+    "string": "Limpio y relajado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedOldHroldanSpell",
+    "form_id": "05225E58|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedOldHroldanSpell",
+    "form_id": "05225E58|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerWashWaterEffect",
+    "form_id": "05113436|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Superior Mountain Flower Soap",
+    "string": "Agua de lavado - Jabón Flor Montaña Superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSilverBloodSpell",
+    "form_id": "05225E5B|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSilverBloodSpell",
+    "form_id": "05225E5B|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerWashWaterEffect",
+    "form_id": "05113432|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Red Mountain Flower Soap",
+    "string": "Agua de lavado - Jabón Flor Montaña Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerWashWaterEffect",
+    "form_id": "0511342F|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Purple Mountain Flower Soap",
+    "string": "Agua de lavado - Jabón Flor Montaña Púrpura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainWashWaterEffect",
+    "form_id": "05113429|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Plain",
+    "string": "Agua de lavado - Básico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedThirskMeadHallSpell",
+    "form_id": "05225E40|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedThirskMeadHallSpell",
+    "form_id": "05225E40|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderWashWaterEffect",
+    "form_id": "05113423|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Lavender Flower",
+    "string": "Agua de lavado - Flor Lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSVGreatHallSpell",
+    "form_id": "05225E3D|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSVGreatHallSpell",
+    "form_id": "05225E3D|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueWashWaterEffect",
+    "form_id": "0511341F|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Dragon's Tongue",
+    "string": "Agua de lavado - Lengua de Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedRetchingNetchSpell",
+    "form_id": "05225E3A|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedRetchingNetchSpell",
+    "form_id": "05225E3A|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainWashWaterEffect",
+    "form_id": "05110551|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wash Water - Blue Mountain Flower",
+    "string": "Agua de lavado - Flor Montaña Azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedCandleHearthSpell",
+    "form_id": "05225E37|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedCandleHearthSpell",
+    "form_id": "05225E37|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBraidwoodSpell",
+    "form_id": "05225E35|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBraidwoodSpell",
+    "form_id": "05225E35|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCleanWashSpell",
+    "form_id": "0511054D|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Refreshed",
+    "string": "Refrescado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDirtySpell",
+    "form_id": "0516F9F3|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Dirty - need to wash!",
+    "string": "Sucio - necesitas lavarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBeeAndBardSpell",
+    "form_id": "05225E31|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBeeAndBardSpell",
+    "form_id": "05225E31|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedDeadMansDrinkSpell",
+    "form_id": "05225E44|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedDeadMansDrinkSpell",
+    "form_id": "05225E44|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerSoapEffect",
+    "form_id": "050CD103|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Purple Mountain Flower",
+    "string": "Jabón - Flor Montaña Púrpura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWinkingSkeeverSpell",
+    "form_id": "0522AF61|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWinkingSkeeverSpell",
+    "form_id": "0522AF61|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSoapNoAnimationSpell",
+    "form_id": "051A7501|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap Effect",
+    "string": "Efecto de jabón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSoapNoAnimationSpell",
+    "form_id": "051A7501|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "You are soapy !",
+    "string": "Estás enjabonado !",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedVilemyrSpell",
+    "form_id": "0522AF64|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedVilemyrSpell",
+    "form_id": "0522AF64|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerSoapEffect",
+    "form_id": "050CD0F8|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Red Mountain Flower",
+    "string": "Jabón - Flor Montaña Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWindpeakSpell",
+    "form_id": "0522AF67|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedWindpeakSpell",
+    "form_id": "0522AF67|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerSoapEffect",
+    "form_id": "050CD105|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Superior Mountain Flower",
+    "string": "Jabón - Flor Montaña Superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSleepingGiantSpell",
+    "form_id": "0522AF5E|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedSleepingGiantSpell",
+    "form_id": "0522AF5E|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDirtyMonitorSpell",
+    "form_id": "050DBAFC|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Keep It Clean Dirty Monitor",
+    "string": "Keep It Clean Monitor de suciedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNotSoDirtySpell",
+    "form_id": "050F6018|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "No longer fresh & clean",
+    "string": "Ya no estás fresco y limpio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCleanSpell",
+    "form_id": "050FBDB1|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Clean",
+    "string": "Limpio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDispellAllSpell",
+    "form_id": "050FBDB4|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Begin to bathe",
+    "string": "Comienza a bañarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathVeryDirtySpell",
+    "form_id": "050FBDB8|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Very dirty - need to wash!",
+    "string": "Muy sucio - necesitas lavarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderSoapEffect",
+    "form_id": "0510D676|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Lavender",
+    "string": "Jabón - Lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueSoapEffect",
+    "form_id": "0510D67B|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soap - Dragon's Tongue",
+    "string": "Jabón - Lengua de Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBanneredMareSpell",
+    "form_id": "0520C917|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Access Granted to the Bath",
+    "string": "Acceso concedido al baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathAccessGrantedBanneredMareSpell",
+    "form_id": "0520C917|Keep It Clean.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Access Granted",
+    "string": "Acceso concedido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator_Fancy03",
+    "form_id": "05036511|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket - Dovahkiin",
+    "string": "Cesta de baño - Dovahkiin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator_Fancy04",
+    "form_id": "05036512|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket - Dovahbear",
+    "string": "Cesta de baño - Dovahbear",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxLarge",
+    "form_id": "050493A5|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Building Instructions",
+    "string": "Instrucciones de construcción de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxLarge",
+    "form_id": "050493A5|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Pick Up",
+    "string": "Recoger",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_TrapdoorActivator",
+    "form_id": "050493A7|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_TrapdoorActivator",
+    "form_id": "050493A7|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Open",
+    "string": "Abrir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBWashbasketActivator",
+    "form_id": "0506A23C|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Washbasket",
+    "string": "Cesto de ropa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_UndressActivatorPC",
+    "form_id": "050754CB|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Clothes and armor basket",
+    "string": "Cesta de ropa y armadura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_UndressActivatorPC",
+    "form_id": "050754CB|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Use",
+    "string": "Usar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator_Multi",
+    "form_id": "05033619|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket - Towels and Soaps",
+    "string": "Cesta de baño - Toallas y jabones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator",
+    "form_id": "05027AE8|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket",
+    "string": "Cesta de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator",
+    "form_id": "05027AE8|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Use",
+    "string": "Usar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AARiftPoolActivator",
+    "form_id": "05025143|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "RiftPoolActivator",
+    "string": "RiftPoolActivator",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBUndressBasketPortableActivator_",
+    "form_id": "05121E3F|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Clothes Basket",
+    "string": "Cesta de ropa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBUndressBasketPortableActivator_",
+    "form_id": "05121E3F|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI RNAM",
+    "original": "Use",
+    "string": "Usar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator_Multi02",
+    "form_id": "0503650E|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket - Basic Soaps",
+    "string": "Cesta de baño - Jabones básicos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator_Fancy01",
+    "form_id": "0503650F|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket - DovahSpa Tray",
+    "string": "Cesta de baño - Bandeja DovahSpa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableActivator_Fancy02",
+    "form_id": "05036510|Keep It Clean.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Bath Basket - Royal Dragon",
+    "string": "Cesta de baño - Dragón Real",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathMerchantSoap",
+    "form_id": "05086DB2|Keep It Clean.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSoapContainer",
+    "form_id": "050957E9|Keep It Clean.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Washbasket",
+    "string": "Cesto de ropa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerchantWhiterunBelethorsGoodsChest",
+    "form_id": "0009CAF8|Skyrim.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerchantDushnikhYalBlacksmithChest",
+    "form_id": "0009E128|Skyrim.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerchantMorKhazgurBlacksmithChest",
+    "form_id": "0009E46D|Skyrim.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerchantWindhelmRevynSadriChest",
+    "form_id": "000A3F10|Skyrim.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerchantSolitudeBitsAndPieces",
+    "form_id": "000A6C06|Skyrim.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TreasDwarvenChestLargeEMPTYNor",
+    "form_id": "050019ED|Keep It Clean.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Dresser",
+    "string": "Tocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Cupboard01b",
+    "form_id": "05001FCE|Keep It Clean.esp",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Dresser",
+    "string": "Tocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket13",
+    "form_id": "0507E12B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Twain Dragon",
+    "string": "Dragón doble",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket06",
+    "form_id": "0507E129|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Dragon Head",
+    "string": "Cabeza de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket11",
+    "form_id": "0507E128|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Twain Dragon Alliance",
+    "string": "Alianza Dragón doble",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket19Red",
+    "form_id": "0506F736|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Fiery Sun",
+    "string": "Sol ardiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket16",
+    "form_id": "0506F730|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Warrior on Horseback",
+    "string": "Guerrero a caballo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket26",
+    "form_id": "0506F72E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Carved Pyramid",
+    "string": "Pirámide tallada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket27Light",
+    "form_id": "0506F729|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Little Dragon",
+    "string": "Pequeño dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket02var",
+    "form_id": "0506F728|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Twain Dragon",
+    "string": "Dragón doble",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket30",
+    "form_id": "0506F725|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Snake's Nest",
+    "string": "Nido de serpiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket28Var",
+    "form_id": "0506F71A|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Twain Dragon",
+    "string": "Dragón doble",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket19",
+    "form_id": "0506F716|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Fiery Sun",
+    "string": "Sol ardiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BathKit04",
+    "form_id": "05055111|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "How to Build a Bath - Redguard",
+    "string": "Cómo construir un baño - Redguardia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket21",
+    "form_id": "0506F6DB|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Plexus",
+    "string": "Plexo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket14Light",
+    "form_id": "0506F6F2|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Hoop",
+    "string": "Aro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket12",
+    "form_id": "0506F6F8|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Plexus",
+    "string": "Plexo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket12Burl",
+    "form_id": "0506F6FB|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Plexus",
+    "string": "Plexo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket02Light",
+    "form_id": "0506F700|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Twain Dragon",
+    "string": "Dragón doble",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket18Light",
+    "form_id": "0506F714|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Floret",
+    "string": "Florete",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BathKit00",
+    "form_id": "050493AB|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "How to Build a Bath - Noble",
+    "string": "Cómo construir un baño - Noble",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableMisc",
+    "form_id": "05055A99|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket",
+    "string": "Cesta de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket04Light",
+    "form_id": "0506F6CD|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Plexus in a Circle",
+    "string": "Plexo en un círculo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket25Rough",
+    "form_id": "0506F6DA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Plexus in a Circle",
+    "string": "Plexo en un círculo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket15Var",
+    "form_id": "0506F6CF|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "WallBasket 15 Multicoloured",
+    "string": "Cesta de pared 15 multicolor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BathKit03",
+    "form_id": "050493AE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "How to Build a Bath - Dunmer",
+    "string": "Cómo construir un baño - Dunmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BathKit02",
+    "form_id": "050493AD|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "How to Build a Bath - Orc",
+    "string": "Cómo construir un baño - Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BathKit01",
+    "form_id": "050493AC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "How to Build a Bath - Nord",
+    "string": "Cómo construir un baño - Nord",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableFancy04",
+    "form_id": "05036518|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket - Dovahbear",
+    "string": "Cesta de baño - Dovahbear",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableFancy03",
+    "form_id": "05036517|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket - Dovahkiin",
+    "string": "Cesta de baño - Dovahkiin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableFancy02",
+    "form_id": "05036516|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket - Royal Dragon",
+    "string": "Cesta de baño - Dragón Real",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableFancy01",
+    "form_id": "05036515|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket - DovahSpa Tray",
+    "string": "Cesta de baño - Bandeja DovahSpa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableMulti02",
+    "form_id": "05036514|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket - Basic Soaps",
+    "string": "Cesta de baño - Jabones básicos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBasketPortableMulti01",
+    "form_id": "05036513|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bath Basket - Towels and Soaps",
+    "string": "Cesta de baño - Toallas y jabones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBUndressBasketPortableMisc_",
+    "form_id": "05121E40|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Clothes Basket",
+    "string": "Cesta de ropa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBmnWallBasket25Red",
+    "form_id": "05083ED7|Keep It Clean.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Plexus in Circle",
+    "string": "Plexo en círculo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrientChair01F",
+    "form_id": "050550F6|Keep It Clean.esp",
+    "index": 1,
+    "type": "FURN FULL",
+    "original": "Chair",
+    "string": "Silla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSoapVendor",
+    "form_id": "050928D4|Keep It Clean.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Washbasket",
+    "string": "Cesto de ropa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHBanneredMareAccessKey",
+    "form_id": "05202715|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Bannered Mare Inn Bath",
+    "string": "Baño de la Posada de la Yegua Abanderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHBeeandBardAccessKey",
+    "form_id": "05225E1C|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Bee and Barb Inn Bath",
+    "string": "Baño de La abeja y el dardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHBraidwoodAccessKey",
+    "form_id": "05225E1D|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Braidwood Inn Bath",
+    "string": "Baño de la posada El bosque trenzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHCandleHearthAccessKey",
+    "form_id": "05225E1E|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Candle Hearth Hall Bath",
+    "string": "Baño del Salón El calor de la vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHRetchingNetchAccessKey",
+    "form_id": "05225E1F|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Retching Netch Bath",
+    "string": "Baño del Netch de las Arcadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHGreatHallAccessKey",
+    "form_id": "05225E20|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Skaal Great Hall Bath",
+    "string": "Baño del gran salón skaal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHThirskMeadHallAccessKey",
+    "form_id": "05225E21|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Thirsk Mead Hall Bath",
+    "string": "Baño del salón del aguamiel de Thirsk",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHDeadMansDrinkAccessKey",
+    "form_id": "05225E22|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Dead Man's Drink Bath",
+    "string": "Baño del Trago del finado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHFourShieldsTavernAccessKey",
+    "form_id": "05225E23|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Four Shields Tavern Bath",
+    "string": "Baño de la taberna Los cuatro escudos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHFrostFruitAccessKey",
+    "form_id": "05225E24|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Frostfruit Inn Bath",
+    "string": "Baño de la posada La fruta gélida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHFrozenHearthAccessKey",
+    "form_id": "05225E25|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "The Frozen Hearth Bath",
+    "string": "Baño del hogar helado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHMoorsideAccessKey",
+    "form_id": "05225E26|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Moorside Inn Bath",
+    "string": "Baño de la posada El brezal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHNewGnisisCornerclubAccessKey",
+    "form_id": "05225E27|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Gnisis Cornerclub Bath",
+    "string": "Baño del Garito de la esquina de Nueva Gnisis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHNightgateAccessKey",
+    "form_id": "05225E28|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Nightgate Inn Bath",
+    "string": "Baño de la posada El portal nocturno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBbathOldHroldanInnAccessKey",
+    "form_id": "05225E29|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Old Hroldan Inn Bath",
+    "string": "Baño de la posada Viejo Hroldan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHSilverBloodInnAccessKey",
+    "form_id": "05225E2A|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Silver-Blood Inn Bath",
+    "string": "Baño de la posada de Sangre Argéntea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHSleepingGiantInnAccessKey",
+    "form_id": "05225E2B|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Sleeping Giant Inn Bath",
+    "string": "Baño de la posada El gigante dormido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHTheWinkingSkeeverAccessKey",
+    "form_id": "05225E2C|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "The Winking Skeever Bath",
+    "string": "Baño del skeever travieso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHIvarsteadVilemyrInnAccessKey",
+    "form_id": "05225E2D|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Vilemyr Inn Bath",
+    "string": "Baño de la posada de Vilemyr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHDawnstarWindpeakInnAccessKey",
+    "form_id": "05225E2E|Keep It Clean.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Windpeak Inn Bath",
+    "string": "Baño de la posada El pico ventoso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainFlowerWashWater",
+    "form_id": "05110549|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - Blue Mountain Soap",
+    "string": "Agua de lavado - Jabón Montaña Azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainWashWater",
+    "form_id": "05113427|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - Plain Soap",
+    "string": "Agua de lavado - Jabón básico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerWashWater",
+    "form_id": "0511342C|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - Purple Mountain Flower Soap",
+    "string": "Agua de lavado - Jabón Flor Montaña Púrpura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerWashWater",
+    "form_id": "05113434|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - Red Mountain Flower Soap",
+    "string": "Agua de lavado - Jabón Flor Montaña Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerWashWater",
+    "form_id": "05113439|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - Superior Mountain Flower Soap",
+    "string": "Agua de lavado - Jabón Flor Montaña Superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPlainSoap",
+    "form_id": "050C15C0|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Plain",
+    "string": "Jabón - Básico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathPurpleMountainFlowerSoap",
+    "form_id": "050CD0FE|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Purple Mountain Flower",
+    "string": "Jabón - Flor Montaña Púrpura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRedMountainFlowerSoap",
+    "form_id": "050CD0F5|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Red Mountain Flower",
+    "string": "Jabón - Flor Montaña Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBlueMountainFlowerSoap",
+    "form_id": "050CD0F0|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Blue Mountain",
+    "string": "Jabón - Montaña Azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderSoap",
+    "form_id": "0510D672|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Lavender",
+    "string": "Jabón - Lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuperiorMountainFlowerSoap",
+    "form_id": "050CFFD1|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Superior Mountain Flower",
+    "string": "Jabón - Flor Montaña Superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueSoap",
+    "form_id": "0510D679|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Soap - Dragon's Tongue",
+    "string": "Jabón - Lengua de Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDragonsTongueWashWater",
+    "form_id": "0511341C|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - DragonsTongue Soap",
+    "string": "Agua de lavado - Jabón Lengua de Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathLavenderWashWater",
+    "form_id": "05113421|Keep It Clean.esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Wash Water - Lavender Soap",
+    "string": "Agua de lavado - Jabón Lavanda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathVilemyr",
+    "form_id": "05001F40|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathFrostfruit",
+    "form_id": "0500203A|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBYOBNord",
+    "form_id": "0504C356|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room - Rustic Nord",
+    "string": "Sala de baño - Nord rústico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RiverwoodSleepingGiantInn",
+    "form_id": "000133C6|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Sleeping Giant Inn",
+    "string": "Posada El gigante dormido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DawnstarWindpeakInn",
+    "form_id": "00013A7F|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Windpeak Inn",
+    "string": "Posada El pico ventoso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathWindpeak",
+    "form_id": "05001EF1|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmNewGnisisCornerclub",
+    "form_id": "0001677F|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "New Gnisis Cornerclub",
+    "string": "Garito de la esquina de Nueva Gnisis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmCandlehearthHall",
+    "form_id": "00016789|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Candlehearth Hall",
+    "string": "Salón El calor de la vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RiftenBeeandBarb",
+    "form_id": "00016BDF|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Bee and Barb",
+    "string": "La abeja y el dardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathCandlehearth",
+    "form_id": "05001A7D|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathNightgate",
+    "form_id": "05001CEA|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathSilverBloodInn",
+    "form_id": "0500192A|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OldHroldanInn",
+    "form_id": "000138BE|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Old Hroldan Inn",
+    "string": "Posada Viejo Hroldan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WinterholdTheFrozenHearth",
+    "form_id": "00013814|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Frozen Hearth",
+    "string": "El hogar helado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathSolitude",
+    "form_id": "0500BE3F|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBYOBFancy",
+    "form_id": "0504C2C3|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room - Fancy",
+    "string": "Sala de baño - Elegante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathDeadMans",
+    "form_id": "05001B79|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathBeeandBarb",
+    "form_id": "05001DC8|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathBraidwood",
+    "form_id": "050019F4|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathBanneredMare",
+    "form_id": "05001EAE|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathFrozenHearth",
+    "form_id": "05001FE4|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathDBSkaal",
+    "form_id": "05006058|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RoriksteadFrostfruitInn",
+    "form_id": "00013870|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Frostfruit Inn",
+    "string": "Posada La fruta gélida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRTheRetchingNetch",
+    "form_id": "04017EC0|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Retching Netch",
+    "string": "Netch de las Arcadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MarkarthSilverBloodInn",
+    "form_id": "00016DFE|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Silver-Blood Inn",
+    "string": "Posada de Sangre Argéntea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathNewGnisis",
+    "form_id": "05001AF9|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KynesgroveBraidwoodInn",
+    "form_id": "00013907|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Braidwood Inn",
+    "string": "Posada El bosque trenzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathFourShields",
+    "form_id": "05001BF3|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunBanneredMare",
+    "form_id": "0001605E|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Bannered Mare",
+    "string": "La yegua abanderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightgateInnCellar",
+    "form_id": "00027552|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Nightgate Inn Cellar",
+    "string": "Bodega de la posada El portal nocturno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FalkreathDeadMansDrink",
+    "form_id": "0003A184|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dead Man's Drink",
+    "string": "El trago del finado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaSBSoapContainerCell",
+    "form_id": "05086DA4|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "SBSoapContainerCell",
+    "string": "SBSoapContainerCell",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBYOBDunmer",
+    "form_id": "0504C302|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room - Dunmer",
+    "string": "Sala de baño - Dunmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IvarsteadVilemyrInn",
+    "form_id": "00013A5C|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Vilemyr Inn",
+    "string": "Posada de Vilemyr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SolitudeWinkingSkeever",
+    "form_id": "00016A0E|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Winking Skeever",
+    "string": "El skeever travieso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathDBThirsk",
+    "form_id": "0500600A|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathMoorside",
+    "form_id": "05001C80|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBYOBRedguard",
+    "form_id": "050521DB|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room - Redguard",
+    "string": "Sala de baño - Redguardia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NightgateInn",
+    "form_id": "00013A5D|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Nightgate Inn",
+    "string": "Posada El portal nocturno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2ThirskMeadHallInterior01",
+    "form_id": "04016FEB|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Thirsk Mead Hall",
+    "string": "Salón del aguamiel de Thirsk",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathSleepingGiant",
+    "form_id": "05001E6B|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DragonBridgeFourShieldsTavern",
+    "form_id": "00013A7C|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Four Shields Tavern",
+    "string": "Taberna Los cuatro escudos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathOldHrodan",
+    "form_id": "05001D54|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBathDBRetching",
+    "form_id": "05005FD0|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room",
+    "string": "Cuarto de baño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MorthalMoorsideInn",
+    "form_id": "000138CE|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Moorside Inn",
+    "string": "Posada El brezal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2SVGreathall",
+    "form_id": "04018F4B|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Greathall",
+    "string": "Gran salón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaBYOBOrc",
+    "form_id": "0504C283|Keep It Clean.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Bathing Room - Orc",
+    "string": "Sala de baño - Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmWorld",
+    "form_id": "0001691D|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Windhelm",
+    "string": "Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBathutilitiesQuestBranch01Topic01",
+    "form_id": "05202712|Keep It Clean.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I need the access key for your private bath.  (<Global=SBbathAccessCost> gold)",
+    "string": "Necesito la llave de acceso para tu baño privado.  (<Global=SBbathAccessCost> oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHUpdate",
+    "form_id": "05183DFC|Keep It Clean.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Update Quest",
+    "string": "Actualizar misión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHQuestMCM",
+    "form_id": "05183DFA|Keep It Clean.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "MCM Quest menu",
+    "string": "Menú de misión MCM",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathBathutilitiesQuest",
+    "form_id": "05183DFB|Keep It Clean.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Add spell to player",
+    "string": "Agregar hechizo al jugador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHAliases",
+    "form_id": "051BB908|Keep It Clean.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Follower Support",
+    "string": "Soporte de seguidores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathRelaxedWellPerk",
+    "form_id": "0511EF6E|Keep It Clean.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Well Relaxed",
+    "string": "Bien relajado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ShowersInInnsLocation",
+    "form_id": "05003669|Keep It Clean.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Shower Room",
+    "string": "Sala de duchas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "050493AA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "What would you like to do?",
+    "string": "¿Qué te gustaría hacer?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "050493AA|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Drop Item",
+    "string": "Soltar objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "050493AA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Build Item",
+    "string": "Construir objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "050493AA|Keep It Clean.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxMenu",
+    "form_id": "0504F2A4|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Would you like to pick this up?",
+    "string": "Te gustaría recoger esto?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxMenu",
+    "form_id": "0504F2A4|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxMenu",
+    "form_id": "0504F2A4|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "No",
+    "string": "No",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathFailMESG",
+    "form_id": "050BB82B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You need water to wash yourself!",
+    "string": "Necesitas agua para lavarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuccessMESG",
+    "form_id": "050CD0EE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel clean and attractive",
+    "string": "Te sientes limpio y atractivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNotSoDirtyMESG",
+    "form_id": "050F314D|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You're no longer squeaky clean, but not quite dirty yet. The relaxing scent of soap is gone.",
+    "string": "Ya no estás completamente limpio, pero tampoco estás sucio aún. El aroma relajante del jabón ha desaparecido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathVeryDirtyMSEG",
+    "form_id": "050F314E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You stink! Sneaking becomes harder.\r\n ",
+    "string": "Apestas! El sigilo se vuelve más difícil.\r\n ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuccessWashMESG",
+    "form_id": "05113425|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel healthy, and your nice appearance makes you more persuasive.",
+    "string": "Te sientes saludable, y tu buena apariencia te hace más persuasivo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuccessRelaxedMESG",
+    "form_id": "05127BD4|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel clean, relaxed and attractive",
+    "string": "Te sientes limpio, relajado y atractivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Disabling water restriction for soap, make them only useable in bathroom.",
+    "string": "Desactivar restricción de agua para jabón, hacerlos utilizables solo en baño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Keep It Clean configuration menu",
+    "string": "Keep It Clean menú de configuración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Enable water restriction for soap",
+    "string": "Habilitar restricción de agua para jabón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Disable water restriction for soap",
+    "string": "Deshabilitar restricción de agua para jabón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Enable dirty debuff",
+    "string": "Habilitar penalización por suciedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Disable dirty debuff",
+    "string": "Deshabilitar penalización por suciedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathCfgmenu",
+    "form_id": "051336FA|Keep It Clean.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Reset mod",
+    "string": "Restablecer mod",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNoInnMESG",
+    "form_id": "05139490|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You need to be in a bathroom to wash yourself!",
+    "string": "Necesitas estar en un baño para lavarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDirtyMSEG",
+    "form_id": "0516F9F5|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You're dirty, bartering is harder.",
+    "string": "Estás sucio, comerciar es más difícil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusCleanMsg",
+    "form_id": "051981FC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel clean.",
+    "string": "Te sientes limpio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusNotSoDirtyMsg",
+    "form_id": "051981FD|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You don't feel squeaky clean anymore.",
+    "string": "Ya no te sientes completamente limpio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusDirtyMsg",
+    "form_id": "051981FE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You feel rather dirty.",
+    "string": "Te sientes bastante sucio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusVeryDirtyMsg",
+    "form_id": "051981FF|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You stink!",
+    "string": "Apestas!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStealWallDecorationMessage01",
+    "form_id": "0523007C|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The decoration seems very well attached to the wall, it will be difficult to take it discreetly.",
+    "string": "La decoración parece estar muy bien fijada a la pared, será difícil quitarla discretamente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStealWallDecorationMessage01",
+    "form_id": "0523007C|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Take It!",
+    "string": "Tómala!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStealWallDecorationMessage01",
+    "form_id": "0523007C|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "I change my mind...",
+    "string": "Cambio de opinión...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_ConfirmationMenuSimple",
+    "form_id": "050493A9|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "According to the plans, the door to the bath you wish to build will be placed where you are standing, facing the direction you're facing. Once the building is complete, it can not be reversed. Continue?",
+    "string": "Según los planos, la puerta del baño que deseas construir se colocará donde estás, mirando en la dirección en la que estás mirando. Una vez que la construcción esté completa, no se puede revertir. Continuar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_ConfirmationMenuSimple",
+    "form_id": "050493A9|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_ConfirmationMenuSimple",
+    "form_id": "050493A9|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "No",
+    "string": "No",
+    "status": "TranslationComplete"
+  }
+]

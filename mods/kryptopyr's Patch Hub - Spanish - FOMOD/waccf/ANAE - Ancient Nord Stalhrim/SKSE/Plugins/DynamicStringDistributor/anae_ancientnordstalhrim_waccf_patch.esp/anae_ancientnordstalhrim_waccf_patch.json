@@ -1,0 +1,812 @@
+[
+  {
+    "editor_id": "DES_AncientNordStalhrimBattleaxe",
+    "form_id": "05000800|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe",
+    "string": "Hacha de combate de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimBow",
+    "form_id": "05000801|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow",
+    "string": "Arco de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimGreatsword",
+    "form_id": "05000802|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword",
+    "string": "Mandoble de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimSword",
+    "form_id": "05000804|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword",
+    "string": "Espada de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimWarAxe",
+    "form_id": "05000805|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe",
+    "string": "Hacha de guerra de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimDagger",
+    "form_id": "05000815|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger",
+    "string": "Daga de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimMace",
+    "form_id": "05000834|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace",
+    "string": "Maza de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimGreatswordHero",
+    "form_id": "05000835|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Greatsword",
+    "string": "Mandoble de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimSwordHero",
+    "form_id": "05000836|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Sword",
+    "string": "Espada de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimWarAxeHero",
+    "form_id": "05000837|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim War Axe",
+    "string": "Hacha de guerra de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimBowHero",
+    "form_id": "05000838|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Bow",
+    "string": "Arco de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimBattleaxeHero",
+    "form_id": "0500083B|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Battleaxe",
+    "string": "Hacha de combate de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimWarhammer",
+    "form_id": "05000841|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer",
+    "string": "Martillo de guerra de stalhrim nórdico antiguo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimDagger",
+    "form_id": "05000845|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Dagger",
+    "string": "Daga de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimMace",
+    "form_id": "05000846|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Mace",
+    "string": "Maza de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimWarhammer",
+    "form_id": "05000847|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Nord Hero Stalhrim Warhammer",
+    "string": "Martillo de guerra de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerFire03",
+    "form_id": "07000800|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Scorching",
+    "string": "Daga Nórdica Antigua de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerFire04",
+    "form_id": "07000801|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Fire",
+    "string": "Daga Nórdica Antigua de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerFire05",
+    "form_id": "07000802|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of the Blaze",
+    "string": "Daga Nórdica Antigua de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerFrost03",
+    "form_id": "07000803|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Ice",
+    "string": "Daga Nórdica Antigua de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerFrost04",
+    "form_id": "07000804|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Freezing",
+    "string": "Daga Nórdica Antigua de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerFrost05",
+    "form_id": "07000805|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Blizzards",
+    "string": "Daga Nórdica Antigua de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerShock03",
+    "form_id": "07000806|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Shocks",
+    "string": "Daga Nórdica Antigua de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerShock04",
+    "form_id": "07000807|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Thunderbolts",
+    "string": "Daga Nórdica Antigua de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimDaggerShock05",
+    "form_id": "07000808|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Dagger of Lightning",
+    "string": "Daga Nórdica Antigua de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordFire03",
+    "form_id": "07000809|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Scorching",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordFire04",
+    "form_id": "0700080A|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Fire",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordFire05",
+    "form_id": "0700080B|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of the Blaze",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordFrost03",
+    "form_id": "0700080C|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Ice",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordFrost04",
+    "form_id": "0700080D|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Freezing",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordFrost05",
+    "form_id": "0700080E|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Blizzards",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordShock03",
+    "form_id": "0700080F|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Shocks",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordShock04",
+    "form_id": "07000810|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Thunderbolts",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimGreatswordShock05",
+    "form_id": "07000811|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Greatsword of Lightning",
+    "string": "Espadón Nórdico Antiguo de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceFire03",
+    "form_id": "07000812|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Scorching",
+    "string": "Maza Nórdica Antigua de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceFire04",
+    "form_id": "07000813|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Fire",
+    "string": "Maza Nórdica Antigua de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceFire05",
+    "form_id": "07000814|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of the Blaze",
+    "string": "Maza Nórdica Antigua de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceFrost03",
+    "form_id": "07000815|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Ice",
+    "string": "Maza Nórdica Antigua de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceFrost04",
+    "form_id": "07000816|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Freezing",
+    "string": "Maza Nórdica Antigua de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceFrost05",
+    "form_id": "07000817|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Blizzards",
+    "string": "Maza Nórdica Antigua de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceShock03",
+    "form_id": "07000818|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Shocks",
+    "string": "Maza Nórdica Antigua de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceShock04",
+    "form_id": "07000819|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Thunderbolts",
+    "string": "Maza Nórdica Antigua de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimMaceShock05",
+    "form_id": "0700081A|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Mace of Lightning",
+    "string": "Maza Nórdica Antigua de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordFire03",
+    "form_id": "0700081E|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Scorching",
+    "string": "Espada Nórdica Antigua de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordFire04",
+    "form_id": "0700081F|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Fire",
+    "string": "Espada Nórdica Antigua de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordFire05",
+    "form_id": "07000820|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of the Blaze",
+    "string": "Espada Nórdica Antigua de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordFrost03",
+    "form_id": "07000821|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Ice",
+    "string": "Espada Nórdica Antigua de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordFrost04",
+    "form_id": "07000822|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Freezing",
+    "string": "Espada Nórdica Antigua de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordFrost05",
+    "form_id": "07000823|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Blizzards",
+    "string": "Espada Nórdica Antigua de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordShock03",
+    "form_id": "07000824|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Shocks",
+    "string": "Espada Nórdica Antigua de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordShock04",
+    "form_id": "07000825|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Thunderbolts",
+    "string": "Espada Nórdica Antigua de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimSwordShock05",
+    "form_id": "07000826|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Sword of Lightning",
+    "string": "Espada Nórdica Antigua de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeFire03",
+    "form_id": "07000827|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Scorching",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeFire04",
+    "form_id": "07000828|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Fire",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeFire05",
+    "form_id": "07000829|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of the Blaze",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeFrost03",
+    "form_id": "0700082A|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Ice",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeFire03",
+    "form_id": "0700082B|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Scorching",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeFire04",
+    "form_id": "0700082C|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Fire",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeFire05",
+    "form_id": "0700082D|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of the Blaze",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeFrost03",
+    "form_id": "0700082E|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Ice",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeFrost04",
+    "form_id": "0700082F|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Freezing",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeFrost05",
+    "form_id": "07000830|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Blizzards",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeFrost04",
+    "form_id": "07000831|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Freezing",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeFrost05",
+    "form_id": "07000832|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Blizzards",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeShock03",
+    "form_id": "07000833|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Shocks",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeShock04",
+    "form_id": "07000834|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Thunderbolts",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarAxeShock05",
+    "form_id": "07000835|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim War Axe of Lightning",
+    "string": "Hacha de Guerra Nórdica Antigua de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeShock03",
+    "form_id": "07000836|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Shocks",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeShock04",
+    "form_id": "07000837|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Thunderbolts",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBattleaxeShock05",
+    "form_id": "07000838|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Battleaxe of Lightning",
+    "string": "Hacha de Batalla Nórdica Antigua de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerFire03",
+    "form_id": "07000839|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Scorching",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerFire04",
+    "form_id": "0700083A|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Fire",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerFire05",
+    "form_id": "0700083B|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of the Blaze",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerFrost03",
+    "form_id": "0700083C|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Ice",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerFrost04",
+    "form_id": "0700083D|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Freezing",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerFrost05",
+    "form_id": "0700083E|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Blizzards",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerShock03",
+    "form_id": "0700083F|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Shocks",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerShock04",
+    "form_id": "07000840|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Thunderbolts",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimWarhammerShock05",
+    "form_id": "07000841|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Warhammer of Lightning",
+    "string": "Martillo de Guerra Nórdico Antiguo de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowFire03",
+    "form_id": "07000847|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Scorching",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Abrasamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowFire04",
+    "form_id": "07000848|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Fire",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowFire05",
+    "form_id": "07000849|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of the Blaze",
+    "string": "Arco Nórdico Antiguo de Stalhrim de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowFrost03",
+    "form_id": "0700084A|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Ice",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowFrost04",
+    "form_id": "0700084B|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Freezing",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowFrost05",
+    "form_id": "0700084C|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Blizzards",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowShock03",
+    "form_id": "07000852|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Shocks",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Descargas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowShock04",
+    "form_id": "07000853|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Thunderbolts",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_EnchDraugrStalhrimBowShock05",
+    "form_id": "07000854|ANAEAE - Ancient Stalhrim Weapons Patch.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ancient Nord Stalhrim Bow of Lightning",
+    "string": "Arco Nórdico Antiguo de Stalhrim de Relámpagos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_AncientNordStalhrimArrow",
+    "form_id": "05000803|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Ancient Nord Stalhrim Arrow",
+    "string": "Flecha de stalhrim nórdica antigua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2StalhrimArrowHero",
+    "form_id": "05000863|Ancient Nord Stalhrim.esp",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Nord Hero Stalhrim Arrow",
+    "string": "Flecha de stalhrim de héroe nórdico",
+    "status": "TranslationComplete"
+  }
+]

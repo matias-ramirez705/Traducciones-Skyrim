@@ -1,0 +1,245 @@
+[
+  {
+    "editor_id": "WSN_Shrine_Effect_WorshipRequest_Daedra_Boethiah",
+    "form_id": "0309D7EB|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Do you want to worship Boethiah?",
+    "string": "¿Quieres adorar a Boethiah?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WSN_Shrine_Effect_WorshipRequest_Daedra_Boethiah_Fail",
+    "form_id": "0309D7EC|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Can't worship Boethiah",
+    "string": "No se puede adorar a Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WSN_Shrine_Effect_WorshipRequest_Misc_Trinimac",
+    "form_id": "030F8C0D|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Do you want to worship Trinimac?",
+    "string": "¿Quieres adorar a Trinimac?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WSN_Shrine_Effect_WorshipRequest_Misc_Trinimac_FailBoethiah",
+    "form_id": "030F8C11|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Can't worship Trinimac - Boethiah",
+    "string": "No se puede adorar a Trinimac - Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WSN_Shrine_Effect_WorshipRequest_Daedra_Jyggalag_FailSheogorath",
+    "form_id": "03149E85|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Can't worship Jyggalag - Sheogorath",
+    "string": "No puedo adorar a Jyggalag - Sheogorath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WSN_Misc_Trinimac_Boon1_Spell_Ab",
+    "form_id": "030F8C0B|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Follower of Trinimac",
+    "string": "Seguidor de Trinimac",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WSN_Daedra_Jyggalag_Boon1_Spell_Ab",
+    "form_id": "03102E99|Wintersun - Faiths of Skyrim.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Follower of Jyggalag",
+    "string": "Seguidor de Jyggalag",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Boethiah's Calling",
+    "string": "La llamada de Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I am to lead someone to the Shrine of Boethiah, instruct them to touch the Pillar of Sacrifice, and once trapped by its magic, slay them. If I do this Boethiah will appear.",
+    "string": "Debo guiar a alguien al Santuario de Boethiah, ordenarle que toque el Pilar del Sacrificio y, una vez atrapado por su magia, matarlo. Si lo hago, Boethiah aparecerá.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "Boethiah has appeared using <Alias=DeadFriend>'s corpse as a vessel. She will give a special task to whichever of her cultists are left alive after we fight to the death.",
+    "string": "Boethiah se ha aparecido utilizando el cuerpo de <Alias=DeadFriend> como recipiente. Dará una tarea especial al adorador que quede vivo tras una lucha a muerte entre todos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "Boethiah revealed herself to me. I am to slay her previous champion, and having done so, don the Ebony Mail. So doing, she will make me her champion. Her former champion stays within a bandit-occupied mine in the mountains northwest of Falkreath.",
+    "string": "Boethiah se me ha revelado. Debo matar a su campeón anterior y, una vez hecho esto, me pondré la malla de ébano. Al hacerlo, me convertirá en su campeón. Su antiguo campeón se encuentra en una mina ocupada por bandidos en las montañas al noroeste de Falkreath.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I have proven myself to Boethiah, and she has made me her new champion.",
+    "string": "Le he demostrado mi valía a Boethiah, que me ha convertido en su adalid.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "After slaying her cultists, Boethiah appeared to me.  She desired that I sacrifice a follower in order to prove myself to her, but I refused to take any part in such a vile act. As punishment, she has cursed me.  I should pray to the Divines and hope that they will remove the curse.",
+    "string": "Después de matar a sus cultistas, se me apareció Boethiah. Ella deseaba que sacrificara a un seguidor para demostrarle mi valía, pero me negué a tomar parte en un acto tan vil. Como castigo, ella me ha maldecido. Debo rezar a los Divinos y esperar que eliminen la maldición.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Stendarr has granted me the Gauntlets of the Crusader as a reward for refusing Boethiah's wishes.",
+    "string": "Stendarr me ha concedido los Guanteletes del Cruzado como recompensa por rechazar los deseos de Boethiah.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 7,
+    "type": "QUST CNAM",
+    "original": "I have slain Boethiah's cultists; Molag Bal should be pleased.  I should visit his altar in Markarth to see if he will grant me greater power as a reward for this victory over his enemy.",
+    "string": "He matado a los cultistas de Boethiah; Molag Bal debería estar complacido. Debería visitar su altar en Markarth para ver si me concederá mayor poder como recompensa por esta victoria sobre su enemigo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 8,
+    "type": "QUST CNAM",
+    "original": "Molag Bal has granted me the Hands of Coldharbour as a reward for my victory over Boethiah's followers.",
+    "string": "Molag Bal me ha otorgado las Manos de Puerto Gélido como recompensa por mi victoria sobre los seguidores de Boethiah.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 1,
+    "type": "QUST NNAM",
+    "original": "Find the Sacellum of Boethiah",
+    "string": "Encuentra el Próstilo de Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 5,
+    "type": "QUST NNAM",
+    "original": "Find the cult of Boethiah",
+    "string": "Encuentra el culto de Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Lead someone to become trapped by the shrine and slay them",
+    "string": "Lleva a alguien a la capilla para que quede atrapado ahí y mátalo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "Slay the other cultists",
+    "string": "Mata a los demás adoradores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay everyone at <Alias=Dungeon> stealthily",
+    "string": "Mata sigilosamente a cuantos haya en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Retrieve and equip the Ebony Mail",
+    "string": "Recupera la Cota de ébano y póntela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Slay the Jarl of Solitude",
+    "string": "Mata al jarl de Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Speak to Boethiah's Conduit",
+    "string": "Habla con el conducto de Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 101,
+    "type": "QUST NNAM",
+    "original": "Speak to Boethiah's Conduit",
+    "string": "Habla con el conducto de Boethiah",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 300,
+    "type": "QUST NNAM",
+    "original": "Visit a Shrine of Stendarr",
+    "string": "Visita un santuario de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA02",
+    "form_id": "0004D8D6|Skyrim.esm",
+    "index": 310,
+    "type": "QUST NNAM",
+    "original": "Visit the Altar of Molag Bal",
+    "string": "Visita el Altar de Molag Bal",
+    "status": "TranslationComplete"
+  }
+]

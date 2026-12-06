@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Keep It Clean - A Bathing - Spanish</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Main">
+			<optionalFileGroups>
+				<group name="Core" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Keep It Clean">
+							<description>Keep it Clean es un mod optimizado que añade gestión de limpieza/suciedad al juego de Skyrim. ¡Báñate donde quieras! ;) 
+
+Añade baños a las posadas, jabón al vendedor, agua para lavar a las ollas y cestas de lavado que puedes colocar en tu casa o campamento. 
+
+¡También puedes construir tu propio baño! 
+
+Nota sobre la posibilidad de fusión: Puedes fusionar todo el plugin con el mod principal si quieres liberar espacios.</description>
+							<files>
+								<folder source="00 Core" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Required"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Mods soportados">
+			<optionalFileGroups>
+				<group name="Distinct Interior AIO" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="None">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Compatibilty Patch">
+							<description>Parche de compatibilidad para la posada para evitar algunos problemas de recorte.
+
+
+
+Solo funciona con la versión AIO.</description>
+							<files>
+								<folder source="20 Distinct Interior AIO" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Rayeks End" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="None">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="SSE version">
+							<description>Añade compatibilidad con Rayek&apos;s End SSE (https://www.nexusmods.com/skyrimspecialedition/mods/8285), que también añadirá compatibilidad con mods de necesidades.</description>
+							<files>
+								<folder source="20 Rayeks End SSE" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Tweaked version">
+							<description>Añade compatibilidad con Rayek&apos;s End SSE (https://www.nexusmods.com/skyrimspecialedition/mods/3673), que también añadirá compatibilidad con mods de necesidades.</description>
+							<files>
+								<folder source="20 Rayeks End Tweaked" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Narrative Loot" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="None">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Compatibility patch">
+							<description>Parche de compatibilidad para añadir contenido de KiC al botín narrativo.</description>
+							<files>
+								<folder source="20 Narrative Loot" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Archivos opcionales">
+			<optionalFileGroups>
+				<group name="Your Own Thoughts" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Third person thoughts point of view">
+							<description>El mensaje informativo estará escrito desde un punto de vista en tercera persona.</description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="First person thoughts point of view">
+							<description>El mensaje informativo se presentará desde una perspectiva en primera persona.
+
+
+
+Cortesía de Disciple Darkfriend.</description>
+							<files>
+								<folder source="30 YOT Patch" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

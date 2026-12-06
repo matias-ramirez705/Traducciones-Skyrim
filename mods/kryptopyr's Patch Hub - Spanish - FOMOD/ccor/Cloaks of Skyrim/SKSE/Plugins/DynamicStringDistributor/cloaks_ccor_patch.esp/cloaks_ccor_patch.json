@@ -1,0 +1,1406 @@
+[
+  {
+    "editor_id": "CoSEnchArmorResistFrost01",
+    "form_id": "08000801|cloaks_ccor_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Resist Frost",
+    "string": "Resistencia a la escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CoSEnchArmorResistMagic01",
+    "form_id": "08000802|cloaks_ccor_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Resist Magic",
+    "string": "Resistencia a la magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBrown",
+    "form_id": "06000D66|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Brown Hide Cloak",
+    "string": "Capa de piel marrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBlack",
+    "form_id": "06000D67|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Black Hide Cloak",
+    "string": "Capa de piel negra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreen",
+    "form_id": "06000D68|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Green Hide Cloak",
+    "string": "Capa de piel verde",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGrey",
+    "form_id": "06000D69|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Grey Hide Cloak",
+    "string": "Capa de piel gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakCrimson",
+    "form_id": "06000D6B|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Crimson Hide Cloak",
+    "string": "Capa de piel carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakBlueBurlapResistFrost01",
+    "form_id": "060012D4|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Blue Cloak of Frost Resistance",
+    "string": "Capa azul gruesa de resistencia a las heladas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakShortBlueResistFrost01",
+    "form_id": "060012D5|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Blue Cape of Frost Resistance",
+    "string": "Capa fina azul resistente a las heladas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakBlackBurlapResistMagic01",
+    "form_id": "060012D6|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Black Cloak of Magic Resistance",
+    "string": "Capa negra gruesa de resistencia mágica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakShortBlackResist01",
+    "form_id": "060012D7|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Black Cape of Magic Resistance",
+    "string": "Capa negra fina de resistencia mágica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakStormcloak",
+    "form_id": "06002864|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Stormcloak Hide Cloak",
+    "string": "Capa de piel de Capa de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWhite",
+    "form_id": "06004353|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "White Hide Cloak",
+    "string": "Capa de piel blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHjaalmarch",
+    "form_id": "060048B9|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Hjaalmarch's Hide Cloak",
+    "string": "Capa de piel de la Guardia de Hjaalmarch",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDawnstar",
+    "form_id": "060048BA|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Pale's Hide Cloak",
+    "string": "Capa de piel del Guardián de los Pálidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBlackLinen",
+    "form_id": "06005383|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Black Cloak",
+    "string": "Capa negra fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWhiterunLinen",
+    "form_id": "06005384|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Whiterun's Linen Cloak",
+    "string": "Capa de lino de la Guardia de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBrownLinen",
+    "form_id": "0600538E|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Brown Cloak",
+    "string": "Capa marrón fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakCrimsonLinen",
+    "form_id": "0600538F|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Crimson Cloak",
+    "string": "Capa fina carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDawnstarLinen",
+    "form_id": "06005390|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Pale's Linen Cloak",
+    "string": "Capa de lino del Guardián del Pale",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreenLinen",
+    "form_id": "06005391|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Green Cloak",
+    "string": "Capa verde fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreyLinen",
+    "form_id": "06005392|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Gray Cloak",
+    "string": "Capa gris fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHjaalmarchLinen",
+    "form_id": "06005393|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Hjaalmarch's Linen Cloak",
+    "string": "Capa de lino de la Guardia de Hjaalmarch",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakStormcloakLinen",
+    "form_id": "06005394|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Stormcloak Linen Cloak",
+    "string": "Capa de lino Stormcloak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWhiteLinen",
+    "form_id": "06005395|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine White Cloak",
+    "string": "Capa blanca fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakBlackLinenResistMagic01",
+    "form_id": "060058FF|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Black Cloak of Magic Resistance",
+    "string": "Capa negra fina de resistencia mágica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakBlackLinenResistFrost01",
+    "form_id": "06005900|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Black Cloak of Frost Resistance",
+    "string": "Capa negra fina de resistencia a las heladas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakBrownLinenResistFrost01",
+    "form_id": "06005901|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Brown Cloak of Frost Resistance",
+    "string": "Capa marrón fina resistente a las heladas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchCloakBlueLinenFrostResist01",
+    "form_id": "06005902|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Blue Cloak of Frost Resistance",
+    "string": "Capa Azul Fina de Resistencia a las Heladas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWhiterun",
+    "form_id": "06005903|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Whiterun's Hide Cloak",
+    "string": "Capa de piel de la Guardia de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakThalmor",
+    "form_id": "06005E69|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Thalmor Cloak",
+    "string": "Capa de Thalmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreybeard",
+    "form_id": "06005E6A|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Greybeard Mantle",
+    "string": "Manto de Barba Gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreybeard",
+    "form_id": "06005E6A|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "As ancient as the Greybeards themselves, this worn cloak seems to hum with echoes of the Voice. ",
+    "string": "Tan antigua como los mismos Barbas Grises, esta capa desgastada parece zumbar con ecos de la Voz.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakThalmorAlt",
+    "form_id": "060063CF|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Thalmor Cloak",
+    "string": "Capa de Thalmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakThalmorAltEnch",
+    "form_id": "060063D0|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Thalmor Cloak",
+    "string": "Capa de Thalmor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBlue",
+    "form_id": "060063D2|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Blue Hide Cloak",
+    "string": "Capa de piel azul",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBlueLinen",
+    "form_id": "060063D5|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Blue Cloak",
+    "string": "Capa Azul Fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWinterhold",
+    "form_id": "060063DA|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Winterhold's Hide Cloak",
+    "string": "Capa de piel de la Guardia de Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWinterholdLinen",
+    "form_id": "060063DB|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Winterhold's Linen Cloak",
+    "string": "Capa de lino de la Guardia de Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakSolitude",
+    "form_id": "060063DC|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Haafingar's Hide Cloak",
+    "string": "Guardia de la Capa de Piel de Haafingar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemer",
+    "form_id": "06006EA7|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Tattered Dwemer Cloak",
+    "string": "Capa Dwemer Desgarrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemer",
+    "form_id": "06006EA7|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Tattered after long years of use, and longer years resting undiscovered amongst the ruins.",
+    "string": "Destrozado tras largos años de uso, y muchos más años descansando sin ser descubierto entre las ruinas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerAlt",
+    "form_id": "06006EA9|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dwemer Cloak",
+    "string": "Capa Dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerAlt",
+    "form_id": "06006EA9|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Left behind by an unknown Dwemer, the cloak maintains its ancient shine. ",
+    "string": "Abandonada por un dwemer desconocido, la capa mantiene su antiguo brillo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakCrow",
+    "form_id": "06007412|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of the Crow",
+    "string": "Capa del cuervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakCrow",
+    "form_id": "06007412|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "This cloak once billowed from the shoulders of a great leader. His name is lost to history.  ",
+    "string": "Esta capa ondeaba sobre los hombros de un gran líder. Su nombre se ha perdido en la historia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakNya",
+    "form_id": "06007976|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Nyartuk's Mantle",
+    "string": "El manto de Nyartuk",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakNya",
+    "form_id": "06007976|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Nyartuk Gra-Garakh's terrible, bellowing roar was so fierce that many mistakenly believed her to be Dragonborn.  ",
+    "string": "El terrible rugido de Nyartuk Gra-Garakh fue tan feroz que muchos creyeron erróneamente que era Dragonborn.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreyFox",
+    "form_id": "06007978|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Shroud of the Grey Fox",
+    "string": "Sudario del Zorro Gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreyFox",
+    "form_id": "06007978|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Rumour has it this cloak once belonged to an Imperial who some believed was the Grey Fox himself.",
+    "string": "Se rumorea que esta capa perteneció a un Imperial que algunos creían que era el mismísimo Zorro Gris.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakFallWinterhold",
+    "form_id": "06007EDC|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "The Fall of Winterhold",
+    "string": "La caída de Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakFallWinterhold",
+    "form_id": "06007EDC|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Once owned by a mage who plummeted into the sea during the Great Collapse. Remnants of his power remain.",
+    "string": "Perteneció a un mago que se precipitó al mar durante el Gran Colapso. Aún quedan restos de su poder.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHjarvoBlanket",
+    "form_id": "06008440|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Hjarvo's Blanket",
+    "string": "La manta de Hjarvo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHjarvoBlanket",
+    "form_id": "06008440|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Rough to the touch, an itchy, stained blanket discarded long ago by some disgruntled Nord.",
+    "string": "Áspera al tacto, una manta que pica y mancha, descartada hace mucho tiempo por algún nórdico descontento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHuntersFolly",
+    "form_id": "06009480|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Hunter's Folly",
+    "string": "La locura del cazador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHuntersFolly",
+    "form_id": "06009480|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "This torn cloak shows signs of its previous owner's fate. It smells of leaves and damp earth.",
+    "string": "Esta capa rota muestra signos del destino de su anterior dueño. Huele a hojas y a tierra húmeda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakRiften",
+    "form_id": "06009485|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Rift's Hide Cloak",
+    "string": "Capa de piel del Guardián de la Grieta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakRiftenLinen",
+    "form_id": "06009486|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Rift's Linen Cloak",
+    "string": "Capa de lino del Guardián de la Grieta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakKvatch",
+    "form_id": "06009F51|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Kvatch Guard Cloak",
+    "string": "Capa de guardia de Kvatch",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakKvatch",
+    "form_id": "06009F51|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A relic surviving the Oblivion Crisis. Almost pristine, despite its long journey North into Skyrim. ",
+    "string": "Una reliquia que sobrevivió a la Crisis de Oblivion. Casi prístina, a pesar de su largo viaje hacia el norte, a Skyrim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakFalkreath",
+    "form_id": "0600A4B9|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Falkreath's Hide Cloak",
+    "string": "Capa de piel de guardia de Falkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakFalkreathLinen",
+    "form_id": "0600A4BA|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Falkreath's Linen Cloak",
+    "string": "Capa de lino de la Guardia de Falkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakMarkarth",
+    "form_id": "0600A4BB|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Reach's Hide Cloak",
+    "string": "Capa de piel del Guardián del Dominio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakMarkarthLinen",
+    "form_id": "0600A4BC|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Reach's Linen Cloak",
+    "string": "Capa de lino del Guardián del Dominio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakVaermina",
+    "form_id": "0600B4EC|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Vaermina's Devotion",
+    "string": "La devoción de Vaermina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakVaermina",
+    "form_id": "0600B4EC|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A gift for one of her favoured devotees; the cloak's rich quality well-preserved during the Miasma.",
+    "string": "Un regalo para uno de sus devotos favoritos; la rica calidad de la capa se conservó bien durante el Miasma.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakAshlander1",
+    "form_id": "0600BFB2|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Urshilaku Ashlander's Tribal Wrap",
+    "string": "Pañuelo tribal de Urshilaku Ashlander",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakAshlander1",
+    "form_id": "0600BFB2|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "All the way from Vvardenfell, yet ash still seems to drift from the cloak with every movement.",
+    "string": "Todo el camino desde Vvardenfell, pero aún parece que la ceniza se desprende de la capa con cada movimiento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakForsworn",
+    "form_id": "0600C516|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Forsworn Cloak",
+    "string": "Capa de los Renegados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBurned",
+    "form_id": "0600CFDD|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of the Burned",
+    "string": "Capa de los quemados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakNorthPaladin",
+    "form_id": "0600CFE3|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of the Northern Paladin",
+    "string": "Capa del Paladín del Norte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakNorthPaladin",
+    "form_id": "0600CFE3|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Lost during the War of the Red Diamond, where a Knight of the Nine fell to Queen Potema's forces. ",
+    "string": "Perdido durante la Guerra del Diamante Rojo, donde un Caballero de los Nueve cayó ante las fuerzas de la Reina Potema.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWarmSands",
+    "form_id": "0600CFE5|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "On Warm Sands",
+    "string": "Sobre arenas cálidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWarmSands",
+    "form_id": "0600CFE5|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Faded by the Elsweyr sun, it gives off an aura of quiet and calm.",
+    "string": "Descolorido por el sol de Elsweyr, desprende un aura de tranquilidad y calma.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakSolitudeLinen",
+    "form_id": "0600CFE7|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Haafingar's Linen Cloak",
+    "string": "Guardia de la capa de lino de Haafingar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHimirHide",
+    "form_id": "0600E012|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Himir's Hide",
+    "string": "La piel de Himir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakHimirHide",
+    "form_id": "0600E012|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A fearsome snow bear, Himir grew old and tired and finally fell to hunters, who claimed his hide as a trophy.",
+    "string": "Himir, un temible oso de las nieves, envejeció y se cansó y finalmente cayó ante los cazadores, quienes reclamaron su piel como trofeo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakForswornAlt",
+    "form_id": "0600E57B|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Forsworn Cloak",
+    "string": "Capa de los Renegados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakImperialGold",
+    "form_id": "0600E57C|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Gold Imperial Officer Cloak",
+    "string": "Capa dorada de oficial imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakImperialSilver",
+    "form_id": "0600E57D|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Silver Imperial Officer Cloak",
+    "string": "Capa de oficial imperial plateada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWildHunt",
+    "form_id": "0600E57F|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "The Wild Hunt",
+    "string": "La caza salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWildHunt",
+    "form_id": "0600E57F|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A relic from the Wild Hunt of the First Era, tattered and feral as the shapeshifted Bosmer who wore it. ",
+    "string": "Una reliquia de la Cacería Salvaje de la Primera Era, destrozada y salvaje como el Bosmer transformado que la llevaba.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakNecro",
+    "form_id": "0600F093|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Necromancer Cloak",
+    "string": "Capa de nigromante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakNecroAlt",
+    "form_id": "0600F094|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Necromancer Cloak",
+    "string": "Capa de nigromante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakAshlander2",
+    "form_id": "0600F601|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Zainab Ashlander's Tribal Wrap",
+    "string": "Chal tribal de Zainab Ashlander",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakAshlander2",
+    "form_id": "0600F601|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "All the way from Vvardenfell, yet ash still seems to drift from the cloak with every movement.",
+    "string": "Todo el camino desde Vvardenfell, pero aún parece que la ceniza se desprende de la capa con cada movimiento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBlackBurlap",
+    "form_id": "0600F603|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Black Cloak",
+    "string": "Capa negra gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBlueBurlap",
+    "form_id": "0600F604|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Blue Cloak",
+    "string": "Capa azul gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakBrownBurlap",
+    "form_id": "0600F605|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Brown Cloak",
+    "string": "Capa marrón gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakCrimsonBurlap",
+    "form_id": "0600F606|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Crimson Cloak",
+    "string": "Capa gruesa carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreenBurlap",
+    "form_id": "0600F607|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Green Cloak",
+    "string": "Capa verde gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakGreyBurlap",
+    "form_id": "0600F608|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Gray Cloak",
+    "string": "Capa gris tosca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakWhiteBurlap",
+    "form_id": "0600F609|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse White Cloak",
+    "string": "Capa blanca gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerPurple",
+    "form_id": "0600F613|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Purple Dwemer Cloak",
+    "string": "Capa púrpura de los dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerPurple",
+    "form_id": "0600F613|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lush, deep purple, well preserved despite the long years within Dwemer ruins. ",
+    "string": "Un color púrpura intenso y exuberante, bien conservado a pesar de los largos años que ha pasado dentro de las ruinas Dwemer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerPurpleAlt",
+    "form_id": "0600F615|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Purple Dwemer Cloak",
+    "string": "Capa púrpura de los dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerPurpleAlt",
+    "form_id": "0600F615|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lush, deep purple, well preserved despite the long years within Dwemer ruins. ",
+    "string": "Un color púrpura intenso y exuberante, bien conservado a pesar de los largos años que ha pasado dentro de las ruinas Dwemer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerCeremonial",
+    "form_id": "0600F616|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ceremonial Dwemer Cloak",
+    "string": "Capa ceremonial dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDwemerCeremonial",
+    "form_id": "0600F616|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lush, deep purple, well preserved despite the long years within Dwemer ruins. ",
+    "string": "Un color púrpura intenso y exuberante, bien conservado a pesar de los largos años que ha pasado dentro de las ruinas Dwemer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDragonPriest",
+    "form_id": "06010644|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dragon Priest Cloak",
+    "string": "Capa del sacerdote dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPHevnoraak",
+    "form_id": "06010BA8|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Hevnoraak",
+    "string": "Capa de Hevnoraak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPNahkriin",
+    "form_id": "06010BAA|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Nahkriin",
+    "string": "Capa de Nahkriin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBlack",
+    "form_id": "06011BD2|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Black Cape",
+    "string": "Capa negra fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPKrosis",
+    "form_id": "0601213B|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Krosis",
+    "string": "Capa de Krosis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPMorokei",
+    "form_id": "0601213C|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Morokei",
+    "string": "Capa de Morokei",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPOtar",
+    "form_id": "0601213D|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Otar the Mad",
+    "string": "Capa de Otar el Loco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPVokun",
+    "form_id": "0601213E|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Vokun",
+    "string": "Capa de Vokun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPVolsung",
+    "form_id": "0601213F|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Volsung",
+    "string": "Capa de Volsung",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDPRahgot",
+    "form_id": "06012140|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cloak of Rahgot",
+    "string": "Capa de Rahgot",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBlueBurlap",
+    "form_id": "0601214E|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Blue Cape",
+    "string": "Capa azul gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBlackBurlap",
+    "form_id": "0601214F|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Black Cape",
+    "string": "Capa negra gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBlue",
+    "form_id": "06012150|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Blue Cape",
+    "string": "Capa azul fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBrown",
+    "form_id": "06012151|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Brown Cape",
+    "string": "Capa marrón fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBrownBurlap",
+    "form_id": "06012152|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Brown Cape",
+    "string": "Capa marrón gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortCrimson",
+    "form_id": "06012153|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Crimson Cape",
+    "string": "Capa fina carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortCrimsonBurlap",
+    "form_id": "06012154|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Crimson Cape",
+    "string": "Capa gruesa carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortGreen",
+    "form_id": "06012155|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Green Cape",
+    "string": "Capa Verde Fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortGreenBurlap",
+    "form_id": "06012156|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Green Cape",
+    "string": "Capa verde gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortGrey",
+    "form_id": "06012157|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine Gray Cape",
+    "string": "Capa fina gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortGreyBurlap",
+    "form_id": "06012158|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse Gray Cape",
+    "string": "Capa gris gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortWhite",
+    "form_id": "06012159|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Fine White Cape",
+    "string": "Capa blanca fina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortWhiteBurlap",
+    "form_id": "0601215A|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coarse White Cape",
+    "string": "Capa blanca gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortRedEagle",
+    "form_id": "060126BF|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cape of the Red Eagle",
+    "string": "Cabo del Águila Roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortRedEagle",
+    "form_id": "060126BF|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "\"Faolan's eyes burned coldly in those days, black opals reflecting a mind not entirely his own.\"",
+    "string": "\"Los ojos de Faolan ardían fríamente en aquellos días, ópalos negros que reflejaban una mente que no era del todo suya\".",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortLover",
+    "form_id": "060126C0|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cape of the Lover",
+    "string": "Cabo del Amante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortLover",
+    "form_id": "060126C0|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "\"Do you take me for a fool, Ulfrand?\" she snapped. \"It still smells of that Dunmer harlot!\"",
+    "string": "\"¿Me tomas por tonto, Ulfrand?\" Ella chasqueó. \"¡Todavía huele a esa ramera dunmer!\"",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortMossy",
+    "form_id": "06012C32|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Mossy Wrap",
+    "string": "Envoltura de musgo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortMossy",
+    "form_id": "06012C32|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Soft and damp to the touch, the cape appears to be covered in a living layer of moss",
+    "string": "Suave y húmeda al tacto, la capa parece estar cubierta por una capa viva de musgo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortStormcloak",
+    "form_id": "06012C34|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Stormcloak Cape",
+    "string": "Capa de la Tormenta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortSilverhand",
+    "form_id": "06012C36|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Silver Hand Cape",
+    "string": "Capa de mano de plata",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortBlackTalos",
+    "form_id": "06012C38|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cape of Talos",
+    "string": "Cabo de Talos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortCollege",
+    "form_id": "060147BF|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "College of Winterhold Cape",
+    "string": "Colegio del Cabo de Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortDawnstar",
+    "form_id": "060147C0|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Pale's Cape",
+    "string": "Guardia de la Capa de Pale",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortFalkreath",
+    "form_id": "060147C1|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Falkreath's Cape",
+    "string": "Guardia del Cabo de Falkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortHjaalmarch",
+    "form_id": "060147C2|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Hjaalmarch's Cape",
+    "string": "Guardia de la capa de Hjaalmarch",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortMarkarth",
+    "form_id": "060147C3|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Reach's Cape",
+    "string": "Guardia del Cabo del Alcance",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortRiften",
+    "form_id": "060147C4|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of the Rift's Cape",
+    "string": "Guardia del Cabo del Rift",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortSolitude",
+    "form_id": "060147C5|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Haafingar's Cape",
+    "string": "Guardia de la capa de Haafingar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortWhiterun",
+    "form_id": "060147C6|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Whiterun's Cape",
+    "string": "Guardia de la Capa de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortWinterhold",
+    "form_id": "060147C7|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Guard of Winterhold's Cape",
+    "string": "Guardia del Cabo de Hibernalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDaedric",
+    "form_id": "0601529F|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Daedric Cloak",
+    "string": "Capa daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortImperial",
+    "form_id": "06015D65|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Imperial Cape",
+    "string": "Cabo Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakScale",
+    "form_id": "060172F1|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Scale Cloak",
+    "string": "Capa de escamas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortComp",
+    "form_id": "06018881|Cloaks.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Companions Cape",
+    "string": "Cabo de Compañeros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakDawnguard",
+    "form_id": "07000D64|Cloaks - Dawnguard.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dawnguard Cloak",
+    "string": "Capa de la Guardia del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CloakShortDawnguard",
+    "form_id": "07000D65|Cloaks - Dawnguard.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dawnguard Cape",
+    "string": "Capa de la Guardia del Amanecer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ragnvald01",
+    "form_id": "0001522A|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Ragnvald Temple",
+    "string": "Templo de Ragnvald",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighGateRuins03",
+    "form_id": "0002F83D|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Vokun's Throne Room",
+    "string": "Sala del trono de Vokun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunDragonsreach",
+    "form_id": "000165A3|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dragonsreach",
+    "string": "Cuenca del Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Forelhost03",
+    "form_id": "00022F52|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Forelhost Refectory",
+    "string": "Refectorio de Hueste de Forel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WinterholdCollegeHallofCountenance",
+    "form_id": "0001380F|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Hall of Countenance",
+    "string": "Salón de la Tolerancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SolitudeRadiantRaiment",
+    "form_id": "00016A0F|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Radiant Raiment",
+    "string": "Ropajes Radiantes",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Valthume01",
+    "form_id": "00033D68|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Valthume",
+    "string": "Valthume",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Tamriel",
+    "form_id": "0000003C|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LabyrinthianWorld04",
+    "form_id": "00021EDB|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Labyrinthian, Tribune",
+    "string": "Laberintia, tribuna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkuldafnWorld",
+    "form_id": "000278DD|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skuldafn",
+    "string": "Skuldafn",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,0 +1,641 @@
+[
+  {
+    "editor_id": "aleBandageApply",
+    "form_id": "0336E7E5|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bandage Apply",
+    "string": "Aplicar vendaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandageDirtyApply",
+    "form_id": "033738ED|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bandage Dirty Apply",
+    "string": "Aplicar vendaje sucio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth00FootAb",
+    "form_id": "0400080D|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Health Regeneration",
+    "string": "Regeneración de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth00FootAb",
+    "form_id": "0400080D|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> point of Health per second until fully healed.",
+    "string": "Restaura <mag> punto de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease00FootAb",
+    "form_id": "0400080E|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Disease",
+    "string": "Resistencia a la enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease00FootAb",
+    "form_id": "0400080E|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Disease resistance increased by <mag>% while healing.",
+    "string": "La resistencia a las enfermedades aumentó un <mag>% durante la curación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease01FootAb",
+    "form_id": "0400080F|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Disease",
+    "string": "Resistencia a la enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease01FootAb",
+    "form_id": "0400080F|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Disease resistance increased by <mag>% while healing.",
+    "string": "La resistencia a las enfermedades aumentó un <mag>% durante la curación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth01FootAb",
+    "form_id": "04000810|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Health Regeneration",
+    "string": "Regeneración de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth01FootAb",
+    "form_id": "04000810|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> point of Health per second until fully healed.",
+    "string": "Restaura <mag> punto de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysPoulticeApplyCurative",
+    "form_id": "0400591F|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Apply Salve",
+    "string": "Aplicar ungüento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysPoulticeApplyCurative",
+    "form_id": "0400591F|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A salve that can be applied to body parts to cure the effects of traumatic injury.",
+    "string": "Un ungüento que se puede aplicar a partes del cuerpo para curar los efectos de una lesión traumática.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth00TorsoAb",
+    "form_id": "04005948|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Health Regeneration",
+    "string": "Regeneración de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth00TorsoAb",
+    "form_id": "04005948|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> point of Health per second until fully healed.",
+    "string": "Restaura <mag> punto de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease00TorsoAb",
+    "form_id": "04005949|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Disease",
+    "string": "Resistencia a la enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease00TorsoAb",
+    "form_id": "04005949|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Disease resistance increased by <mag>% while healing.",
+    "string": "La resistencia a las enfermedades aumentó un <mag>% durante la curación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease01TorsoAb",
+    "form_id": "0400594A|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Disease",
+    "string": "Resistencia a la enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease01TorsoAb",
+    "form_id": "0400594A|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Disease resistance increased by <mag>% while healing.",
+    "string": "La resistencia a las enfermedades aumentó un <mag>% durante la curación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth01TorsoAb",
+    "form_id": "0400594B|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Health Regeneration",
+    "string": "Regeneración de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageRestoreHealth01TorsoAb",
+    "form_id": "0400594B|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> point of Health per second until fully healed.",
+    "string": "Restaura <mag> punto de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageHeal00Foot",
+    "form_id": "04000809|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Healing",
+    "string": "Curación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageResistDis00Foot",
+    "form_id": "0400080A|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Antiseptic Dressing",
+    "string": "Apósito antiséptico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageResistDis01Foot",
+    "form_id": "0400080B|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Antiseptic Dressing",
+    "string": "Apósito antiséptico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageHeal01Foot",
+    "form_id": "0400080C|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Healing",
+    "string": "Curación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageHeal00Torso",
+    "form_id": "0400595A|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Healing",
+    "string": "Curación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageResistDis00Torso",
+    "form_id": "0400595B|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Antiseptic Dressing",
+    "string": "Apósito antiséptico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageResistDis01Torso",
+    "form_id": "0400595C|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Antiseptic Dressing",
+    "string": "Apósito antiséptico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_EnchPhysBandageHeal01Torso",
+    "form_id": "0400595D|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Healing",
+    "string": "Curación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ale_InjuryBodyApply",
+    "form_id": "0319C916|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Body Injury",
+    "string": "Lesión corporal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ale_InjuryHeadApply",
+    "form_id": "0319C917|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Head Injury",
+    "string": "Lesión craneal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ale_InjuryArmApply",
+    "form_id": "0319C919|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Arm Injury",
+    "string": "Lesión en el brazo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ale_InjurylegsApply",
+    "form_id": "0319C91B|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Legs Injury",
+    "string": "Lesión en las piernas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandagesArm",
+    "form_id": "031ABC42|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Arm Bandages",
+    "string": "Vendas para brazo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandagesFeet",
+    "form_id": "031ABC43|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Leg Bandages",
+    "string": "Vendajes para las piernas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandagesHead",
+    "form_id": "031ABC44|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Head Bandage",
+    "string": "Vendaje para la cabeza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandagesTorso",
+    "form_id": "03299D21|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torso Bandages",
+    "string": "Vendajes para el torso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageDirtyFoot",
+    "form_id": "04000800|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dirty Bandages",
+    "string": "Vendas sucias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal00Foot",
+    "form_id": "04000805|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Leg Bandages",
+    "string": "Vendajes para las piernas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal00Foot",
+    "form_id": "04000805|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Restores <1> point of Health per second until fully healed.",
+    "string": "Restaura <1> punto de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease00Foot",
+    "form_id": "04000806|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Leg Bandages",
+    "string": "Vendajes para las piernas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease01Foot",
+    "form_id": "04000807|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Leg Bandages",
+    "string": "Vendajes para las piernas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal01Foot",
+    "form_id": "04000808|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Leg Bandages",
+    "string": "Vendajes para las piernas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal01Foot",
+    "form_id": "04000808|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Restores <2> points of Health per second until fully healed.",
+    "string": "Restaura <2> puntos de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_BandagesCurativeArm",
+    "form_id": "04005921|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_BandagesCurativeFeet",
+    "form_id": "04005922|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_BandagesCurativeHead",
+    "form_id": "04005923|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageDirtyTorso",
+    "form_id": "04005943|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dirty Bandages",
+    "string": "Vendas sucias",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal00Torso",
+    "form_id": "04005944|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torso Bandages",
+    "string": "Vendajes para el torso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal00Torso",
+    "form_id": "04005944|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Restores <1> point of Health per second until fully healed.",
+    "string": "Restaura <1> punto de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease00Torso",
+    "form_id": "04005945|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torso Bandages",
+    "string": "Vendajes para el torso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageResistDisease01Torso",
+    "form_id": "04005946|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torso Bandages",
+    "string": "Vendajes para el torso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal01Torso",
+    "form_id": "04005947|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torso Bandages",
+    "string": "Vendajes para el torso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageHeal01Torso",
+    "form_id": "04005947|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Restores <2> points of Health per second until fully healed.",
+    "string": "Restaura <2> puntos de salud por segundo hasta que esté completamente curado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_BandagesCurativeTorso",
+    "form_id": "0400594C|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BasicWoodenBowl01",
+    "form_id": "0003199A|Skyrim.esm",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Wooden Bowl",
+    "string": "Cuenco de madera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RuinsLinenPile01",
+    "form_id": "00034CD6|Skyrim.esm",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Linen Wrap",
+    "string": "Envoltorio de lino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_PhysBandageClean",
+    "form_id": "01CC0651|Update.esm",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Clean Bandages",
+    "string": "Vendajes limpios",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_PhysBandageAntiseptic00",
+    "form_id": "025586BB|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bandage with Simple Poultice of Resist Disease",
+    "string": "Vendaje con cataplasma simple de resistir enfermedades",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_PhysBandageHealing00",
+    "form_id": "025586BD|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bandage with Simple Healing Poultice",
+    "string": "Vendaje con cataplasma curativa simple",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_PhysBandageAntiseptic01",
+    "form_id": "025B3B12|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bandage with Standard Poultice of Resist Disease",
+    "string": "Vendaje con cataplasma estándar de resistencia a la enfermedad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_PhysBandageHealing01",
+    "form_id": "025B3B13|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Bandage with Standard Healing Poultice",
+    "string": "Vendaje con cataplasma curativa estándar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageCurative",
+    "form_id": "04005920|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_CurativeALL",
+    "form_id": "03299D19|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Salve - Cure Trauma",
+    "string": "Salve - Cura el Trauma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandageALL",
+    "form_id": "0336E7E6|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleBandageDirtyALL",
+    "form_id": "033738EC|Vigor - Combat and Injuries (SE).esp",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "(Obsolete - Activate to Convert)",
+    "string": "(Obsoleto - Activar para convertir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageMessage",
+    "form_id": "04005962|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "How do you want to equip this bandage? ",
+    "string": "¿cómo quieres equipar este vendaje?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageMessage",
+    "form_id": "04005962|vigor_caco_patch.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Head",
+    "string": "Cabeza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageMessage",
+    "form_id": "04005962|vigor_caco_patch.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Torso",
+    "string": "Torso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageMessage",
+    "form_id": "04005962|vigor_caco_patch.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Arms",
+    "string": "Brazos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageMessage",
+    "form_id": "04005962|vigor_caco_patch.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Feet",
+    "string": "Pies",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aleCACO_PhysBandageMessage",
+    "form_id": "04005962|vigor_caco_patch.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  }
+]

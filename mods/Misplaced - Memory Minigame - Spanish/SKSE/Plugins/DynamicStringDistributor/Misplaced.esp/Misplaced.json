@@ -1,0 +1,173 @@
+[
+  {
+    "editor_id": "Misplaced_HasRewardEffect",
+    "form_id": "0100000E|Misplaced.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Actor has reward for player",
+    "string": "El actor tiene una recompensa para el jugador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_HasRewardEffect",
+    "form_id": "0100000E|Misplaced.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "This ME does nothing but flagging an NPC when player beats them in Misplaced game.",
+    "string": "Este ME no hace nada mas que marcar a un NPC cuando el jugador les gana en el juego Descolocado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_DialogBranchStart",
+    "form_id": "01000005|Misplaced.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Care to play Misplaced?",
+    "string": "Desean jugar a Descolocado?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "01000006|Misplaced.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You sure you don't want to look around first and memorize?",
+    "string": "Seguro que no desean mirar alrededor primero y memorizar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_DialogBranchConfirm",
+    "form_id": "01000007|Misplaced.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm ready! [Cost: <Global=Misplaced_Cost> Gold]",
+    "string": "Estoy listo! [Costo: <Global=Misplaced_Cost> Septims]",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0100000A|Misplaced.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Close your eyes then!",
+    "string": "Cierren los ojos entonces!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_DialogBranchBack",
+    "form_id": "0100000B|Misplaced.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "No, maybe later.",
+    "string": "No, quizas despues.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_HowToTopic",
+    "form_id": "0100000F|Misplaced.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Explain how this works.",
+    "string": "Expliquen como funciona esto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "01000010|Misplaced.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Simple enough! It's a game of memory, you see. You close your eyes, I'll swap the places of two items, and then you tell me what's been misplaced.",
+    "string": "Es bastante simple! Es un juego de memoria, veran. Cierran los ojos, yo intercambiare los lugares de dos objetos, y luego me diran cual ha sido descolocado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "01000010|Misplaced.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Get it right, and you'll earn the right to browse my wares, and pick one thing of your choosing. Within reason, of course.",
+    "string": "Si aciertan, ganaran el derecho de revisar mis mercancias y elegir un objeto de su eleccion. Dentro de lo razonable, por supuesto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_RewardBranchTopic",
+    "form_id": "01000012|Misplaced.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I think I've earned that reward!",
+    "string": "Creo que he ganado esa recompensa!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_ActivationPerk",
+    "form_id": "01000D63|Misplaced.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Active while Misplaced minigame is active.",
+    "string": "Activo mientras el minijuego Descolocado esta activo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_ActivationPerk",
+    "form_id": "01000D63|Misplaced.esp",
+    "index": 0,
+    "type": "PERK EPFD",
+    "original": "Choose Item",
+    "string": "Elegir objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_ConfirmMsg",
+    "form_id": "01000001|Misplaced.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Are you sure this is the misplaced item?",
+    "string": "Estan seguros de que este es el objeto descolocado?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_ConfirmMsg",
+    "form_id": "01000001|Misplaced.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "No",
+    "string": "No",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_ConfirmMsg",
+    "form_id": "01000001|Misplaced.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_InvalidSelectionMsg",
+    "form_id": "0100000D|Misplaced.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Not a valid item to choose.",
+    "string": "No es un objeto valido para elegir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_WinMsg",
+    "form_id": "01000019|Misplaced.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You found the misplaced item!",
+    "string": "Han encontrado el objeto descolocado!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Misplaced_FailMsg",
+    "form_id": "0100001A|Misplaced.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You failed to spot the misplaced item.",
+    "string": "No lograron detectar el objeto descolocado.",
+    "status": "TranslationComplete"
+  }
+]

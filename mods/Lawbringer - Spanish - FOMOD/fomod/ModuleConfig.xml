@@ -1,0 +1,817 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Lawbringer</moduleName>
+	<moduleImage path="fomod\LCOheader.png"/>
+	<requiredInstallFiles>
+		<folder source="All LCO Required Files\LCO_Framework.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_Framework.esp\" priority="0"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Archivos Requeridos">
+			<optionalFileGroups>
+				<group name="Archivos requeridos" type="SelectAll">
+					<plugins order="Explicit">
+						<plugin name="Guardar actualización incompatible">
+							<description>Puedes actualizar de forma segura desde la versión 1.3. Actualizar desde una versión anterior a la 1.3 no garantiza la integridad de tus partidas guardadas. Se han realizado cambios estructurales importantes en el código interno, el plugin «LCO_Framework» ha sido optimizado y marcado con la bandera ESL, y se han modificado varias referencias persistentes. Te recomiendo posponer esta actualización hasta que termines tu partida actual; asimismo, si utilizas «Tactical Valtheim» o «Serenity», deberías esperar a que también se publiquen sus respectivas actualizaciones.</description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Eastmarch">
+			<optionalFileGroups>
+				<group name="Eastmarch" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Mara&apos;s Eye Den">
+							<description></description>
+							<files>
+								<folder source="Eastmarch\LCO_MarasEyeDen.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_MarasEyeDen.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_MarasEyeDen.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_MarasEyeDen.esp" state="Inactive"/>
+												<fileDependency file="LCO_MarasEyeDen.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Falkreath">
+			<optionalFileGroups>
+				<group name="Falkreath Hold" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Bannermist Tower">
+							<description></description>
+							<files>
+								<folder source="Falkreath\LCO_BannermistTower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_BannermistTower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_BannermistTower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_BannermistTower.esp" state="Inactive"/>
+												<fileDependency file="LCO_BannermistTower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Bleak Falls Tower">
+							<description></description>
+							<files>
+								<folder source="Falkreath\LCO_BleakFallsTower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_BleakFallsTower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_BleakFallsTower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_BleakFallsTower.esp" state="Inactive"/>
+												<fileDependency file="LCO_BleakFallsTower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Falkreath Watchtower">
+							<description></description>
+							<files>
+								<folder source="Falkreath\LCO_FalkreathWatchtower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_FalkreathWatchtower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_FalkreathWatchtower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_FalkreathWatchtower.esp" state="Inactive"/>
+												<fileDependency file="LCO_FalkreathWatchtower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Pinefall Bridge">
+							<description></description>
+							<files>
+								<folder source="Falkreath\LCO_PinefallBridge.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_PinefallBridge.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_PinefallBridge.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_PinefallBridge.esp" state="Inactive"/>
+												<fileDependency file="LCO_PinefallBridge.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Haafingar">
+			<optionalFileGroups>
+				<group name="Haafingar" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Pinemoon Cave">
+							<description></description>
+							<files>
+								<folder source="Haafingar\LCO_PinemoonCave.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_PinemoonCave.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_PinemoonCave.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_PinemoonCave.esp" state="Inactive"/>
+												<fileDependency file="LCO_PinemoonCave.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="The Reach">
+			<optionalFileGroups>
+				<group name="The Reach" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Bleakwind Bluff">
+							<description></description>
+							<conditionFlags>
+								<flag name="ShowReachBanner">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="Reach\LCO_BleakwindBluff.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_BleakwindBluff.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_BleakwindBluff.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_BleakwindBluff.esp" state="Inactive"/>
+												<fileDependency file="LCO_BleakwindBluff.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Cradle Stone Tower">
+							<description></description>
+							<conditionFlags>
+								<flag name="ShowReachBanner">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="Reach\LCO_CradleStoneTower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_CradleStoneTower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_CradleStoneTower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_CradleStoneTower.esp" state="Inactive"/>
+												<fileDependency file="LCO_CradleStoneTower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Dragon Bridge Overlook">
+							<description></description>
+							<conditionFlags>
+								<flag name="ShowReachBanner">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="Reach\LCO_DragonBridgeOverlook.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_DragonBridgeOverlook.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_DragonBridgeOverlook.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_DragonBridgeOverlook.esp" state="Inactive"/>
+												<fileDependency file="LCO_DragonBridgeOverlook.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Four Skull Lookout">
+							<description></description>
+							<conditionFlags>
+								<flag name="ShowReachBanner">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="Reach\LCO_FourSkullLookout.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_FourSkullLookout.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_FourSkullLookout.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_FourSkullLookout.esp" state="Inactive"/>
+												<fileDependency file="LCO_FourSkullLookout.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lost Valley Redoubt">
+							<description></description>
+							<conditionFlags>
+								<flag name="ShowReachBanner">On</flag>
+							</conditionFlags>
+							<files>
+								<folder source="Reach\LCO_LostValleyRedoubt.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_LostValleyRedoubt.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_LostValleyRedoubt.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_LostValleyRedoubt.esp" state="Inactive"/>
+												<fileDependency file="LCO_LostValleyRedoubt.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Moldering Ruins">
+							<description></description>
+							<files>
+								<folder source="Reach\LCO_MolderingRuin.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_MolderingRuin.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_MolderingRuin.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_MolderingRuin.esp" state="Inactive"/>
+												<fileDependency file="LCO_MolderingRuin.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Reach Banner">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="ShowReachBanner" value="On"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Markarth Banner Texture" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Banner Texture">
+							<description>No necesita</description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="The Rift">
+			<optionalFileGroups>
+				<group name="The Rift" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Ruins of Bthalft">
+							<description></description>
+							<files>
+								<folder source="Rift\LCO_BthalftRuins.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_BthalftRuins.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_BthalftRuins.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_BthalftRuins.esp" state="Inactive"/>
+												<fileDependency file="LCO_BthalftRuins.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Nilheim">
+							<description></description>
+							<files>
+								<folder source="Rift\LCO_Nilheim.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_Nilheim.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_Nilheim.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_Nilheim.esp" state="Inactive"/>
+												<fileDependency file="LCO_Nilheim.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Redwater Den">
+							<description></description>
+							<files>
+								<folder source="Rift\LCO_RedwaterDen.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_RedwaterDen.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_RedwaterDen.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_RedwaterDen.esp" state="Inactive"/>
+												<fileDependency file="LCO_RedwaterDen.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Rift Watchtower">
+							<description></description>
+							<files>
+								<folder source="Rift\LCO_RiftWatchtower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_RiftWatchtower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_RiftWatchtower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_RiftWatchtower.esp" state="Inactive"/>
+												<fileDependency file="LCO_RiftWatchtower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Shor&apos;s Watchtower">
+							<description></description>
+							<files>
+								<folder source="Rift\LCO_ShorsWatchtower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_ShorsWatchtower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_ShorsWatchtower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_ShorsWatchtower.esp" state="Inactive"/>
+												<fileDependency file="LCO_ShorsWatchtower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Stendarr&apos;s Beacon">
+							<description></description>
+							<files>
+								<folder source="Rift\LCO_StendarrsBeacon.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_StendarrsBeacon.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_StendarrsBeacon.esp" state="Active"/>
+											</dependencies>
+											<type name="Optional"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_StendarrsBeacon.esp" state="Inactive"/>
+												<fileDependency file="LCO_StendarrsBeacon.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Winterhold">
+			<optionalFileGroups>
+				<group name="Winterhold" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Snowpoint Beacon">
+							<description></description>
+							<files>
+								<folder source="Winterhold\LCO_SnowpointBeacon.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO_SnowpointBeacon.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO_SnowpointBeacon.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO_SnowpointBeacon.esp" state="Inactive"/>
+												<fileDependency file="LCO_SnowpointBeacon.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Patches">
+			<optionalFileGroups>
+				<group name="Crusader&apos;s Relics" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Four Skull Lookout">
+							<description>No necesita</description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Interesting NPCs" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Falkreath Watchtower">
+							<description>Handles ownership when the player is told to go to Falkreath Watchtower.</description>
+							<files>
+								<folder source="Patches\3DNPC\Falkreath Watchtower\LCO3D_FalkreathWatchtower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO3D_FalkreathWatchtower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO3D_FalkreathWatchtower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO3D_FalkreathWatchtower.esp" state="Inactive"/>
+												<fileDependency file="LCO3D_FalkreathWatchtower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Four Skull Lookout">
+							<description>Changes default ownership to the encountered Forsworn, who must be killed to claim it. Make your own choices about this scenario, I don&apos;t care whether or not you kill them.</description>
+							<files>
+								<folder source="Patches\3DNPC\Four Skull Lookout\LCO3D_FourSkullLookout.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO3D_FourSkullLookout.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO3D_FourSkullLookout.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO3D_FourSkullLookout.esp" state="Inactive"/>
+												<fileDependency file="LCO3D_FourSkullLookout.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Nilheim">
+							<description>Handles ownership when the player is sent to this area for a quest.</description>
+							<files>
+								<folder source="Patches\3DNPC\Nilheim\LCO3D_Nilheim.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO3D_Nilheim.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO3D_Nilheim.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO3D_Nilheim.esp" state="Inactive"/>
+												<fileDependency file="LCO3D_Nilheim.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Rift Watchtower">
+							<description>Adds the occupants of the Rift Watchtower as a Player faction.</description>
+							<files>
+								<folder source="Patches\3DNPC\Rift Watchtower\LCO3D_RiftWatchtower.esp" destination="SKSE\Plugins\DynamicStringDistributor\LCO3D_RiftWatchtower.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="LCO3D_RiftWatchtower.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="LCO3D_RiftWatchtower.esp" state="Inactive"/>
+												<fileDependency file="LCO3D_RiftWatchtower.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Radiant Exclusions">
+			<optionalFileGroups>
+				<group name="Radiant Exclusions" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Vanilla">
+							<description>Radiant Exclusions is required to keep radiant quests from targeting locations you&apos;ve claimed. The radiantBlocker.esp distributed with Tactical Valtheim and Halted Stream Mine is the same as the one distributed from this installer; you do not need the vanilla version if you are already using that one.</description>
+							<files>
+								<folder source="All Radiant Exclusions Files\radiantBlocker.esp" destination="SKSE\Plugins\DynamicStringDistributor\radiantBlocker.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="radiantBlocker.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="radiantBlocker.esp" state="Inactive"/>
+												<fileDependency file="radiantBlocker.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Notice Board">
+							<description>Radiant Exclusions is required to keep radiant quests from targeting locations you&apos;ve claimed. The radiantBlocker.esp distributed with Tactical Valtheim and Halted Stream Mine is the same as the one distributed from this installer; you do not need this version if you are already using that one.
+
+
+
+Do not install this if not using the Notice Board.</description>
+							<files>
+								<folder source="All Radiant Exclusions Files\RadEx_NoticeBoard.esp" destination="SKSE\Plugins\DynamicStringDistributor\RadEx_NoticeBoard.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="RadEx_NoticeBoard.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="RadEx_NoticeBoard.esp" state="Inactive"/>
+												<fileDependency file="RadEx_NoticeBoard.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Missives">
+							<description>Radiant Exclusions is required to keep radiant quests from targeting locations you&apos;ve claimed. The radiantBlocker.esp distributed with Tactical Valtheim and Halted Stream Mine is the same as the one distributed from this installer; you do not need this version if you are already using that one.
+
+
+
+Do not install this if not using Missives.</description>
+							<files>
+								<folder source="All Radiant Exclusions Files\RadEx_Missives.esp" destination="SKSE\Plugins\DynamicStringDistributor\RadEx_Missives.esp\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="RadEx_Missives.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="RadEx_Missives.esp" state="Inactive"/>
+												<fileDependency file="RadEx_Missives.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

@@ -1,0 +1,5618 @@
+[
+  {
+    "editor_id": "_M_QuestWhiterunKillAnimal",
+    "form_id": "020058E4|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillAnimal",
+    "form_id": "020058E4|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillAnimal",
+    "form_id": "020058E4|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillAnimal",
+    "form_id": "020058E4|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveWilderness",
+    "form_id": "02006E72|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveWilderness",
+    "form_id": "02006E72|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveWilderness",
+    "form_id": "02006E72|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterLow",
+    "form_id": "0200BA9E|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterLow",
+    "form_id": "0200BA9E|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterLow",
+    "form_id": "0200BA9E|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterLow",
+    "form_id": "0200BA9E|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponLow",
+    "form_id": "0200D59D|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponLow",
+    "form_id": "0200D59D|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponLow",
+    "form_id": "0200D59D|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponLow",
+    "form_id": "0200D59D|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterMed",
+    "form_id": "0200E080|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterMed",
+    "form_id": "0200E080|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterMed",
+    "form_id": "0200E080|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterMed",
+    "form_id": "0200E080|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterHigh",
+    "form_id": "0200E5EB|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterHigh",
+    "form_id": "0200E5EB|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterHigh",
+    "form_id": "0200E5EB|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierLetterHigh",
+    "form_id": "0200E5EB|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponMed",
+    "form_id": "0200EB55|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponMed",
+    "form_id": "0200EB55|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponMed",
+    "form_id": "0200EB55|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponMed",
+    "form_id": "0200EB55|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponHigh",
+    "form_id": "0200EB5C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponHigh",
+    "form_id": "0200EB5C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponHigh",
+    "form_id": "0200EB5C|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierWeaponHigh",
+    "form_id": "0200EB5C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillBandit",
+    "form_id": "0200F0C8|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillBandit",
+    "form_id": "0200F0C8|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the Leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillBandit",
+    "form_id": "0200F0C8|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillBandit",
+    "form_id": "0200F0C8|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillGiant",
+    "form_id": "0200F0CC|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Giant",
+    "string": "Mata a un Gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillGiant",
+    "form_id": "0200F0CC|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the giant at <Alias=Dungeon>",
+    "string": "Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillGiant",
+    "form_id": "0200F0CC|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillGiant",
+    "form_id": "0200F0CC|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillDragon",
+    "form_id": "0200F0D1|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillDragon",
+    "form_id": "0200F0D1|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillDragon",
+    "form_id": "0200F0D1|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunKillDragon",
+    "form_id": "0200F0D1|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveHideout",
+    "form_id": "0200F0D7|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveHideout",
+    "form_id": "0200F0D7|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveHideout",
+    "form_id": "0200F0D7|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveRuins",
+    "form_id": "0200F0DB|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveRuins",
+    "form_id": "0200F0DB|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunRetrieveRuins",
+    "form_id": "0200F0DB|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterHigh",
+    "form_id": "0200F64E|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterHigh",
+    "form_id": "0200F64E|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterHigh",
+    "form_id": "0200F64E|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterHigh",
+    "form_id": "0200F64E|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterLow",
+    "form_id": "0200F655|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterLow",
+    "form_id": "0200F655|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterLow",
+    "form_id": "0200F655|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterLow",
+    "form_id": "0200F655|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterMed",
+    "form_id": "0200F65C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterMed",
+    "form_id": "0200F65C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterMed",
+    "form_id": "0200F65C|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierLetterMed",
+    "form_id": "0200F65C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponHigh",
+    "form_id": "0200FBC4|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponHigh",
+    "form_id": "0200FBC4|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponHigh",
+    "form_id": "0200FBC4|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponHigh",
+    "form_id": "0200FBC4|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponLow",
+    "form_id": "0200FBCB|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponLow",
+    "form_id": "0200FBCB|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponLow",
+    "form_id": "0200FBCB|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponLow",
+    "form_id": "0200FBCB|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponMed",
+    "form_id": "0200FBD2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponMed",
+    "form_id": "0200FBD2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponMed",
+    "form_id": "0200FBD2|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierWeaponMed",
+    "form_id": "0200FBD2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillAnimal",
+    "form_id": "020111A3|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillAnimal",
+    "form_id": "020111A3|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillAnimal",
+    "form_id": "020111A3|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillAnimal",
+    "form_id": "020111A3|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillBandit",
+    "form_id": "020111A7|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillBandit",
+    "form_id": "020111A7|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillBandit",
+    "form_id": "020111A7|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillBandit",
+    "form_id": "020111A7|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillDragon",
+    "form_id": "020111AB|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillDragon",
+    "form_id": "020111AB|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillDragon",
+    "form_id": "020111AB|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillDragon",
+    "form_id": "020111AB|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillGiant",
+    "form_id": "020111AF|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Giant",
+    "string": "Mata a un Gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillGiant",
+    "form_id": "020111AF|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the giant at <Alias=Dungeon>",
+    "string": "Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillGiant",
+    "form_id": "020111AF|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchKillGiant",
+    "form_id": "020111AF|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveHideout",
+    "form_id": "02011715|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveHideout",
+    "form_id": "02011715|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveHideout",
+    "form_id": "02011715|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveRuins",
+    "form_id": "02011719|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveRuins",
+    "form_id": "02011719|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveRuins",
+    "form_id": "02011719|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveWilderness",
+    "form_id": "0201171D|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveWilderness",
+    "form_id": "0201171D|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchRetrieveWilderness",
+    "form_id": "0201171D|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterHigh",
+    "form_id": "02011C86|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterHigh",
+    "form_id": "02011C86|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterHigh",
+    "form_id": "02011C86|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterHigh",
+    "form_id": "02011C86|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterHigh",
+    "form_id": "02011C8D|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterHigh",
+    "form_id": "02011C8D|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterHigh",
+    "form_id": "02011C8D|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterHigh",
+    "form_id": "02011C8D|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterHigh",
+    "form_id": "02011C96|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterHigh",
+    "form_id": "02011C96|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterHigh",
+    "form_id": "02011C96|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterHigh",
+    "form_id": "02011C96|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterHigh",
+    "form_id": "02011C9E|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterHigh",
+    "form_id": "02011C9E|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterHigh",
+    "form_id": "02011C9E|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterHigh",
+    "form_id": "02011C9E|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePaleCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimePaleCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePaleCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimePaleCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterHigh",
+    "form_id": "02011CA8|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterHigh",
+    "form_id": "02011CA8|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterHigh",
+    "form_id": "02011CA8|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterHigh",
+    "form_id": "02011CA8|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeReachCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeReachCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterHigh",
+    "form_id": "02011CAF|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterHigh",
+    "form_id": "02011CAF|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterHigh",
+    "form_id": "02011CAF|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterHigh",
+    "form_id": "02011CAF|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeRiftCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeRiftCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterHigh",
+    "form_id": "02011CB6|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Distant",
+    "string": "Entrega una Carta Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterHigh",
+    "form_id": "02011CB6|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterHigh",
+    "form_id": "02011CB6|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterHigh",
+    "form_id": "02011CB6|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierLetterHigh> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierLetterHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierLetterHigh> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierLetterHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterLow",
+    "form_id": "02011CBE|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterLow",
+    "form_id": "02011CBE|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterLow",
+    "form_id": "02011CBE|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterLow",
+    "form_id": "02011CBE|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterLow",
+    "form_id": "02011CC5|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterLow",
+    "form_id": "02011CC5|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterLow",
+    "form_id": "02011CC5|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterLow",
+    "form_id": "02011CC5|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterLow",
+    "form_id": "02011CCD|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterLow",
+    "form_id": "02011CCD|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterLow",
+    "form_id": "02011CCD|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterLow",
+    "form_id": "02011CCD|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterLow",
+    "form_id": "02011CD5|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterLow",
+    "form_id": "02011CD5|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterLow",
+    "form_id": "02011CD5|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterLow",
+    "form_id": "02011CD5|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePaleCourierLetterLow> of <Global.MonthWord=_M_GlobalTimePaleCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePaleCourierLetterLow> de <Global.MonthWord=_M_GlobalTimePaleCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterLow",
+    "form_id": "02011CDD|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterLow",
+    "form_id": "02011CDD|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterLow",
+    "form_id": "02011CDD|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterLow",
+    "form_id": "02011CDD|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeReachCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeReachCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterLow",
+    "form_id": "02011CE5|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterLow",
+    "form_id": "02011CE5|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterLow",
+    "form_id": "02011CE5|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterLow",
+    "form_id": "02011CE5|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeRiftCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeRiftCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterLow",
+    "form_id": "02011CEE|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Near",
+    "string": "Entrega una Carta Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterLow",
+    "form_id": "02011CEE|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterLow",
+    "form_id": "02011CEE|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterLow",
+    "form_id": "02011CEE|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierLetterLow> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierLetterLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierLetterLow> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierLetterLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterMed",
+    "form_id": "02011CF5|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterMed",
+    "form_id": "02011CF5|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterMed",
+    "form_id": "02011CF5|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierLetterMed",
+    "form_id": "02011CF5|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterMed",
+    "form_id": "02011CFD|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterMed",
+    "form_id": "02011CFD|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterMed",
+    "form_id": "02011CFD|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierLetterMed",
+    "form_id": "02011CFD|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterMed",
+    "form_id": "02011D04|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterMed",
+    "form_id": "02011D04|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterMed",
+    "form_id": "02011D04|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierLetterMed",
+    "form_id": "02011D04|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterMed",
+    "form_id": "02011D0C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterMed",
+    "form_id": "02011D0C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterMed",
+    "form_id": "02011D0C|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierLetterMed",
+    "form_id": "02011D0C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePaleCourierLetterMed> of <Global.MonthWord=_M_GlobalTimePaleCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePaleCourierLetterMed> de <Global.MonthWord=_M_GlobalTimePaleCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterMed",
+    "form_id": "02011D14|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterMed",
+    "form_id": "02011D14|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterMed",
+    "form_id": "02011D14|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierLetterMed",
+    "form_id": "02011D14|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeReachCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeReachCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterMed",
+    "form_id": "02011D1D|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterMed",
+    "form_id": "02011D1D|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterMed",
+    "form_id": "02011D1D|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierLetterMed",
+    "form_id": "02011D1D|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeRiftCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeRiftCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterMed",
+    "form_id": "02011D24|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Letter Medium",
+    "string": "Entrega una Carta Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterMed",
+    "form_id": "02011D24|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterMed",
+    "form_id": "02011D24|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierLetterMed",
+    "form_id": "02011D24|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierLetterMed> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierLetterMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierLetterMed> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierLetterMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponHigh",
+    "form_id": "0201228F|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponHigh",
+    "form_id": "0201228F|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponHigh",
+    "form_id": "0201228F|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponHigh",
+    "form_id": "0201228F|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponHigh",
+    "form_id": "02012297|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponHigh",
+    "form_id": "02012297|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponHigh",
+    "form_id": "02012297|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponHigh",
+    "form_id": "02012297|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponHigh",
+    "form_id": "0201229F|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponHigh",
+    "form_id": "0201229F|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponHigh",
+    "form_id": "0201229F|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponHigh",
+    "form_id": "0201229F|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponHigh",
+    "form_id": "020122A6|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponHigh",
+    "form_id": "020122A6|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponHigh",
+    "form_id": "020122A6|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponHigh",
+    "form_id": "020122A6|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePaleCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimePaleCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePaleCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimePaleCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponHigh",
+    "form_id": "020122AE|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponHigh",
+    "form_id": "020122AE|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponHigh",
+    "form_id": "020122AE|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponHigh",
+    "form_id": "020122AE|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeReachCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeReachCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponHigh",
+    "form_id": "020122B6|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponHigh",
+    "form_id": "020122B6|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponHigh",
+    "form_id": "020122B6|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponHigh",
+    "form_id": "020122B6|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeRiftCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeRiftCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponHigh",
+    "form_id": "020122BF|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Distant",
+    "string": "Entrega un Arma Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponHigh",
+    "form_id": "020122BF|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponHigh",
+    "form_id": "020122BF|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponHigh",
+    "form_id": "020122BF|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierWeaponHigh> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierWeaponHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierWeaponHigh> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierWeaponHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponLow",
+    "form_id": "02012828|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponLow",
+    "form_id": "02012828|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponLow",
+    "form_id": "02012828|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponLow",
+    "form_id": "02012828|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponLow",
+    "form_id": "02012830|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponLow",
+    "form_id": "02012830|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponLow",
+    "form_id": "02012830|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponLow",
+    "form_id": "02012830|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponLow",
+    "form_id": "02012838|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponLow",
+    "form_id": "02012838|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponLow",
+    "form_id": "02012838|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponLow",
+    "form_id": "02012838|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponLow",
+    "form_id": "02012840|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponLow",
+    "form_id": "02012840|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponLow",
+    "form_id": "02012840|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponLow",
+    "form_id": "02012840|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePaleCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimePaleCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePaleCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimePaleCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponLow",
+    "form_id": "02012848|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponLow",
+    "form_id": "02012848|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponLow",
+    "form_id": "02012848|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponLow",
+    "form_id": "02012848|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeReachCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeReachCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponLow",
+    "form_id": "02012851|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponLow",
+    "form_id": "02012851|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponLow",
+    "form_id": "02012851|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponLow",
+    "form_id": "02012851|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeRiftCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeRiftCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponLow",
+    "form_id": "02012859|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Near",
+    "string": "Entrega un Arma Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponLow",
+    "form_id": "02012859|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponLow",
+    "form_id": "02012859|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponLow",
+    "form_id": "02012859|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierWeaponLow> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierWeaponLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierWeaponLow> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierWeaponLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponMed",
+    "form_id": "02012DC3|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponMed",
+    "form_id": "02012DC3|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponMed",
+    "form_id": "02012DC3|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierWeaponMed",
+    "form_id": "02012DC3|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponMed",
+    "form_id": "02012DCA|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponMed",
+    "form_id": "02012DCA|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponMed",
+    "form_id": "02012DCA|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierWeaponMed",
+    "form_id": "02012DCA|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponMed",
+    "form_id": "02012DD2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponMed",
+    "form_id": "02012DD2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponMed",
+    "form_id": "02012DD2|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierWeaponMed",
+    "form_id": "02012DD2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponMed",
+    "form_id": "02012DDA|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponMed",
+    "form_id": "02012DDA|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponMed",
+    "form_id": "02012DDA|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierWeaponMed",
+    "form_id": "02012DDA|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePaleCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimePaleCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePaleCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimePaleCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponMed",
+    "form_id": "02012DE2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponMed",
+    "form_id": "02012DE2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponMed",
+    "form_id": "02012DE2|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierWeaponMed",
+    "form_id": "02012DE2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeReachCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeReachCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponMed",
+    "form_id": "02012DEA|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponMed",
+    "form_id": "02012DEA|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponMed",
+    "form_id": "02012DEA|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierWeaponMed",
+    "form_id": "02012DEA|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeRiftCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeRiftCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponMed",
+    "form_id": "02012DF2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Weapon Medium",
+    "string": "Entrega un Arma Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponMed",
+    "form_id": "02012DF2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item> from <Alias=QuestGiver>",
+    "string": "Recolecta <Alias=Item> de <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponMed",
+    "form_id": "02012DF2|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierWeaponMed",
+    "form_id": "02012DF2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierWeaponMed> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierWeaponMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierWeaponMed> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierWeaponMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillAnimal",
+    "form_id": "02016B00|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillAnimal",
+    "form_id": "02016B00|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillAnimal",
+    "form_id": "02016B00|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillAnimal",
+    "form_id": "02016B00|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillAnimal",
+    "form_id": "02016B04|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillAnimal",
+    "form_id": "02016B04|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillAnimal",
+    "form_id": "02016B04|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillAnimal",
+    "form_id": "02016B04|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillAnimal",
+    "form_id": "02016B08|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillAnimal",
+    "form_id": "02016B08|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillAnimal",
+    "form_id": "02016B08|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillAnimal",
+    "form_id": "02016B08|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillAnimal",
+    "form_id": "02016B0C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillAnimal",
+    "form_id": "02016B0C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillAnimal",
+    "form_id": "02016B0C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillAnimal",
+    "form_id": "02016B0C|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillAnimal",
+    "form_id": "02016B10|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillAnimal",
+    "form_id": "02016B10|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillAnimal",
+    "form_id": "02016B10|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillAnimal",
+    "form_id": "02016B10|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillAnimal",
+    "form_id": "02016B14|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillAnimal",
+    "form_id": "02016B14|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillAnimal",
+    "form_id": "02016B14|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillAnimal",
+    "form_id": "02016B14|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillAnimal",
+    "form_id": "02016B18|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Things",
+    "string": "Mata a Algunas Criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillAnimal",
+    "form_id": "02016B18|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Clear out <Alias=Dungeon>",
+    "string": "Limpia <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillAnimal",
+    "form_id": "02016B18|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillAnimal",
+    "form_id": "02016B18|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillBandit",
+    "form_id": "0201707E|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillBandit",
+    "form_id": "0201707E|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillBandit",
+    "form_id": "0201707E|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillBandit",
+    "form_id": "0201707E|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillBandit",
+    "form_id": "02017082|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillBandit",
+    "form_id": "02017082|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillBandit",
+    "form_id": "02017082|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillBandit",
+    "form_id": "02017082|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillBandit",
+    "form_id": "02017086|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillBandit",
+    "form_id": "02017086|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillBandit",
+    "form_id": "02017086|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillBandit",
+    "form_id": "02017086|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillBandit",
+    "form_id": "0201708A|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillBandit",
+    "form_id": "0201708A|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillBandit",
+    "form_id": "0201708A|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillBandit",
+    "form_id": "0201708A|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillForsworn",
+    "form_id": "0201708E|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Forsworn",
+    "string": "Mata a Algunos Renegados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillForsworn",
+    "form_id": "0201708E|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillForsworn",
+    "form_id": "0201708E|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillForsworn",
+    "form_id": "0201708E|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillBandit",
+    "form_id": "02017092|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillBandit",
+    "form_id": "02017092|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillBandit",
+    "form_id": "02017092|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillBandit",
+    "form_id": "02017092|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillBandit",
+    "form_id": "02017096|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill Some Bandits",
+    "string": "Mata a Algunos Bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillBandit",
+    "form_id": "02017096|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the leader of <Alias=Dungeon>",
+    "string": "Mata al líder de <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillBandit",
+    "form_id": "02017096|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillBandit",
+    "form_id": "02017096|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillGiant",
+    "form_id": "0201709A|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Giant",
+    "string": "Mata a un Gigante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillGiant",
+    "form_id": "0201709A|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the giant at <Alias=Dungeon>",
+    "string": "Mata al gigante en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillGiant",
+    "form_id": "0201709A|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillGiant",
+    "form_id": "0201709A|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillDragon",
+    "form_id": "0201709E|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillDragon",
+    "form_id": "0201709E|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillDragon",
+    "form_id": "0201709E|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathKillDragon",
+    "form_id": "0201709E|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillDragon",
+    "form_id": "020170A2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillDragon",
+    "form_id": "020170A2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillDragon",
+    "form_id": "020170A2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarKillDragon",
+    "form_id": "020170A2|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillDragon",
+    "form_id": "020170A6|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillDragon",
+    "form_id": "020170A6|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillDragon",
+    "form_id": "020170A6|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchKillDragon",
+    "form_id": "020170A6|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillDragon",
+    "form_id": "020170AA|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillDragon",
+    "form_id": "020170AA|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillDragon",
+    "form_id": "020170AA|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleKillDragon",
+    "form_id": "020170AA|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillDragon",
+    "form_id": "020170AE|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillDragon",
+    "form_id": "020170AE|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillDragon",
+    "form_id": "020170AE|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachKillDragon",
+    "form_id": "020170AE|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillDragon",
+    "form_id": "020170B2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillDragon",
+    "form_id": "020170B2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillDragon",
+    "form_id": "020170B2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftKillDragon",
+    "form_id": "020170B2|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillDragon",
+    "form_id": "020170B6|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Kill a Dragon",
+    "string": "Mata a un Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillDragon",
+    "form_id": "020170B6|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Slay the dragon at <Alias=Dungeon>",
+    "string": "Mata al dragón en <Alias=Dungeon>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillDragon",
+    "form_id": "020170B6|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdKillDragon",
+    "form_id": "020170B6|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveHideout",
+    "form_id": "0201761C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveHideout",
+    "form_id": "0201761C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveHideout",
+    "form_id": "0201761C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveHideout",
+    "form_id": "02017620|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveHideout",
+    "form_id": "02017620|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveHideout",
+    "form_id": "02017620|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveHideout",
+    "form_id": "02017624|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveHideout",
+    "form_id": "02017624|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveHideout",
+    "form_id": "02017624|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveHideout",
+    "form_id": "02017628|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveHideout",
+    "form_id": "02017628|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveHideout",
+    "form_id": "02017628|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveHideout",
+    "form_id": "0201762C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveHideout",
+    "form_id": "0201762C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveHideout",
+    "form_id": "0201762C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveHideout",
+    "form_id": "02017630|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveHideout",
+    "form_id": "02017630|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveHideout",
+    "form_id": "02017630|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveHideout",
+    "form_id": "02017634|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Recover From a Hideout",
+    "string": "Recupera Desde un Escondite",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveHideout",
+    "form_id": "02017634|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveHideout",
+    "form_id": "02017634|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveRuins",
+    "form_id": "02017638|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveRuins",
+    "form_id": "02017638|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveRuins",
+    "form_id": "02017638|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveRuins",
+    "form_id": "0201763C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveRuins",
+    "form_id": "0201763C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveRuins",
+    "form_id": "0201763C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveRuins",
+    "form_id": "02017640|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveRuins",
+    "form_id": "02017640|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveRuins",
+    "form_id": "02017640|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveRuins",
+    "form_id": "02017644|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveRuins",
+    "form_id": "02017644|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveRuins",
+    "form_id": "02017644|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveRuins",
+    "form_id": "02017648|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveRuins",
+    "form_id": "02017648|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveRuins",
+    "form_id": "02017648|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveRuins",
+    "form_id": "0201764C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveRuins",
+    "form_id": "0201764C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveRuins",
+    "form_id": "0201764C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveRuins",
+    "form_id": "02017650|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From a Ruin",
+    "string": "Recupera Desde una Ruina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveRuins",
+    "form_id": "02017650|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve the <Alias=Item>",
+    "string": "Recupera el <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveRuins",
+    "form_id": "02017650|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Bring the <Alias=Item> to <Alias=QuestGiver>",
+    "string": "Traiga el <Alias=Item> a <Alias=QuestGiver>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveWilderness",
+    "form_id": "02017654|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveWilderness",
+    "form_id": "02017654|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathRetrieveWilderness",
+    "form_id": "02017654|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveWilderness",
+    "form_id": "02017658|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveWilderness",
+    "form_id": "02017658|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarRetrieveWilderness",
+    "form_id": "02017658|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveWilderness",
+    "form_id": "0201765C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveWilderness",
+    "form_id": "0201765C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchRetrieveWilderness",
+    "form_id": "0201765C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveWilderness",
+    "form_id": "02017660|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveWilderness",
+    "form_id": "02017660|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleRetrieveWilderness",
+    "form_id": "02017660|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveWilderness",
+    "form_id": "02017664|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveWilderness",
+    "form_id": "02017664|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachRetrieveWilderness",
+    "form_id": "02017664|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveWilderness",
+    "form_id": "02017668|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveWilderness",
+    "form_id": "02017668|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftRetrieveWilderness",
+    "form_id": "02017668|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveWilderness",
+    "form_id": "0201766C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Retrieve From the Wilderness",
+    "string": "Recupera Desde el Desierto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveWilderness",
+    "form_id": "0201766C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdRetrieveWilderness",
+    "form_id": "0201766C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackThief",
+    "form_id": "02032C3D|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackThief",
+    "form_id": "02032C3D|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackThief",
+    "form_id": "02032C3D|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackThief",
+    "form_id": "02032C3D|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackFugitive",
+    "form_id": "02034737|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackFugitive",
+    "form_id": "02034737|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackFugitive",
+    "form_id": "02034737|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackFugitive",
+    "form_id": "02034737|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackVampire",
+    "form_id": "02035764|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackVampire",
+    "form_id": "02035764|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackVampire",
+    "form_id": "02035764|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackThief",
+    "form_id": "02036CF8|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackThief",
+    "form_id": "02036CF8|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackThief",
+    "form_id": "02036CF8|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackThief",
+    "form_id": "02036CF8|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackThief",
+    "form_id": "02036CFC|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackThief",
+    "form_id": "02036CFC|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackThief",
+    "form_id": "02036CFC|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackThief",
+    "form_id": "02036CFC|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackThief",
+    "form_id": "02036D02|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackThief",
+    "form_id": "02036D02|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackThief",
+    "form_id": "02036D02|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackThief",
+    "form_id": "02036D02|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackThief",
+    "form_id": "02036D07|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackThief",
+    "form_id": "02036D07|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackThief",
+    "form_id": "02036D07|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackThief",
+    "form_id": "02036D07|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackThief",
+    "form_id": "02036D0C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackThief",
+    "form_id": "02036D0C|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackThief",
+    "form_id": "02036D0C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackThief",
+    "form_id": "02036D0C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackThief",
+    "form_id": "02037273|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackThief",
+    "form_id": "02037273|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackThief",
+    "form_id": "02037273|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackThief",
+    "form_id": "02037273|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackThief",
+    "form_id": "02037278|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackThief",
+    "form_id": "02037278|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackThief",
+    "form_id": "02037278|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunTrackThief",
+    "form_id": "02037278|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackThief",
+    "form_id": "0203727D|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Thief",
+    "string": "Rastrear Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackThief",
+    "form_id": "0203727D|Missives.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the Thief in <Alias=OtherHold> and Retrieve <Alias=Item>",
+    "string": "Encuentra al Ladrón en <Alias=OtherHold> y Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackThief",
+    "form_id": "0203727D|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Retrieve <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackThief",
+    "form_id": "0203727D|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Return <Alias=Item>",
+    "string": "Regresa <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackFugitive",
+    "form_id": "020377E4|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackFugitive",
+    "form_id": "020377E4|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackFugitive",
+    "form_id": "020377E4|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackFugitive",
+    "form_id": "020377E4|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackFugitive",
+    "form_id": "020377E9|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackFugitive",
+    "form_id": "020377E9|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackFugitive",
+    "form_id": "020377E9|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackFugitive",
+    "form_id": "020377E9|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackFugitive",
+    "form_id": "020377EE|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackFugitive",
+    "form_id": "020377EE|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackFugitive",
+    "form_id": "020377EE|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackFugitive",
+    "form_id": "020377EE|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackFugitive",
+    "form_id": "020377F3|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackFugitive",
+    "form_id": "020377F3|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackFugitive",
+    "form_id": "020377F3|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackFugitive",
+    "form_id": "020377F3|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackFugitive",
+    "form_id": "020377F8|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackFugitive",
+    "form_id": "020377F8|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackFugitive",
+    "form_id": "020377F8|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackFugitive",
+    "form_id": "020377F8|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackFugitive",
+    "form_id": "020377FD|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackFugitive",
+    "form_id": "020377FD|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackFugitive",
+    "form_id": "020377FD|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackFugitive",
+    "form_id": "020377FD|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackFugitive",
+    "form_id": "02037D64|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackFugitive",
+    "form_id": "02037D64|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackFugitive",
+    "form_id": "02037D64|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackFugitive",
+    "form_id": "02037D64|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackFugitive",
+    "form_id": "02037D69|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Fugitive",
+    "string": "Rastrear Fugitivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackFugitive",
+    "form_id": "02037D69|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the fugitive in <Alias=OtherHold>",
+    "string": "Rastrea y Mata al fugitivo en <Alias=OtherHold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackFugitive",
+    "form_id": "02037D69|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Steward>",
+    "string": "Cobra la recompensa de <Alias=Steward>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackFugitive",
+    "form_id": "02037D69|Missives.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "Collect bounty from <Alias=Jarl>",
+    "string": "Cobra la recompensa de <Alias=Jarl>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackVampire",
+    "form_id": "020382D0|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackVampire",
+    "form_id": "020382D0|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchTrackVampire",
+    "form_id": "020382D0|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackVampire",
+    "form_id": "020382D5|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackVampire",
+    "form_id": "020382D5|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathTrackVampire",
+    "form_id": "020382D5|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackVampire",
+    "form_id": "020382DA|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackVampire",
+    "form_id": "020382DA|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarTrackVampire",
+    "form_id": "020382DA|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackVampire",
+    "form_id": "020382DF|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackVampire",
+    "form_id": "020382DF|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchTrackVampire",
+    "form_id": "020382DF|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackVampire",
+    "form_id": "020382E4|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackVampire",
+    "form_id": "020382E4|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleTrackVampire",
+    "form_id": "020382E4|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackVampire",
+    "form_id": "020382E9|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackVampire",
+    "form_id": "020382E9|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachTrackVampire",
+    "form_id": "020382E9|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackVampire",
+    "form_id": "020382EB|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackVampire",
+    "form_id": "020382EB|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftTrackVampire",
+    "form_id": "020382EB|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackVampire",
+    "form_id": "020382F0|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Track Vampire",
+    "string": "Rastrear Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackVampire",
+    "form_id": "020382F0|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Track down and kill the Vampire in <Alias=Hold>",
+    "string": "Rastrea y Mata al Vampiro en <Alias=Hold>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdTrackVampire",
+    "form_id": "020382F0|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Report the Vampire's death to a Vigilant of Stendarr",
+    "string": "Reporten la muerte del Vampiro a un Vigilante de Stendarr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionLow",
+    "form_id": "02038DBC|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionLow",
+    "form_id": "02038DBC|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionLow",
+    "form_id": "02038DBC|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionLow",
+    "form_id": "02038DBC|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionLow",
+    "form_id": "0203A372|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionLow",
+    "form_id": "0203A372|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionLow",
+    "form_id": "0203A372|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionLow",
+    "form_id": "0203A372|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionLow",
+    "form_id": "0203A37C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionLow",
+    "form_id": "0203A37C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionLow",
+    "form_id": "0203A37C|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionLow",
+    "form_id": "0203A37C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionLow",
+    "form_id": "0203A386|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionLow",
+    "form_id": "0203A386|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionLow",
+    "form_id": "0203A386|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionLow",
+    "form_id": "0203A386|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionLow",
+    "form_id": "0203A8F2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionLow",
+    "form_id": "0203A8F2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionLow",
+    "form_id": "0203A8F2|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionLow",
+    "form_id": "0203A8F2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePalePotionLow> of <Global.MonthWord=_M_GlobalTimePaleCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePalePotionLow> de <Global.MonthWord=_M_GlobalTimePaleCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionLow",
+    "form_id": "0203A8F3|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionLow",
+    "form_id": "0203A8F3|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionLow",
+    "form_id": "0203A8F3|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionLow",
+    "form_id": "0203A8F3|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeReachCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeReachCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionLow",
+    "form_id": "0203A8F4|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionLow",
+    "form_id": "0203A8F4|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionLow",
+    "form_id": "0203A8F4|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionLow",
+    "form_id": "0203A8F4|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeRiftCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeRiftCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionLow",
+    "form_id": "0203AE58|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionLow",
+    "form_id": "0203AE58|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionLow",
+    "form_id": "0203AE58|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionLow",
+    "form_id": "0203AE58|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionLow",
+    "form_id": "0203AE59|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionLow",
+    "form_id": "0203AE59|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionLow",
+    "form_id": "0203AE59|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionLow",
+    "form_id": "0203AE59|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierPotionLow> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierPotionLow> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionMed",
+    "form_id": "0203C40F|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionMed",
+    "form_id": "0203C40F|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionMed",
+    "form_id": "0203C40F|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionMed",
+    "form_id": "0203C40F|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionMed",
+    "form_id": "0203C973|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionMed",
+    "form_id": "0203C973|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionMed",
+    "form_id": "0203C973|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionMed",
+    "form_id": "0203C973|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionMed",
+    "form_id": "0203C974|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Med",
+    "string": "Entrega una Poción Media",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionMed",
+    "form_id": "0203C974|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionMed",
+    "form_id": "0203C974|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionMed",
+    "form_id": "0203C974|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionMed",
+    "form_id": "0203C975|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionMed",
+    "form_id": "0203C975|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionMed",
+    "form_id": "0203C975|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionMed",
+    "form_id": "0203C975|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionMed",
+    "form_id": "0203C976|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionMed",
+    "form_id": "0203C976|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionMed",
+    "form_id": "0203C976|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionMed",
+    "form_id": "0203C976|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePalePotionMed> of <Global.MonthWord=_M_GlobalTimePaleCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePalePotionMed> de <Global.MonthWord=_M_GlobalTimePaleCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionMed",
+    "form_id": "0203C977|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionMed",
+    "form_id": "0203C977|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionMed",
+    "form_id": "0203C977|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionMed",
+    "form_id": "0203C977|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeReachCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeReachCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionMed",
+    "form_id": "0203CEDB|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionMed",
+    "form_id": "0203CEDB|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionMed",
+    "form_id": "0203CEDB|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionMed",
+    "form_id": "0203CEDB|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeRiftCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeRiftCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionMed",
+    "form_id": "0203CEDC|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Medium",
+    "string": "Entrega una Poción Intermedia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionMed",
+    "form_id": "0203CEDC|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionMed",
+    "form_id": "0203CEDC|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionMed",
+    "form_id": "0203CEDC|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionMed",
+    "form_id": "0203CEDD|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Near",
+    "string": "Entrega una Poción Cercana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionMed",
+    "form_id": "0203CEDD|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionMed",
+    "form_id": "0203CEDD|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionMed",
+    "form_id": "0203CEDD|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierPotionMed> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierPotionMed>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierPotionMed> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierPotionMed>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionHigh",
+    "form_id": "0203CEDE|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionHigh",
+    "form_id": "0203CEDE|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionHigh",
+    "form_id": "0203CEDE|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestEastmarchCourierPotionHigh",
+    "form_id": "0203CEDE|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeEastmarchCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeEastmarchCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeEastmarchCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeEastmarchCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionHigh",
+    "form_id": "0203CEDF|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionHigh",
+    "form_id": "0203CEDF|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionHigh",
+    "form_id": "0203CEDF|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestFalkreathCourierPotionHigh",
+    "form_id": "0203CEDF|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeFalkreathCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeFalkreathCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeFalkreathCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeFalkreathCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionHigh",
+    "form_id": "0203CEE0|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionHigh",
+    "form_id": "0203CEE0|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionHigh",
+    "form_id": "0203CEE0|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHaafingarCourierPotionHigh",
+    "form_id": "0203CEE0|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHaafingarCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeHaafingarCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHaafingarCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeHaafingarCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionHigh",
+    "form_id": "0203CEE1|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionHigh",
+    "form_id": "0203CEE1|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionHigh",
+    "form_id": "0203CEE1|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestHjaalmarchCourierPotionHigh",
+    "form_id": "0203CEE1|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeHjaalmarchCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeHjaalmarchCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeHjaalmarchCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionHigh",
+    "form_id": "0203CEE2|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionHigh",
+    "form_id": "0203CEE2|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionHigh",
+    "form_id": "0203CEE2|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestPaleCourierPotionHigh",
+    "form_id": "0203CEE2|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimePalePotionLow> of <Global.MonthWord=_M_GlobalTimePaleCourierPotionLow>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimePalePotionLow> de <Global.MonthWord=_M_GlobalTimePaleCourierPotionLow>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionHigh",
+    "form_id": "0203D448|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionHigh",
+    "form_id": "0203D448|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionHigh",
+    "form_id": "0203D448|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestReachCourierPotionHigh",
+    "form_id": "0203D448|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeReachCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeReachCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeReachCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeReachCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionHigh",
+    "form_id": "0203D44A|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionHigh",
+    "form_id": "0203D44A|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionHigh",
+    "form_id": "0203D44A|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestRiftCourierPotionHigh",
+    "form_id": "0203D44A|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeRiftCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeRiftCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeRiftCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeRiftCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionHigh",
+    "form_id": "0203D44B|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionHigh",
+    "form_id": "0203D44B|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionHigh",
+    "form_id": "0203D44B|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWhiterunCourierPotionHigh",
+    "form_id": "0203D44B|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWhiterunCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeWhiterunCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWhiterunCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeWhiterunCourierPotionHigh>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionHigh",
+    "form_id": "0203D44C|Missives.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Deliver a Potion Far",
+    "string": "Entrega una Poción Lejana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionHigh",
+    "form_id": "0203D44C|Missives.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Collect <Alias=Item>",
+    "string": "Recolecta <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionHigh",
+    "form_id": "0203D44C|Missives.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Recover <Alias=Item>",
+    "string": "Recupera <Alias=Item>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_M_QuestWinterholdCourierPotionHigh",
+    "form_id": "0203D44C|Missives.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Deliver <Alias=Item> by <Global.Day=_M_GlobalTimeWinterholdCourierPotionHigh> of <Global.MonthWord=_M_GlobalTimeWinterholdCourierPotionHigh>",
+    "string": "Entrega <Alias=Item> antes del <Global.Day=_M_GlobalTimeWinterholdCourierPotionHigh> de <Global.MonthWord=_M_GlobalTimeWinterholdCourierPotionHigh>",
+    "status": "TranslationComplete"
+  }
+]

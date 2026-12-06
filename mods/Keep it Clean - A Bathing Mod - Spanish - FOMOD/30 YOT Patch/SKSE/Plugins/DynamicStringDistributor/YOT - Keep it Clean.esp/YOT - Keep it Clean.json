@@ -1,0 +1,200 @@
+[
+  {
+    "editor_id": "SB_CShacks_ConfirmationMenuSimple",
+    "form_id": "010493A9|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "According to the plans, the door to the bath I wish to build will be placed where I am standing, facing the direction I am facing. Once the building is complete, it can not be reversed. Continue?",
+    "string": "Según los planos, la puerta del baño que deseas construir se colocará donde estás, mirando en la dirección en la que estás mirando. Una vez que la construcción esté completa, no se puede revertir. Continuar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_ConfirmationMenuSimple",
+    "form_id": "010493A9|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_ConfirmationMenuSimple",
+    "form_id": "010493A9|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "No",
+    "string": "No",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "010493AA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "What would I like to do?",
+    "string": "¿Qué te gustaría hacer?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "010493AA|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Drop Item",
+    "string": "Soltar objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "010493AA|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Build Item",
+    "string": "Construir objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_DropMenuLarge",
+    "form_id": "010493AA|Keep It Clean.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxMenu",
+    "form_id": "0104F2A4|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Should I pick this up?",
+    "string": "Te gustaría recoger esto?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxMenu",
+    "form_id": "0104F2A4|Keep It Clean.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Sí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SB_CShacks_BoxMenu",
+    "form_id": "0104F2A4|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "No",
+    "string": "No",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathFailMESG",
+    "form_id": "010BB82B|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I will need water to clean myself!",
+    "string": "Necesitas agua para lavarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuccessMESG",
+    "form_id": "010CD0EE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I feel clean and attractive.",
+    "string": "Te sientes limpio y atractivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNotSoDirtyMESG",
+    "form_id": "010F314D|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I am no longer squeaky clean, but not quite dirty yet. The relaxing scent of soap is gone.",
+    "string": "Ya no estás completamente limpio, pero tampoco estás sucio aún. El aroma relajante del jabón ha desaparecido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathVeryDirtyMSEG",
+    "form_id": "010F314E|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I stink! Sneaking becomes harder.\r\n ",
+    "string": "Apestas! El sigilo se vuelve más difícil.\r\n ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuccessWashMESG",
+    "form_id": "01113425|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I feel healthier, and my nice appearance makes me more persuasive.",
+    "string": "Te sientes saludable, y tu buena apariencia te hace más persuasivo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathSuccessRelaxedMESG",
+    "form_id": "01127BD4|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I feel clean, relaxed and attractive",
+    "string": "Te sientes limpio, relajado y atractivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathNoInnMESG",
+    "form_id": "01139490|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I will need to be in a bathroom to wash myself!",
+    "string": "Necesitas estar en un baño para lavarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBathDirtyMSEG",
+    "form_id": "0116F9F5|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I am dirty, barthering will be more difficult.",
+    "string": "Estás sucio, comerciar es más difícil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusCleanMsg",
+    "form_id": "011981FC|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I feel clean.",
+    "string": "Te sientes limpio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusNotSoDirtyMsg",
+    "form_id": "011981FD|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I don't feel squeaky clean anymore.",
+    "string": "Ya no te sientes completamente limpio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusDirtyMsg",
+    "form_id": "011981FE|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I feel rather dirty.",
+    "string": "Te sientes bastante sucio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SBBATHStatusVeryDirtyMsg",
+    "form_id": "011981FF|Keep It Clean.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "I stink!",
+    "string": "Apestas!",
+    "status": "TranslationComplete"
+  }
+]

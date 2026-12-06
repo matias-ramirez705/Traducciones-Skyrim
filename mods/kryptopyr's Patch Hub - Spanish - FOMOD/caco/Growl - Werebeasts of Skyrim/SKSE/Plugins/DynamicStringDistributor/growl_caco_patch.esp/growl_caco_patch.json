@@ -1,0 +1,281 @@
+[
+  {
+    "editor_id": "CACO_BloodCreatureWerewolf_BP",
+    "form_id": "06102EA9|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Werebeast Blood",
+    "string": "Sangre de hombre bestia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Lycan_Ingredient_WerewolfBlood",
+    "form_id": "05029051|Growl - Werebeasts of Skyrim.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Activated Werebeast Blood",
+    "string": "Sangre de hombre bestia activada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Blood Harvest",
+    "string": "Recogida de sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "NOTE: the priority of these perk entries DOES matter!\r\n\r\n101 - Scalpel label (prevent when sleeping/unconscious...must be dead)\r\n100 - Extract Blood (allow while sleeping/unconscious)\r\n53-50 Creature Bloods\r\n28 - Scalpel = Nord Heart/ blood\r\n27 - Scalpel = Khajiit Eyes / blood\r\n26 - Scalpel = Imperial Heart/ blood\r\n24 - Scalpel = Breton Heart/blood\r\n22 - Scalpel = Argonian Scales/blood\r\n21 - Scalpel = Redguard Heart / blood\r\n20 - Extractor = Redguard Blood\r\n19 - Extractor = Orc blood\r\n18 - Extractor = Nord blood\r\n17 - Extractor = Khajiit blood\r\n16 - Extractor = Imperial blood\r\n15 - Extractor = Dunmer heart/blood\r\n14 - Extractor = Breton blood\r\n13 - Extractor = Bosmer heart/blood\r\n12 - Extractor = Argonian blood\r\n11 - Extractor = Altmer heart/blood\r\n10 - Scalpel = Orc Liver\r\n9 - Scalpel = Elven Heart (Altmer/Bosmer/Dunmer)\r\n8 - Dagger = Hominid Flesh\r\n1-2 Adds \"Cancel\" option to vampire Feed menu after harvesting blood with extractor.",
+    "string": "NOTA: ¡la prioridad de estas entradas de beneficios SÍ importa!\r\n\r\n101 - Etiqueta de bisturí (prevenir mientras duerme/inconsciente...debe estar muerto)\r\n100 - Extraer sangre (permitir mientras duerme/inconsciente)\r\n53-50 Sangre de criatura\r\n28 - Bisturí = Corazón nórdico/sangre\r\n27 - Bisturí = Ojos khajiitas/sangre\r\n26 - Bisturí = Corazón imperial/sangre\r\n24 - Bisturí = Corazón bretón/sangre\r\n22 - Bisturí = Escamas argonianas/sangre\r\n21 - Bisturí = Corazón / sangre de guardia rojo\r\n20 - Extractor = Sangre de guardia rojo\r\n19 - Extractor = Sangre de orco\r\n18 - Extractor = Sangre nórdica\r\n17 - Extractor = Sangre khajiita\r\n16 - Extractor = sangre imperial\r\n15 - Extractor = corazón/sangre dunmer\r\n14 - Extractor = sangre bretona\r\n13 - Extractor = corazón/sangre bosmer\r\n12 - Extractor = sangre argoniana\r\n11 - Extractor = Corazón/sangre de Altmer\r\n10 - Bisturí = Hígado de orco\r\n9 - Bisturí = Corazón de élfico (Altmer/Bosmer/Dunmer)\r\n8 - Daga = Carne de homínido\r\n1-2 Agrega \"Cancelar\" \"Opción para el menú Alimentación de vampiros después de recolectar sangre con el extractor. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPFD",
+    "original": "Harvest Body",
+    "string": "Cuerpo de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "PERK EPFD",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerk",
+    "form_id": "060F8C7A|complete alchemy & cooking overhaul.esp",
+    "index": 2,
+    "type": "PERK EPFD",
+    "original": "Harvest Body",
+    "string": "Cuerpo de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Blood Harvest",
+    "string": "Recogida de sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "53-50 Creature Bloods\r\n19 - Extractor = Redguard Blood\r\n18 - Extractor = Orc blood\r\n17 - Extractor = Nord blood\r\n16 - Extractor = Khajiit blood\r\n15 - Extractor = Imperial blood\r\n14 - Extractor = Dunmer blood\r\n13 - Extractor = Breton blood\r\n12 - Extractor = Bosmer blood\r\n11 - Extractor = Argonian blood\r\n10 - Extractor = Altmer blood\r\n6 - Scalpel = Human Heart (Breton/Imperial/Nord/Redguard)\r\n5 - Scalpel = Khajiit Eyes\r\n4 - Scalpel = Argonian Scales\r\n3 - Scalpel = Orc Liver\r\n2 - Scalpel = Elven Heart (Altmer/Bosmer/Dunmer)\r\n1 - Dagger = Hominid Flesh",
+    "string": "53-50 Sangre de criatura\r\n19 - Extractor = Sangre de guardia roja\r\n18 - Extractor = Sangre de orco\r\n17 - Extractor = Sangre nórdica\r\n16 - Extractor = Sangre khajiita\r\n15 - Extractor = Sangre imperial\r\n14 - Extractor = sangre dunmer\r\n13 - Extractor = sangre bretona\r\n12 - Extractor = sangre bosmer\r\n11 - Extractor = sangre argoniana\r\n10 - Extractor = sangre altmer\r\n6 - Bisturí = Corazón humano (Bretón/Imperial/Nord/Guardia Roja)\r\n5 - Bisturí = Ojos Khajiitas\r\n4 - Bisturí = Escamas argonianas\r\n3 - Bisturí = Hígado de orco\r\n2 - Bisturí = Corazón élfico ( Altmer/Bosmer/Dunmer)\r\n1 - Daga = Carne de homínido ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Harvest Flesh",
+    "string": "Carne de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Harvest Heart",
+    "string": "Corazón de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Harvest Liver",
+    "string": "Hígado de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Harvest Scales",
+    "string": "Escalas de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Harvest Eyes",
+    "string": "Ojos de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Harvest Heart",
+    "string": "Corazón de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CACO_HarvestBloodPerkMsgBox",
+    "form_id": "069DB463|complete alchemy & cooking overhaul.esp",
+    "index": 0,
+    "type": "PERK EPF2",
+    "original": "Extract Blood",
+    "string": "Extraer sangre",
+    "status": "TranslationComplete"
+  }
+]

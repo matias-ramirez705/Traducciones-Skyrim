@@ -1,0 +1,155 @@
+[
+  {
+    "editor_id": "CatFaction",
+    "form_id": "01001D94|Khajiit Skills Improvement.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Cat Faction",
+    "string": "Facción del Gato",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ChickenFaction",
+    "form_id": "000B2849|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Prey Faction",
+    "string": "Facción de presa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SabreCatRace",
+    "form_id": "00013200|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Sabre Cat",
+    "string": "Gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SabreCatSnowyRace",
+    "form_id": "00013202|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Snowy Sabre Cat",
+    "string": "Gato sable de las nieves",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRace",
+    "form_id": "00013745|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRace",
+    "form_id": "00013745|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Hailing from the province of Elsweyr, they are intelligent, quick, and agile.  They make excellent thieves due to their natural stealthiness. All Khajiit can see in the dark at will and have unarmed claw attacks.",
+    "string": "Naturales de la provincia de Elsweyr, son inteligentes, rápidos y ágiles. Resultan ladrones excelentes debido a su sigilo natural. Todos los khajiitas pueden ver en la oscuridad a voluntad y sus ataques con las garras resultan mortales.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Hailing from the province of Elsweyr, they are intelligent, quick, and agile.  They make excellent thieves due to their natural stealthiness. All Khajiit can see in the dark and have deadly claw attacks.",
+    "string": "Naturales de la provincia de Elsweyr, son inteligentes, rápidos y ágiles. Resultan ladrones excelentes debido a su sigilo natural. Todos los khajiitas pueden ver en la oscuridad y tienen un ataque de garra mortal.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RaceKhajiitUnarmedDamage",
+    "form_id": "0010C4E7|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Claws",
+    "string": "Garras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RaceKhajiitUnarmedDamage",
+    "form_id": "0010C4E7|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Khajiit claws do <mag> points of damage.",
+    "string": "Las garras de los Khajiit infligen <mag> puntos de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RaceKhajiitClaws",
+    "form_id": "000AA01E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Claws",
+    "string": "Garras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncSabreCat",
+    "form_id": "00023AB5|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Sabre Cat",
+    "string": "Gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncSabreCatSnow",
+    "form_id": "00023AB6|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Snowy Sabre Cat",
+    "string": "Gato sable de las nieves",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunHunterSabreCat",
+    "form_id": "000E7EAD|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Sabre Cat Guardian Spirit",
+    "string": "Espíritu guardián de gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Player",
+    "form_id": "00000007|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Prisoner",
+    "string": "Prisionero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LoreKhajiit",
+    "form_id": "00104ACB|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Khajiit are a feline race native to Elsweyr. It is infamous for producing Moon Sugar, which can be refined into Skooma. They are known for their physical prowess in sneaking and stealth.",
+    "string": "Los Khajiit son una raza felina nativa de Elsweyr. Son infames por producir Azúcar Lunar, que puede refinarse en Skooma. Son conocidos por su destreza física en el sigilo y la infiltración.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersKhajiit",
+    "form_id": "00104AC2|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Khajiit have deadly claws that can be used in unarmed combat. They can use Night Eye to see better in the dark.\r\n\r\nThey also gain bonuses to stamina regen and movement: \r\n\r\nStamina Regen +5%\r\nSprinting Speed + 25%\r\nSneaking Speed +20%\r\nCan jump the height of a man\r\nCan jump three times as far\r\nCan survive higher falls and drops",
+    "string": "Khajiit tienen garras letales que pueden usar en combate desarmado. Pueden usar Visión Nocturna para ver mejor en la oscuridad.  \r\n\r\nTambién ganan bonificaciones a la regeneración de aguante y movimiento:  \r\n\r\nRegeneración de aguante +5%  \r\nVelocidad al esprintar +25%  \r\nVelocidad al escabullirse +20%  \r\nPueden saltar la altura de un hombre  \r\nPueden saltar tres veces más lejos  \r\nPueden sobrevivir a caídas y descensos desde mayor altura  ",
+    "status": "TranslationComplete"
+  }
+]

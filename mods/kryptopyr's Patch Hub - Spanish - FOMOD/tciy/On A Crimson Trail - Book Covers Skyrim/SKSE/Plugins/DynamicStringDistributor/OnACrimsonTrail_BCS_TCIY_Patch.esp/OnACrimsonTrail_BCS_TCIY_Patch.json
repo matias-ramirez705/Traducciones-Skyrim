@@ -1,0 +1,47 @@
+[
+  {
+    "editor_id": "CT_CrimsonDirksBountyLetter",
+    "form_id": "02000813|CrimsonTrail.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Crimson Dirks Bounty Letter",
+    "string": "Carta de recompensa de Crimson Dirks",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CT_CrimsonDirksBountyLetter",
+    "form_id": "02000813|CrimsonTrail.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Bounty</font>\r\n\r\nBy order of the Imperial Council:\r\n\r\nWhile the Crimson Dirks have been scattered, they are still traitors to the Ruby Throne and fugitives from Imperial law. A 300 septim bounty is to be paid to anyone who returns a Crimson Pendant, a badge of honor among the Dirks, as proof of death. Though scattered, they remain dangerous individuals. The surviving members have traveled north to Skyrim to take advantage of the rebellion's chaos. Members of the Crimson Dirks known to be in Skyrim include Tyra Blood-Fire, Peladius, Aesrael, Antonius, Erwan, Skjol, Fathrys, and Urgnok.\r\n</font>",
+    "string": "<font face=\"$HandwrittenFont\">\r\n<font size=\"40\">Recompensa</font>\r\n\r\nPor orden del Consejo Imperial:\r\n\r\nAunque los Crimson Dirks se han dispersado, siguen siendo traidores al Trono Rubí y fugitivos de la ley imperial. Se pagará una recompensa de 300 septim a quien devuelva un Colgante Carmesí, una insignia de honor entre los Dirks, como prueba de muerte. Aunque están dispersos, siguen siendo individuos peligrosos. Los miembros supervivientes han viajado al norte, a Skyrim, para aprovechar el caos de la rebelión. Entre los miembros de los Crimson Dirks que se sabe que están en Skyrim se encuentran Tyra Fuego Sangriento, Peladius, Aesrael, Antonius, Erwan, Skjol, Fathrys y Urgnok.\r\n</font> ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TCIY_ReadBookMessage_CrimsonDirksBountyLetter",
+    "form_id": "04000800|OnACrimsonTrail_BCS_TCIY_Patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "This bounty letter offers 300 septims to anyone providing proof of death of a surviving member of the Crimson Dirks.",
+    "string": "Esta carta de recompensa ofrece 300 septims a cualquiera que proporcione prueba de la muerte de un miembro sobreviviente de los Crimson Dirks.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TCIY_ReadBookMessage_CrimsonDirksBountyLetter",
+    "form_id": "04000800|OnACrimsonTrail_BCS_TCIY_Patch.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Ignore",
+    "string": "Ignorar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TCIY_ReadBookMessage_CrimsonDirksBountyLetter",
+    "form_id": "04000800|OnACrimsonTrail_BCS_TCIY_Patch.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Investigate further",
+    "string": "Investigar más a fondo",
+    "status": "TranslationComplete"
+  }
+]

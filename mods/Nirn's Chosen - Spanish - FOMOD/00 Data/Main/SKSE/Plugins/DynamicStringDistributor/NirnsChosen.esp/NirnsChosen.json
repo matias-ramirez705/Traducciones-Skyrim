@@ -1,0 +1,4421 @@
+[
+  {
+    "editor_id": "ArgonianRace",
+    "form_id": "00013740|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Argonian",
+    "string": "Argoniano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRace",
+    "form_id": "00013740|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Argonians, or Saxhleel in their native language of Jel, are the reptilian natives of Black Marsh. Foreign racial categorization labels them as \"beasts\", or \"Betmeri\", as opposed to the humanoid races of Mer and Men. The Argonians' alien nature is often commented on; they are called strange, expressionless, reserved peoples, slow to trust and hard to know. Argonians are swift swimmers and can breathe underwater, and their scales provide them a natural resistance to physical damage.",
+    "string": "Los Argonianos, o Saxhleel en su idioma nativo Jel, son los nativos reptilianos de la Marisma Negra. La categorizacion racial extranjera los etiqueta como \"bestias\", o \"Betmeri\", en contraste con las razas humanoides de Mer y Hombre. La naturaleza alienigena de los Argonianos suele comentarse; son llamados un pueblo extraño, inexpresivo, reservado, lento para confiar y dificil de conocer. Los Argonianos son nadadores rapidos y pueden respirar bajo el agua, y sus escamas les dan una resistencia natural al daño fisico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRace",
+    "form_id": "00013741|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRace",
+    "form_id": "00013741|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Bretons, originating from Ehlnofex \"beratu\" or \"half\", are a hybrid race of both Man and Mer ancestry who primarily reside in their ancestral homeland of High Rock. Bretons are a race obsessed with nobility, status, and lineage, with Bretondom originating from the interbreeding between the Nedes of High Rock and the Aldmer back during the Merethic Era. Bretons have a natural resistance to Magic, often attributed to their elven blood.",
+    "string": "Los Bretones, originarios del Ehlnofex \"beratu\" o \"medio\", son una raza hibrida de ascendencia Hombre y Mer que residen principalmente en su tierra ancestral de High Rock. Los Bretones son una raza obsesionada con la nobleza, el estatus y el linaje, con el Bretondom originado de la mezcla entre los Nedes de High Rock y los Aldmer durante la Era Merethica. Los Bretones tienen resistencia natural a la Magia, frecuentemente atribuida a su sangre elfica.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRace",
+    "form_id": "00013742|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Dark Elf",
+    "string": "Elfo oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRace",
+    "form_id": "00013742|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Dark Elves, or Dunmer, originate from the Morrowind. Cursed by Azura with red eyes and ashen skin during the First Era, they have since been displaced from their ancestral homeland by a series of natural and supernatural disasters. Proud, clannish, ruthless, and cruel, the Dunmer value loyalty and family above all else. Dark Elves are naturally resistant to Fire.",
+    "string": "Los Elfos Oscuros, o Dunmer, provienen de Morrowind. Maldecidos por Azura con ojos rojos y piel ceniza durante la Primera Era, han sido desplazados de su tierra ancestral por una serie de desastres naturales y sobrenaturales. Orgullosos, clanish, despiadados y crueles, los Dunmer valoran la lealtad y la familia sobre todo. Los Elfos Oscuros tienen resistencia natural al Fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRace",
+    "form_id": "00013743|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "High Elf",
+    "string": "Alto elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRace",
+    "form_id": "00013743|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "High Elves, also known as the Altmer or \"Cultured People\", hail from the Summerset Isles. High Elves consider themselves to be the most civilized culture of Tamriel, and are generally viewed as being proud or snobbish. High Elves are strongly gifted in the arcane arts and have naturally higher Magicka reserves.",
+    "string": "Los Altos Elfos, tambien conocidos como Altmer o \"Gente Cultivada\", provienen de las Islas Summerset. Los Altos Elfos se consideran la cultura mas civilizada de Tamriel, y generalmente son vistos como orgullosos o snobs. Los Altos Elfos son muy dotados en las artes arcanas y tienen reservas de Magicka naturalmente mayores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRace",
+    "form_id": "00013744|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Imperial",
+    "string": "Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRace",
+    "form_id": "00013744|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Imperials, also known as Cyrodils and Imperial Cyrods, are the well-educated and well-spoken natives of Cyrodiil. Imperials are known to be shrewd diplomats and traders, as well as their discipline and training of their citizen armies and their respect for the rule of law. Imperials have a natural talent for bartering and are more likely to find additional gold in their travels. Imperials also begin the game with an additional Perk point.",
+    "string": "Los Imperiales, tambien conocidos como Cyrodils e Imperiales Cyrods, son los nativos bien educados y elocuentes de Cyrodiil. Los Imperiales son conocidos por ser diplomatas y comerciantes astutos, asi como por la disciplina y entrenamiento de sus ejercitos ciudadanos y su respeto por el estado de derecho. Los Imperiales tienen talento natural para el trueque y es mas probable que encuentren oro extra en sus viajes. Los Imperiales tambien comienzan el juego con un Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRace",
+    "form_id": "00013745|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRace",
+    "form_id": "00013745|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Khajiit, meaining \"desert-dweller\" in their native Ta'agra, are the cat-like people who hail from Elsweyr. Khajiit are unique from other races due to their highly variable appearances, or \"furstocks\", based on the moon-phase during their birth. The foreign appearance and behavior of Khajiit make them common targets for racial discrimination. Khajiit move faster and take less damage from falling, as well as having improved night vision.",
+    "string": "Los Khajiit, que significa \"habitante del desierto\" en su idioma nativo Ta'agra, son un pueblo felino que proviene de Elsweyr. Los Khajiit se diferencian de otras razas por sus apariencias altamente variables, o \"furstocks\", basadas en la fase de la luna durante su nacimiento. La apariencia y comportamiento extranios de los Khajiit los hace objetivos comunes de discriminacion racial. Los Khajiit se mueven mas rapido y reciben menos daño por caidas, ademas de tener mejor vision nocturna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRace",
+    "form_id": "00013746|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRace",
+    "form_id": "00013746|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Nords are the Children of the Sky, a race of tall and fair-haired humans who originate from the continent of Atmora. During the First Era, the Nords emigrated to Skyrim and drove out the native Mer population. Nords value physical strength and skill, but they have also been known to hold powerful mages to similar esteem. A strong and hardy people, Nords are naturally resistant to frost.",
+    "string": "Los Nordicos son los Hijos del Cielo, una raza de humanos altos y de cabello claro que provienen del continente de Atmora. Durante la Primera Era, los Nordicos emigraron a Skyrim y expulsaron a la poblacion Mer local. Los Nordicos valoran la fuerza fisica y la habilidad, pero tambien se les conoce por valorar poderosos magos de manera similar. Pueblo fuerte y resistente, los Nordicos tienen resistencia natural al Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRace",
+    "form_id": "00013747|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Orc",
+    "string": "Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRace",
+    "form_id": "00013747|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Orcs, or Orsimer, are the people of the Wrothgarian and Dragontail Mountains. Cursed by Boethiah after the defeat of their patron deity Trinimac, the Orcs now follow the Daedric Prince Malacath, known as the Pariah God. Orcs were once widely hated and feared by the other races of Tamriel, seen as nothing more than uncivilized beasts and savage barbarians. Orcs are known for their robust nature and have naturally higher Health pools.",
+    "string": "Los Orcos, o Orsimer, son el pueblo de las Montañas Wrothgar y Dragontail. Maldecidos por Boethiah tras la derrota de su deidad patron Trinimac, los Orcos ahora siguen al Principe Daedrico Malacath, conocido como el Dios Paria. Los Orcos fueron una vez ampliamente odiados y temidos por las otras razas de Tamriel, vistos como bestias incivilizadas y barbaros salvajes. Los Orcos son conocidos por su naturaleza robusta y tienen salud naturalmente mayor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRace",
+    "form_id": "00013748|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Redguard",
+    "string": "Guardia rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRace",
+    "form_id": "00013748|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Redguards originally hailed from the continent of Yokuda, which sank into the sea during ancient times. Known for their unique martial culture, they are often reputed as brilliant battlefield tacticians and warriors. Redguards are physically blessed with rugged constitutions, and have naturally higher Stamina reserves.",
+    "string": "Los Guardias Rojos provienen originalmente del continente de Yokuda, que se hundio en el mar en tiempos antiguos. Conocidos por su cultura marcial unica, suelen ser reputados como brillantes tacticos y guerreros en el campo de batalla. Los Guardias Rojos tienen constituciones robustas y reservas de Estamina naturalmente mayores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRace",
+    "form_id": "00013749|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Wood Elf",
+    "string": "Elfo del bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRace",
+    "form_id": "00013749|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Wood Elves, or Bosmer, are the clan-folk of Valenwood, a forested province in southwestern Tamriel. Most Wood Elves are bound by the Green Pact, and are religiously carnivorous and cannibalistic, refusing to harm the vegetation of their homeland. Wood Elves are naturally resilient to poison and disease.",
+    "string": "Los Elfos del Bosque, o Bosmer, son el pueblo clanico de Valenwood, una provincia boscosa en el suroeste de Tamriel. La mayoria de los Elfos del Bosque estan ligados por el Pacto Verde, y son carnivoros y canibales religiosamente, negandose a dañar la vegetacion de su tierra. Los Elfos del Bosque son naturalmente resistentes al veneno y a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRaceAstrid",
+    "form_id": "0007EAF3|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRaceAstrid",
+    "form_id": "0007EAF3|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The tall and fair-haired citizens of Skyrim originate from Atmora, once a lush and green place until \"The Freezing\". During the First Era, they emigrated to Skyrim and drove out its Mer population. They pledged their allegiance to the Empire after Reman Cyrodiil's display of power.",
+    "string": "Los ciudadanos altos y de cabello claro de Skyrim provienen de Atmora, que una vez fue un lugar frondoso y verde hasta \"La Congelacion\". Durante la Primera Era, emigraron a Skyrim y expulsaron a la poblacion Mer. Juraron lealtad al Imperio tras la demostracion de poder de Reman Cyrodiil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRaceVampire",
+    "form_id": "00088794|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRaceVampire",
+    "form_id": "00088794|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Nords are the Children of the Sky, a race of tall and fair-haired humans who originate from the continent of Atmora. During the First Era, the Nords emigrated to Skyrim and drove out the native Mer population. Nords value physical strength and skill, but they have also been known to hold powerful mages to similar esteem. A strong and hardy people, Nords are naturally resistant to frost.",
+    "string": "Los Nordicos son los Hijos del Cielo, una raza de humanos altos y de cabello claro que provienen del continente de Atmora. Durante la Primera Era, los Nordicos emigraron a Skyrim y expulsaron a la poblacion Mer local. Los Nordicos valoran la fuerza fisica y la habilidad, pero tambien se les conoce por valorar poderosos magos de manera similar. Pueblo fuerte y resistente, los Nordicos tienen resistencia natural al Escarcha.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRaceVampire",
+    "form_id": "0008883A|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Argonian",
+    "string": "Argoniano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRaceVampire",
+    "form_id": "0008883A|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Argonians, or Saxhleel in their native language of Jel, are the reptilian natives of Black Marsh. Foreign racial categorization labels them as \"beasts\", or \"Betmeri\", as opposed to the humanoid races of Mer and Men. The Argonians' alien nature is often commented on; they are called strange, expressionless, reserved peoples, slow to trust and hard to know. Argonians are swift swimmers and can breathe underwater, and their scales provide them a natural resistance to physical damage.",
+    "string": "Los Argonianos, o Saxhleel en su idioma nativo Jel, son los nativos reptilianos de la Marisma Negra. La categorizacion racial extranjera los etiqueta como \"bestias\", o \"Betmeri\", en contraste con las razas humanoides de Mer y Hombre. La naturaleza alienigena de los Argonianos suele comentarse; son llamados un pueblo extraño, inexpresivo, reservado, lento para confiar y dificil de conocer. Los Argonianos son nadadores rapidos y pueden respirar bajo el agua, y sus escamas les dan una resistencia natural al daño fisico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceVampire",
+    "form_id": "0008883C|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceVampire",
+    "form_id": "0008883C|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Bretons, originating from Ehlnofex \"beratu\" or \"half\", are a hybrid race of both Man and Mer ancestry who primarily reside in their ancestral homeland of High Rock. Bretons are a race obsessed with nobility, status, and lineage, with Bretondom originating from the interbreeding between the Nedes of High Rock and the Aldmer back during the Merethic Era. Bretons have a natural resistance to Magic, often attributed to their elven blood.",
+    "string": "Los Bretones, originarios del Ehlnofex \"beratu\" o \"medio\", son una raza hibrida de ascendencia Hombre y Mer que residen principalmente en su tierra ancestral de High Rock. Los Bretones son una raza obsesionada con la nobleza, el estatus y el linaje, con el Bretondom originado de la mezcla entre los Nedes de High Rock y los Aldmer durante la Era Merethica. Los Bretones tienen resistencia natural a la Magia, frecuentemente atribuida a su sangre elfica.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRaceVampire",
+    "form_id": "0008883D|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Dark Elf",
+    "string": "Elfo oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRaceVampire",
+    "form_id": "0008883D|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Dark Elves, or Dunmer, originate from the Morrowind. Cursed by Azura with red eyes and ashen skin during the First Era, they have since been displaced from their ancestral homeland by a series of natural and supernatural disasters. Proud, clannish, ruthless, and cruel, the Dunmer value loyalty and family above all else. Dark Elves are naturally resistant to Fire.",
+    "string": "Los Elfos Oscuros, o Dunmer, provienen de Morrowind. Maldecidos por Azura con ojos rojos y piel ceniza durante la Primera Era, han sido desplazados de su tierra ancestral por una serie de desastres naturales y sobrenaturales. Orgullosos, clanish, despiadados y crueles, los Dunmer valoran la lealtad y la familia sobre todo. Los Elfos Oscuros tienen resistencia natural al Fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRaceVampire",
+    "form_id": "00088840|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "High Elf",
+    "string": "Alto elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRaceVampire",
+    "form_id": "00088840|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "High Elves, also known as the Altmer or \"Cultured People\", hail from the Summerset Isles. High Elves consider themselves to be the most civilized culture of Tamriel, and are generally viewed as being proud or snobbish. High Elves are strongly gifted in the arcane arts and have naturally higher Magicka reserves.",
+    "string": "Los Altos Elfos, tambien conocidos como Altmer o \"Gente Cultivada\", provienen de las Islas Summerset. Los Altos Elfos se consideran la cultura mas civilizada de Tamriel, y generalmente son vistos como orgullosos o snobs. Los Altos Elfos son muy dotados en las artes arcanas y tienen reservas de Magicka naturalmente mayores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRaceVampire",
+    "form_id": "00088844|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Imperial",
+    "string": "Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRaceVampire",
+    "form_id": "00088844|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Imperials, also known as Cyrodils and Imperial Cyrods, are the well-educated and well-spoken natives of Cyrodiil. Imperials are known to be shrewd diplomats and traders, as well as their discipline and training of their citizen armies and their respect for the rule of law. Imperials have a natural talent for bartering and are more likely to find additional gold in their travels. Imperials also begin the game with an additional Perk point.",
+    "string": "Los Imperiales, tambien conocidos como Cyrodils e Imperiales Cyrods, son los nativos bien educados y elocuentes de Cyrodiil. Los Imperiales son conocidos por ser diplomatas y comerciantes astutos, asi como por la disciplina y entrenamiento de sus ejercitos ciudadanos y su respeto por el estado de derecho. Los Imperiales tienen talento natural para el trueque y es mas probable que encuentren oro extra en sus viajes. Los Imperiales tambien comienzan el juego con un Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Khajiit, meaining \"desert-dweller\" in their native Ta'agra, are the cat-like people who hail from Elsweyr. Khajiit are unique from other races due to their highly variable appearances, or \"furstocks\", based on the moon-phase during their birth. The foreign appearance and behavior of Khajiit make them common targets for racial discrimination. Khajiit move faster and take less damage from falling, as well as having improved night vision.",
+    "string": "Los Khajiit, que significa \"habitante del desierto\" en su idioma nativo Ta'agra, son un pueblo felino que proviene de Elsweyr. Los Khajiit se diferencian de otras razas por sus apariencias altamente variables, o \"furstocks\", basadas en la fase de la luna durante su nacimiento. La apariencia y comportamiento extranios de los Khajiit los hace objetivos comunes de discriminacion racial. Los Khajiit se mueven mas rapido y reciben menos daño por caidas, ademas de tener mejor vision nocturna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRaceVampire",
+    "form_id": "00088846|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Redguard",
+    "string": "Guardia rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRaceVampire",
+    "form_id": "00088846|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Redguards originally hailed from the continent of Yokuda, which sank into the sea during ancient times. Known for their unique martial culture, they are often reputed as brilliant battlefield tacticians and warriors. Redguards are physically blessed with rugged constitutions, and have naturally higher Stamina reserves.",
+    "string": "Los Guardias Rojos provienen originalmente del continente de Yokuda, que se hundio en el mar en tiempos antiguos. Conocidos por su cultura marcial unica, suelen ser reputados como brillantes tacticos y guerreros en el campo de batalla. Los Guardias Rojos tienen constituciones robustas y reservas de Estamina naturalmente mayores.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRaceVampire",
+    "form_id": "00088884|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Wood Elf",
+    "string": "Elfo del bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRaceVampire",
+    "form_id": "00088884|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Wood Elves, or Bosmer, are the clan-folk of Valenwood, a forested province in southwestern Tamriel. Most Wood Elves are bound by the Green Pact, and are religiously carnivorous and cannibalistic, refusing to harm the vegetation of their homeland. Wood Elves are naturally resilient to poison and disease.",
+    "string": "Los Elfos del Bosque, o Bosmer, son el pueblo clanico de Valenwood, una provincia boscosa en el suroeste de Tamriel. La mayoria de los Elfos del Bosque estan ligados por el Pacto Verde, y son carnivoros y canibales religiosamente, negandose a dañar la vegetacion de su tierra. Los Elfos del Bosque son naturalmente resistentes al veneno y a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRaceVampire",
+    "form_id": "000A82B9|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Orc",
+    "string": "Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRaceVampire",
+    "form_id": "000A82B9|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Orcs, or Orsimer, are the people of the Wrothgarian and Dragontail Mountains. Cursed by Boethiah after the defeat of their patron deity Trinimac, the Orcs now follow the Daedric Prince Malacath, known as the Pariah God. Orcs were once widely hated and feared by the other races of Tamriel, seen as nothing more than uncivilized beasts and savage barbarians. Orcs are known for their robust nature and have naturally higher Health pools.",
+    "string": "Los Orcos, o Orsimer, son el pueblo de las Montañas Wrothgar y Dragontail. Maldecidos por Boethiah tras la derrota de su deidad patron Trinimac, los Orcos ahora siguen al Principe Daedrico Malacath, conocido como el Dios Paria. Los Orcos fueron una vez ampliamente odiados y temidos por las otras razas de Tamriel, vistos como bestias incivilizadas y barbaros salvajes. Los Orcos son conocidos por su naturaleza robusta y tienen salud naturalmente mayor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1NordRace",
+    "form_id": "0200E88A|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1NordRace",
+    "form_id": "0200E88A|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The tall and fair-haired citizens of Skyrim originate from Atmora, once a lush and green place until \"The Freezing\". During the First Era, they emigrated to Skyrim and drove out its Mer population. They pledged their allegiance to the Empire after Reman Cyrodiil's display of power and were eventually assimilated peacefully into the Empire by Tiber Septim.",
+    "string": "Los ciudadanos altos y de cabello claro de Skyrim provienen de Atmora, que una vez fue un lugar frondoso y verde hasta \"La Congelacion\". Durante la Primera Era, emigraron a Skyrim y expulsaron a la poblacion Mer. Juraron lealtad al Imperio tras la demostracion de poder de Reman Cyrodiil y finalmente fueron asimilados pacificamente al Imperio por Tiber Septim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MiraakRace",
+    "form_id": "0303CA97|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2MiraakRace",
+    "form_id": "0303CA97|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Citizens of Skyrim, they are a tall and fair-haired people.  Strong and hardy, Nords are famous for their resistance to cold and their talent as warriors. They can use a Battlecry to make opponents flee.",
+    "string": "Los ciudadanos de Skyrim suelen ser altos y rubios. Fuertes y recios en general, los nórdicos son famosos por su resistencia al frío y su talento como guerreros. Pueden usar el Grito de batalla para hacer huir a los oponentes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect04",
+    "form_id": "05000800|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Amphibious",
+    "string": "Anfibio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect05",
+    "form_id": "05000801|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Amphibious",
+    "string": "Anfibio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect01Alt",
+    "form_id": "05000802|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Hardened Scales",
+    "string": "Escamas Endurecidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect02Alt",
+    "form_id": "05000803|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Star of the West",
+    "string": "Estrella del Oeste",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect02Alt",
+    "form_id": "05000803|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You start with <1> additional Perk point.",
+    "string": "Comienzas con <1> Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialWoodElfEffect01Alt",
+    "form_id": "05000806|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Y'ffre's Endurance",
+    "string": "Resistencia de Y'ffre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialWoodElfEffect01",
+    "form_id": "05000807|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Y'ffre's Endurance",
+    "string": "Resistencia de Y'ffre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_BretonRaceMonitorEffect",
+    "form_id": "05000818|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Breton Race Monitor",
+    "string": "Monitor de Raza Breton",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ArgonianRaceMonitorEffect",
+    "form_id": "05000819|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Argonian Race Monitor",
+    "string": "Monitor de Raza Argoniana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_DarkElfRaceMonitorEffect",
+    "form_id": "0500081A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dark Elf Race Monitor",
+    "string": "Monitor de Raza Elfo Oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_HighElfRaceMonitorEffect",
+    "form_id": "0500081B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "High Elf Race Monitor",
+    "string": "Monitor de Raza Alto Elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ImperialRaceMonitorEffect",
+    "form_id": "0500081C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Imperial Race Monitor",
+    "string": "Monitor de Raza Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_KhajiitRaceMonitorEffect",
+    "form_id": "0500081D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Khajiit Race Monitor",
+    "string": "Monitor de Raza Khajiit",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_NordRaceMonitorEffect",
+    "form_id": "0500081E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Nord Race Monitor",
+    "string": "Monitor de Raza Nordica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_OrcRaceMonitorEffect",
+    "form_id": "0500081F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Orc Race Monitor",
+    "string": "Monitor de Raza Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_WoodElfRaceMonitorEffect",
+    "form_id": "05000820|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Wood Elf Race Monitor",
+    "string": "Monitor de Raza Elfo del Bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RedguardRaceMonitorEffect",
+    "form_id": "05000821|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Redguard Race Monitor",
+    "string": "Monitor de Raza Guardia Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitEffect01",
+    "form_id": "05000824|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lunar Blessing",
+    "string": "Bendicion Lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitEffect01",
+    "form_id": "05000824|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You move <10>% faster, and take <50>% less damage from falling.",
+    "string": "Te mueves <10>% mas rapido y recibes <50>% menos daño por caidas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialDarkElfEffect02",
+    "form_id": "05000825|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Ashborn",
+    "string": "Nacido de Ceniza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialHighElfEffect02",
+    "form_id": "05000826|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Highborn",
+    "string": "Nacido de la Nobleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect02",
+    "form_id": "05000827|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Star of the West",
+    "string": "Estrella del Oeste",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect02",
+    "form_id": "05000827|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You start with <1> additional Perk point.",
+    "string": "Comienzas con <1> Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect01",
+    "form_id": "05000828|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Hardened Scales",
+    "string": "Escamas Endurecidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect01",
+    "form_id": "05000828|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Armor Rating is increased by <100>.",
+    "string": "Tu Calificacion de Armadura aumenta en <100>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialOrcEffect02",
+    "form_id": "05000829|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Pariah Folk",
+    "string": "Pueblo Paria",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect02Alt",
+    "form_id": "0500082A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Hardened Scales",
+    "string": "Escamas Endurecidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect02",
+    "form_id": "0500082B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Hardened Scales",
+    "string": "Escamas Endurecidas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialHighElfEffect01",
+    "form_id": "0500082C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Highborn",
+    "string": "Nacido de la Nobleza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialHighElfEffect01",
+    "form_id": "0500082C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Magicka is increased by <50>.",
+    "string": "Tu Magicka aumenta en <50>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect03",
+    "form_id": "0500082D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Amphibious",
+    "string": "Anfibio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianEffect03",
+    "form_id": "0500082D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You are able to breathe underwater and swim <50>% faster.",
+    "string": "Puedes respirar bajo el agua y nadar <50>% mas rapido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialBretonEffect01",
+    "form_id": "0500082E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Gift of Magnus",
+    "string": "Don de Magnus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialBretonEffect01",
+    "form_id": "0500082E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Magic Resistance is increased by <25>%.",
+    "string": "Tu Resistencia Magica aumenta en <25>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialDarkElfEffect01",
+    "form_id": "0500082F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Ashborn",
+    "string": "Nacido de Ceniza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialDarkElfEffect01",
+    "form_id": "0500082F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Fire Resistance is increased by <50>%.",
+    "string": "Tu Resistencia al Fuego aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect01",
+    "form_id": "05000830|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Red Diamond",
+    "string": "Diamante Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect01",
+    "form_id": "05000830|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You receive <10>% better prices, and you find extra gold in your travels.",
+    "string": "Recibes <10>% mejores precios y encuentras oro extra en tus viajes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialNordEffect01",
+    "form_id": "05000831|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Atmoran Roots",
+    "string": "Raices Atmoran",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialNordEffect01",
+    "form_id": "05000831|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Frost Resistance is increased by <50>%.",
+    "string": "Tu Resistencia a la Escarcha aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialNordEffect02",
+    "form_id": "05000832|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Atmoran Roots",
+    "string": "Raices Atmoran",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialOrcEffect01",
+    "form_id": "05000833|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Pariah Folk",
+    "string": "Pueblo Paria",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialOrcEffect01",
+    "form_id": "05000833|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Health is increased by <50>.",
+    "string": "Tu Salud aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialRedguardEffect01",
+    "form_id": "05000834|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Yokudan Heritage",
+    "string": "Herencia Yokudan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialRedguardEffect01",
+    "form_id": "05000834|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Stamina is increased by <50>.",
+    "string": "Tu Estamina aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialRedguardEffect02",
+    "form_id": "05000835|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Yokudan Heritage",
+    "string": "Herencia Yokudan",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialWoodElfEffect02",
+    "form_id": "05000836|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Y'ffre's Endurance",
+    "string": "Resistencia de Y'ffre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialWoodElfEffect02",
+    "form_id": "05000836|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Disease and Poison Resistance is increased by <50>%.",
+    "string": "Tu Resistencia a Enfermedades y Venenos aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialBretonEffect02",
+    "form_id": "05000837|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Gift of Magnus",
+    "string": "Don de Magnus",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitPowerEffect01",
+    "form_id": "05000838|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Night Eye",
+    "string": "Ojo Nocturno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitPowerEffect01",
+    "form_id": "05000838|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your night vision is imporved for <dur> seconds.",
+    "string": "Tu vision nocturna mejora por <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_DestructionAdjusterEffect",
+    "form_id": "05000839|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Destruction AdjusterEffect",
+    "string": "Ajuste de Destruccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_AlterationAdjusterEffect",
+    "form_id": "0500083A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Alteration Adjuster Effect",
+    "string": "Ajuste de Alteracion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ConjurationAdjusterEffect",
+    "form_id": "0500083B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Conjuration Adjuster Effect",
+    "string": "Ajuste de Conjuracion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_IllusionAdjusterEffect",
+    "form_id": "0500083C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Illusion Adjuster Effect",
+    "string": "Ajuste de Ilusion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RestorationAdjusterEffect",
+    "form_id": "0500083D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restoration Adjuster Effect",
+    "string": "Ajuste de Restauracion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassDummyEffect01",
+    "form_id": "0500083E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassDummyEffect01",
+    "form_id": "0500083E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMageEffect01",
+    "form_id": "05000956|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Arcane Affinity",
+    "string": "Afinidad Arcana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMageEffect01",
+    "form_id": "05000956|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your spells and enchantments cost <10>% less, and your Magicka Regeneration is increased by <50>%.",
+    "string": "Tus hechizos y encantamientos cuestan <10>% menos y tu Regeneracion de Magicka aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerkCloakEffect",
+    "form_id": "05000958|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderEffect01",
+    "form_id": "0500095B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderEffect01",
+    "form_id": "0500095B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You and nearby allies resist <10>% of incoming weapon and spell damage.",
+    "string": "Tu y los aliados cercanos resisten <10>% del dano de armas y hechizos entrantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerkConcCloak",
+    "form_id": "0500095C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerkConcCloak",
+    "form_id": "0500095C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You and nearby followers resist <10>% of incoming weapon and spell damage.",
+    "string": "Tu y los seguidores cercanos resisten <10>% del dano de armas y hechizos entrantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBarbarianEffect01",
+    "form_id": "0500095F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Berserker's Frenzy",
+    "string": "Frenesi del Berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBarbarianEffect01",
+    "form_id": "0500095F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You spend <mag>% less Stamina when power attacking or drawing a bow.",
+    "string": "Gastas <mag>% menos Estamina al atacar con poder o disparar con arco.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassVagabondEffect01",
+    "form_id": "05000961|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Seasoned Veteran",
+    "string": "Veterano Experimentado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassVagabondEffect01",
+    "form_id": "05000961|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You resist <25>% of incoming weapon and spell damage when power attacking, drawing a bow, or blocking.",
+    "string": "Resistes <25>% del dano de armas y hechizos entrantes al atacar con poder, disparar con arco o bloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassNightbladeEffect01",
+    "form_id": "05000963|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Veil Touched",
+    "string": "Tocado por el Velo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassNightbladeEffect01",
+    "form_id": "05000963|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You move <20>% faster while sneaking and deal <25>% extra damage with sneak attacks. ",
+    "string": "Te mueves <20>% mas rapido al sigilo y haces <25>% dano extra con ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassNightbladeEffect02",
+    "form_id": "05000964|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Veil Touched",
+    "string": "Tocado por el Velo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassNightbladeEffect03",
+    "form_id": "05000965|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Veil Touched",
+    "string": "Tocado por el Velo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassNightbladeEffect04",
+    "form_id": "05000966|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Veil Touched",
+    "string": "Tocado por el Velo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassWitchHunterEffect01",
+    "form_id": "05000967|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Perfect Preparation",
+    "string": "Preparacion Perfecta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassWitchHunterEffect01",
+    "form_id": "05000967|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your potions last <50>% longer, and you have a <10>% chance to absorb the Magicka from incoming spells.",
+    "string": "Tus pociones duran <50>% mas y tienes <10>% de probabilidad de absorber la Magicka de hechizos entrantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassWitchHunterEffect02",
+    "form_id": "05000969|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Perfect Preparation",
+    "string": "Preparacion Perfecta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSummonerEffect01",
+    "form_id": "0500096B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Binding Vow",
+    "string": "Voto de Vinculo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSummonerEffect01",
+    "form_id": "0500096B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You can summon or reanimate <1> additional minion.",
+    "string": "Puedes invocar o reanimar <1> minion adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSummonerEffect02",
+    "form_id": "0500096C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Pact Binding",
+    "string": "Vinculo de Pacto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSummonerEffect03",
+    "form_id": "0500096D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Pact Binding",
+    "string": "Vinculo de Pacto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSorcererEffect01",
+    "form_id": "0500096F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Artificer",
+    "string": "Artificiero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSorcererEffect01",
+    "form_id": "0500096F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your enchantments cost <25>% less, and you find uncommon scrolls much more often.",
+    "string": "Tus encantamientos cuestan <25>% menos y encuentras pergaminos poco comunes mucho mas seguido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerkCloakEffect",
+    "form_id": "05000973|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerkConcCloak01",
+    "form_id": "05000975|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerkConcCloak02",
+    "form_id": "05000976|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerkConcCloak03",
+    "form_id": "05000977|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardEffect01",
+    "form_id": "05000978|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardEffect01",
+    "form_id": "05000978|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Nearby allies have their Health, Magicka, and Stamina increased by <50>.",
+    "string": "Los aliados cercanos tienen su Salud, Magicka y Estamina aumentadas en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassPrisonerEffect01",
+    "form_id": "05000A65|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Manifest Destiny",
+    "string": "Destino Manifestado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassPrisonerEffect01",
+    "form_id": "05000A65|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You start with <1> additional Perk point.",
+    "string": "Comienzas con <1> Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassPrisonerEffect01Alt",
+    "form_id": "05000A66|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Manifest Destiny",
+    "string": "Destino Manifestado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassPrisonerEffect01Alt",
+    "form_id": "05000A66|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You start with <1> additional Perk point.",
+    "string": "Comienzas con <1> Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAssassinEffect01",
+    "form_id": "05000A67|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Brotherhood Tactics",
+    "string": "Tacticas de la Hermandad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAssassinEffect01",
+    "form_id": "05000A67|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your poisons last for <2> additional hits, and poisons delivered by sneak attacks are twice as strong.",
+    "string": "Tus venenos duran <2> impactos adicionales, y los venenos aplicados con ataques sigilosos son el doble de fuertes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkEffectDummy",
+    "form_id": "05000CAA|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkEffectDummy",
+    "form_id": "05000CAA|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your unarmed attacks have a chance to deal additional elemental damage based on your resistances.",
+    "string": "Tus ataques sin armas tienen la posibilidad de infligir dano elemental adicional basado en tus resistencias.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationControllerEffect",
+    "form_id": "05000CAD|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationControllerEffect",
+    "form_id": "05000CAD|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your unarmed attacks have a chance to deal additional elemental damage based on your resistances.",
+    "string": "Tus ataques sin armas tienen la posibilidad de infligir dano elemental adicional basado en tus resistencias.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationFireContactEffect",
+    "form_id": "05000CB0|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fire Damage",
+    "string": "Dano de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationFrostContactEffect",
+    "form_id": "05000CB2|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Frost Damage",
+    "string": "Dano de Escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationShockContactEffect",
+    "form_id": "05000CB4|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shock Damage",
+    "string": "Dano de Shock",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroEffect01",
+    "form_id": "05000CB6|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Himmel's Resolve",
+    "string": "Resolucion de Himmel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroEffect01",
+    "form_id": "05000CB6|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You resist <20>% of incoming poise damage and deal <25>% more poise damage.",
+    "string": "Resistes <20>% del dano de aguante entrante y infliges <25>% mas dano de aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageEffect01",
+    "form_id": "05000CB7|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Magicka Battery",
+    "string": "Bateria de Magicka",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageEffect01",
+    "form_id": "05000CB7|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your melee attacks and bashes restore Magicka while under the effects of an armor spell. ",
+    "string": "Tus ataques cuerpo a cuerpo y embestidas restauran Magicka mientras estas bajo los efectos de un hechizo de armadura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageMagickaBatteryContactEffect",
+    "form_id": "05000CBA|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Magicka",
+    "string": "Absorber Magicka",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageMagickaBatteryContactEffect",
+    "form_id": "05000CBA|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> Magicka.",
+    "string": "Absorbe <mag> Magicka.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageMagickaBatteryRestoreEffect",
+    "form_id": "05000CBB|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Magicka",
+    "string": "Restaurar Magicka",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageMagickaBatteryRestoreEffect",
+    "form_id": "05000CBB|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Restores <mag> Magicka.",
+    "string": "Restaura <mag> Magicka.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassRogueEffect01",
+    "form_id": "05000CBC|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Opportunist",
+    "string": "Oportunista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassRogueEffect01",
+    "form_id": "05000CBC|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You have a chance to become intangible for <3> seconds during incoming melee attacks. You deal <50>% more damage while intangible.",
+    "string": "Tienes la posibilidad de volverte intangible por <3> segundos durante ataques cuerpo a cuerpo entrantes. Infliges <50>% mas dano mientras eres intangible.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassRogueOpportunistEtherealEffect",
+    "form_id": "05000CBF|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Intangible",
+    "string": "Intangible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassRogueOpportunistCooldownEffect",
+    "form_id": "05000CC0|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Opportunist Cooldown",
+    "string": "Tiempo de Recarga de Oportunista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSoldierEffect01",
+    "form_id": "05000EC2|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Martial Training",
+    "string": "Entrenamiento Marcial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSoldierEffect01",
+    "form_id": "05000EC2|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Health and Stamina Regeneration is increased by <50>%.",
+    "string": "Tu Regeneracion de Salud y Estamina aumenta en <50>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSoldierEffect02",
+    "form_id": "05000EC3|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Martial Training",
+    "string": "Entrenamiento Marcial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect01Alt",
+    "form_id": "05000EC4|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Red Diamond",
+    "string": "Diamante Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialEffect01Alt",
+    "form_id": "05000EC4|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You receive <10>% better prices, and you find extra gold in your travels.",
+    "string": "Recibes <10>% mejores precios y encuentras oro extra en tus viajes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroEffect02",
+    "form_id": "05000EC7|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Poise",
+    "string": "Fortificar Aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroEffect02",
+    "form_id": "05000EC7|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Poise Resistance is increased by <mag>%.",
+    "string": "Tu Resistencia al Aguante aumenta en <mag>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroEffect03",
+    "form_id": "05000EC8|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Poise Damage",
+    "string": "Fortificar Dano de Aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroEffect03",
+    "form_id": "05000EC8|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You deal <mag>% extra Poise damage.",
+    "string": "Infliges <mag>% dano de Aguante extra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000ECB|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Class Menu",
+    "string": "Menu de Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassBarbarian",
+    "form_id": "05000ECC|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassBarbarian",
+    "form_id": "05000ECC|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A violent and short-tempered individual, frequently choosing to settle disputes through the glory of combat.\r\n\r\nBarbarians have a major skill bonus to Light Armor and minor skill bonuses to Archery, Block, Hand to Hand, Smithing, and Two-Handed.\r\nBarbarians begin the game with Light Armor, a Warhammer, and a Long Bow.\r\n\r\nBarbarians gain the Berserker's Frenzy ability, allowing them to spend less Stamina while power attacking or drawing a bow.",
+    "string": "Un individuo violento y de temperamento corto, que frecuentemente elige resolver disputas mediante la gloria del combate.\r\n\r\nLos Barbaros tienen un bono principal en Armadura Ligera y bonos menores en Arqueria, Bloqueo, Combate Cuerpo a Cuerpo, Herreria y Dos Manos.\r\nLos Barbaros comienzan el juego con Armadura Ligera, un Martillo de Guerra y un Arco Largo.\r\n\r\nLos Barbaros obtienen la habilidad Frenesí del Berserker, permitiendo gastar menos Estamina al atacar con fuerza o disparar un arco.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassCrusader",
+    "form_id": "05000ECD|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassCrusader",
+    "form_id": "05000ECD|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A holy, or unholy, knight skilled in both martial and magical disciplines.\r\n\r\nCrusaders have a major skill bonus to Restoration and minor skill bonuses to Block, Destruction, Heavy Armor, Smithing, and One-Handed.\r\nCrusaders begin the game with Heavy Armor, a Mace, Flames, and Healing.\r\n\r\nCrusaders gain the Aura of Protection ability, reducing damage taken for both themselves and their allies.",
+    "string": "Un caballero santo, o profano, habilidoso tanto en disciplinas marciales como magicas.\r\n\r\nLos Cruzados tienen un bono principal en Restauracion y bonos menores en Bloqueo, Destruccion, Armadura Pesada, Herreria y Una Mano.\r\nLos Cruzados comienzan el juego con Armadura Pesada, una Maza, Llamas y Curacion.\r\n\r\nLos Cruzados obtienen la habilidad Aura de Proteccion, reduciendo el dano recibido para ellos y sus aliados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassHero",
+    "form_id": "05000ECE|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassHero",
+    "form_id": "05000ECE|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A kind, virtuous adventurer who has traveled far and wide in search of new foes and evils.\r\n\r\nHeroes have a major skill bonus to Heavy Armor and minor skill bonuses to Alchemy, Block, Smithing, Speech, and Two-Handed.\r\nHeroes begin the game with Heavy Armor, a Greatsword, a Sword, and a Shield.\r\n\r\nHeroes gain the Himmel's Resolve ability, reducing the incoming poise damage and allowing them to inflict more poise damage.",
+    "string": "Un aventurero amable y virtuoso que ha viajado lejos en busca de nuevos enemigos y males.\r\n\r\nLos Heroes tienen un bono principal en Armadura Pesada y bonos menores en Alquimia, Bloqueo, Herreria, Oratoria y Dos Manos.\r\nLos Heroes comienzan el juego con Armadura Pesada, una Gran Espada, una Espada y un Escudo.\r\n\r\nLos Heroes obtienen la habilidad Resolucion de Himmel, reduciendo el dano de aguante entrante y permitiendo infligir mas dano de aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassSoldier",
+    "form_id": "05000ECF|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassSoldier",
+    "form_id": "05000ECF|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A versatile, weapons-oriented fighter skilled in all martial disciplines.\r\n\r\nSoldiers have a major skill bonus to Block and minor skill bonuses to Archery, Heavy Armor, One-Handed, Smithing, and Two-Handed.\r\nSoldiers begin the game with Heavy Armor, a War Axe, a Long Bow, and a Shield.\r\n\r\nSoldiers gain the Martial Training ability, increasing their Health and Stamina Regeneration.",
+    "string": "Un luchador versatil, orientado a armas, habilidoso en todas las disciplinas marciales.\r\n\r\nLos Soldados tienen un bono principal en Bloqueo y bonos menores en Arqueria, Armadura Pesada, Una Mano, Herreria y Dos Manos.\r\nLos Soldados comienzan el juego con Armadura Pesada, un Hacha de Guerra, un Arco Largo y un Escudo.\r\n\r\nLos Soldados obtienen la habilidad Entrenamiento Marcial, aumentando su Regeneracion de Salud y Estamina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassVagabond",
+    "form_id": "05000ED0|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassVagabond",
+    "form_id": "05000ED0|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "One who was banished, exiled, or maybe just wandered a little too far from home.\r\n\r\nVagabonds have a major skill bonus to Two-Handed and minor skill bonuses to Archery, Block, Heavy Armor, Security, and Smithing.\r\nVagabonds begin the game with Heavy Armor, a Battleaxe, and a Long Bow.\r\n\r\nVagabonds gain the Seasoned Veteran ability, reducing the damage taken while power attacking, drawing a bow, or blocking.",
+    "string": "Aquel que fue desterrado, exiliado, o tal vez simplemente se alejo demasiado de casa.\r\n\r\nLos Vagabundos tienen un bono principal en Dos Manos y bonos menores en Arqueria, Bloqueo, Armadura Pesada, Cerraduras y Herreria.\r\nLos Vagabundos comienzan el juego con Armadura Pesada, un Hacha de Batalla y un Arco Largo.\r\n\r\nLos Vagabundos obtienen la habilidad Veterano Experimentado, reduciendo el dano recibido al atacar con fuerza, disparar un arco o bloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassBattlemage",
+    "form_id": "05000ED1|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassBattlemage",
+    "form_id": "05000ED1|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A versatile fighter, proficient with both spell and blade.\r\n\r\nBattlemages have a major skill bonus to Alteration and minor skill bonuses to Conjuration, Destruction, Enchanting, Heavy Armor, and One-Handed.\r\nBattlemages begin the game with Heavy Armor, a War Axe, Flames, Healing, Oakflesh, and Soul Trap.\r\n\r\nBattlemages gain the Magicka Battery ability, allowing them restore Magicka with their melee attacks while under the effects of an armor spell.",
+    "string": "Un luchador versatil, competente tanto con hechizos como con armas.\r\n\r\nLos Magia Guerrera tienen un bono principal en Alteracion y bonos menores en Conjuracion, Destruccion, Encantamiento, Armadura Pesada y Una Mano.\r\nLos Magia Guerrera comienzan el juego con Armadura Pesada, un Hacha de Guerra, Llamas, Curacion, Piel de Roble y Trampa de Alma.\r\n\r\nLos Magia Guerrera obtienen la habilidad Bateria de Magicka, permitiendo restaurar Magicka con ataques cuerpo a cuerpo mientras estan bajo efectos de hechizos de armadura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassMage",
+    "form_id": "05000ED2|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassMage",
+    "form_id": "05000ED2|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A master of the arcane, capable of solving any problem with a little bit of magic.\r\n\r\nMages have a major skill bonus to Destruction and minor skill bonuses to Alteration, Conjuration, Enchanting, Illusion, and Restoration.\r\nMages begin the game with Robes and basic spells for all schools.\r\n\r\nMages gain the Arcane Affinity ability, increasing their Magicka Regeneration and reducing the cost of their spells.",
+    "string": "Un maestro de lo arcano, capaz de resolver cualquier problema con un poco de magia.\r\n\r\nLos Magos tienen un bono principal en Destruccion y bonos menores en Alteracion, Conjuracion, Encantamiento, Ilusion y Restauracion.\r\nLos Magos comienzan el juego con Túnicas y hechizos basicos de todas las escuelas.\r\n\r\nLos Magos obtienen la habilidad Afinidad Arcana, aumentando su Regeneracion de Magicka y reduciendo el costo de sus hechizos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassNightblade",
+    "form_id": "05000ED3|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassNightblade",
+    "form_id": "05000ED3|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "An cunning opportunist who has learned to wield both spell and blade.\r\n\r\nNightblades have a major skill bonus to Illusion and minor skill bonuses to Alchemy, Destruction, Light Armor, One-Handed, and Sneak.\r\nNightblades begin the game with Light Armor, a Dagger, Calm, and Flames.\r\n\r\nNightblades gain the Veil Touched ability, increasing their movement speed while sneaking and increasing the damage they deal with sneak attacks.",
+    "string": "Un oportunista astuto que ha aprendido a usar tanto hechizo como espada.\r\n\r\nLos Sombras Nocturnas tienen un bono principal en Ilusion y bonos menores en Alquimia, Destruccion, Armadura Ligera, Una Mano y Sigilo.\r\nLos Sombras Nocturnas comienzan el juego con Armadura Ligera, una Daga, Calma y Llamas.\r\n\r\nLos Sombras Nocturnas obtienen la habilidad Toque del Velo, aumentando su velocidad al moverse sigilosamente y aumentando el dano de ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassSorcerer",
+    "form_id": "05000ED4|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassSorcerer",
+    "form_id": "05000ED4|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "An expert in magical objects and items, but typically not a primary spell-caster.\r\n\r\nSorcerers have a major skill bonus to Enchanting and minor skill bonuses to Alteration, Conjuration, Destruction, Heavy Armor, and Restoration.\r\nSorcerers begin the game with Heavy Armor, a Staff of Flames, Healing, and Soul Trap.\r\n\r\nSorcerers gain the Artificer ability, allowing them to use enchanted items for longer and find more scrolls in their travels.",
+    "string": "Un experto en objetos magicos, pero tipicamente no un lanzador de hechizos principal.\r\n\r\nLos Hechiceros tienen un bono principal en Encantamiento y bonos menores en Alteracion, Conjuracion, Destruccion, Armadura Pesada y Restauracion.\r\nLos Hechiceros comienzan el juego con Armadura Pesada, un Baston de Llamas, Curacion y Trampa de Alma.\r\n\r\nLos Hechiceros obtienen la habilidad Artificiero, permitiendo usar objetos encantados por mas tiempo y encontrar mas pergaminos en sus viajes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassSummoner",
+    "form_id": "05000ED5|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassSummoner",
+    "form_id": "05000ED5|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A individual capable of summoning powerful entities or reanimating the undead to do their bidding.\r\n\r\nSummoners have a major skill bonus to Conjuration and minor skill bonuses to Alchemy, Alteration, Destruction, Restoration, and Sneak.\r\nSummoners begin the game with Robes, Flames, Healing, Conjure Spectral Wolf, and Raise Zombie.\r\n\r\nSummoners gain the Binding Vow ability, allowing them to control an additional summon or zombie",
+    "string": "Un individuo capaz de invocar entidades poderosas o reanimar a los muertos para que cumplan su voluntad.\r\n\r\nLos Invocadores tienen un bono principal en Conjuracion y bonos menores en Alquimia, Alteracion, Destruccion, Restauracion y Sigilo.\r\nLos Invocadores comienzan el juego con Túnicas, Llamas, Curacion, Invocar Lobo Espectral y Levantar Zombi.\r\n\r\nLos Invocadores obtienen la habilidad Voto de Vinculacion, permitiendo controlar un invocacion o zombi adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassAssassin",
+    "form_id": "05000ED6|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassAssassin",
+    "form_id": "05000ED6|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A remorseless killer trained in the use of poisons and specializes in stealth.\r\n\r\nAssassins have a major skill bonus to Alchemy and minor skill bonuses to Archery, Light Armor, Security, Sneak, and One-Handed.\r\nAssassins begin the game with Light Armor, a Dagger, a Long Bow, and some weak poisons.\r\n\r\nAssassins gain the Brotherhood Tactics ability, increasing poison uses and bolstering the effectiveness of poisons delivered by sneak attacks.",
+    "string": "Un asesino implacable entrenado en el uso de venenos y especialista en sigilo.\r\n\r\nLos Asesinos tienen un bono principal en Alquimia y bonos menores en Arqueria, Armadura Ligera, Cerraduras, Sigilo y Una Mano.\r\nLos Asesinos comienzan el juego con Armadura Ligera, una Daga, un Arco Largo y algunos venenos debiles.\r\n\r\nLos Asesinos obtienen la habilidad Tacticas de Hermandad, aumentando los usos de veneno y mejorando la efectividad de los venenos aplicados con ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassBard",
+    "form_id": "05000ED7|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassBard",
+    "form_id": "05000ED7|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A master of song and speech, a charismatic individual who always gets their way.\r\n\r\nBards have a major skill bonus to Speech and minor skill bonuses to Alchemy, Illusion, Light Armor, Security, and One-Handed.\r\nBards begin the game with Light Armor, a Sword, Calm, and Healing.\r\n\r\nBards gain the Bardic Inspiration ability, fortifying the attributes of nearby allies.",
+    "string": "Un maestro de la cancion y la palabra, un individuo carismatico que siempre consigue lo que quiere.\r\n\r\nLos Bardos tienen un bono principal en Oratoria y bonos menores en Alquimia, Ilusion, Armadura Ligera, Cerraduras y Una Mano.\r\nLos Bardos comienzan el juego con Armadura Ligera, una Espada, Calma y Curacion.\r\n\r\nLos Bardos obtienen la habilidad Inspiracion Bardica, fortaleciendo los atributos de aliados cercanos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassMonk",
+    "form_id": "05000ED8|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassMonk",
+    "form_id": "05000ED8|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "An unarmed fighter and specialist who is able to manipulate their energy to enhance their strikes.\r\n\r\nMonks have a major skill bonus to Hand to Hand and minor skill bonuses to Alteration, Archery, Restoration, Security, and Speech.\r\nMonks begin the game with Robes, a Long Bow, Oakflesh, and Healing.\r\n\r\nMonks gain the Attenuation ability, allowing them to deal additional damage with their unarmed strikes based on their resistances.",
+    "string": "Un luchador sin armas y especialista que puede manipular su energia para potenciar sus golpes.\r\n\r\nLos Monjes tienen un bono principal en Combate Cuerpo a Cuerpo y bonos menores en Alteracion, Arqueria, Restauracion, Cerraduras y Oratoria.\r\nLos Monjes comienzan el juego con Túnicas, un Arco Largo, Piel de Roble y Curacion.\r\n\r\nLos Monjes obtienen la habilidad Atenuacion, permitiendo infligir dano adicional con ataques sin armas basado en sus resistencias.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassWitchHunter",
+    "form_id": "05000ED9|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassWitchHunter",
+    "form_id": "05000ED9|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A individual dedicated to hunting those who wield dangerous magic.\r\n\r\nWitch Hunters have a major skill bonus to Archery and minor skill bonuses to Alchemy, Conjuration, Enchanting, Heavy Armor, and Two-Handed.\r\nWitch Hunters begin the game with Robes, a Greatsword, a Long Bow, and Conjure Familiar.\r\n\r\nWitch Hunters gain the Perfect Preparation ability, increasing the duration of their potions and allowing them to absorb incoming spells.",
+    "string": "Un individuo dedicado a cazar a aquellos que manejan magia peligrosa.\r\n\r\nLos Cazadores de Brujas tienen un bono principal en Arqueria y bonos menores en Alquimia, Conjuracion, Encantamiento, Armadura Pesada y Dos Manos.\r\nLos Cazadores de Brujas comienzan el juego con Túnicas, una Gran Espada, un Arco Largo y Invocar Familiar.\r\n\r\nLos Cazadores de Brujas obtienen la habilidad Preparacion Perfecta, aumentando la duracion de sus pociones y permitiendo absorber hechizos entrantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassPrisoner",
+    "form_id": "05000EDA|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassPrisoner",
+    "form_id": "05000EDA|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "An individual with no past to speak of, a complete enigma.\r\nPrisoners begin the game with no starting skill bonuses or equipment, other than a Rusted Mace, Flames, and Healing.\r\n\r\nPrisoners gain the Manifest Destiny ability, granting 1 additional perk point.",
+    "string": "Un individuo sin pasado conocido, un completo enigma.\r\nLos Prisioneros comienzan el juego sin bonos de habilidad iniciales ni equipo, aparte de una Maza Oxidada, Llamas y Curacion.\r\n\r\nLos Prisioneros obtienen la habilidad Destino Manifiesto, otorgando 1 punto de perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassRogue",
+    "form_id": "05000EDB|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Dummy Effect",
+    "string": "Efecto Dummy",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_MenuEffectClassRogue",
+    "form_id": "05000EDB|NirnsChosen.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "A resourceful and cunning combatant, experienced in both duels and diplomacy.\r\n\r\nRogues have a major skill bonus to One-Handed and minor skill bonuses to Block, Light Armor, Security, Sneak, and Speech.\r\nRogues begin the game with Light Armor and a Sword.\r\n\r\nRogues gain the Opportunist ability, giving them a chance to become intangible during incoming melee attacks and gain the upper hand in combat.",
+    "string": "Un combatiente ingenioso y astuto, con experiencia tanto en duelos como en diplomacia.\r\n\r\nLos Ladrones tienen un bono principal en Una Mano y bonos menores en Bloqueo, Armadura Ligera, Cerraduras, Sigilo y Oratoria.\r\nLos Ladrones comienzan el juego con Armadura Ligera y una Espada.\r\n\r\nLos Ladrones obtienen la habilidad Oportunista, otorgandoles la posibilidad de volverse intangibles durante ataques cuerpo a cuerpo entrantes y obtener ventaja en combate.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianSpell03",
+    "form_id": "000AA01B|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Argonian Ancestry",
+    "string": "Ascendencia Argoniana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitRacialPower01",
+    "form_id": "000AA01D|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Night Eye",
+    "string": "Ojo Nocturno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitSpell01",
+    "form_id": "000AA01E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Khajiit Ancestry",
+    "string": "Ascendencia Khajiit",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialBretonSpell01",
+    "form_id": "000AA01F|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Breton Ancestry",
+    "string": "Ascendencia Breton",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialNordSpell01",
+    "form_id": "000AA020|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Nord Ancestry",
+    "string": "Ascendencia Nordica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialDarkElfSpell01",
+    "form_id": "000AA021|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Dark Elf Ancestry",
+    "string": "Ascendencia Elfo Oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialBretonSpell02",
+    "form_id": "000AA022|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Breton Ancestry",
+    "string": "Ascendencia Breton",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialRedguardSpell01",
+    "form_id": "000AA023|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Redguard Ancestry",
+    "string": "Ascendencia Guardia Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialWoodElfSpell01",
+    "form_id": "000AA025|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wood Elf Ancestry",
+    "string": "Ascendencia Elfo del Bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialOrcSpell02",
+    "form_id": "000AA026|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Orc Ancestry",
+    "string": "Ascendencia Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialNordSpell02",
+    "form_id": "000E40C3|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Nord Ancestry",
+    "string": "Ascendencia Nordica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialHighElfSpell02",
+    "form_id": "000E40C8|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "High Elf Ancestry",
+    "string": "Ascendencia Alto Elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialSpell02",
+    "form_id": "000E40CA|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Imperial Ancestry",
+    "string": "Ascendencia Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialRedguardSpell02",
+    "form_id": "000E40CE|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Redguard Ancestry",
+    "string": "Ascendencia Guardia Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialWoodElfSpell02",
+    "form_id": "000E40CF|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wood Elf Ancestry",
+    "string": "Ascendencia Elfo del Bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialDarkElfSpell02",
+    "form_id": "000E40D4|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Dark Elf Ancestry",
+    "string": "Ascendencia Elfo Oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianSpell01",
+    "form_id": "000E40D5|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Argonian Ancestry",
+    "string": "Ascendencia Argoniana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialSpell01",
+    "form_id": "000EB7EB|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Imperial Ancestry",
+    "string": "Ascendencia Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialArgonianSpell02",
+    "form_id": "00104ACF|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Argonian Ancestry",
+    "string": "Ascendencia Argoniana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialHighElfSpell01",
+    "form_id": "00105F16|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "High Elf Ancestry",
+    "string": "Ascendencia Alto Elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_GeneralRacialAdjuster",
+    "form_id": "05000808|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "General Racial Adjuster",
+    "string": "Ajuste Racial General",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ArgonianRacialAdjuster",
+    "form_id": "05000809|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Argonian Racial Adjuster",
+    "string": "Ajuste Racial Argoniano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_DarkElfRacialAdjuster",
+    "form_id": "0500080A|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Dark Elf Racial Adjuster",
+    "string": "Ajuste Racial Elfo Oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_HighElfRacialAdjuster",
+    "form_id": "0500080B|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "High Elf Racial Adjuster",
+    "string": "Ajuste Racial Alto Elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ImperialRacialAdjuster",
+    "form_id": "0500080C|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Imperial Racial Adjuster",
+    "string": "Ajuste Racial Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RedguardRacialAdjuster",
+    "form_id": "0500080D|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Redguard Racial Adjuster",
+    "string": "Ajuste Racial Guardia Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_BretonRaceMonitor",
+    "form_id": "0500080E|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Breton Race Monitor",
+    "string": "Monitor de Raza Breton",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ArgonianRaceMonitor",
+    "form_id": "0500080F|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Argonian Race Monitor",
+    "string": "Monitor de Raza Argoniana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_DarkElfRaceMonitor",
+    "form_id": "05000810|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Dark Elf Race Monitor",
+    "string": "Monitor de Raza Elfo Oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_HighElfRaceMonitor",
+    "form_id": "05000811|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "High Elf Race Monitor",
+    "string": "Monitor de Raza Alto Elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ImperialRaceMonitor",
+    "form_id": "05000812|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Imperial Race Monitor",
+    "string": "Monitor de Raza Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_KhajiitRaceMonitor",
+    "form_id": "05000813|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Khajiit Race Monitor",
+    "string": "Monitor de Raza Khajiit",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_NordRaceMonitor",
+    "form_id": "05000814|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Nord Race Monitor",
+    "string": "Monitor de Raza Nordica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_OrcRaceMonitor",
+    "form_id": "05000815|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Orc Race Monitor",
+    "string": "Monitor de Raza Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_WoodElfRaceMonitor",
+    "form_id": "05000816|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Wood Elf Race Monitor",
+    "string": "Monitor de Raza Elfo del Bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RedguardRaceMonitor",
+    "form_id": "05000817|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Redguard Race Monitor",
+    "string": "Monitor de Raza Guardia Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerkCloak",
+    "form_id": "05000959|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerkCloakDmg",
+    "form_id": "0500095A|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerkCloak",
+    "form_id": "05000972|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerkCloakDmg",
+    "form_id": "05000974|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityPrisoner",
+    "form_id": "05000A64|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Prisoner",
+    "string": "Prisionero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityAssassin",
+    "form_id": "05000A68|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Assassin",
+    "string": "Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityBarbarian",
+    "form_id": "05000A6A|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Barbarian",
+    "string": "Barbaro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityBard",
+    "form_id": "05000A6B|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bard",
+    "string": "Bardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityBattlemage",
+    "form_id": "05000A6C|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Battlemage",
+    "string": "Magia Guerrera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityCrusader",
+    "form_id": "05000A6D|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crusader",
+    "string": "Cruzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityHero",
+    "form_id": "05000A6E|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Hero",
+    "string": "Heroe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityMage",
+    "form_id": "05000A6F|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Mage",
+    "string": "Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityMonk",
+    "form_id": "05000A70|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Monk",
+    "string": "Monje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityNightblade",
+    "form_id": "05000A71|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Nightblade",
+    "string": "Sombra Nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityRogue",
+    "form_id": "05000A72|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rogue",
+    "string": "Ladron",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilitySoldier",
+    "form_id": "05000A73|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soldier",
+    "string": "Soldado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilitySorcerer",
+    "form_id": "05000A74|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Sorcerer",
+    "string": "Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilitySummoner",
+    "form_id": "05000A75|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Summoner",
+    "string": "Invocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityVagabond",
+    "form_id": "05000A76|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vagabond",
+    "string": "Vagabundo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAbilityWitchHunter",
+    "form_id": "05000A77|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Witch Hunter",
+    "string": "Cazador de Brujas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationAbility",
+    "form_id": "05000CAC|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationFireSpell",
+    "form_id": "05000CAF|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationFrostSpell",
+    "form_id": "05000CB1|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkAttenuationShockSpell",
+    "form_id": "05000CB3|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageMagickaBatterySpell",
+    "form_id": "05000CB9|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Magicka Battery",
+    "string": "Bateria de Magicka",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassRogueOpportunistSpell01",
+    "form_id": "05000CBE|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Opportunist",
+    "string": "Oportunista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemageMagickaBatterySpellSelf",
+    "form_id": "05000EC9|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Magicka Battery",
+    "string": "Bateria de Magicka",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorPrisoner",
+    "form_id": "05000EDC|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Prisoner",
+    "string": "Prisionero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorPrisoner",
+    "form_id": "05000EDC|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "An individual with no past to speak of, a complete enigma.\r\nPrisoners begin the game with no starting skill bonuses or equipment, other than a Rusted Mace, Flames, and Healing.\r\n\r\nPrisoners gain the Manifest Destiny ability, granting 1 additional perk point.",
+    "string": "Un individuo sin pasado conocido, un completo enigma.\r\nLos Prisioneros comienzan el juego sin bonos de habilidad iniciales ni equipo, aparte de una Maza Oxidada, Llamas y Curacion.\r\n\r\nLos Prisioneros obtienen la habilidad Destino Manifiesto, otorgando 1 punto de perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorAssassin",
+    "form_id": "05000EDD|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Assassin",
+    "string": "Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorAssassin",
+    "form_id": "05000EDD|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A remorseless killer trained in the use of poisons and specializes in stealth.\r\n\r\nAssassins have a major skill bonus to Alchemy and minor skill bonuses to Archery, Light Armor, Security, Sneak, and One-Handed.\r\nAssassins begin the game with Light Armor, a Dagger, a Long Bow, and some weak poisons.\r\n\r\nAssassins gain the Brotherhood Tactics ability, increasing poison uses and bolstering the effectiveness of poisons delivered by sneak attacks.",
+    "string": "Un asesino implacable entrenado en el uso de venenos y especialista en sigilo.\r\n\r\nLos Asesinos tienen un bono principal en Alquimia y bonos menores en Arqueria, Armadura Ligera, Cerraduras, Sigilo y Una Mano.\r\nLos Asesinos comienzan el juego con Armadura Ligera, una Daga, un Arco Largo y algunos venenos debiles.\r\n\r\nLos Asesinos obtienen la habilidad Tacticas de Hermandad, aumentando los usos de veneno y mejorando la efectividad de los venenos aplicados con ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorBarbarian",
+    "form_id": "05000EDE|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Barbarian",
+    "string": "Barbaro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorBarbarian",
+    "form_id": "05000EDE|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A violent and short-tempered individual, frequently choosing to settle disputes through the glory of combat.\r\n\r\nBarbarians have a major skill bonus to Light Armor and minor skill bonuses to Archery, Block, Hand to Hand, Smithing, and Two-Handed.\r\nBarbarians begin the game with Light Armor, a Warhammer, and a Long Bow.\r\n\r\nBarbarians gain the Berserker's Frenzy ability, allowing them to spend less Stamina while power attacking or drawing a bow.",
+    "string": "Un individuo violento y de temperamento corto, que frecuentemente elige resolver disputas mediante la gloria del combate.\r\n\r\nLos Barbaros tienen un bono principal en Armadura Ligera y bonos menores en Arqueria, Bloqueo, Combate Cuerpo a Cuerpo, Herreria y Dos Manos.\r\nLos Barbaros comienzan el juego con Armadura Ligera, un Martillo de Guerra y un Arco Largo.\r\n\r\nLos Barbaros obtienen la habilidad Frenesí del Berserker, permitiendo gastar menos Estamina al atacar con fuerza o disparar un arco.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorBard",
+    "form_id": "05000EDF|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bard",
+    "string": "Bardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorBard",
+    "form_id": "05000EDF|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A master of song and speech, a charismatic individual who always gets their way.\r\n\r\nBards have a major skill bonus to Speech and minor skill bonuses to Alchemy, Illusion, Light Armor, Security, and One-Handed.\r\nBards begin the game with Light Armor, a Sword, Calm, and Healing.\r\n\r\nBards gain the Bardic Inspiration ability, fortifying the attributes of nearby allies.",
+    "string": "Un maestro de la cancion y la palabra, un individuo carismatico que siempre consigue lo que quiere.\r\n\r\nLos Bardos tienen un bono principal en Oratoria y bonos menores en Alquimia, Ilusion, Armadura Ligera, Cerraduras y Una Mano.\r\nLos Bardos comienzan el juego con Armadura Ligera, una Espada, Calma y Curacion.\r\n\r\nLos Bardos obtienen la habilidad Inspiracion Bardica, fortaleciendo los atributos de aliados cercanos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorBattlemage",
+    "form_id": "05000EE0|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Battlemage",
+    "string": "Magia Guerrera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorBattlemage",
+    "form_id": "05000EE0|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A versatile fighter, proficient with both spell and blade.\r\n\r\nBattlemages have a major skill bonus to Alteration and minor skill bonuses to Conjuration, Destruction, Enchanting, Heavy Armor, and One-Handed.\r\nBattlemages begin the game with Heavy Armor, a War Axe, Flames, Healing, Oakflesh, and Soul Trap.\r\n\r\nBattlemages gain the Magicka Battery ability, allowing them restore Magicka with their melee attacks while under the effects of an armor spell.",
+    "string": "Un luchador versatil, competente tanto con hechizos como con armas.\r\n\r\nLos Magia Guerrera tienen un bono principal en Alteracion y bonos menores en Conjuracion, Destruccion, Encantamiento, Armadura Pesada y Una Mano.\r\nLos Magia Guerrera comienzan el juego con Armadura Pesada, un Hacha de Guerra, Llamas, Curacion, Piel de Roble y Trampa de Alma.\r\n\r\nLos Magia Guerrera obtienen la habilidad Bateria de Magicka, permitiendo restaurar Magicka con ataques cuerpo a cuerpo mientras estan bajo efectos de hechizos de armadura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorCrusader",
+    "form_id": "05000EE1|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Crusader",
+    "string": "Cruzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorCrusader",
+    "form_id": "05000EE1|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A holy, or unholy, knight skilled in both martial and magical disciplines.\r\n\r\nCrusaders have a major skill bonus to Restoration and minor skill bonuses to Block, Destruction, Heavy Armor, Smithing, and One-Handed.\r\nCrusaders begin the game with Heavy Armor, a Mace, Flames, and Healing.\r\n\r\nCrusaders gain the Aura of Protection ability, reducing damage taken for both themselves and their allies.",
+    "string": "Un caballero santo, o profano, habilidoso tanto en disciplinas marciales como magicas.\r\n\r\nLos Cruzados tienen un bono principal en Restauracion y bonos menores en Bloqueo, Destruccion, Armadura Pesada, Herreria y Una Mano.\r\nLos Cruzados comienzan el juego con Armadura Pesada, una Maza, Llamas y Curacion.\r\n\r\nLos Cruzados obtienen la habilidad Aura de Proteccion, reduciendo el dano recibido para ellos y sus aliados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorHero",
+    "form_id": "05000EE2|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Hero",
+    "string": "Heroe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorHero",
+    "form_id": "05000EE2|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A kind, virtuous adventurer who has traveled far and wide in search of new foes and evils.\r\n\r\nHeroes have a major skill bonus to Heavy Armor and minor skill bonuses to Alchemy, Block, Smithing, Speech, and Two-Handed.\r\nHeroes begin the game with Heavy Armor, a Greatsword, a Sword, and a Shield.\r\n\r\nHeroes gain the Himmel's Resolve ability, reducing the incoming poise damage and allowing them to inflict more poise damage.",
+    "string": "Un aventurero amable y virtuoso que ha viajado lejos en busca de nuevos enemigos y males.\r\n\r\nLos Heroes tienen un bono principal en Armadura Pesada y bonos menores en Alquimia, Bloqueo, Herreria, Oratoria y Dos Manos.\r\nLos Heroes comienzan el juego con Armadura Pesada, una Gran Espada, una Espada y un Escudo.\r\n\r\nLos Heroes obtienen la habilidad Resolucion de Himmel, reduciendo el dano de aguante entrante y permitiendo infligir mas dano de aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorMage",
+    "form_id": "05000EE3|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Mage",
+    "string": "Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorMage",
+    "form_id": "05000EE3|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A master of the arcane, capable of solving any problem with a little bit of magic.\r\n\r\nMages have a major skill bonus to Destruction and minor skill bonuses to Alteration, Conjuration, Enchanting, Illusion, and Restoration.\r\nMages begin the game with Robes and basic spells for all schools.\r\n\r\nMages gain the Arcane Affinity ability, increasing their Magicka Regeneration and reducing the cost of their spells.",
+    "string": "Un maestro de lo arcano, capaz de resolver cualquier problema con un poco de magia.\r\n\r\nLos Magos tienen un bono principal en Destruccion y bonos menores en Alteracion, Conjuracion, Encantamiento, Ilusion y Restauracion.\r\nLos Magos comienzan el juego con Túnicas y hechizos basicos de todas las escuelas.\r\n\r\nLos Magos obtienen la habilidad Afinidad Arcana, aumentando su Regeneracion de Magicka y reduciendo el costo de sus hechizos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorMonk",
+    "form_id": "05000EE4|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Monk",
+    "string": "Monje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorMonk",
+    "form_id": "05000EE4|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "An unarmed fighter and specialist who is able to manipulate their energy to enhance their strikes.\r\n\r\nMonks have a major skill bonus to Hand to Hand and minor skill bonuses to Alteration, Archery, Restoration, Security, and Speech.\r\nMonks begin the game with Robes, a Long Bow, Oakflesh, and Healing.\r\n\r\nMonks gain the Attenuation ability, allowing them to deal additional damage with their unarmed strikes based on their resistances.",
+    "string": "Un luchador sin armas y especialista que puede manipular su energia para potenciar sus golpes.\r\n\r\nLos Monjes tienen un bono principal en Combate Cuerpo a Cuerpo y bonos menores en Alteracion, Arqueria, Restauracion, Cerraduras y Oratoria.\r\nLos Monjes comienzan el juego con Túnicas, un Arco Largo, Piel de Roble y Curacion.\r\n\r\nLos Monjes obtienen la habilidad Atenuacion, permitiendo infligir dano adicional con ataques sin armas basado en sus resistencias.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorNightblade",
+    "form_id": "05000EE5|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Nightblade",
+    "string": "Sombra Nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorNightblade",
+    "form_id": "05000EE5|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "An cunning opportunist who has learned to wield both spell and blade.\r\n\r\nNightblades have a major skill bonus to Illusion and minor skill bonuses to Alchemy, Destruction, Light Armor, One-Handed, and Sneak.\r\nNightblades begin the game with Light Armor, a Dagger, Calm, and Flames.\r\n\r\nNightblades gain the Veil Touched ability, increasing their movement speed while sneaking and increasing the damage they deal with sneak attacks.",
+    "string": "Un oportunista astuto que ha aprendido a usar tanto hechizo como espada.\r\n\r\nLos Sombras Nocturnas tienen un bono principal en Ilusion y bonos menores en Alquimia, Destruccion, Armadura Ligera, Una Mano y Sigilo.\r\nLos Sombras Nocturnas comienzan el juego con Armadura Ligera, una Daga, Calma y Llamas.\r\n\r\nLos Sombras Nocturnas obtienen la habilidad Toque del Velo, aumentando su velocidad al moverse sigilosamente y aumentando el dano de ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorRogue",
+    "form_id": "05000EE6|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Rogue",
+    "string": "Ladron",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorRogue",
+    "form_id": "05000EE6|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A resourceful and cunning combatant, experienced in both duels and diplomacy.\r\n\r\nRogues have a major skill bonus to One-Handed and minor skill bonuses to Block, Light Armor, Security, Sneak, and Speech.\r\nRogues begin the game with Light Armor and a Sword.\r\n\r\nRogues gain the Opportunist ability, giving them a chance to become intangible during incoming melee attacks and gain the upper hand in combat.",
+    "string": "Un combatiente ingenioso y astuto, con experiencia tanto en duelos como en diplomacia.\r\n\r\nLos Ladrones tienen un bono principal en Una Mano y bonos menores en Bloqueo, Armadura Ligera, Cerraduras, Sigilo y Oratoria.\r\nLos Ladrones comienzan el juego con Armadura Ligera y una Espada.\r\n\r\nLos Ladrones obtienen la habilidad Oportunista, otorgandoles la posibilidad de volverse intangibles durante ataques cuerpo a cuerpo entrantes y obtener ventaja en combate.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorSoldier",
+    "form_id": "05000EE7|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Soldier",
+    "string": "Soldado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorSoldier",
+    "form_id": "05000EE7|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A versatile, weapons-oriented fighter skilled in all martial disciplines.\r\n\r\nSoldiers have a major skill bonus to Block and minor skill bonuses to Archery, Heavy Armor, One-Handed, Smithing, and Two-Handed.\r\nSoldiers begin the game with Heavy Armor, a War Axe, a Long Bow, and a Shield.\r\n\r\nSoldiers gain the Martial Training ability, increasing their Health and Stamina Regeneration.",
+    "string": "Un luchador versatil, orientado a armas, habilidoso en todas las disciplinas marciales.\r\n\r\nLos Soldados tienen un bono principal en Bloqueo y bonos menores en Arqueria, Armadura Pesada, Una Mano, Herreria y Dos Manos.\r\nLos Soldados comienzan el juego con Armadura Pesada, un Hacha de Guerra, un Arco Largo y un Escudo.\r\n\r\nLos Soldados obtienen la habilidad Entrenamiento Marcial, aumentando su Regeneracion de Salud y Estamina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorSorcerer",
+    "form_id": "05000EE8|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Sorcerer",
+    "string": "Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorSorcerer",
+    "form_id": "05000EE8|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "An expert in magical objects and items, but typically not a primary spell-caster.\r\n\r\nSorcerers have a major skill bonus to Enchanting and minor skill bonuses to Alteration, Conjuration, Destruction, Heavy Armor, and Restoration.\r\nSorcerers begin the game with Heavy Armor, a Staff of Flames, Healing, and Soul Trap.\r\n\r\nSorcerers gain the Artificer ability, allowing them to use enchanted items for longer and find more scrolls in their travels.",
+    "string": "Un experto en objetos magicos, pero tipicamente no un lanzador de hechizos principal.\r\n\r\nLos Hechiceros tienen un bono principal en Encantamiento y bonos menores en Alteracion, Conjuracion, Destruccion, Armadura Pesada y Restauracion.\r\nLos Hechiceros comienzan el juego con Armadura Pesada, un Baston de Llamas, Curacion y Trampa de Alma.\r\n\r\nLos Hechiceros obtienen la habilidad Artificiero, permitiendo usar objetos encantados por mas tiempo y encontrar mas pergaminos en sus viajes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorSummoner",
+    "form_id": "05000EE9|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Summoner",
+    "string": "Invocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorSummoner",
+    "form_id": "05000EE9|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A individual capable of summoning powerful entities or reanimating the undead to do their bidding.\r\n\r\nSummoners have a major skill bonus to Conjuration and minor skill bonuses to Alchemy, Alteration, Destruction, Restoration, and Sneak.\r\nSummoners begin the game with Robes, Flames, Healing, Conjure Spectral Wolf, and Raise Zombie.\r\n\r\nSummoners gain the Binding Vow ability, allowing them to control an additional summon or zombie",
+    "string": "Un individuo capaz de invocar entidades poderosas o reanimar a los muertos para que cumplan su voluntad.\r\n\r\nLos Invocadores tienen un bono principal en Conjuracion y bonos menores en Alquimia, Alteracion, Destruccion, Restauracion y Sigilo.\r\nLos Invocadores comienzan el juego con Túnicas, Llamas, Curacion, Invocar Lobo Espectral y Levantar Zombi.\r\n\r\nLos Invocadores obtienen la habilidad Voto de Vinculacion, permitiendo controlar un invocacion o zombi adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorVagabond",
+    "form_id": "05000EEA|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vagabond",
+    "string": "Vagabundo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorVagabond",
+    "form_id": "05000EEA|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "One who was banished, exiled, or maybe just wandered a little too far from home.\r\n\r\nVagabonds have a major skill bonus to Two-Handed and minor skill bonuses to Archery, Block, Heavy Armor, Security, and Smithing.\r\nVagabonds begin the game with Heavy Armor, a Battleaxe, and a Long Bow.\r\n\r\nVagabonds gain the Seasoned Veteran ability, reducing the damage taken while power attacking, drawing a bow, or blocking.",
+    "string": "Aquel que fue desterrado, exiliado, o tal vez simplemente se alejo demasiado de casa.\r\n\r\nLos Vagabundos tienen un bono principal en Dos Manos y bonos menores en Arqueria, Bloqueo, Armadura Pesada, Cerraduras y Herreria.\r\nLos Vagabundos comienzan el juego con Armadura Pesada, un Hacha de Batalla y un Arco Largo.\r\n\r\nLos Vagabundos obtienen la habilidad Veterano Experimentado, reduciendo el dano recibido al atacar con fuerza, disparar un arco o bloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorWitchHunter",
+    "form_id": "05000EEB|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Witch Hunter",
+    "string": "Cazador de Brujas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectorWitchHunter",
+    "form_id": "05000EEB|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "A individual dedicated to hunting those who wield dangerous magic.\r\n\r\nWitch Hunters have a major skill bonus to Archery and minor skill bonuses to Alchemy, Conjuration, Enchanting, Heavy Armor, and Two-Handed.\r\nWitch Hunters begin the game with Robes, a Greatsword, a Long Bow, and Conjure Familiar.\r\n\r\nWitch Hunters gain the Perfect Preparation ability, increasing the duration of their potions and allowing them to absorb incoming spells.",
+    "string": "Un individuo dedicado a cazar a aquellos que manejan magia peligrosa.\r\n\r\nLos Cazadores de Brujas tienen un bono principal en Arqueria y bonos menores en Alquimia, Conjuracion, Encantamiento, Armadura Pesada y Dos Manos.\r\nLos Cazadores de Brujas comienzan el juego con Túnicas, una Gran Espada, un Arco Largo y Invocar Familiar.\r\n\r\nLos Cazadores de Brujas obtienen la habilidad Preparacion Perfecta, aumentando la duracion de sus pociones y permitiendo absorber hechizos entrantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectionSpell",
+    "form_id": "05000EED|NirnsChosen.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Class",
+    "string": "Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_PrisonerMace",
+    "form_id": "05000CA6|NirnsChosen.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Rusted Iron Mace",
+    "string": "Maza de Hierro Oxidado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassControllerQuest",
+    "form_id": "05000EEF|NirnsChosen.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Controller Quest",
+    "string": "Controller Quest",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersArgonian",
+    "form_id": "00104ABE|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Argonians can breathe underwater and are more resistant to physical damage.",
+    "string": "Los Argonianos pueden respirar bajo el agua y son mas resistentes al dano fisico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersBreton",
+    "form_id": "00104ABF|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Bretons are more resistant to magic than other races.",
+    "string": "Los Bretones son mas resistentes a la magia que otras razas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersDarkElf",
+    "form_id": "00104AC0|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Dark Elves are more resistant to fire than other races. ",
+    "string": "Los Elfos Oscuros son mas resistentes al fuego que otras razas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersHighElf",
+    "form_id": "00104AC1|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "High Elves are born with extra Magicka.",
+    "string": "Los Altos Elfos nacen con Magicka extra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersKhajiit",
+    "form_id": "00104AC2|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Khajiit move swiftly and are capable of using Night Eye to see better in the dark. ",
+    "string": "Los Khajiit se mueven agilmente y pueden usar Ojo Nocturno para ver mejor en la oscuridad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersNord",
+    "form_id": "00104AC3|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Nords are more resistant to frost than other races.   ",
+    "string": "Los Nordicos son mas resistentes a la escarcha que otras razas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersOrc",
+    "form_id": "00104AC4|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Orcs are born with extra Health.\r\n",
+    "string": "Los Orcos nacen con Salud extra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersRedguard",
+    "form_id": "00104AC5|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Redguards are born with extra Stamina.",
+    "string": "Los Guardias Rojos nacen con Estamina extra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersWoodElf",
+    "form_id": "00104AC6|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Wood Elves are more resistant to Poison and Disease than other races.",
+    "string": "Los Elfos del Bosque son mas resistentes al veneno y a las enfermedades que otras razas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RacialPowersImperials",
+    "form_id": "0010E70D|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Imperials are skilled merchants and begin the game with an additional perk point.",
+    "string": "Los Imperiales son comerciantes habilidosos y comienzan el juego con un Punto de Perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialKhajiitPerk01",
+    "form_id": "05000805|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lunar Blessing",
+    "string": "Bendicion Lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_NullPerk01",
+    "form_id": "05000822|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Placeholder Perk",
+    "string": "Perk de Marcador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_RacialImperialPerk01",
+    "form_id": "05000823|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Red Diamond",
+    "string": "Diamante Rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassAssassinPerk01",
+    "form_id": "05000954|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Brotherhood Tactics",
+    "string": "Tacticas de la Hermandad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMagePerk01",
+    "form_id": "05000955|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Arcane Affinity",
+    "string": "Afinidad Arcana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerk01",
+    "form_id": "05000957|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassCrusaderPerk02",
+    "form_id": "0500095D|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Aura of Protection",
+    "string": "Aura de Proteccion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBarbarianPerk01",
+    "form_id": "0500095E|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Berserker's Frenzy",
+    "string": "Frenesi del Berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassVagabondPerk01",
+    "form_id": "05000960|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Seasoned Veteran",
+    "string": "Veterano Experimentado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassNightbladePerk01",
+    "form_id": "05000962|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Veil Touched",
+    "string": "Tocado por el Velo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassWitchHunterPerk01",
+    "form_id": "05000968|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Perfect Preparation",
+    "string": "Preparacion Perfecta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSummonerPerk01",
+    "form_id": "0500096A|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Binding Vow",
+    "string": "Voto de Vinculo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSorcererPerk01",
+    "form_id": "0500096E|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Artificer",
+    "string": "Artificiero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBardPerk01",
+    "form_id": "05000971|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bardic Inspiration",
+    "string": "Inspiracion Bardica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkPerk01",
+    "form_id": "05000CAB|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMonkPerk02",
+    "form_id": "05000CAE|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Attenuation",
+    "string": "Atenuacion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassHeroPerk01",
+    "form_id": "05000CB5|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Himmel's Resolve",
+    "string": "Resolucion de Himmel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassBattlemagePerk01",
+    "form_id": "05000CB8|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Magicka Battery",
+    "string": "Bateria de Magicka",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassRoguePerk01",
+    "form_id": "05000CBD|NirnsChosen.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Opportunist",
+    "string": "Oportunista",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000001|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Pick your Class",
+    "string": "Elige tu Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000001|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Class Menu",
+    "string": "Menu de Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000001|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Combat Classes",
+    "string": "Clases de Combate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000001|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Magic Classes",
+    "string": "Clases de Magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000001|NirnsChosen.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Stealth Classes",
+    "string": "Clases de Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenu",
+    "form_id": "05000001|NirnsChosen.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Unaligned Classes",
+    "string": "Clases No Alineadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your Class",
+    "string": "Elige tu Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Combat Classes",
+    "string": "Clases de Combate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Barbarian",
+    "string": "Barbaro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Crusader",
+    "string": "Cruzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Hero",
+    "string": "Heroe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Soldier",
+    "string": "Soldado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Vagabond",
+    "string": "Vagabundo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuCombat",
+    "form_id": "05000002|NirnsChosen.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your Class",
+    "string": "Elige tu Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Magic Classes",
+    "string": "Clases de Magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Battlemage",
+    "string": "Magia Guerrera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Mage",
+    "string": "Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Nightblade",
+    "string": "Sombra Nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Sorcerer",
+    "string": "Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Summoner",
+    "string": "Invocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuMagic",
+    "form_id": "05000003|NirnsChosen.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your Class",
+    "string": "Elige tu Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Stealth Classes",
+    "string": "Clases de Sigilo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Assassin",
+    "string": "Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Bard",
+    "string": "Bardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 2,
+    "type": "MESG ITXT",
+    "original": "Monk",
+    "string": "Monje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 3,
+    "type": "MESG ITXT",
+    "original": "Rogue",
+    "string": "Ladron",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 4,
+    "type": "MESG ITXT",
+    "original": "Witch Hunter",
+    "string": "Cazador de Brujas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuStealth",
+    "form_id": "05000004|NirnsChosen.esp",
+    "index": 5,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBattlemage",
+    "form_id": "05000005|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A versatile fighter, proficient with both spell and blade.\r\n\r\nBattlemages have a major skill bonus to Alteration and minor skill bonuses to Conjuration, Destruction, Enchanting, Heavy Armor, and One-Handed.\r\nBattlemages begin the game with Heavy Armor, a War Axe, Flames, Healing, Oakflesh, and Soul Trap.\r\n\r\nBattlemages gain the Magicka Battery ability, allowing them restore Magicka with their melee attacks while under the effects of an armor spell.",
+    "string": "Un luchador versatil, competente tanto con hechizos como con armas.\r\n\r\nLos Magia Guerrera tienen un bono principal en Alteracion y bonos menores en Conjuracion, Destruccion, Encantamiento, Armadura Pesada y Una Mano.\r\nLos Magia Guerrera comienzan el juego con Armadura Pesada, un Hacha de Guerra, Llamas, Curacion, Piel de Roble y Trampa de Alma.\r\n\r\nLos Magia Guerrera obtienen la habilidad Bateria de Magicka, permitiendo restaurar Magicka con ataques cuerpo a cuerpo mientras estan bajo efectos de hechizos de armadura.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBattlemage",
+    "form_id": "05000005|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Battlemage Select",
+    "string": "Seleccionar Magia Guerrera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBattlemage",
+    "form_id": "05000005|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBattlemage",
+    "form_id": "05000005|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMage",
+    "form_id": "05000006|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A master of the arcane, capable of solving any problem with a little bit of magic.\r\n\r\nMages have a major skill bonus to Destruction and minor skill bonuses to Alteration, Conjuration, Enchanting, Illusion, and Restoration.\r\nMages begin the game with Robes and basic spells for all schools.\r\n\r\nMages gain the Arcane Affinity ability, increasing their Magicka Regeneration and reducing the cost of their spells.",
+    "string": "Un maestro de lo arcano, capaz de resolver cualquier problema con un poco de magia.\r\n\r\nLos Magos tienen un bono principal en Destruccion y bonos menores en Alteracion, Conjuracion, Encantamiento, Ilusion y Restauracion.\r\nLos Magos comienzan el juego con Túnicas y hechizos basicos de todas las escuelas.\r\n\r\nLos Magos obtienen la habilidad Afinidad Arcana, aumentando su Regeneracion de Magicka y reduciendo el costo de sus hechizos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMage",
+    "form_id": "05000006|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Mage Select",
+    "string": "Seleccionar Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMage",
+    "form_id": "05000006|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMage",
+    "form_id": "05000006|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectNightblade",
+    "form_id": "05000007|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "An cunning opportunist who has learned to wield both spell and blade.\r\n\r\nNightblades have a major skill bonus to Illusion and minor skill bonuses to Alchemy, Destruction, Light Armor, One-Handed, and Sneak.\r\nNightblades begin the game with Light Armor, a Dagger, Calm, and Flames.\r\n\r\nNightblades gain the Veil Touched ability, increasing their movement speed while sneaking and increasing the damage they deal with sneak attacks.",
+    "string": "Un oportunista astuto que ha aprendido a usar tanto hechizo como espada.\r\n\r\nLos Sombras Nocturnas tienen un bono principal en Ilusion y bonos menores en Alquimia, Destruccion, Armadura Ligera, Una Mano y Sigilo.\r\nLos Sombras Nocturnas comienzan el juego con Armadura Ligera, una Daga, Calma y Llamas.\r\n\r\nLos Sombras Nocturnas obtienen la habilidad Toque del Velo, aumentando su velocidad al moverse sigilosamente y aumentando el dano de ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectNightblade",
+    "form_id": "05000007|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Nightblade Select",
+    "string": "Seleccionar Sombra Nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectNightblade",
+    "form_id": "05000007|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectNightblade",
+    "form_id": "05000007|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSorcerer",
+    "form_id": "05000008|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "An expert in magical objects and items, but typically not a primary spell-caster.\r\n\r\nSorcerers have a major skill bonus to Enchanting and minor skill bonuses to Alteration, Conjuration, Destruction, Heavy Armor, and Restoration.\r\nSorcerers begin the game with Heavy Armor, a Staff of Flames, Healing, and Soul Trap.\r\n\r\nSorcerers gain the Artificer ability, allowing them to use enchanted items for longer and find more scrolls in their travels.",
+    "string": "Un experto en objetos magicos, pero tipicamente no un lanzador de hechizos principal.\r\n\r\nLos Hechiceros tienen un bono principal en Encantamiento y bonos menores en Alteracion, Conjuracion, Destruccion, Armadura Pesada y Restauracion.\r\nLos Hechiceros comienzan el juego con Armadura Pesada, un Baston de Llamas, Curacion y Trampa de Alma.\r\n\r\nLos Hechiceros obtienen la habilidad Artificiero, permitiendo usar objetos encantados por mas tiempo y encontrar mas pergaminos en sus viajes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSorcerer",
+    "form_id": "05000008|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Sorcerer Select",
+    "string": "Seleccionar Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSorcerer",
+    "form_id": "05000008|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSorcerer",
+    "form_id": "05000008|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSummoner",
+    "form_id": "05000009|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A individual capable of summoning powerful entities or reanimating the undead to do their bidding.\r\n\r\nSummoners have a major skill bonus to Conjuration and minor skill bonuses to Alchemy, Alteration, Destruction, Restoration, and Sneak.\r\nSummoners begin the game with Robes, Flames, Healing, Conjure Spectral Wolf, and Raise Zombie.\r\n\r\nSummoners gain the Binding Vow ability, allowing them to control an additional summon or zombie",
+    "string": "Un individuo capaz de invocar entidades poderosas o reanimar a los muertos para que cumplan su voluntad.\r\n\r\nLos Invocadores tienen un bono principal en Conjuracion y bonos menores en Alquimia, Alteracion, Destruccion, Restauracion y Sigilo.\r\nLos Invocadores comienzan el juego con Túnicas, Llamas, Curacion, Invocar Lobo Espectral y Levantar Zombi.\r\n\r\nLos Invocadores obtienen la habilidad Voto de Vinculacion, permitiendo controlar un invocacion o zombi adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSummoner",
+    "form_id": "05000009|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Summoner Select",
+    "string": "Seleccionar Invocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSummoner",
+    "form_id": "05000009|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSummoner",
+    "form_id": "05000009|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectCrusader",
+    "form_id": "0500000A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A holy, or unholy, knight skilled in both martial and magical disciplines.\r\n\r\nCrusaders have a major skill bonus to Restoration and minor skill bonuses to Block, Destruction, Heavy Armor, Smithing, and One-Handed.\r\nCrusaders begin the game with Heavy Armor, a Mace, Flames, and Healing.\r\n\r\nCrusaders gain the Aura of Protection ability, reducing damage taken for both themselves and their allies.",
+    "string": "Un caballero santo, o profano, habilidoso tanto en disciplinas marciales como magicas.\r\n\r\nLos Cruzados tienen un bono principal en Restauracion y bonos menores en Bloqueo, Destruccion, Armadura Pesada, Herreria y Una Mano.\r\nLos Cruzados comienzan el juego con Armadura Pesada, una Maza, Llamas y Curacion.\r\n\r\nLos Cruzados obtienen la habilidad Aura de Proteccion, reduciendo el dano recibido para ellos y sus aliados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectCrusader",
+    "form_id": "0500000A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Crusader Select",
+    "string": "Seleccionar Cruzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectCrusader",
+    "form_id": "0500000A|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectCrusader",
+    "form_id": "0500000A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectHero",
+    "form_id": "0500000B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A kind, virtuous adventurer who has traveled far and wide in search of new foes and evils.\r\n\r\nHeroes have a major skill bonus to Heavy Armor and minor skill bonuses to Alchemy, Block, Smithing, Speech, and Two-Handed.\r\nHeroes begin the game with Heavy Armor, a Greatsword, a Sword, and a Shield.\r\n\r\nHeroes gain the Himmel's Resolve ability, reducing the incoming poise damage and allowing them to inflict more poise damage.",
+    "string": "Un aventurero amable y virtuoso que ha viajado lejos en busca de nuevos enemigos y males.\r\n\r\nLos Heroes tienen un bono principal en Armadura Pesada y bonos menores en Alquimia, Bloqueo, Herreria, Oratoria y Dos Manos.\r\nLos Heroes comienzan el juego con Armadura Pesada, una Gran Espada, una Espada y un Escudo.\r\n\r\nLos Heroes obtienen la habilidad Resolucion de Himmel, reduciendo el dano de aguante entrante y permitiendo infligir mas dano de aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectHero",
+    "form_id": "0500000B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Hero Select",
+    "string": "Seleccionar Heroe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectHero",
+    "form_id": "0500000B|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectHero",
+    "form_id": "0500000B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSoldier",
+    "form_id": "0500000C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A versatile, weapons-oriented fighter skilled in all martial disciplines.\r\n\r\nSoldiers have a major skill bonus to Block and minor skill bonuses to Archery, Heavy Armor, One-Handed, Smithing, and Two-Handed.\r\nSoldiers begin the game with Heavy Armor, a War Axe, a Long Bow, and a Shield.\r\n\r\nSoldiers gain the Martial Training ability, increasing their Health and Stamina Regeneration.",
+    "string": "Un luchador versatil, orientado a armas, habilidoso en todas las disciplinas marciales.\r\n\r\nLos Soldados tienen un bono principal en Bloqueo y bonos menores en Arqueria, Armadura Pesada, Una Mano, Herreria y Dos Manos.\r\nLos Soldados comienzan el juego con Armadura Pesada, un Hacha de Guerra, un Arco Largo y un Escudo.\r\n\r\nLos Soldados obtienen la habilidad Entrenamiento Marcial, aumentando su Regeneracion de Salud y Estamina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSoldier",
+    "form_id": "0500000C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Soldier Select",
+    "string": "Seleccionar Soldado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSoldier",
+    "form_id": "0500000C|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectSoldier",
+    "form_id": "0500000C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectVagabond",
+    "form_id": "0500000D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "One who was banished, exiled, or maybe just wandered a little too far from home.\r\n\r\nVagabonds have a major skill bonus to Two-Handed and minor skill bonuses to Archery, Block, Heavy Armor, Security, and Smithing.\r\nVagabonds begin the game with Heavy Armor, a Battleaxe, and a Long Bow.\r\n\r\nVagabonds gain the Seasoned Veteran ability, reducing the damage taken while power attacking, drawing a bow, or blocking.",
+    "string": "Aquel que fue desterrado, exiliado, o tal vez simplemente se alejo demasiado de casa.\r\n\r\nLos Vagabundos tienen un bono principal en Dos Manos y bonos menores en Arqueria, Bloqueo, Armadura Pesada, Cerraduras y Herreria.\r\nLos Vagabundos comienzan el juego con Armadura Pesada, un Hacha de Batalla y un Arco Largo.\r\n\r\nLos Vagabundos obtienen la habilidad Veterano Experimentado, reduciendo el dano recibido al atacar con fuerza, disparar un arco o bloquear.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectVagabond",
+    "form_id": "0500000D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Vagabond Select",
+    "string": "Seleccionar Vagabundo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectVagabond",
+    "form_id": "0500000D|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectVagabond",
+    "form_id": "0500000D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectWitchHunter",
+    "form_id": "0500000E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A individual dedicated to hunting those who wield dangerous magic.\r\n\r\nWitch Hunters have a major skill bonus to Archery and minor skill bonuses to Alchemy, Conjuration, Enchanting, Heavy Armor, and Two-Handed.\r\nWitch Hunters begin the game with Robes, a Greatsword, a Long Bow, and Conjure Familiar.\r\n\r\nWitch Hunters gain the Perfect Preparation ability, increasing the duration of their potions and allowing them to absorb incoming spells.",
+    "string": "Un individuo dedicado a cazar a aquellos que manejan magia peligrosa.\r\n\r\nLos Cazadores de Brujas tienen un bono principal en Arqueria y bonos menores en Alquimia, Conjuracion, Encantamiento, Armadura Pesada y Dos Manos.\r\nLos Cazadores de Brujas comienzan el juego con Túnicas, una Gran Espada, un Arco Largo y Invocar Familiar.\r\n\r\nLos Cazadores de Brujas obtienen la habilidad Preparacion Perfecta, aumentando la duracion de sus pociones y permitiendo absorber hechizos entrantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectWitchHunter",
+    "form_id": "0500000E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Witch Hunter Select",
+    "string": "Seleccionar Cazador de Brujas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectWitchHunter",
+    "form_id": "0500000E|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectWitchHunter",
+    "form_id": "0500000E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectAssassin",
+    "form_id": "0500000F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A remorseless killer trained in the use of poisons and specializes in stealth.\r\n\r\nAssassins have a major skill bonus to Alchemy and minor skill bonuses to Archery, Light Armor, Security, Sneak, and One-Handed.\r\nAssassins begin the game with Light Armor, a Dagger, a Long Bow, and some weak poisons.\r\n\r\nAssassins gain the Brotherhood Tactics ability, increasing poison uses and bolstering the effectiveness of poisons delivered by sneak attacks.",
+    "string": "Un asesino implacable entrenado en el uso de venenos y especialista en sigilo.\r\n\r\nLos Asesinos tienen un bono principal en Alquimia y bonos menores en Arqueria, Armadura Ligera, Cerraduras, Sigilo y Una Mano.\r\nLos Asesinos comienzan el juego con Armadura Ligera, una Daga, un Arco Largo y algunos venenos debiles.\r\n\r\nLos Asesinos obtienen la habilidad Tacticas de Hermandad, aumentando los usos de veneno y mejorando la efectividad de los venenos aplicados con ataques sigilosos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectAssassin",
+    "form_id": "0500000F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Assassin Select",
+    "string": "Seleccionar Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectAssassin",
+    "form_id": "0500000F|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectAssassin",
+    "form_id": "0500000F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBarbarian",
+    "form_id": "05000010|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A violent and short-tempered individual, frequently choosing to settle disputes through the glory of combat.\r\n\r\nBarbarians have a major skill bonus to Light Armor and minor skill bonuses to Archery, Block, Hand to Hand, Smithing, and Two-Handed.\r\nBarbarians begin the game with Light Armor, a Warhammer, and a Long Bow.\r\n\r\nBarbarians gain the Berserker's Frenzy ability, allowing them to spend less Stamina while power attacking or drawing a bow.",
+    "string": "Un individuo violento y de temperamento corto, que frecuentemente elige resolver disputas mediante la gloria del combate.\r\n\r\nLos Barbaros tienen un bono principal en Armadura Ligera y bonos menores en Arqueria, Bloqueo, Combate Cuerpo a Cuerpo, Herreria y Dos Manos.\r\nLos Barbaros comienzan el juego con Armadura Ligera, un Martillo de Guerra y un Arco Largo.\r\n\r\nLos Barbaros obtienen la habilidad Frenesí del Berserker, permitiendo gastar menos Estamina al atacar con fuerza o disparar un arco.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBarbarian",
+    "form_id": "05000010|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Barbarian Select",
+    "string": "Seleccionar Barbaro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBarbarian",
+    "form_id": "05000010|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBarbarian",
+    "form_id": "05000010|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBard",
+    "form_id": "05000011|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A master of song and speech, a charismatic individual who always gets their way.\r\n\r\nBards have a major skill bonus to Speech and minor skill bonuses to Alchemy, Illusion, Light Armor, Security, and One-Handed.\r\nBards begin the game with Light Armor, a Sword, Calm, and Healing.\r\n\r\nBards gain the Bardic Inspiration ability, fortifying the attributes of nearby allies.",
+    "string": "Un maestro de la cancion y la palabra, un individuo carismatico que siempre consigue lo que quiere.\r\n\r\nLos Bardos tienen un bono principal en Oratoria y bonos menores en Alquimia, Ilusion, Armadura Ligera, Cerraduras y Una Mano.\r\nLos Bardos comienzan el juego con Armadura Ligera, una Espada, Calma y Curacion.\r\n\r\nLos Bardos obtienen la habilidad Inspiracion Bardica, fortaleciendo los atributos de aliados cercanos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBard",
+    "form_id": "05000011|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Bard Select",
+    "string": "Seleccionar Bardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBard",
+    "form_id": "05000011|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectBard",
+    "form_id": "05000011|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMonk",
+    "form_id": "05000012|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "An unarmed fighter and specialist who is able to manipulate their energy to enhance their strikes.\r\n\r\nMonks have a major skill bonus to Hand to Hand and minor skill bonuses to Alteration, Archery, Restoration, Security, and Speech.\r\nMonks begin the game with Robes, a Long Bow, Oakflesh, and Healing.\r\n\r\nMonks gain the Attenuation ability, allowing them to deal additional damage with their unarmed strikes based on their resistances.",
+    "string": "Un luchador sin armas y especialista que puede manipular su energia para potenciar sus golpes.\r\n\r\nLos Monjes tienen un bono principal en Combate Cuerpo a Cuerpo y bonos menores en Alteracion, Arqueria, Restauracion, Cerraduras y Oratoria.\r\nLos Monjes comienzan el juego con Túnicas, un Arco Largo, Piel de Roble y Curacion.\r\n\r\nLos Monjes obtienen la habilidad Atenuacion, permitiendo infligir dano adicional con ataques sin armas basado en sus resistencias.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMonk",
+    "form_id": "05000012|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Monk Select",
+    "string": "Seleccionar Monje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMonk",
+    "form_id": "05000012|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectMonk",
+    "form_id": "05000012|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectRogue",
+    "form_id": "05000013|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "A resourceful and cunning combatant, experienced in both duels and diplomacy.\r\n\r\nRogues have a major skill bonus to One-Handed and minor skill bonuses to Block, Light Armor, Security, Sneak, and Speech.\r\nRogues begin the game with Light Armor and a Sword.\r\n\r\nRogues gain the Opportunist ability, giving them a chance to become intangible during incoming melee attacks and gain the upper hand in combat.",
+    "string": "Un combatiente ingenioso y astuto, con experiencia tanto en duelos como en diplomacia.\r\n\r\nLos Ladrones tienen un bono principal en Una Mano y bonos menores en Bloqueo, Armadura Ligera, Cerraduras, Sigilo y Oratoria.\r\nLos Ladrones comienzan el juego con Armadura Ligera y una Espada.\r\n\r\nLos Ladrones obtienen la habilidad Oportunista, otorgandoles la posibilidad de volverse intangibles durante ataques cuerpo a cuerpo entrantes y obtener ventaja en combate.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectRogue",
+    "form_id": "05000013|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Rogue Select",
+    "string": "Seleccionar Ladron",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectRogue",
+    "form_id": "05000013|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectRogue",
+    "form_id": "05000013|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectPrisoner",
+    "form_id": "05000014|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "An individual with no past to speak of, a complete enigma.\r\nPrisoners begin the game with no starting skill bonuses or equipment, other than a Rusted Mace, Flames, and Healing.\r\n\r\nPrisoners gain the Manifest Destiny ability, granting 1 additional perk point.",
+    "string": "Un individuo sin pasado conocido, un completo enigma.\r\nLos Prisioneros comienzan el juego sin bonos de habilidad iniciales ni equipo, aparte de una Maza Oxidada, Llamas y Curacion.\r\n\r\nLos Prisioneros obtienen la habilidad Destino Manifiesto, otorgando 1 punto de perk adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectPrisoner",
+    "form_id": "05000014|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Prisoner Select",
+    "string": "Seleccionar Prisionero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectPrisoner",
+    "form_id": "05000014|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Confirm",
+    "string": "Confirmar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassSelectPrisoner",
+    "form_id": "05000014|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBarbarian",
+    "form_id": "05000015|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBarbarian",
+    "form_id": "05000015|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Barbarian Confirm",
+    "string": "Confirmar Barbaro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBarbarian",
+    "form_id": "05000015|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBarbarian",
+    "form_id": "05000015|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmAssassin",
+    "form_id": "05000016|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmAssassin",
+    "form_id": "05000016|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Assassin Confirm",
+    "string": "Confirmar Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmAssassin",
+    "form_id": "05000016|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmAssassin",
+    "form_id": "05000016|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBard",
+    "form_id": "05000017|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBard",
+    "form_id": "05000017|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Bard Confirm",
+    "string": "Confirmar Bardo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBard",
+    "form_id": "05000017|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBard",
+    "form_id": "05000017|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBattlemage",
+    "form_id": "05000018|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBattlemage",
+    "form_id": "05000018|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Battlemage Confirm",
+    "string": "Confirmar Magia Guerrera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBattlemage",
+    "form_id": "05000018|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmBattlemage",
+    "form_id": "05000018|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmCrusader",
+    "form_id": "05000019|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmCrusader",
+    "form_id": "05000019|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Crusader Confirm",
+    "string": "Confirmar Cruzado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmCrusader",
+    "form_id": "05000019|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmCrusader",
+    "form_id": "05000019|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmHero",
+    "form_id": "0500001A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmHero",
+    "form_id": "0500001A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Hero Confirm",
+    "string": "Confirmar Heroe",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmHero",
+    "form_id": "0500001A|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmHero",
+    "form_id": "0500001A|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMage",
+    "form_id": "0500001B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMage",
+    "form_id": "0500001B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Mage Confirm",
+    "string": "Confirmar Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMage",
+    "form_id": "0500001B|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMage",
+    "form_id": "0500001B|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMonk",
+    "form_id": "0500001C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMonk",
+    "form_id": "0500001C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Monk Confirm",
+    "string": "Confirmar Monje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMonk",
+    "form_id": "0500001C|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmMonk",
+    "form_id": "0500001C|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmNightblade",
+    "form_id": "0500001D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmNightblade",
+    "form_id": "0500001D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Nightblade Confirm",
+    "string": "Confirmar Sombra Nocturna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmNightblade",
+    "form_id": "0500001D|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmNightblade",
+    "form_id": "0500001D|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmPrisoner",
+    "form_id": "0500001E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmPrisoner",
+    "form_id": "0500001E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Prisoner Confirm",
+    "string": "Confirmar Prisionero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmPrisoner",
+    "form_id": "0500001E|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmPrisoner",
+    "form_id": "0500001E|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmRogue",
+    "form_id": "0500001F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmRogue",
+    "form_id": "0500001F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Rogue Confirm",
+    "string": "Confirmar Ladron",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmRogue",
+    "form_id": "0500001F|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmRogue",
+    "form_id": "0500001F|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSoldier",
+    "form_id": "05000020|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSoldier",
+    "form_id": "05000020|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Soldier Confirm",
+    "string": "Confirmar Soldado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSoldier",
+    "form_id": "05000020|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSoldier",
+    "form_id": "05000020|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSorcerer",
+    "form_id": "05000021|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSorcerer",
+    "form_id": "05000021|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Sorcerer Confirm",
+    "string": "Confirmar Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSorcerer",
+    "form_id": "05000021|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSorcerer",
+    "form_id": "05000021|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSummoner",
+    "form_id": "05000022|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSummoner",
+    "form_id": "05000022|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Summoner Confirm",
+    "string": "Confirmar Invocador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSummoner",
+    "form_id": "05000022|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmSummoner",
+    "form_id": "05000022|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmVagabond",
+    "form_id": "05000023|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmVagabond",
+    "form_id": "05000023|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Vagabond Confirm",
+    "string": "Confirmar Vagabundo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmVagabond",
+    "form_id": "05000023|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmVagabond",
+    "form_id": "05000023|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmWitchHunter",
+    "form_id": "05000024|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You can not change class after this point.\r\nAre you certain of your choice?",
+    "string": "No puedes cambiar de clase despues de este punto.\r\n¿Estas seguro de tu eleccion?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmWitchHunter",
+    "form_id": "05000024|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Witch Hunter Confirm",
+    "string": "Confirmar Cazador de Brujas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmWitchHunter",
+    "form_id": "05000024|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Yes",
+    "string": "Si",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassConfirmWitchHunter",
+    "form_id": "05000024|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuNone",
+    "form_id": "05000025|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose your Class",
+    "string": "Elige tu Clase",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuNone",
+    "form_id": "05000025|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Unaligned Classes",
+    "string": "Clases No Alineadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuNone",
+    "form_id": "05000025|NirnsChosen.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Prisoner",
+    "string": "Prisionero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_ClassMenuNone",
+    "form_id": "05000025|NirnsChosen.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Go Back",
+    "string": "Volver",
+    "status": "TranslationComplete"
+  }
+]

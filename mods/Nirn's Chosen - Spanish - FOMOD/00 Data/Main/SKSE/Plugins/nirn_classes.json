@@ -1,0 +1,82 @@
+[
+  {
+    "Name":"Asesino",
+    "Description":"Un asesino despiadado entrenado en el uso de venenos y especializado en el sigilo. Los Asesinos tienen una bonificación principal a Alquimia y bonificaciones secundarias a Arquería, Armadura ligera, Seguridad, Sigilo y Una mano. Comienzan la partida con Armadura ligera, una Daga, un Arco largo y algunos venenos débiles. Los Asesinos obtienen la habilidad Tácticas de la Hermandad, que aumenta los usos de los venenos y mejora la eficacia de los venenos aplicados mediante ataques furtivos.",
+    "UniqueKey":"CLASS001"
+  },
+  {
+    "Name":"Bárbaro",
+    "Description":"Un individuo violento y de mal genio que suele resolver los conflictos mediante la gloria del combate. Los Bárbaros tienen una bonificación principal a Armadura ligera y bonificaciones secundarias a Arquería, Bloqueo, Combate sin armas, Herrería y Dos manos. Comienzan la partida con Armadura ligera, un Martillo de guerra y un Arco largo. Los Bárbaros obtienen la habilidad Frenesí del Berserker, que les permite gastar menos Aguante al realizar ataques fuertes o tensar un arco.",
+    "UniqueKey":"CLASS002"
+  },
+  {
+    "Name":"Bardo",
+    "Description":"Un maestro del canto y la elocuencia, un individuo carismático que siempre consigue lo que quiere. Los Bardos tienen una bonificación principal a Elocuencia y bonificaciones secundarias a Alquimia, Ilusión, Armadura ligera, Seguridad y Una mano. Comienzan la partida con Armadura ligera, una Espada, Calma y Curación. Los Bardos obtienen la habilidad Inspiración bárdica, que fortalece los atributos de los aliados cercanos.",
+    "UniqueKey":"CLASS003"
+  },
+  {
+    "Name":"Mago de batalla",
+    "Description":"Un combatiente versátil, diestro tanto con la espada como con la magia. Los Magos de batalla tienen una bonificación principal a Alteración y bonificaciones secundarias a Conjuración, Destrucción, Encantamiento, Armadura pesada y Una mano. Comienzan la partida con Armadura pesada, un Hacha de guerra, Llamas, Curación, Piel de roble y Atrapar alma. Los Magos de batalla obtienen la habilidad Batería mágica, que les permite restaurar Magia con sus ataques cuerpo a cuerpo mientras estén bajo los efectos de un hechizo de armadura.",
+    "UniqueKey":"CLASS004"
+  },
+  {
+    "Name":"Cruzado",
+    "Description":"Un caballero sagrado, o profano, experto tanto en disciplinas marciales como mágicas. Los Cruzados tienen una bonificación principal a Restauración y bonificaciones secundarias a Bloqueo, Destrucción, Armadura pesada, Herrería y Una mano. Comienzan la partida con Armadura pesada, una Maza, Llamas y Curación. Los Cruzados obtienen la habilidad Aura de protección, que reduce el daño recibido tanto por ellos como por sus aliados.",
+    "UniqueKey":"CLASS005"
+  },
+  {
+    "Name":"Héroe",
+    "Description":"Un aventurero bondadoso y virtuoso que ha viajado por todas partes en busca de nuevos enemigos y males. Los Héroes tienen una bonificación principal a Armadura pesada y bonificaciones secundarias a Alquimia, Bloqueo, Herrería, Elocuencia y Dos manos. Comienzan la partida con Armadura pesada, un Mandoble, una Espada y un Escudo. Los Héroes obtienen la habilidad Determinación de Himmel, que reduce el daño al equilibrio recibido y les permite infligir más daño al equilibrio.",
+    "UniqueKey":"CLASS006"
+  },
+  {
+    "Name":"Mago",
+    "Description":"Un maestro de las artes arcanas, capaz de resolver cualquier problema con un poco de magia. Los Magos tienen una bonificación principal a Destrucción y bonificaciones secundarias a Alteración, Conjuración, Encantamiento, Ilusión y Restauración. Comienzan la partida con Túnicas y hechizos básicos de todas las escuelas. Los Magos obtienen la habilidad Afinidad arcana, que aumenta la regeneración de Magia y reduce el coste de sus hechizos.",
+    "UniqueKey":"CLASS007"
+  },
+  {
+    "Name":"Monje",
+    "Description":"Un especialista en combate sin armas capaz de manipular su energía para potenciar sus golpes. Los Monjes tienen una bonificación principal a Combate sin armas y bonificaciones secundarias a Alteración, Arquería, Restauración, Seguridad y Elocuencia. Comienzan la partida con Túnicas, un Arco largo, Piel de roble y Curación. Los Monjes obtienen la habilidad Atenuación, que les permite infligir daño adicional con sus ataques sin armas en función de sus resistencias.",
+    "UniqueKey":"CLASS008"
+  },
+  {
+    "Name":"Hoja nocturna",
+    "Description":"Un oportunista astuto que ha aprendido a manejar tanto la espada como la magia. Las Hojas nocturnas tienen una bonificación principal a Ilusión y bonificaciones secundarias a Alquimia, Destrucción, Armadura ligera, Una mano y Sigilo. Comienzan la partida con Armadura ligera, una Daga, Calma y Llamas. Las Hojas nocturnas obtienen la habilidad Tocada por el Velo, que aumenta su velocidad de movimiento al moverse con sigilo y el daño de sus ataques furtivos.",
+    "UniqueKey":"CLASS009"
+  },
+  {
+    "Name":"Prisionero",
+    "Description":"Un individuo sin pasado conocido, un completo enigma. Los Prisioneros comienzan la partida sin bonificaciones iniciales de habilidades ni equipo, salvo una Maza oxidada, Llamas y Curación. Los Prisioneros obtienen la habilidad Destino manifiesto, que concede 1 punto de ventaja adicional.",
+    "UniqueKey":"CLASS010"
+  },
+  {
+    "Name":"Pícaro",
+    "Description":"Un combatiente ingenioso y astuto, experimentado tanto en duelos como en diplomacia. Los Pícaros tienen una bonificación principal a Una mano y bonificaciones secundarias a Bloqueo, Armadura ligera, Seguridad, Sigilo y Elocuencia. Comienzan la partida con Armadura ligera y una Espada. Los Pícaros obtienen la habilidad Oportunista, que les da la posibilidad de volverse intangibles durante los ataques cuerpo a cuerpo enemigos y obtener ventaja en combate.",
+    "UniqueKey":"CLASS011"
+  },
+  {
+    "Name":"Soldado",
+    "Description":"Un combatiente versátil especializado en armas y experto en todas las disciplinas marciales. Los Soldados tienen una bonificación principal a Bloqueo y bonificaciones secundarias a Arquería, Armadura pesada, Una mano, Herrería y Dos manos. Comienzan la partida con Armadura pesada, un Hacha de guerra, un Arco largo y un Escudo. Los Soldados obtienen la habilidad Entrenamiento marcial, que aumenta la regeneración de Salud y Aguante.",
+    "UniqueKey":"CLASS012"
+  },
+  {
+    "Name":"Hechicero",
+    "Description":"Un experto en objetos mágicos, aunque normalmente no es un lanzador de hechizos principal. Los Hechiceros tienen una bonificación principal a Encantamiento y bonificaciones secundarias a Alteración, Conjuración, Destrucción, Armadura pesada y Restauración. Comienzan la partida con Armadura pesada, un Bastón de llamas, Curación y Atrapar alma. Los Hechiceros obtienen la habilidad Artífice, que les permite usar objetos encantados durante más tiempo y encontrar más pergaminos en sus viajes.",
+    "UniqueKey":"CLASS013"
+  },
+  {
+    "Name":"Invocador",
+    "Description":"Un individuo capaz de invocar poderosas entidades o reanimar a los muertos para que luchen a su servicio. Los Invocadores tienen una bonificación principal a Conjuración y bonificaciones secundarias a Alquimia, Alteración, Destrucción, Restauración y Sigilo. Comienzan la partida con Túnicas, Llamas, Curación, Invocar lobo espectral y Reanimar zombi. Los Invocadores obtienen la habilidad Juramento vinculante, que les permite controlar una invocación o un zombi adicional.",
+    "UniqueKey":"CLASS014"
+  },
+  {
+    "Name":"Vagabundo",
+    "Description":"Alguien que fue desterrado, exiliado o quizá simplemente se alejó demasiado de su hogar. Los Vagabundos tienen una bonificación principal a Dos manos y bonificaciones secundarias a Arquería, Bloqueo, Armadura pesada, Seguridad y Herrería. Comienzan la partida con Armadura pesada, un Hacha de batalla y un Arco largo. Los Vagabundos obtienen la habilidad Veterano curtido, que reduce el daño recibido al realizar ataques fuertes, tensar un arco o bloquear.",
+    "UniqueKey":"CLASS015"
+  },
+  {
+    "Name":"Cazador de brujas",
+    "Description":"Un individuo dedicado a cazar a quienes emplean magia peligrosa. Los Cazadores de brujas tienen una bonificación principal a Arquería y bonificaciones secundarias a Alquimia, Conjuración, Encantamiento, Armadura pesada y Dos manos. Comienzan la partida con Túnicas, un Mandoble, un Arco largo e Invocar familiar. Los Cazadores de brujas obtienen la habilidad Preparación perfecta, que aumenta la duración de sus pociones y les permite absorber los hechizos entrantes.",
+    "UniqueKey":"CLASS016"
+  }
+]

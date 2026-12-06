@@ -1,0 +1,56 @@
+[
+  {
+    "editor_id": "ccVSVSSE004_ACT_PlanterSoil",
+    "form_id": "0200086E|ccvsvsse004-beafarmer.esl",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Soil",
+    "string": "Suelo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHPlanterNPC",
+    "form_id": "01008248|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Planter",
+    "string": "Maceta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ccVSVSSE004_FarmPlanterNPC",
+    "form_id": "02000888|ccvsvsse004-beafarmer.esl",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Planter",
+    "string": "Maceta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PlanterAlreadyFertilizedNOTIFICATION",
+    "form_id": "05000800|HearthFires - Customizable Fertile Soil CC Farm CACO Patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "This soil has already been fertilized.",
+    "string": "Este suelo ya ha sido fertilizado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PlanterOnlyOneFertilizerNOTIFICATION",
+    "form_id": "05000801|HearthFires - Customizable Fertile Soil CC Farm CACO Patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You only need one dose of fertilizer.",
+    "string": "Sólo necesitas una dosis de fertilizante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PlanterItemFertilizedNOTIFICATION",
+    "form_id": "05000802|HearthFires - Customizable Fertile Soil CC Farm CACO Patch.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Soil fertilized.",
+    "string": "Suelo fertilizado.",
+    "status": "TranslationComplete"
+  }
+]

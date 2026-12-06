@@ -1,0 +1,1622 @@
+[
+  {
+    "editor_id": "DLC2CrimeRavenRockFaction",
+    "form_id": "02018279|Dragonborn.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Raven Rock",
+    "string": "Roca del Cuervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_OfficeOfExchangeFaction",
+    "form_id": "040001A6|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "The Office of Exchange",
+    "string": "La Oficina de Cambio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchanger",
+    "form_id": "04000060|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Galos Andrano",
+    "string": "Galos Andrano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchanger",
+    "form_id": "04000060|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Galos",
+    "string": "Galos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_RavenRockOfficeKey",
+    "form_id": "040000C5|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "KEYM FULL",
+    "original": "Raven Rock Office of Exchange Key",
+    "string": "Llave de la Oficina de Cambio de Roca Cuervo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRCresciusHouse",
+    "form_id": "02017EC2|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Caerellius House",
+    "string": "Casa de Cerelio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DESOfficeOfExchange",
+    "form_id": "040000A8|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Office of Exchange",
+    "string": "Oficina de Cambio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2SolstheimWorld",
+    "form_id": "02000800|Dragonborn.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Solstheim",
+    "string": "Solstheim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RentRoomTopic",
+    "form_id": "0009CC92|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to rent a room. (<Global=RoomCost> gold)",
+    "string": "Me gustaría alquilar una habitación. (<Global=RoomCost> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00079B1A|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Sure thing. It's yours for a day.",
+    "string": "Claro. Es tuya por un día.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0009CC93|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Are you joking? You just rented a room from me.",
+    "string": "¿Estás de broma? Me acabas de alquilar una habitación.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0009CC95|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What does this look like, the Temple of Mara? No gold, no bed.",
+    "string": "¿Qué es esto, el templo de Mara? Sin oro, no hay cama.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR2HaveHeartStoneTopic",
+    "form_id": "0201C03F|Dragonborn.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have a heart stone.",
+    "string": "Tengo un corazón de piedra.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0201C051|Dragonborn.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Excellent. I'll take it.",
+    "string": "Excelente. Mío es.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0201C051|Dragonborn.esm",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Here. Have some drams.",
+    "string": "Aqui. Toma algunos Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2TTR3aFinishTopic",
+    "form_id": "0201CDBB|Dragonborn.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have the ash sample.",
+    "string": "Tengo la muestra de ceniza.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0201CDC8|Dragonborn.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Well done. Here are some drams for your troubles.",
+    "string": "Bien hecho. Aquí tienes algunos Drams por tus problemas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0201CDC8|Dragonborn.esm",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "If you come back in a day or two I should have the spell worked out. You can buy it from Talvas.",
+    "string": "Si vuelves dentro de un día o dos, habré descifrado el hechizo y podrás comprárselo a Talvas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2DGCrimePayFine",
+    "form_id": "0202C07C|Dragonborn.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You caught me. I'll pay off my bounty. (<CrimeGold> drams)",
+    "string": "Me atrapaste. Pagare mi recompensa. (<CrimeGold> Drams)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0203214A|Dragonborn.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "After all these years, they're gouging us for every last dram we have.",
+    "string": "Despues de todos estos años, nos estan exprimiendo hasta el ultimo Dram que tenemos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0203214A|Dragonborn.esm",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Let me talk to Lleril. I'll see what we can do.",
+    "string": "Deja que hable con Lleril, a ver qué podemos hacer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert01",
+    "form_id": "0400000F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to exchange currency.",
+    "string": "Me gustaría intercambiar moneda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02",
+    "form_id": "04000011|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to exchange my septims for drams.",
+    "string": "Me gustaría intercambiar mis Septims por Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02a",
+    "form_id": "04000012|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Just enough for a night at the cornerclub.",
+    "string": "Solo lo suficiente para una noche en el club de la esquina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400021D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What do you want to exchange?",
+    "string": "Que quieres intercambiar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000015|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "How much do you want to exchange?",
+    "string": "Cuanto quieres intercambiar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400021E|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "How much do you want to exchange?",
+    "string": "Cuanto quieres intercambiar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400021F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "How much do you want to exchange?",
+    "string": "Cuanto quieres intercambiar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000220|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here's your coin.",
+    "string": "Aquí esta tu moneda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000016|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here's your coin.",
+    "string": "Aquí esta tu moneda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000221|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here's your coin.",
+    "string": "Aquí esta tu moneda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000059|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "It's three drams to a septim.",
+    "string": "Son tres Drams por un Septim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400000B|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Stop wasting my time and come back when you actually have the coin.",
+    "string": "Deja de hacerme perder el tiempo y vuelve cuando realmente tengas la moneda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400005D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What else did you need?",
+    "string": "Que mas necesitas?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400021B|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The Office is closed!",
+    "string": "La Oficina esta cerrada!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001AE|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're not supposed to be in here.",
+    "string": "No tendrías que estar aquí dentro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001AF|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is the last time I'll say it. Get out.",
+    "string": "Es la última vez que pienso decírtelo. Fuera.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B0|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Guards! Trespasser!",
+    "string": "¡Guardias! ¡Intrusos!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000B7|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The dram is our primary currency, but the septim is still used for trade outside Morrowind, and many of our people rely on that trade.",
+    "string": "El Dram es nuestra moneda principal, pero el Septim aun se usa para el comercio fuera de Morrowind, y muchos de nuestra gente dependen de ese comercio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040000B7|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "If you ask me we need to cut all ties with the Empire and trade on our terms. Morrowind will never prosper for as long as we rely on Imperial coin.",
+    "string": "Si me preguntas, necesitamos cortar todos los lazos con el Imperio y comerciar bajo nuestros propios términos. Morrowind nunca prosperara mientras dependamos de la moneda Imperial.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001D9|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I think... No, I must be mistaken.",
+    "string": "Creo que... No, debo estar equivocado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000204|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Since the mine reopened, I have three times the paperwork for the same pay. I appreciate your help, outlander.",
+    "string": "Desde que la mina reabrió, tengo el triple de papeleo por el mismo pago. Aprecio tu ayuda, forastero.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02b",
+    "form_id": "04000018|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "100 gold.",
+    "string": "100 de oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02c",
+    "form_id": "0400001A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "500 gold.",
+    "string": "500 de oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02d",
+    "form_id": "0400001C|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "1000 gold.",
+    "string": "1000 de oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02e",
+    "form_id": "0400001E|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "All my gold.",
+    "string": "Todo mi oro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert03",
+    "form_id": "04000020|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to exchange my drams for septims.",
+    "string": "Me gustaría intercambiar mis Drams por Septims.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert03a",
+    "form_id": "04000024|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "300 drams.",
+    "string": "300 Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert03b",
+    "form_id": "04000026|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "1500 drams.",
+    "string": "1500 Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert03c",
+    "form_id": "04000028|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "3000 drams.",
+    "string": "3000 Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert03d",
+    "form_id": "0400002A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "All my drams.",
+    "string": "Todos mis Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04",
+    "form_id": "0400002C|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to exchange my ulfrics for drams.",
+    "string": "Me gustaría intercambiar mis Ulfrics por Drams.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400002D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "No. We don't accept \"ulfrics.\"",
+    "string": "No. No aceptamos 'Ulfrics'.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000031|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "If you must. How much do you want to exchange?",
+    "string": "Si insistes. Cuanto quieres intercambiar?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04a",
+    "form_id": "0400002E|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Why not?",
+    "string": "¿Por qué no?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400002F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "While the Great Houses recognize the Empire's neglect of its provinces, they will not lend support to Ulfric Stormcloak's oppression of the Dunmer.",
+    "string": "Aunque las Grandes Casas reconocen el abandono del Imperio hacia sus provincias, no apoyaran la opresión de Ulfric Capa de la Tormenta sobre los Dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04b",
+    "form_id": "04000030|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Just enough for a night at the cornerclub.",
+    "string": "Solo lo suficiente para una noche en el club de la esquina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04c",
+    "form_id": "04000033|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "100 ulfrics.",
+    "string": "100 Ulfrics.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04d",
+    "form_id": "04000035|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "500 ulfrics.",
+    "string": "500 Ulfrics.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04e",
+    "form_id": "04000037|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "1000 ulfrics.",
+    "string": "1000 Ulfrics.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04f",
+    "form_id": "04000039|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "All my ulfrics.",
+    "string": "Todos mis Ulfrics.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerLore01",
+    "form_id": "0400003C|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Why do you use drams instead of septims?",
+    "string": "Por que usan Drams en lugar de Septims?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Drams are the national currency of an independent Morrowind. A coin backed by the Great Houses, not the Empire.",
+    "string": "Los Drams son la moneda nacional de un Morrowind independiente. Una moneda respaldada por las Grandes Casas, no por el Imperio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003D|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "After the Red Year, the Empire abandoned Morrowind when we most needed their aid. There wasn't enough food, or gold, to go around.",
+    "string": "Después del Año Rojo, el Imperio abandono Morrowind cuando mas necesitábamos su ayuda. No había suficiente comida ni oro para todos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003D|MorrowindUsesDrams.esp",
+    "index": 3,
+    "type": "INFO NAM1",
+    "original": "The Great Houses united, cast out House Hlaalu for their Imperial allegiances and reinstated the dram, the coin our ancestors used before the septim.",
+    "string": "Las Grandes Casas se unieron, expulsaron a la Casa Hlaalu por sus lealtades Imperiales y restablecieron el Dram, la moneda que nuestros ancestros usaban antes del Septim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400003D|MorrowindUsesDrams.esp",
+    "index": 4,
+    "type": "INFO NAM1",
+    "original": "Trade was reestablished on our own terms, and we're still rebuilding what was lost.",
+    "string": "El comercio se restableció bajo nuestros propios términos, y aun estamos reconstruyendo lo que se perdió.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerWhoAreYou01",
+    "form_id": "0400003F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Who are you?",
+    "string": "¿Quién eres?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000040|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I am Galos Andrano, the clerk at the Office of Exchange here in Raven Rock.",
+    "string": "Soy Galos Andrano, el encargado de la Oficina de Cambio Aquí en Roca Cuervo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000040|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "I'm responsible for facilitating trade with outlanders like yourself.",
+    "string": "Soy responsable de facilitar el comercio con forasteros como tu.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerOffice01",
+    "form_id": "04000041|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What's the Office of Exchange?",
+    "string": "Que es la Oficina de Cambio?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000042|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The Office of Exchange is empowered by the Grand Council of Great Houses to exchange currency for drams and collect taxes on foreign trade.",
+    "string": "La Oficina de Cambio esta autorizada por el Gran Consejo de las Grandes Casas para intercambiar moneda por Drams y recaudar impuestos sobre el comercio extranjero.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000042|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "The mainland offices oversee vital imports and exports. Ebony, gold, food, everything passes under the Office's eyes.",
+    "string": "Las oficinas del continente supervisan importaciones y exportaciones vitales. Ebano, oro, comida, todo pasa bajo la mirada de la Oficina.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerMiraak01",
+    "form_id": "04000047|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Do you know someone called Miraak?",
+    "string": "¿Conoces a un tal Miraak?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000048|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "No, why do you... Wait... I feel like I have heard that name before... As if in a dream.",
+    "string": "No, por que tu... Espera... Siento que he escuchado ese nombre antes... Como si fuera en un sueño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerMiraak02",
+    "form_id": "04000049|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What does that mean?",
+    "string": "¿Qué quiere decir eso?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerShrine01",
+    "form_id": "0400004C|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What's being built outside of town?",
+    "string": "¿Qué están construyendo a las afueras del pueblo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That's the shrine for... I can't quite recall. Did we build that?",
+    "string": "Ese es el santuario para... No lo recuerdo bien. Construimos eso?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400004D|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Surely not.",
+    "string": "Seguramente no.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerSujamma01",
+    "form_id": "0400004F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Geldis Sadri wants you to try his new drink.",
+    "string": "Geldis Sadri quiere que pruebes su nueva bebida.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000050|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "No, I need to keep a clear mind in order to best facilitate proper transactions.",
+    "string": "No, necesito mantener la mente clara para facilitar correctamente las transacciones.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000050|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Oh, give me the damn thing. Just don't tell Adril.",
+    "string": "Oh, dame esa maldita cosa. Solo no se lo digas a Adril.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000051|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh, I could use a strong drink right about now.",
+    "string": "Oh, podría usar una bebida fuerte justo ahora.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerTelMithryn01",
+    "form_id": "04000053|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Do you want to be the new steward of Tel Mithryn?",
+    "string": "¿Quieres ser el nuevo administrador de Tel Mithryn?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000054|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Work for the Telvanni? Are you mad?",
+    "string": "Trabajar para los Telvanni? Estas loco?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000054|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "No, I am perfectly content moving coins around all day.",
+    "string": "No, estoy perfectamente conforme moviendo monedas todo el día.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert05",
+    "form_id": "04000055|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Never mind.",
+    "string": "No importa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert02f",
+    "form_id": "04000056|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "How much is the dram worth?",
+    "string": "Cuanto vale el Dram?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert03e",
+    "form_id": "04000058|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "How much is the dram worth?",
+    "string": "Cuanto vale el Dram?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerConvert04g",
+    "form_id": "0400005B|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "How much is the dram worth?",
+    "string": "Cuanto vale el Dram?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400005C|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "It's three drams to an ulfric.",
+    "string": "Son tres Drams por un Ulfric.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400006D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "DES_DramExchangerHello",
+    "string": "DES_DramExchangerHello",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000070|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "If you have business with the Office, see me in the morning",
+    "string": "Si tienes negocios con la Oficina, ven a verme por la mañana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001CF|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm off duty, please don't waste my time with idle chatter.",
+    "string": "Estoy fuera de servicio, por favor no me hagas perder el tiempo con charla inútil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001D0|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Leave me be!",
+    "string": "¡Déjame!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000072|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Are you here to exchange your coin?",
+    "string": "Estas Aquí para intercambiar tu moneda?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000073|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What can I do for you?",
+    "string": "¿Qué puedo hacer por ti?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000209|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, sera.",
+    "string": "Saludos, sera.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400006F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmm?",
+    "string": "¿Mmm?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000071|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yes, sera?",
+    "string": "¿Sí, sera?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000074|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "And what might you need? Hmm?",
+    "string": "¿Y qué es lo que necesitas? ¿Hmm?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000205|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Ah, you again. It seems you've been making quite the name for yourself. Do let me know if you need anything.",
+    "string": "Ah, tu otra vez. Parece que te has hecho un nombre. Házmelo saber si necesitas algo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001E2|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Welcome to the Raven Rock Office of Exchange, outlander. Do you need something?",
+    "string": "Bienvenido a la Oficina de Cambio de Roca Cuervo, forastero. Necesitas algo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400007A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Now if you'll excuse me, I have important work to do.",
+    "string": "Ahora, si me disculpas, tengo trabajo importante que hacer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000079|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Safe travels.",
+    "string": "Que tus viajes sean propicios.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400020A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Be careful out there.",
+    "string": "Ten cuidado ahí fuera.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000076|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Until next time.",
+    "string": "Hasta la próxima.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000077|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmm hmm.",
+    "string": "Ajá.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000078|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "All right, then.",
+    "string": "De acuerdo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400007C|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Are you here to exchange your coin, or just stand around?",
+    "string": "Estas Aquí para intercambiar tu moneda, o solo para quedarte parado?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001D1|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You seem to be quite skilled at doing nothing. When you're ready to stop wasting my time, I'll be here.",
+    "string": "Parece que eres muy bueno en no hacer nada. Cuando estés listo para dejar de hacerme perder el tiempo, estaré aquí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400007F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yearrgh!",
+    "string": "¡Yiaargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000080|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hyargh!",
+    "string": "¡Yargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000082|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Rrarggh!",
+    "string": "¡Rrarggh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000083|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Grrargh!",
+    "string": "¡Grrargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000081|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Aggghh!",
+    "string": "¡Aggghh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000085|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Die, n'wah!",
+    "string": "¡muere, n'wah!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000086|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Nerevar guide me!",
+    "string": "¡Que Nerevar me guíe!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000088|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Azura curse you!",
+    "string": "¡Que Azura te maldiga!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000215|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Agh!",
+    "string": "¡Agh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000216|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oof!",
+    "string": "¡Ay!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000217|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Nargh!",
+    "string": "¡Nargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000218|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Argh!",
+    "string": "¡Argh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000219|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Weergh!",
+    "string": "¡Weergh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400021A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yeagh!",
+    "string": "¡Yiagh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400008A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Damn you!",
+    "string": "¡Te maldigo!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000089|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Agh! Flithy n'wah!",
+    "string": "¡Agh! ¡Asqueroso n'wah!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400008D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Please... mercy...",
+    "string": "Por favor... Ten compasión...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400008F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Gah...",
+    "string": "Agh...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerLore02a",
+    "form_id": "04000132|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "So no one uses septims then?",
+    "string": "Entonces nadie usa Septims?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000135|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "No, they do. In fact, most probably prefer to deal with them.",
+    "string": "No, si los usan. De hecho, la mayoría probablemente prefiere tratarlos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerLore02c",
+    "form_id": "04000133|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Why do traders here still accept septims?",
+    "string": "Por que los comerciantes Aquí aun aceptan Septims?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerLore03",
+    "form_id": "04000134|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Great Houses? Hlaalu? What's all that?",
+    "string": "Grandes Casas? Hlaalu? Que es todo eso?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000137|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I don't have time to explain every detail of Dunmer society to you, outlander. If you're so curious, read a book or find someone else to pester.",
+    "string": "No tengo tiempo para explicarte cada detalle de la sociedad Dunmer, forastero. Si tienes tanta curiosidad, lee un libro o busca a alguien mas a quien molestar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000203|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm surprised a Dunmer has never heard of the Great Houses. Regardless, I don't have time to explain every detail of our society to you.",
+    "string": "Me sorprende que un Dunmer nunca haya escuchado de las Grandes Casas. De todos modos, no tengo tiempo para explicarte cada detalle de nuestra sociedad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000203|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "If you're so curious, you might want to speak to Councilor Morvayn, I'm sure he'd be delighted to tell you all about the greatness of House Redoran.",
+    "string": "Si tienes tanta curiosidad, deberías hablar con el Consejero Morvayn, seguro estará encantado de contarte todo sobre la grandeza de la Casa Redoran.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerLore04",
+    "form_id": "04000138|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I wanted to ask about something else.",
+    "string": "Quería preguntar sobre otra cosa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B4|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That is property of the Office of Exchange!",
+    "string": "Eso es propiedad de la Oficina de Cambio!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B2|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What are you doing, s'wit?",
+    "string": "¿Qué haces aquí?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B3|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Get your thieving hands off that!",
+    "string": "¡Aparta tus manos birladoras de eso!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerIntro02",
+    "form_id": "040001B7|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "DES_DramExchangerIntro02",
+    "string": "DES_DramExchangerIntro02",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B8|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Greetings, outlander. Welcome to Morrowind.",
+    "string": "Saludos, forastero. Bienvenido a Morrowind.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B8|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Please be advised that any imports of national interest must be reported to the Office of Exchange.",
+    "string": "Ten en cuenta que cualquier importación de interés nacional debe ser reportada a la Oficina de Cambio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B8|MorrowindUsesDrams.esp",
+    "index": 3,
+    "type": "INFO NAM1",
+    "original": "Though since it doesn't look like you brought an extra ship's worth of goods, I'll mark you down for no imports.",
+    "string": "Aunque no parece que hayas traído un cargamento adicional de mercancías, te registrare sin importaciones.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B8|MorrowindUsesDrams.esp",
+    "index": 4,
+    "type": "INFO NAM1",
+    "original": "If you have skooma I don't want to hear about it.",
+    "string": "Si tienes skooma no quiero saberlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001B8|MorrowindUsesDrams.esp",
+    "index": 5,
+    "type": "INFO NAM1",
+    "original": "Do you know about drams?",
+    "string": "Sabes sobre los Drams?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerIntro03",
+    "form_id": "040001B9|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "No.",
+    "string": "No.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001BB|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "In Morrowind, we primarily trade drams. The Office of Exchange will exchange your septims for them.",
+    "string": "En Morrowind, comerciamos principalmente con Drams. La Oficina de Cambio intercambiara tus Septims por ellos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001BB|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Imperial gold is scarce here and the merchants will fleece all of it from you if you let them.",
+    "string": "El oro Imperial es escaso Aquí y los comerciantes te quitaran todo si los dejas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001BB|MorrowindUsesDrams.esp",
+    "index": 3,
+    "type": "INFO NAM1",
+    "original": " It's bad for you and bad for Morrowind.",
+    "string": " Es malo para ti y malo para Morrowind.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerIntro04",
+    "form_id": "040001BA|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Yes.",
+    "string": "Sí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001BC|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "That should be everything then. Be on your way, outlander.",
+    "string": "Eso debería ser todo entonces. Sigue tu camino, forastero.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001BE|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Outlander! You look new here. Make sure you speak to me about money before you buy anything.",
+    "string": "Forastero! Pareces nuevo aquí. Asegúrate de hablar conmigo sobre dinero antes de comprar algo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001C0|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh... what happened?",
+    "string": "Oh... ¿Qué ha pasado?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001C2|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hey, watch it!",
+    "string": "¡Eh, contrólate!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001C4|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Be careful!",
+    "string": "¡Ten cuidado!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001C6|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Help! I'm being attacked!",
+    "string": "¡Ayuda! ¡Me están atacando!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001C7|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Help me, help me!",
+    "string": "¡Socorro, socorro!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001C9|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Spare me, please!",
+    "string": "¡Clemencia, por favor!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001CA|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Please, don't kill me!",
+    "string": "¡Por favor, no me mates!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001CB|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Somebody help!",
+    "string": "¡Que alguien me ayude!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001CC|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm getting out of here!",
+    "string": "¡Yo me voy de aquí!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001CE|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You need to leave.",
+    "string": "Tienes que irte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001D3|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Keep your hands to yourself.",
+    "string": "No toques lo que no es tuyo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001D4|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Get away from me.",
+    "string": "Apártate de mí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001D6|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hhyyaarargghhhh!",
+    "string": "¡Yiiaaaaraaargh!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerMiraak03",
+    "form_id": "040001D7|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What does that mean?",
+    "string": "¿Qué quiere decir eso?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "040001DB|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": " Now, did you need to exchange coins?",
+    "string": " Ahora, necesitas cambiar monedas?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramExchangerTresspassing01",
+    "form_id": "040001DD|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What's wrong?",
+    "string": "¿Qué sucede?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000206|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Don't expect to hear this often, but thank you for dealing with the ash spawn.",
+    "string": "No esperes escuchar esto a menudo, pero gracias por encargarte de los engendros de ceniza.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000206|MorrowindUsesDrams.esp",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "Now, if you could also handle the mountain of paperwork piling up at the Office, I'd be even more grateful. But let's not get carried away.",
+    "string": "Ahora, si también pudieras encargarte de la montaña de papeleo que se acumula en la Oficina, estaría aun mas agradecido. Pero no nos adelantemos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400020D|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You little wretch, I saw that!",
+    "string": "¡Te he visto, canalla!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400020F|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Murder! Murder!",
+    "string": "¡Asesinato! ¡Asesinato!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000210|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Someone do something!",
+    "string": "¡Que alguien haga algo!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "04000213|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "But I just get paid to change coins. Do you need any coins changed, outlander?",
+    "string": "Pero a mi solo me pagan por cambiar monedas. Necesitas cambiar alguna moneda, forastero?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramRentRoomBranch01",
+    "form_id": "04000226|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'd like to rent a room. (<Global=DES_DramRoomCost> drams)",
+    "string": "Me gustaría alquilar una habitación. (<Global=DES_DramRoomCost> Drams)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0400023E|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "By all means, sully Morrowind's currency by tossing it around like some overexcited nix-hound.",
+    "string": "Adelante, ensucia la moneda de Morrowind lanzandola como si fueras un nix-hound sobreexcitado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramMorrowindServicesQuest",
+    "form_id": "0400000D|MorrowindUsesDrams.esp",
+    "index": 0,
+    "type": "QUST NNAM",
+    "original": "Talk to Galos",
+    "string": "Habla con Galos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DLC2RROfficeOfExchangeLocation",
+    "form_id": "0400014A|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Office of Exchange",
+    "string": "Oficina de Cambio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramTutorialMessage",
+    "form_id": "04000D5E|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Morrowind trades in a currency called drams. Exchange septims for drams at the Office of Exchange.",
+    "string": "Morrowind comercia con una moneda llamada Drams. Intercambia Septims por Drams en la Oficina de Cambio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DES_DramTutorialMessage",
+    "form_id": "04000D5E|MorrowindUsesDrams.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "Drams",
+    "string": "Drams",
+    "status": "TranslationComplete"
+  }
+]
