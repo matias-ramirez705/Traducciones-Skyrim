@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Relighting Skyrim SE - spanish</moduleName>
+	<moduleImage path="fomod\images\Portada.jpg"/>
+	<requiredInstallFiles>
+		<folder source="000 Core Files" destination="" priority="0"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Opciones de Instalación">
+			<optionalFileGroups>
+				<group name="Elija una versión para instalar" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Versión Completa">
+							<description>Esta opción instala la Versión Completa de Relighting Skyrim, que incluye ubicaciones exteriores e interiores.</description>
+							<image path="fomod\images\Portada.jpg"/>
+							<conditionFlags>
+								<flag name="FullVersion">On</flag>
+								<flag name="ExteriorsOnly">Off</flag>
+								<flag name="InteriorsOnly">Off</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Versión solo para exteriores">
+							<description>Esta opción instala una versión de Relighting Skyrim que solo incluye ubicaciones exteriores. Esto resulta útil para los usuarios que desean utilizar otro mod para ubicaciones interiores y conservar los ajustes y ubicaciones exteriores de Relighting Skyrim.</description>
+							<image path="fomod\images\Portada.jpg"/>
+							<conditionFlags>
+								<flag name="FullVersion">Off</flag>
+								<flag name="ExteriorsOnly">On</flag>
+								<flag name="InteriorsOnly">Off</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Versión solo para interiores">
+							<description>Esta opción instala una versión de Relighting Skyrim que solo incluye ubicaciones interiores. Esto resulta útil para los usuarios que desean utilizar otro mod para ubicaciones exteriores y conservar los ajustes y ubicaciones interiores de Relighting Skyrim.</description>
+							<image path="fomod\images\Portada.jpg"/>
+							<conditionFlags>
+								<flag name="FullVersion">Off</flag>
+								<flag name="ExteriorsOnly">Off</flag>
+								<flag name="InteriorsOnly">On</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+	<conditionalFileInstalls>
+		<patterns>
+			<pattern>
+				<dependencies operator="And">
+					<flagDependency flag="FullVersion" value="On"/>
+				</dependencies>
+				<files>
+					<folder source="100 Full Version - Main" destination="" priority="1"/>
+				</files>
+			</pattern>
+			<pattern>
+				<dependencies operator="And">
+					<flagDependency flag="ExteriorsOnly" value="On"/>
+				</dependencies>
+				<files>
+					<folder source="100 ExteriorsOnly Version" destination="" priority="1"/>
+				</files>
+			</pattern>
+			<pattern>
+				<dependencies operator="And">
+					<flagDependency flag="InteriorsOnly" value="On"/>
+				</dependencies>
+				<files>
+					<folder source="100 InteriorsOnly - Main" destination="" priority="1"/>
+				</files>
+			</pattern>
+		</patterns>
+	</conditionalFileInstalls>
+</config>

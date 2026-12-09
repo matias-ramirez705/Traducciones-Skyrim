@@ -1,0 +1,896 @@
+# Name of skill will appear when showing the level up message of skill and also in custom perks menu
+Name = "Nigromancia"
+
+# Description of skill will appear in custom perks menu under the name and level, set "" to clear it
+# if you don't want to show anything
+Description = "La manipulación de las almas o los cadáveres de los muertos."
+
+# Custom background nif, INTVampirePerkSkydome.nif is showing the werewolf background, if you use custom
+# nif you made it must have some nodes and images, recommended is to edit this nif instead of creating
+# new from scratch. If you use "Interface/INTPerkSkydome.nif" as base then you must set SkydomeNormalNif to true
+Skydome = "Nymic/Interface/INTVampirePerkSkydome.nif"
+SkydomeNormalNif = false
+
+# This should point to a global variable that contains the current level of skill. Must be set!
+LevelFile = "The Dark Arts.esp"
+LevelId = 0x932F19
+
+# This should point to a global variable that contains the ratio of level up of skill (how close to leveling
+# up is skill). Value must be between 0 and 1 always. Set float type on global variable when creating. Must be set!
+RatioFile = "The Dark Arts.esp"
+RatioId = 0x4949D
+
+# This should point to a global variable that is set to 0, when you change this global variable to any other number
+# then the game will display "SkillName has increased to X" where X is the value you set in this global variable, the
+# game will also immediately set the global variable value back to 0. This must be set!
+ShowLevelupFile = "The Dark Arts.esp"
+ShowLevelupId = 0x4949C
+
+# This should point to a global variable that is set to 0, if you change it to 1 then the custom perks menu for this skill
+# will be opened immediately (as long as menu controls are enabled and game is not paused). Once that happens the game will
+# also immediately set the value back to 0. This is how you control when to open the perks menu for skill. This must be set!
+ShowMenuFile = "The Dark Arts.esp"
+ShowMenuId = 0x4949B
+
+# Optional! This should point to a global variable that contains the current perk points amount for this specific skill.
+# This can be used to have custom amount of perk points just for this skill. If this is not set then it will default to using
+# player's regular perk points for skills.
+PerkPointsFile = "The Dark Arts.esp"
+PerkPointsId = 0x518D57
+
+# Optional! This should point to a global variable that contains the count of how many times this skill has been legendaried.
+# If this is not set then the skill can not be made legendary at all.
+LegendaryFile = "The Dark Arts.esp"
+LegendaryId = 0x4949F
+
+# Optional! If this points to a global variable then it contains the current color of skill name. For example if you set the value
+# of the global variable to 0xFF0000 the skill name will be red in the perks menu, if not used then default color will be white
+ColorFile = ""
+ColorId = 0
+
+# Optional! This can be useful for reloading the configuration files when game is still open. Can be helpful for development so you can
+# adjust placement of perk nodes without having to close game all the time. To use this create a global variable and set it to 0,
+# put the filename and form ID of the variable here. Then during game make sure perks menu is closed. Open console and type
+# "set myglobalname to 1" close console and now all the skill configuration files have been reloaded so you can open the perks menu
+# again and see how the nodes changed. This is not recommended for normal play! It creates a memory leak or worse. Remember that
+# perks menu must be closed when reloading the files.
+DebugReloadFile = "The Dark Arts.esp"
+DebugReloadId = 0x4949E
+
+# Node0 is the root node, this should not have coordinates or a perk assigned to it. This must exist even if you don't want to have any perks.
+# Use Node0.Links to point to first perk(s). If you don't want any perks then remove the links line or set to ""
+Node0.Enable = true
+Node0.Links = "1"
+
+# Actual perks begin from here. When you are making a condition on perk for specific level of skill required instead of GetBaseActorValue use GetGlobalValue
+# for the global variable you set in the "Level" option. This will generate correct requirement description in-game.
+# Use GridX and GridY to place the node (negative value not supported), X and Y is extra offset for more precise placement (can have fractions and can be negative)
+# GridX goes from right to left (lower value to higher), GridY goes from bottom to top (lower value to higher)
+
+#------------------------------------------------------------------
+# Perk: Necromancy Mastery
+#------------------------------------------------------------------
+Node1.Enable = true
+Node1.PerkFile = "The Dark Arts.esp"
+Node1.PerkId = 0x7769
+Node1.X = 1.15
+Node1.Y = -1.00
+Node1.GridX = 0
+Node1.GridY = 0
+Node1.Links = "2"
+
+#------------------------------------------------------------------
+# Perk: Speak With Dead
+#------------------------------------------------------------------
+Node2.Enable = true
+Node2.PerkFile = "The Dark Arts.esp"
+Node2.PerkId = 0x3B885A
+Node2.X = 1.15
+Node2.Y = -0.70
+Node2.GridX = 0
+Node2.GridY = 0
+Node2.Links = "3, 4, 5"
+
+#------------------------------------------------------------------
+# Perk: Danse Macabre
+#------------------------------------------------------------------
+Node3.Enable = true
+Node3.PerkFile = "The Dark Arts.esp"
+Node3.PerkId = 0x79BE9D
+Node3.X = 0.45
+Node3.Y = -0.50
+Node3.GridX = 0
+Node3.GridY = 0
+Node3.Links = 
+
+#------------------------------------------------------------------
+# Perk: Augury Of Death
+#------------------------------------------------------------------
+Node4.Enable = true
+Node4.PerkFile = "The Dark Arts.esp"
+Node4.PerkId = 0x344DFE
+Node4.X = 1.85
+Node4.Y = -0.50
+Node4.GridX = 0
+Node4.GridY = 0
+Node4.Links = 
+
+#------------------------------------------------------------------
+# Perk: Grave Implements
+#------------------------------------------------------------------
+Node5.Enable = true
+Node5.PerkFile = "The Dark Arts.esp"
+Node5.PerkId = 0x8881E
+Node5.X = 1.15
+Node5.Y = -0.40
+Node5.GridX = 0
+Node5.GridY = 0
+Node5.Links = "6, 7, 8"
+
+#------------------------------------------------------------------
+# Perk: Necromantic Armaments
+#------------------------------------------------------------------
+Node6.Enable = true
+Node6.PerkFile = "The Dark Arts.esp"
+Node6.PerkId = 0x8F8126
+Node6.X = 0.45
+Node6.Y = -0.20
+Node6.GridX = 0
+Node6.GridY = 0
+Node6.Links = 
+
+#------------------------------------------------------------------
+# Perk: Aphotic Binding
+#------------------------------------------------------------------
+Node7.Enable = true
+Node7.PerkFile = "The Dark Arts.esp"
+Node7.PerkId = 0x71CE4
+Node7.X = 1.85
+Node7.Y = -0.20
+Node7.GridX = 0
+Node7.GridY = 0
+Node7.Links = 
+
+#------------------------------------------------------------------
+# Perk: Create Undead
+#------------------------------------------------------------------
+Node8.Enable = true
+Node8.PerkFile = "The Dark Arts.esp"
+Node8.PerkId = 0xADE232
+Node8.X = 1.15
+Node8.Y = 0.00
+Node8.GridX = 0
+Node8.GridY = 0
+Node8.Links = "9, 10, 11"
+
+#------------------------------------------------------------------
+# Perk: Study
+#------------------------------------------------------------------
+Node9.Enable = true
+Node9.PerkFile = "The Dark Arts.esp"
+Node9.PerkId = 0xB2F29F
+Node9.X = 0.00
+Node9.Y = 0.60
+Node9.GridX = 0
+Node9.GridY = 0
+Node9.Links = "12, 13"
+
+#------------------------------------------------------------------
+# Perk: Cadaver Preparation
+#------------------------------------------------------------------
+Node10.Enable = true
+Node10.PerkFile = "The Dark Arts.esp"
+Node10.PerkId = 0xF60975
+Node10.X = 1.15
+Node10.Y = 0.25
+Node10.GridX = 0
+Node10.GridY = 0
+Node10.Links = "58"
+
+#------------------------------------------------------------------
+# Perk: Soul Bind
+#------------------------------------------------------------------
+Node11.Enable = true
+Node11.PerkFile = "The Dark Arts.esp"
+Node11.PerkId = 0xAE8444
+Node11.X = 2.30
+Node11.Y = 0.60
+Node11.GridX = 0
+Node11.GridY = 0
+Node11.Links = "34, 35"
+
+#------------------------------------------------------------------
+# Perk: Litany Preservation
+#------------------------------------------------------------------
+Node12.Enable = true
+Node12.PerkFile = "The Dark Arts.esp"
+Node12.PerkId = 0x629C0
+Node12.X = -0.40
+Node12.Y = 1.30
+Node12.GridX = 0
+Node12.GridY = 0
+Node12.Links = "24"
+
+#------------------------------------------------------------------
+# Perk: Litany Autonomy
+#------------------------------------------------------------------
+Node13.Enable = true
+Node13.PerkFile = "The Dark Arts.esp"
+Node13.PerkId = 0x335AF8
+Node13.X = -0.40
+Node13.Y = 0.40
+Node13.GridX = 0
+Node13.GridY = 0
+Node13.Links = "14"
+
+#------------------------------------------------------------------
+# Perk: Agraphia
+#------------------------------------------------------------------
+Node14.Enable = true
+Node14.PerkFile = "The Dark Arts.esp"
+Node14.PerkId = 0xC4FC43
+Node14.X = -1.40
+Node14.Y = 0.70
+Node14.GridX = 0
+Node14.GridY = 0
+Node14.Links = "15, 16"
+
+#------------------------------------------------------------------
+# Perk: Divine Flesh
+#------------------------------------------------------------------
+Node15.Enable = true
+Node15.PerkFile = "The Dark Arts.esp"
+Node15.PerkId = 0xC45A33
+Node15.X = -1.60
+Node15.Y = 0.30
+Node15.GridX = 0
+Node15.GridY = 0
+Node15.Links = 
+
+#------------------------------------------------------------------
+# Perk: Ritualist
+#------------------------------------------------------------------
+Node16.Enable = true
+Node16.PerkFile = "The Dark Arts.esp"
+Node16.PerkId = 0x248A90
+Node16.X = -1.80
+Node16.Y = 0.90
+Node16.GridX = 0
+Node16.GridY = 0
+Node16.Links = "17, 18, 19, 20"
+
+#------------------------------------------------------------------
+# Perk: Acolyte
+#------------------------------------------------------------------
+Node17.Enable = true
+Node17.PerkFile = "The Dark Arts.esp"
+Node17.PerkId = 0xC5EF54
+Node17.X = -2.90
+Node17.Y = 0.30
+Node17.GridX = 0
+Node17.GridY = 0
+Node17.Links = 
+
+#------------------------------------------------------------------
+# Perk: Aleatoric Verse
+#------------------------------------------------------------------
+Node18.Enable = true
+Node18.PerkFile = "The Dark Arts.esp"
+Node18.PerkId = 0xC73364
+Node18.X = -2.50
+Node18.Y = 2.00
+Node18.GridX = 0
+Node18.GridY = 0
+Node18.Links = "21"
+
+#------------------------------------------------------------------
+# Perk: Apotropaism
+#------------------------------------------------------------------
+Node19.Enable = true
+Node19.PerkFile = "The Dark Arts.esp"
+Node19.PerkId = 0xC7D56E
+Node19.X = -2.00
+Node19.Y = 2.00
+Node19.GridX = 0
+Node19.GridY = 0
+Node19.Links = "21"
+
+#------------------------------------------------------------------
+# Perk: Artificer
+#------------------------------------------------------------------
+Node20.Enable = true
+Node20.PerkFile = "The Dark Arts.esp"
+Node20.PerkId = 0x25E14B
+Node20.X = -1.30
+Node20.Y = 1.00
+Node20.GridX = 0
+Node20.GridY = 0
+Node20.Links = 
+
+#------------------------------------------------------------------
+# Perk: Expurgation
+#------------------------------------------------------------------
+Node21.Enable = true
+Node21.PerkFile = "The Dark Arts.esp"
+Node21.PerkId = 0xCAFF9D
+Node21.X = -2.25
+Node21.Y = 3.00
+Node21.GridX = 0
+Node21.GridY = 0
+Node21.Links = "22, 23"
+
+#------------------------------------------------------------------
+# Perk: Liturgist
+#------------------------------------------------------------------
+Node22.Enable = true
+Node22.PerkFile = "The Dark Arts.esp"
+Node22.PerkId = 0xCB50A9
+Node22.X = -4.00
+Node22.Y = 4.00
+Node22.GridX = 0
+Node22.GridY = 0
+Node22.Links = 
+
+#------------------------------------------------------------------
+# Perk: Hierophant
+#------------------------------------------------------------------
+Node23.Enable = true
+Node23.PerkFile = "The Dark Arts.esp"
+Node23.PerkId = 0xCC94BB
+Node23.X = 0.00
+Node23.Y = 5.00
+Node23.GridX = 0
+Node23.GridY = 0
+Node23.Links = 
+
+#------------------------------------------------------------------
+# Perk: Enfeeble
+#------------------------------------------------------------------
+Node24.Enable = true
+Node24.PerkFile = "The Dark Arts.esp"
+Node24.PerkId = 0xC4FC42
+Node24.X = -0.90
+Node24.Y = 1.40
+Node24.GridX = 0
+Node24.GridY = 0
+Node24.Links = "25, 26"
+
+#------------------------------------------------------------------
+# Perk: Corrupted Blood
+#------------------------------------------------------------------
+Node25.Enable = true
+Node25.PerkFile = "The Dark Arts.esp"
+Node25.PerkId = 0xC1E5E2
+Node25.X = -1.10
+Node25.Y = 1.20
+Node25.GridX = 0
+Node25.GridY = 0
+Node25.Links = 
+
+#------------------------------------------------------------------
+# Perk: Mortician
+#------------------------------------------------------------------
+Node26.Enable = true
+Node26.PerkFile = "The Dark Arts.esp"
+Node26.PerkId = 0x248A8F
+Node26.X = -1.15
+Node26.Y = 1.70
+Node26.GridX = 0
+Node26.GridY = 0
+Node26.Links = "27, 28, 29, 30"
+
+#------------------------------------------------------------------
+# Perk: Taphonomist
+#------------------------------------------------------------------
+Node27.Enable = true
+Node27.PerkFile = "The Dark Arts.esp"
+Node27.PerkId = 0xBE6AC2
+Node27.X = -1.50
+Node27.Y = 1.50
+Node27.GridX = 0
+Node27.GridY = 0
+Node27.Links = 
+
+#------------------------------------------------------------------
+# Perk: Dyscrasia
+#------------------------------------------------------------------
+Node28.Enable = true
+Node28.PerkFile = "The Dark Arts.esp"
+Node28.PerkId = 0xCECBE2
+Node28.X = -1.60
+Node28.Y = 2.25
+Node28.GridX = 0
+Node28.GridY = 0
+Node28.Links = "31"
+
+#------------------------------------------------------------------
+# Perk: Corpore Sano
+#------------------------------------------------------------------
+Node29.Enable = true
+Node29.PerkFile = "The Dark Arts.esp"
+Node29.PerkId = 0xCFBEEC
+Node29.X = -1.15
+Node29.Y = 2.25
+Node29.GridX = 0
+Node29.GridY = 0
+Node29.Links = "31"
+
+#------------------------------------------------------------------
+# Perk: Reanimator
+#------------------------------------------------------------------
+Node30.Enable = true
+Node30.PerkFile = "The Dark Arts.esp"
+Node30.PerkId = 0xCE7AD8
+Node30.X = -0.25
+Node30.Y = 2.00
+Node30.GridX = 0
+Node30.GridY = 0
+Node30.Links = 
+
+#------------------------------------------------------------------
+# Perk: Eucrasia
+#------------------------------------------------------------------
+Node31.Enable = true
+Node31.PerkFile = "The Dark Arts.esp"
+Node31.PerkId = 0xD060F4
+Node31.X = -1.40
+Node31.Y = 2.60
+Node31.GridX = 0
+Node31.GridY = 0
+Node31.Links = "32, 33"
+
+#------------------------------------------------------------------
+# Perk: Undertaker
+#------------------------------------------------------------------
+Node32.Enable = true
+Node32.PerkFile = "The Dark Arts.esp"
+Node32.PerkId = 0xD102FD
+Node32.X = 0.15
+Node32.Y = 2.70
+Node32.GridX = 0
+Node32.GridY = 0
+Node32.Links = 
+
+#------------------------------------------------------------------
+# Perk: Vivisectionist
+#------------------------------------------------------------------
+Node33.Enable = true
+Node33.PerkFile = "The Dark Arts.esp"
+Node33.PerkId = 0xD1F60D
+Node33.X = 0.00
+Node33.Y = 4.00
+Node33.GridX = 0
+Node33.GridY = 0
+Node33.Links = 
+
+#------------------------------------------------------------------
+# Perk: Litany Dominion
+#------------------------------------------------------------------
+Node34.Enable = true
+Node34.PerkFile = "The Dark Arts.esp"
+Node34.PerkId = 0x8CF8E9
+Node34.X = 2.70
+Node34.Y = 0.40
+Node34.GridX = 0
+Node34.GridY = 0
+Node34.Links = "46"
+
+#------------------------------------------------------------------
+# Perk: Litany Ruin
+#------------------------------------------------------------------
+Node35.Enable = true
+Node35.PerkFile = "The Dark Arts.esp"
+Node35.PerkId = 0x8CF8E8
+Node35.X = 2.60
+Node35.Y = 0.90
+Node35.GridX = 0
+Node35.GridY = 0
+Node35.Links = "36"
+
+#------------------------------------------------------------------
+# Perk: Wither
+#------------------------------------------------------------------
+Node36.Enable = true
+Node36.PerkFile = "The Dark Arts.esp"
+Node36.PerkId = 0xDF4088
+Node36.X = 3.70
+Node36.Y = 1.00
+Node36.GridX = 0
+Node36.GridY = 0
+Node36.Links = "37, 38"
+
+#------------------------------------------------------------------
+# Perk: Shattered Spirit
+#------------------------------------------------------------------
+Node37.Enable = true
+Node37.PerkFile = "The Dark Arts.esp"
+Node37.PerkId = 0xBB7DDF
+Node37.X = 3.30
+Node37.Y = 1.50
+Node37.GridX = 0
+Node37.GridY = 0
+Node37.Links = 
+
+#------------------------------------------------------------------
+# Perk: Animist
+#------------------------------------------------------------------
+Node38.Enable = true
+Node38.PerkFile = "The Dark Arts.esp"
+Node38.PerkId = 0x2D28B4
+Node38.X = 3.60
+Node38.Y = 2.70
+Node38.GridX = 0
+Node38.GridY = 0
+Node38.Links = "39, 40, 41, 42"
+
+#------------------------------------------------------------------
+# Perk: Witch
+#------------------------------------------------------------------
+Node39.Enable = true
+Node39.PerkFile = "The Dark Arts.esp"
+Node39.PerkId = 0xE177AE
+Node39.X = 2.50
+Node39.Y = 2.00
+Node39.GridX = 0
+Node39.GridY = 0
+Node39.Links = 
+
+#------------------------------------------------------------------
+# Perk: Shaman
+#------------------------------------------------------------------
+Node40.Enable = true
+Node40.PerkFile = "The Dark Arts.esp"
+Node40.PerkId = 0x0AE919
+Node40.X = 2.70
+Node40.Y = 2.70
+Node40.GridX = 0
+Node40.GridY = 0
+Node40.Links = 
+
+#------------------------------------------------------------------
+# Perk: Charcoaled Effigy
+#------------------------------------------------------------------
+Node41.Enable = true
+Node41.PerkFile = "The Dark Arts.esp"
+Node41.PerkId = 0xE543D0
+Node41.X = 3.00
+Node41.Y = 3.20
+Node41.GridX = 0
+Node41.GridY = 0
+Node41.Links = "43"
+
+#------------------------------------------------------------------
+# Perk: Eventide Bloom
+#------------------------------------------------------------------
+Node42.Enable = true
+Node42.PerkFile = "The Dark Arts.esp"
+Node42.PerkId = 0xE219B8
+Node42.X = 3.60
+Node42.Y = 3.20
+Node42.GridX = 0
+Node42.GridY = 0
+Node42.Links = "43"
+
+#------------------------------------------------------------------
+# Perk: Scapegoat
+#------------------------------------------------------------------
+Node43.Enable = true
+Node43.PerkFile = "The Dark Arts.esp"
+Node43.PerkId = 0xE5E5DD
+Node43.X = 3.00
+Node43.Y = 3.60
+Node43.GridX = 0
+Node43.GridY = 0
+Node43.Links = "44, 45"
+
+#------------------------------------------------------------------
+# Perk: Spiritualist
+#------------------------------------------------------------------
+Node44.Enable = true
+Node44.PerkFile = "The Dark Arts.esp"
+Node44.PerkId = 0xE687E9
+Node44.X = 2.10
+Node44.Y = 2.60
+Node44.GridX = 0
+Node44.GridY = 0
+Node44.Links = 
+
+#------------------------------------------------------------------
+# Perk: Ascendant
+#------------------------------------------------------------------
+Node45.Enable = true
+Node45.PerkFile = "The Dark Arts.esp"
+Node45.PerkId = 0xDDFC7D
+Node45.X = 2.30
+Node45.Y = 4.00
+Node45.GridX = 0
+Node45.GridY = 0
+Node45.Links = 
+
+#------------------------------------------------------------------
+# Perk: Bane
+#------------------------------------------------------------------
+Node46.Enable = true
+Node46.PerkFile = "The Dark Arts.esp"
+Node46.PerkId = 0xC4FC41
+Node46.X = 4.00
+Node46.Y = 0.80
+Node46.GridX = 0
+Node46.GridY = 0
+Node46.Links = "47, 48"
+
+#------------------------------------------------------------------
+# Perk: Profane Soul
+#------------------------------------------------------------------
+Node47.Enable = true
+Node47.PerkFile = "The Dark Arts.esp"
+Node47.PerkId = 0xC4092C
+Node47.X = 4.10
+Node47.Y = 0.30
+Node47.GridX = 0
+Node47.GridY = 0
+Node47.Links = 
+
+#------------------------------------------------------------------
+# Perk: Esoterist
+#------------------------------------------------------------------
+Node48.Enable = true
+Node48.PerkFile = "The Dark Arts.esp"
+Node48.PerkId = 0xD33A19
+Node48.X = 4.40
+Node48.Y = 1.30
+Node48.GridX = 0
+Node48.GridY = 0
+Node48.Links = "49, 50, 51, 52"
+
+#------------------------------------------------------------------
+# Perk: Scion
+#------------------------------------------------------------------
+Node49.Enable = true
+Node49.PerkFile = "The Dark Arts.esp"
+Node49.PerkId = 0x392F8F
+Node49.X = 4.00
+Node49.Y = 1.50
+Node49.GridX = 0
+Node49.GridY = 0
+Node49.Links = 
+
+#------------------------------------------------------------------
+# Perk: Shadow Sigil
+#------------------------------------------------------------------
+Node50.Enable = true
+Node50.PerkFile = "The Dark Arts.esp"
+Node50.PerkId = 0xD93D45
+Node50.X = 4.30
+Node50.Y = 2.10
+Node50.GridX = 0
+Node50.GridY = 0
+Node50.Links = "53"
+
+#------------------------------------------------------------------
+# Perk: Blood Seal
+#------------------------------------------------------------------
+Node51.Enable = true
+Node51.PerkFile = "The Dark Arts.esp"
+Node51.PerkId = 0xD7A83B
+Node51.X = 4.90
+Node51.Y = 2.10
+Node51.GridX = 0
+Node51.GridY = 0
+Node51.Links = "53"
+
+#------------------------------------------------------------------
+# Perk: Warlock
+#------------------------------------------------------------------
+Node52.Enable = true
+Node52.PerkFile = "The Dark Arts.esp"
+Node52.PerkId = 0xD6B52E
+Node52.X = 5.50
+Node52.Y = 0.90
+Node52.GridX = 0
+Node52.GridY = 0
+Node52.Links = 
+
+#------------------------------------------------------------------
+# Perk: Mens Sana
+#------------------------------------------------------------------
+Node53.Enable = true
+Node53.PerkFile = "The Dark Arts.esp"
+Node53.PerkId = 0xD9DF53
+Node53.X = 4.30
+Node53.Y = 3.10
+Node53.GridX = 0
+Node53.GridY = 0
+Node53.Links = "54, 55"
+
+#------------------------------------------------------------------
+# Perk: Gravewalker
+#------------------------------------------------------------------
+Node54.Enable = true
+Node54.PerkFile = "The Dark Arts.esp"
+Node54.PerkId = 0xDCB86E
+Node54.X = 6.20
+Node54.Y = 4.40
+Node54.GridX = 0
+Node54.GridY = 0
+Node54.Links = 
+
+#------------------------------------------------------------------
+# Perk: Exequy
+#------------------------------------------------------------------
+Node55.Enable = true
+Node55.PerkFile = "The Dark Arts.esp"
+Node55.PerkId = 0x530F78
+Node55.X = 2.80
+Node55.Y = 4.60
+Node55.GridX = 0
+Node55.GridY = 0
+Node55.Links = "56, 57"
+
+#------------------------------------------------------------------
+# Perk: Deathsinger
+#------------------------------------------------------------------
+Node56.Enable = true
+Node56.PerkFile = "The Dark Arts.esp"
+Node56.PerkId = 0xE6D8F3
+Node56.X = 4.30
+Node56.Y = 6.70
+Node56.GridX = 0
+Node56.GridY = 0
+Node56.Links = 
+
+#------------------------------------------------------------------
+# Perk: Blood Adept
+#------------------------------------------------------------------
+Node57.Enable = true
+Node57.PerkFile = "The Dark Arts.esp"
+Node57.PerkId = 0x1845F6
+Node57.X = 2.10
+Node57.Y = 5.00
+Node57.GridX = 0
+Node57.GridY = 0
+Node57.Links = 
+
+#------------------------------------------------------------------
+# Perk: Litany Devotion
+#------------------------------------------------------------------
+Node58.Enable = true
+Node58.PerkFile = "The Dark Arts.esp"
+Node58.PerkId = 0x3D622A
+Node58.X = 1.15
+Node58.Y = 0.50
+Node58.GridX = 0
+Node58.GridY = 0
+Node58.Links = "59, 60, 61, 62, 63"
+
+#------------------------------------------------------------------
+# Perk: Elegiast
+#------------------------------------------------------------------
+Node59.Enable = true
+Node59.PerkFile = "The Dark Arts.esp"
+Node59.PerkId = 0xEEC235
+Node59.X = 0.30
+Node59.Y = 0.80
+Node59.GridX = 0
+Node59.GridY = 0
+Node59.Links = 
+
+#------------------------------------------------------------------
+# Perk: Embalmer
+#------------------------------------------------------------------
+Node60.Enable = true
+Node60.PerkFile = "The Dark Arts.esp"
+Node60.PerkId = 0xEEC236
+Node60.X = 0.50
+Node60.Y = 1.30
+Node60.GridX = 0
+Node60.GridY = 0
+Node60.Links = 
+
+#------------------------------------------------------------------
+# Perk: Awaken Undead
+#------------------------------------------------------------------
+Node61.Enable = true
+Node61.PerkFile = "The Dark Arts.esp"
+Node61.PerkId = 0xAF2667
+Node61.X = 1.15
+Node61.Y = 1.60
+Node61.GridX = 0
+Node61.GridY = 0
+Node61.Links = "64"
+
+#------------------------------------------------------------------
+# Perk: Gravesinger
+#------------------------------------------------------------------
+Node62.Enable = true
+Node62.PerkFile = "The Dark Arts.esp"
+Node62.PerkId = 0xEEC237
+Node62.X = 1.80
+Node62.Y = 1.30
+Node62.GridX = 0
+Node62.GridY = 0
+Node62.Links = 
+
+#------------------------------------------------------------------
+# Perk: Defiler
+#------------------------------------------------------------------
+Node63.Enable = true
+Node63.PerkFile = "The Dark Arts.esp"
+Node63.PerkId = 0xEEC238
+Node63.X = 2.00
+Node63.Y = 0.80
+Node63.GridX = 0
+Node63.GridY = 0
+Node63.Links = 
+
+#------------------------------------------------------------------
+# Perk: Votary
+#------------------------------------------------------------------
+Node64.Enable = true
+Node64.PerkFile = "The Dark Arts.esp"
+Node64.PerkId = 0xF2DF60
+Node64.X = 1.15
+Node64.Y = 1.80
+Node64.GridX = 0
+Node64.GridY = 0
+Node64.Links = "65"
+
+#------------------------------------------------------------------
+# Perk: Epigone
+#------------------------------------------------------------------
+Node65.Enable = true
+Node65.PerkFile = "The Dark Arts.esp"
+Node65.PerkId = 0xEE712B
+Node65.X = 1.15
+Node65.Y = 2.00
+Node65.GridX = 0
+Node65.GridY = 0
+Node65.Links = "66, 67, 68"
+
+#------------------------------------------------------------------
+# Perk: Necrotic Inoculation
+#------------------------------------------------------------------
+Node66.Enable = true
+Node66.PerkFile = "The Dark Arts.esp"
+Node66.PerkId = 0x966785
+Node66.X = 0.00
+Node66.Y = 2.30
+Node66.GridX = 0
+Node66.GridY = 0
+Node66.Links = 
+
+#------------------------------------------------------------------
+# Perk: Anchorite
+#------------------------------------------------------------------
+Node67.Enable = true
+Node67.PerkFile = "The Dark Arts.esp"
+Node67.PerkId = 0x3A954F
+Node67.X = 1.15
+Node67.Y = 2.40
+Node67.GridX = 0
+Node67.GridY = 0
+Node67.Links = "69"
+
+#------------------------------------------------------------------
+# Perk: Dark Investiture
+#------------------------------------------------------------------
+Node68.Enable = true
+Node68.PerkFile = "The Dark Arts.esp"
+Node68.PerkId = 0x4118D7
+Node68.X = 2.30
+Node68.Y = 2.30
+Node68.GridX = 0
+Node68.GridY = 0
+Node68.Links = 
+
+#------------------------------------------------------------------
+# Perk: Eremite
+#------------------------------------------------------------------
+Node69.Enable = true
+Node69.PerkFile = "The Dark Arts.esp"
+Node69.PerkId = 0x237945
+Node69.X = 1.15
+Node69.Y = 3.00
+Node69.GridX = 0
+Node69.GridY = 0
+Node69.Links = 
