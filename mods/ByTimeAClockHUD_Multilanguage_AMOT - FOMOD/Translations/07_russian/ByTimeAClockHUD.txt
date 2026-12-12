@@ -1,0 +1,112 @@
+# ==============================================================================
+#  By Time A Clock HUD v1.5 - Archivo de idioma para probar: RUSO (PRUEBA DEL ALFABETO CIRÍLICO)
+#  Idioma: Русский
+#
+#  INSTALACIÓN: copia ESTE archivo (ya tiene el nombre correcto) en
+#      Data\Interface\Translations\
+#  reemplazando el que haya (guarda antes una copia del actual), y reinicia
+#  el juego POR COMPLETO (cargar una partida no basta).
+#
+#  COMPROBACIÓN: dejando debug.lang=true como viene, la marca de la era
+#  en la línea de fecha (donde dice "4E") muestra:
+#      [txt*]   este archivo se leyó bien: todo lo que ponga aquí se ve
+#      [txt]    NO se leyó: revisa la ruta y que siga en codificación UTF-8
+#  Cuando el reloj ya se vea como quieres, pon debug.lang=false y la marca
+#  de era volverá a "4Э".
+#
+#  Meses: traducción de trabajo para la prueba; los días van transliterados, como suele hacer la traducción rusa de TES.
+#  Cuando una línea está traducida, su original en inglés va al final
+#  ("# EN: ..."). Formato: una pareja clave=valor por línea; '#' inicia
+#  un comentario. Vale igual para el pack v1.5 normal y el AMOT (ambos
+#  leen este mismo archivo único). Los ByTimeAClockHUD_english.txt /
+#  _spanish.txt de la v1.4 y su clave "language" ya no se usan.
+# ==============================================================================
+
+# Diagnóstico: true muestra [txt*] en la marca de era si el archivo cargó bien.
+debug.lang=false
+
+# ---- Hora ----------------------------------------------------------------------
+# Con true, "7:45 PM" se convierte a 24 horas ("19:45").
+time.24h=true
+# Meridianos: solo se usan con time.24h=false.
+time.am=AM
+time.pm=PM
+
+# ---- Fecha ---------------------------------------------------------------------
+# Con true se quitan los ordinales ingleses ("17th" -> "17").
+date.ordinals=true
+# Conector entre día y mes: "17th of Last Seed" -> "17 <conector> <Mes>".
+date.connector=месяца                               # EN: of
+# Marca de la era que acompaña al año (se ve con debug.lang=false).
+date.era=4Э                                         # EN: 4E
+
+# ---- Meses de Tamriel ----------------------------------------------------------
+month.01=Утренняя Звезда                            # EN: Morning Star
+month.02=Рассвет Солнца                             # EN: Sun's Dawn
+month.03=Первый Посев                               # EN: First Seed
+month.04=Длань Дождя                                # EN: Rain's Hand
+month.05=Второй Посев                               # EN: Second Seed
+month.06=Середина Года                              # EN: Midyear
+month.07=Зенит Солнца                               # EN: Sun's Height
+month.08=Последний Посев                            # EN: Last Seed
+month.09=Домашний Очаг                              # EN: Hearthfire
+month.10=Морозопад                                  # EN: Frostfall
+month.11=Закат Солнца                               # EN: Sun's Dusk
+month.12=Вечерняя Звезда                            # EN: Evening Star
+
+# ---- Días de la semana ---------------------------------------------------------
+day.01=Сундас                                       # EN: Sundas
+day.02=Морндас                                      # EN: Morndas
+day.03=Тирдас                                       # EN: Tirdas
+day.04=Миддас                                       # EN: Middas
+day.05=Турдас                                       # EN: Turdas
+day.06=Фредас                                       # EN: Fredas
+day.07=Лоредас                                      # EN: Loredas
+
+# ---- Partes del día (se añaden a la línea de fecha) ----------------------------
+daypart.01=Поздняя ночь                             # EN: Late Night
+daypart.02=Раннее утро                              # EN: Early Morning
+daypart.03=Утро                                     # EN: Morning
+daypart.04=Полдень                                  # EN: Midday
+daypart.05=После полудня                            # EN: Afternoon
+daypart.06=Вечер                                    # EN: Evening
+daypart.07=Ночь                                     # EN: Night
+
+# ---- Estaciones (línea de fecha y distintivo; con AMOT Sky, paisaje del 22) ----
+season.01=Весна                                     # EN: Spring
+season.02=Лето                                      # EN: Summer
+season.03=Осень                                     # EN: Autumn
+season.04=Зима                                      # EN: Winter
+
+# ---- Fecha real (abreviaturas de día y mes que empuja el DLL) ------------------
+realdow.01=Вс                                       # EN: Sun
+realdow.02=Пн                                       # EN: Mon
+realdow.03=Вт                                       # EN: Tue
+realdow.04=Ср                                       # EN: Wed
+realdow.05=Чт                                       # EN: Thu
+realdow.06=Пт                                       # EN: Fri
+realdow.07=Сб                                       # EN: Sat
+realmon.01=янв                                      # EN: Jan
+realmon.02=фев                                      # EN: Feb
+realmon.03=мар                                      # EN: Mar
+realmon.04=апр                                      # EN: Apr
+realmon.05=май                                      # EN: May
+realmon.06=июн                                      # EN: Jun
+realmon.07=июл                                      # EN: Jul
+realmon.08=авг                                      # EN: Aug
+realmon.09=сен                                      # EN: Sep
+realmon.10=окт                                      # EN: Oct
+realmon.11=ноя                                      # EN: Nov
+realmon.12=дек                                      # EN: Dec
+
+# ---- Fases lunares (Masser; estilo 18 Lunas Gemelas y AMOT Sky estilo 22) ------
+# true añade la fase al final de la línea de fecha.
+moon.phaseText=false
+moon.phase.01=Новолуние                             # EN: New Moon
+moon.phase.02=Растущий серп                         # EN: Waxing Crescent
+moon.phase.03=Первая четверть                       # EN: First Quarter
+moon.phase.04=Растущая луна                         # EN: Waxing Gibbous
+moon.phase.05=Полнолуние                            # EN: Full Moon
+moon.phase.06=Убывающая луна                        # EN: Waning Gibbous
+moon.phase.07=Последняя четверть                    # EN: Last Quarter
+moon.phase.08=Убывающий серп                        # EN: Waning Crescent

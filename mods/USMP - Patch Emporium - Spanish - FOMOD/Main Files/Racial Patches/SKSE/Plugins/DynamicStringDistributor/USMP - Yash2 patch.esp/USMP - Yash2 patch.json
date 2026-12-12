@@ -1,0 +1,1505 @@
+[
+  {
+    "editor_id": "SpiderFaction",
+    "form_id": "0002997F|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Spiders",
+    "string": "Arañas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkeeverFaction",
+    "form_id": "000330B1|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Skeever Faction",
+    "string": "Facción de skeever",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WolfFaction",
+    "form_id": "0003E691|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Wolf Faction",
+    "string": "Facción de lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TrollFaction",
+    "form_id": "000435A1|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Troll Faction",
+    "string": "Facción de trol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SabreCatFaction",
+    "form_id": "000435A2|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Sabre Cat Faction",
+    "string": "Facción de gato sable",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BearFaction",
+    "form_id": "000FBBF3|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Bear Faction",
+    "string": "Facción del Oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRace",
+    "form_id": "00013741|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRace",
+    "form_id": "00013741|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "In addition to their quick and perceptive grasp of spellcraft, even the humblest of High Rock's Bretons can boast a resistance to magic. Bretons can call upon the Dragonskin power to absorb spells, they are skilled in the branch of Conjuration and can cast its spells using less magicka. Traits: low stamina and stamina regeneration, average health and health regeneration, high magicka and carry weight, very high magicka regeneration.",
+    "string": "Además de su rápida y perceptiva comprensión de la hechicería, incluso el más humilde de los bretones de High Rock puede presumir de resistencia a la magia. Los bretones pueden invocar el poder Piel de dragón para absorber hechizos, son hábiles en la rama de Conjuración y pueden lanzar sus hechizos usando menos magia. Rasgos: bajo aguante y regeneración de aguante, salud y regeneración de salud promedio, alta magia y capacidad de carga, regeneración de magia muy alta.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRace",
+    "form_id": "00013742|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Dark Elf",
+    "string": "Elfo oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRace",
+    "form_id": "00013742|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Also known as \"Dunmer\" in their homeland of Morrowind, dark elves are noted for their stealth and magic skills. They are naturally resistant to fire and can call upon their Ancestor's Wrath to surround themselves in fire. They are skilled in the branch of Destruction and can cast its spells using less magicka. Traits: very low health regeneration and stamina regeneration, low health and stamina, average carry weight, high magicka and magicka regeneration.",
+    "string": "También conocidos como \"Dunmer\" en su patria de Morrowind, los elfos oscuros son conocidos por sus habilidades de sigilo y magia. Son naturalmente resistentes al fuego y pueden invocar su Ira del Ancestro para rodearse de fuego. Son hábiles en la rama de Destrucción y pueden lanzar sus hechizos usando menos magia. Rasgos: regeneración de salud y aguante muy baja, salud y aguante bajos, capacidad de carga promedio, magia y regeneración de magia altas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRace",
+    "form_id": "00013743|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "High Elf",
+    "string": "Alto elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRace",
+    "form_id": "00013743|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Also known as \"Altmer\" in their homeland of Summerset Isle, the high elves are the most strongly gifted in the arcane arts of all the races. They can call upon their Highborn power to regenerate Magicka quickly. Altmers are skilled in the branch of Illusion and can cast its spells using less magicka. Traits: low stamina, low health regeneration and stamina regeneration, average health and carry weight, very high magicka and magicka regeneration.",
+    "string": "También conocidos como \"Altmer\" en su patria de la Isla de Summerset, los altos elfos son los más dotados en las artes arcanas de todas las razas. Pueden invocar su poder Sangre superior para regenerar magia rápidamente. Los altmer son hábiles en la rama de Ilusión y pueden lanzar sus hechizos usando menos magia. Rasgos: bajo aguante, baja regeneración de salud y aguante, salud y capacidad de carga promedio, magia y regeneración de magia muy altas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRace",
+    "form_id": "00013749|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Wood Elf",
+    "string": "Elfo del bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRace",
+    "form_id": "00013749|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The clanfolk of the Western Valenwood forests, also known as \"Bosmer.\" Wood elves make good scouts and thieves, there are no finer archers in all of Tamriel and know how to make each shot count. They have natural resistances to both poisons and diseases. They can Command Animals to fight for them. Traits: very low magicka, health, magicka regeneration and health regeneration, very low carry weight, very high stamina and stamina regeneration.",
+    "string": "Los clanes de los bosques occidentales de Bosque Valen, también conocidos como \"Bosmer\". Los elfos del bosque son buenos exploradores y ladrones, no hay mejores arqueros en todo Tamriel y saben cómo hacer que cada disparo cuente. Tienen resistencias naturales tanto a venenos como a enfermedades. Pueden controlar animales para que luchen por ellos. Rasgos: magia, salud, regeneración de magia y regeneración de salud muy bajas, capacidad de carga muy baja, aguante y regeneración de aguante muy altos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceVampire",
+    "form_id": "0008883C|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceVampire",
+    "form_id": "0008883C|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "In addition to their quick and perceptive grasp of spellcraft, even the humblest of Bretons can boast a resistance to shock attacks. They are particularly skilled at conjuration magic.",
+    "string": "Además de su rápida y perceptiva comprensión de la hechicería, incluso los más humildes bretones pueden jactarse de una resistencia a los ataques de descarga. Resultan particularmente hábiles con la magia de conjuración.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRaceVampire",
+    "form_id": "0008883D|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Dark Elf",
+    "string": "Elfo oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRaceVampire",
+    "form_id": "0008883D|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Also known as \"Dunmer\" in their homeland of Morrowind, dark elves are noted for their stealth and magic skills. They are naturally resistant to fire and can call upon their Ancestor's Wrath to surround themselves in fire.",
+    "string": "También conocidos como \"dunmer\" en su patria, Morrowind, los elfos oscuros son famosos por su sigilo y sus artes mágicas. Son resistentes al fuego por naturaleza y pueden recurrir a su Ira del antepasado para rodearse de fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Hailing from the province of Elsweyr, they are intelligent, quick, and agile.  They make excellent thieves due to their natural stealthiness. All Khajiit can see in the dark and have deadly claw attacks.",
+    "string": "Naturales de la provincia de Elsweyr, son inteligentes, rápidos y ágiles. Resultan ladrones excelentes debido a su sigilo natural. Todos los khajiitas pueden ver en la oscuridad y tienen un ataque de garra mortal.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRaceVampire",
+    "form_id": "00088884|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Wood Elf",
+    "string": "Elfo del bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRaceVampire",
+    "form_id": "00088884|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The clanfolk of the Western Valenwood forests, also known as \"Bosmer.\" Wood elves make good scouts and thieves, and there are no finer archers in all of Tamriel. They have natural resistances to both poisons and diseases. They can Command Animals to fight for them.",
+    "string": "La gente del clan de los bosques que hay al oeste de Bosque Valen, también conocidos como los \"bosmer\". Los elfos de los bosques son buenos exploradores y ladrones, y no hay mejores arqueros en toda Tamriel. Cuentan con una resistencia natural a los venenos y enfermedades y pueden ordenar a los animales que luchen a su favor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkeletonArmorRace",
+    "form_id": "020023E2|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Skeleton",
+    "string": "Esqueleto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SnowElfRace",
+    "form_id": "0200377D|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Snow Elf",
+    "string": "Elfo de las Nieves",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SnowElfRace",
+    "form_id": "0200377D|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Also known as the \"Falmer\" or \"Ice Elves\" are a proud race of mer with an unusually great aptitude for magic. They tend towards cold, remote regions and inhabited a portion of Skyrim before being displaced by the Nords in the late Merethic Era and early First Era.",
+    "string": "También conocidos como los \"falmer\" o \"elfos de hielo\", son una orgullosa raza de mer con una aptitud inusualmente alta para la magia. Tienden a regiones frías y remotas y habitaron una parte de Skyrim antes de ser desplazados por los nórdicos a finales de la Era Merética y comienzos de la Primera Era.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SoulCairnKeeperRace",
+    "form_id": "02007AF3|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Keeper",
+    "string": "Guardián",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SoulCairnSkeletonArmorRace",
+    "form_id": "0200894D|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Skeleton",
+    "string": "Esqueleto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2AshSpawnRace",
+    "form_id": "0401B637|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Ash Spawn",
+    "string": "Engendro de ceniza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerchantSolitudeFletcher",
+    "form_id": "000B2035|Skyrim.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1VendorChestRonthil",
+    "form_id": "0201047A|Dawnguard.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ahtar",
+    "form_id": "0001325F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ahtar",
+    "string": "Ahtar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Mjoll",
+    "form_id": "0001336B|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mjoll the Lioness",
+    "string": "Mjoll la Leona",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Cosnach",
+    "form_id": "00013390|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Cosnach",
+    "string": "Cosnach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Sven",
+    "form_id": "0001347F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Sven",
+    "string": "Sven",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Faendal",
+    "form_id": "00013480|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Faendal",
+    "string": "Faendal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Benor",
+    "form_id": "000135E8|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Benor",
+    "string": "Benor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Annekke",
+    "form_id": "00013666|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Annekke Crag-Jumper",
+    "string": "Annekke Saltadora de Riscos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Annekke",
+    "form_id": "00013666|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Annekke",
+    "string": "Annekke",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ghorbash",
+    "form_id": "00013B81|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ghorbash the Iron Hand",
+    "string": "Ghorbash Mano de Hierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ghorbash",
+    "form_id": "00013B81|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Ghorbash",
+    "string": "Ghorbash",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Derkeethus",
+    "form_id": "0001403E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Derkeethus",
+    "string": "Derkeeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Roggi",
+    "form_id": "0001403F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Roggi Knot-Beard",
+    "string": "Roggi Barba Anudada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Roggi",
+    "form_id": "0001403F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Roggi",
+    "string": "Roggi",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GemmaUriel",
+    "form_id": "00014040|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Gemma Uriel",
+    "string": "Gemma Uriel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "GemmaUriel",
+    "form_id": "00014040|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Gemma",
+    "string": "Gemma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Adelaisa",
+    "form_id": "0001411D|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Adelaisa Vendicci",
+    "string": "Adelaisa Vendicci",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Adelaisa",
+    "form_id": "0001411D|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Adelaisa",
+    "string": "Adelaisa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DBInitiate1",
+    "form_id": "00015CFA|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dark Brotherhood Initiate",
+    "string": "Iniciado de la Hermandad Oscura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DBInitiate2",
+    "form_id": "00015CFE|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dark Brotherhood Initiate",
+    "string": "Iniciado de la Hermandad Oscura",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Eola",
+    "form_id": "0001990F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Eola",
+    "string": "Eola",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Borgakh",
+    "form_id": "00019959|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Borgakh the Steel Heart",
+    "string": "Borgakh Corazón de Acero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Borgakh",
+    "form_id": "00019959|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Borgakh",
+    "string": "Borgakh",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ugor",
+    "form_id": "00019E1A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ugor",
+    "string": "Ugor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Lob",
+    "form_id": "00019E1E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Lob",
+    "string": "Lob",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ogol",
+    "form_id": "00019E22|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ogol",
+    "string": "Ogol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Golldir",
+    "form_id": "00019FE8|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Golldir",
+    "string": "Golldir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Farkas",
+    "form_id": "0001A692|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Farkas",
+    "string": "Farkas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Vilkas",
+    "form_id": "0001A694|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Vilkas",
+    "string": "Vilkas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AelaTheHuntress",
+    "form_id": "0001A696|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Aela the Huntress",
+    "string": "Aela la Cazadora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AelaTheHuntress",
+    "form_id": "0001A696|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Aela",
+    "string": "Aela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Athis",
+    "form_id": "0001A6D5|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Athis",
+    "string": "Athis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ria",
+    "form_id": "0001A6D7|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ria",
+    "string": "Ria",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NjadaStonearm",
+    "form_id": "0001A6D9|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Njada Stonearm",
+    "string": "Njada Brazo de Piedra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NjadaStonearm",
+    "form_id": "0001A6D9|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Njada",
+    "string": "Njada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Torvar",
+    "form_id": "0001A6DB|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Torvar",
+    "string": "Torvar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Kharjo",
+    "form_id": "0001B1D2|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Kharjo",
+    "string": "Kharjo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Onmund",
+    "form_id": "0001C194|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Onmund",
+    "string": "Onmund",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Jzargo",
+    "form_id": "0001C195|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "J'zargo",
+    "string": "J'zargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BrelynaMaryon",
+    "form_id": "0001C196|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Brelyna Maryon",
+    "string": "Brelyna Maryon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BrelynaMaryon",
+    "form_id": "0001C196|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Brelyna",
+    "string": "Brelyna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Erandur",
+    "form_id": "0002427D|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Erandur",
+    "string": "Erandur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA01Aranea",
+    "form_id": "00028AD0|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Aranea Ienith",
+    "string": "Aranea Ienith",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA01Aranea",
+    "form_id": "00028AD0|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Aranea",
+    "string": "Aranea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunDarklightIllia",
+    "form_id": "00048C2F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Illia",
+    "string": "Illia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunHalldirsBoss_HalldirFire",
+    "form_id": "000642C1|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Halldir",
+    "string": "Halldir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunHalldirsBoss_HalldirFrost",
+    "form_id": "000642C2|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Halldir",
+    "string": "Halldir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunHalldirsBoss_HalldirStorm",
+    "form_id": "000642C3|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Halldir",
+    "string": "Halldir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunHalldirsBoss",
+    "form_id": "00064B1C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Halldir",
+    "string": "Halldir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingErikTheSlayer",
+    "form_id": "00065657|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Erik the Slayer",
+    "string": "Erik the Slayer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingErikTheSlayer",
+    "form_id": "00065657|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Erik",
+    "string": "Erik",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TG02EncMercenaryTemplate",
+    "form_id": "0007EB38|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mercenary",
+    "string": "Mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Uthgerd",
+    "form_id": "000918E2|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Uthgerd the Unbroken",
+    "string": "Uthgerd la Indómita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CiceroDawnstar",
+    "form_id": "0009BCAF|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Cicero",
+    "string": "Cicerón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlMarkarth",
+    "form_id": "000A2C8C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Argis the Bulwark",
+    "string": "Argis el Baluarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlMarkarth",
+    "form_id": "000A2C8C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Argis",
+    "string": "Argis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlWhiterun",
+    "form_id": "000A2C8E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Lydia",
+    "string": "Lydia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlWhiterun",
+    "form_id": "000A2C8E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Lydia",
+    "string": "Lydia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlSolitude",
+    "form_id": "000A2C8F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Jordis the Sword-Maiden",
+    "string": "Jordis la Espadachina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlSolitude",
+    "form_id": "000A2C8F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Jordis",
+    "string": "Jordis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlWindhelm",
+    "form_id": "000A2C90|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Calder",
+    "string": "Calder",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlWindhelm",
+    "form_id": "000A2C90|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Calder",
+    "string": "Calder",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlRiften",
+    "form_id": "000A2C91|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Iona",
+    "string": "Iona",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlRiften",
+    "form_id": "000A2C91|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Iona",
+    "string": "Iona",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingVorstag",
+    "form_id": "000B997F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Vorstag",
+    "string": "Vorstag",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingMarcurio",
+    "form_id": "000B9980|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Marcurio",
+    "string": "Marcurio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingBelrand",
+    "form_id": "000B9981|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Belrand",
+    "string": "Belrand",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingJenassa",
+    "form_id": "000B9982|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Jenassa",
+    "string": "Jenassa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingStenvar",
+    "form_id": "000B9983|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Stenvar",
+    "string": "Stenvar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunPOITundraMarshDog",
+    "form_id": "000D95E9|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Meeko",
+    "string": "Meeko",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WEAssassinTemplate",
+    "form_id": "001051FB|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Assassin",
+    "string": "Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Serana",
+    "form_id": "02002B6C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Serana",
+    "string": "Serana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Serana",
+    "form_id": "02002B6C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Serana",
+    "string": "Serana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Agmaer",
+    "form_id": "0200336E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Agmaer",
+    "string": "Agmaer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1AlthadanVyrthur",
+    "form_id": "02003788|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Arch-Curate Vyrthur",
+    "string": "Archicoadjutor Vyrthur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncTrollArmored",
+    "form_id": "0200D0B8|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Armored Troll",
+    "string": "Trol acorazado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncTrollFrostArmored",
+    "form_id": "0200D0B9|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Armored Frost Troll",
+    "string": "Trol de la escarcha acorazado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Ingjard",
+    "form_id": "0201541B|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ingjard",
+    "string": "Ingjard",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Ingjard",
+    "form_id": "0201541B|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Ingjard",
+    "string": "Ingjard",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Beleval",
+    "form_id": "0201541C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Beleval",
+    "string": "Beleval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Beleval",
+    "form_id": "0201541C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Beleval",
+    "string": "Beleval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Durak",
+    "form_id": "0201541D|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Durak",
+    "string": "Durak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Durak",
+    "form_id": "0201541D|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Durak",
+    "string": "Durak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Celann",
+    "form_id": "0201541E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Celann",
+    "string": "Celann",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Celann",
+    "form_id": "0201541E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Celann",
+    "string": "Celann",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HireableVampireDeathhound1",
+    "form_id": "0201AA77|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Garmr",
+    "string": "Garmr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HireableVampireDeathhound2",
+    "form_id": "0201AA78|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "CuSith",
+    "string": "Cusith",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlFalkreath",
+    "form_id": "03005215|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Rayya",
+    "string": "Rayya",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlFalkreath",
+    "form_id": "03005215|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Rayya",
+    "string": "Rayya",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlHjaalmarch",
+    "form_id": "0300521B|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Valdimar",
+    "string": "Valdimar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlPale",
+    "form_id": "0300521E|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Gregor",
+    "string": "Gregor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHPlayerHorseSaddledGreyNoRespawn",
+    "form_id": "03010FBB|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Horse",
+    "string": "Caballo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHPlayerHorseSaddledBlackNoRespawn",
+    "form_id": "03010FBE|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Horse",
+    "string": "Caballo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Talvas",
+    "form_id": "04017777|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Talvas Fathryon",
+    "string": "Talvas Fathryon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Talvas",
+    "form_id": "04017777|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Talvas",
+    "string": "Talvas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Frea",
+    "form_id": "04017934|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Frea",
+    "string": "Frea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Frea",
+    "form_id": "04017934|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Frea",
+    "string": "Frea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2dunKolbjornRalis",
+    "form_id": "040179C7|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ralis Sedarys",
+    "string": "Ralis Sedarys",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2dunKolbjornRalis",
+    "form_id": "040179C7|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Ralis",
+    "string": "Ralis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncWerebear",
+    "form_id": "040322B1|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRTeldrynSero",
+    "form_id": "04038560|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Teldryn Sero",
+    "string": "Teldryn Sero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HunterCave01",
+    "form_id": "02009BDE|Dawnguard.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dead Drop Falls",
+    "string": "Cataratas de la Caída Letal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HagsEnd01",
+    "form_id": "00059398|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Hag's End",
+    "string": "Punta de la Arpía",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BlackreachZCell10",
+    "form_id": "000EEC55|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Sinderion's Field Laboratory",
+    "string": "Laboratorio de campo de Sinderion",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Gloomreach02",
+    "form_id": "00033779|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Gloomreach Hive",
+    "string": "Área de Cuenca de la Melancolía",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Tamriel",
+    "form_id": "0000003C|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "The Book of Love",
+    "string": "El Libro del Buen Amor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've agreed to help the Temple of Mara promote the cause of love throughout Skyrim.",
+    "string": "He aceptado ayudar al Templo de Mara a promover la causa del amor por todo Skyrim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Talk to Fastred",
+    "string": "Habla con Fastred",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Talk to Fastred's parents",
+    "string": "Habla con los padres de Fastred",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 25,
+    "type": "QUST NNAM",
+    "original": "Talk to Bassianus or Klimmek",
+    "string": "Habla con Bassiano o con Klimmek",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Return to Dinya Balu",
+    "string": "Ve a ver a Dinya Balu",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Talk to Calcelmo",
+    "string": "Habla con Calcelmo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 45,
+    "type": "QUST NNAM",
+    "original": "Get advice from Yngvar",
+    "string": "Consigue que Yngvar te aconseje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Deliver poem",
+    "string": "Entrega el poema",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 55,
+    "type": "QUST NNAM",
+    "original": "Deliver Faleen's letter",
+    "string": "Entrega la carta de Faleen",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 70,
+    "type": "QUST NNAM",
+    "original": "Return to Dinya Balu",
+    "string": "Ve a ver a Dinya Balu",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 75,
+    "type": "QUST NNAM",
+    "original": "Put on the Amulet of Mara",
+    "string": "Ponte el amuleto de Mara",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 80,
+    "type": "QUST NNAM",
+    "original": "Talk to the long-dead lover",
+    "string": "Habla con la amante muerta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 90,
+    "type": "QUST NNAM",
+    "original": "Find Fenrig",
+    "string": "Encuentra a Fenrig",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 95,
+    "type": "QUST NNAM",
+    "original": "Bring Fenrig to Ruki",
+    "string": "Conduce a Fenrig ante Ruki",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "t02",
+    "form_id": "000211D5|Skyrim.esm",
+    "index": 100,
+    "type": "QUST NNAM",
+    "original": "Return to Dinya Balu",
+    "string": "Ve a ver a Dinya Balu",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR01",
+    "form_id": "000266F1|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Tolfdir the Absent-Minded",
+    "string": "Tolfdir el Distraído",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR01",
+    "form_id": "000266F1|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find Tolfdir's missing Alembic",
+    "string": "Encuentra el alambique perdido de Tolfdir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MGR01",
+    "form_id": "000266F1|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Return to Tolfdir",
+    "string": "Regresa con Tolfdir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Siege on the Dragon Cult",
+    "string": "Asedio al Culto del Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I have been asked to defeat the Dragon Priest in Forelhost and to bring back his Mask. A journal left by Skorm Snow-Strider may reveal a way past the collapsed areas.",
+    "string": "Me han pedido que derrote al sacerdote dragón de Hueste de Forel y me lleve su máscara. El diario que dejó Skorm Caminante de la Nieve puede que me revele un paso entre las zonas derrumbadas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have been asked to defeat the Dragon Priest in Forelhost and to bring back his Mask. I have found the journal of Skorm Snow-Strider, which may reveal how to bypass the collapsed areas.",
+    "string": "Me han pedido que derrote al sacerdote dragón de Hueste de Forel y me lleve su máscara. He encontrado el diario de Skorm Caminante de la Nieve, que puede que me revele un paso entre las zonas derrumbadas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I have been asked to defeat the Dragon Priest in Forelhost and to bring back his Mask. I can reach the blocked off areas of the stronghold through the well.",
+    "string": "Me han pedido que derrote al sacerdote dragón de Hueste de Forel y me lleve su máscara. Puedo acceder a las zonas bloqueadas de la fortaleza por el pozo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I have been asked to defeat the Dragon Priest in Forelhost and to bring back his Mask.",
+    "string": "Me han pedido que derrote al sacerdote dragón de Hueste de Forel y me lleve su máscara.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "I have defeated the Dragon Priest, Rahgot, and taken his Mask. I should return with it to Valmir.",
+    "string": "He derrotado al sacerdote dragón de Hueste de Forel y me he llevado su máscara. Debo llevársela a Valmir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "Valmir has betrayed me and has been tricking soldiers into the ruins. He must die.",
+    "string": "Valmir me ha traicionado y ha estado atrayendo a soldados a las ruinas. Debe morir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "(Optional) Find Skorm Snow-Strider's journal",
+    "string": "(Opcional) Busca el diario de Skorm Caminante de la Nieve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "(Optional) Show Skorm Snow-Strider's journal to Valmir",
+    "string": "(Opcional) Muestra el diario de Skorm Caminante de la Nieve a Valmir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "(Optional) Find the key to the well in the Catacombs",
+    "string": "(Opcional) Busca la llave del pozo en las catacumbas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Obtain Rahgot's mask",
+    "string": "Obtén la máscara de Rahgot",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 60,
+    "type": "QUST NNAM",
+    "original": "Return to Valmir",
+    "string": "Ve a ver a Valmir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunForelhostQST",
+    "form_id": "00035354|Skyrim.esm",
+    "index": 70,
+    "type": "QUST NNAM",
+    "original": "Kill the imposter Valmir",
+    "string": "Mata al falso Valmir",
+    "status": "TranslationComplete"
+  }
+]

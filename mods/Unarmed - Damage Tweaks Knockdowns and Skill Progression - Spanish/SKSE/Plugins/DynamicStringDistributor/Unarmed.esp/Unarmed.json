@@ -1,0 +1,200 @@
+[
+  {
+    "editor_id": "aaaUnarmedHitTrackerEffect",
+    "form_id": "01000805|Unarmed.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Unarmed Hit Tracker",
+    "string": "Rastreador de Golpes sin Armas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedCloakEffect",
+    "form_id": "01000802|Unarmed.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Unarmed Effects Cloak",
+    "string": "Aura de Efectos sin Armas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedCloakEffect",
+    "form_id": "01000802|Unarmed.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Detect nearby actors that can be knocked unconscious.",
+    "string": "Detecta actores cercanos que puedan ser dejados inconscientes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedCloakAbility",
+    "form_id": "01000806|Unarmed.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Unarmed Cloak",
+    "string": "Aura sin Armas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHitTrackerSpell",
+    "form_id": "01000807|Unarmed.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Unarmed Hit Tracker",
+    "string": "Rastreador de Golpes sin Armas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHealthDamageAbility2",
+    "form_id": "0100080E|Unarmed.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Hard Blows",
+    "string": "Golpes Duros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHealthDamageAbility1",
+    "form_id": "01000810|Unarmed.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Hard Blows",
+    "string": "Golpes Duros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedConfigQuest",
+    "form_id": "01000800|Unarmed.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Unarmed Configuration",
+    "string": "Configuracion sin Armas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedPerk",
+    "form_id": "01000808|Unarmed.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Melee",
+    "string": "Combate Cuerpo a Cuerpo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedStaminaDamagePerk1",
+    "form_id": "01000809|Unarmed.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Draining Blows",
+    "string": "Golpes Agotadores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedStaminaDamagePerk1",
+    "form_id": "01000809|Unarmed.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Unarmed attacks deal 2x as much stamina damage as they do health damage.\r\nThis is currently detected directly on the hit tracker effect through a formlist and does not need to be added as a playable perk.",
+    "string": "Los ataques sin armas infligen 2x mas daño a la Resistencia que a la Salud.\r\nEsto se detecta directamente en el efecto del rastreador de golpes mediante una lista de formularios y no necesita agregarse como una ventaja jugable.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedKnockdownPerk",
+    "form_id": "0100080A|Unarmed.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Knockdown",
+    "string": "Derribo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedKnockdownPerk",
+    "form_id": "0100080A|Unarmed.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Unblocked unarmed power attacks have a 25% chance to knock down targets.",
+    "string": "Los ataques poderosos sin armas no bloqueados tienen un 25% de probabilidad de derribar a los objetivos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedStaminaDamageBlockedPerk",
+    "form_id": "0100080B|Unarmed.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Follow Through",
+    "string": "Perseverancia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedStaminaDamageBlockedPerk",
+    "form_id": "0100080B|Unarmed.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Even blocked unarmed attacks deal stamina damage.",
+    "string": "Incluso los ataques sin armas bloqueados infligen daño a la Resistencia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHealthDamagePerk2",
+    "form_id": "0100080F|Unarmed.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Hard Blows",
+    "string": "Golpes Duros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHealthDamagePerk2",
+    "form_id": "0100080F|Unarmed.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Unarmed attacks deal an additional 8 points of health damage, which affects their usual stamina damage (2x their amount of health damage).",
+    "string": "Los ataques sin armas infligen 8 puntos adicionales de daño a la Salud, lo que afecta su daño habitual a la Resistencia (2x su cantidad de daño a la Salud).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHealthDamagePerk1",
+    "form_id": "01000811|Unarmed.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Hard Blows",
+    "string": "Golpes Duros",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "aaaUnarmedHealthDamagePerk1",
+    "form_id": "01000811|Unarmed.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Unarmed attacks deal an additional 4 points of health damage, which affects their usual stamina damage (2x their amount of health damage).",
+    "string": "Los ataques sin armas infligen 4 puntos adicionales de daño a la Salud, lo que afecta su daño habitual a la Resistencia (2x su cantidad de daño a la Salud).",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVOneHanded",
+    "form_id": "0000044C|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF FULL",
+    "original": "One-handed",
+    "string": "A una mano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVOneHanded",
+    "form_id": "0000044C|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF DESC",
+    "original": "The art of combat using one-handed weapons, such as daggers, swords, maces and war axes. Those trained in this skill deliver deadlier blows.",
+    "string": "El arte de combatir usando armas a una mano, como dagas, espadas, mazas y hachas de guerra. Aquellos que estén instruidos en esta habilidad asestarán golpes más mortíferos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AVOneHanded",
+    "form_id": "0000044C|Skyrim.esm",
+    "index": 1,
+    "type": "AVIF ANAM",
+    "original": "1H",
+    "string": "1H",
+    "status": "TranslationComplete"
+  }
+]

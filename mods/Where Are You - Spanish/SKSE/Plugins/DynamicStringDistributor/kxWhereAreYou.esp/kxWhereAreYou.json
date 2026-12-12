@@ -1,0 +1,920 @@
+[
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Where Are You?",
+    "string": "¿Dónde estás?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "List of all your tracked NPCs.",
+    "string": "Lista de todos tus NPC rastreados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 0,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker00>",
+    "string": "<Alias=TrackingMarker00>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 1,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker01>",
+    "string": "<Alias=TrackingMarker01>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 2,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker02>",
+    "string": "<Alias=TrackingMarker02>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 3,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker03>",
+    "string": "<Alias=TrackingMarker03>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 4,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker04>",
+    "string": "<Alias=TrackingMarker04>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 5,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker05>",
+    "string": "<Alias=TrackingMarker05>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 6,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker06>",
+    "string": "<Alias=TrackingMarker06>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 7,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker07>",
+    "string": "<Alias=TrackingMarker07>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 8,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker08>",
+    "string": "<Alias=TrackingMarker08>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 9,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker09>",
+    "string": "<Alias=TrackingMarker09>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker10>",
+    "string": "<Alias=TrackingMarker10>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 11,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker11>",
+    "string": "<Alias=TrackingMarker11>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 12,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker12>",
+    "string": "<Alias=TrackingMarker12>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 13,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker13>",
+    "string": "<Alias=TrackingMarker13>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 14,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker14>",
+    "string": "<Alias=TrackingMarker14>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 15,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker15>",
+    "string": "<Alias=TrackingMarker15>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 16,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker16>",
+    "string": "<Alias=TrackingMarker16>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 17,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker17>",
+    "string": "<Alias=TrackingMarker17>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 18,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker18>",
+    "string": "<Alias=TrackingMarker18>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 19,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker19>",
+    "string": "<Alias=TrackingMarker19>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker20>",
+    "string": "<Alias=TrackingMarker20>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 21,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker21>",
+    "string": "<Alias=TrackingMarker21>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 22,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker22>",
+    "string": "<Alias=TrackingMarker22>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 23,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker23>",
+    "string": "<Alias=TrackingMarker23>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 24,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker24>",
+    "string": "<Alias=TrackingMarker24>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 25,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker25>",
+    "string": "<Alias=TrackingMarker25>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 26,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker26>",
+    "string": "<Alias=TrackingMarker26>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 27,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker27>",
+    "string": "<Alias=TrackingMarker27>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 28,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker28>",
+    "string": "<Alias=TrackingMarker28>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 29,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker29>",
+    "string": "<Alias=TrackingMarker29>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker30>",
+    "string": "<Alias=TrackingMarker30>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 31,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker31>",
+    "string": "<Alias=TrackingMarker31>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 32,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker32>",
+    "string": "<Alias=TrackingMarker32>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 33,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker33>",
+    "string": "<Alias=TrackingMarker33>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 34,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker34>",
+    "string": "<Alias=TrackingMarker34>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 35,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker35>",
+    "string": "<Alias=TrackingMarker35>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 36,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker36>",
+    "string": "<Alias=TrackingMarker36>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 37,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker37>",
+    "string": "<Alias=TrackingMarker37>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 38,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker38>",
+    "string": "<Alias=TrackingMarker38>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 39,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker39>",
+    "string": "<Alias=TrackingMarker39>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker40>",
+    "string": "<Alias=TrackingMarker40>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 41,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker41>",
+    "string": "<Alias=TrackingMarker41>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 42,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker42>",
+    "string": "<Alias=TrackingMarker42>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 43,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker43>",
+    "string": "<Alias=TrackingMarker43>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 44,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker44>",
+    "string": "<Alias=TrackingMarker44>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 45,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker45>",
+    "string": "<Alias=TrackingMarker45>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 46,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker46>",
+    "string": "<Alias=TrackingMarker46>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 47,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker47>",
+    "string": "<Alias=TrackingMarker47>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 48,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker48>",
+    "string": "<Alias=TrackingMarker48>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 49,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker49>",
+    "string": "<Alias=TrackingMarker49>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker50>",
+    "string": "<Alias=TrackingMarker50>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 51,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker51>",
+    "string": "<Alias=TrackingMarker51>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 52,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker52>",
+    "string": "<Alias=TrackingMarker52>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 53,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker53>",
+    "string": "<Alias=TrackingMarker53>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 54,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker54>",
+    "string": "<Alias=TrackingMarker54>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 55,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker55>",
+    "string": "<Alias=TrackingMarker55>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 56,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker56>",
+    "string": "<Alias=TrackingMarker56>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 57,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker57>",
+    "string": "<Alias=TrackingMarker57>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 58,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker58>",
+    "string": "<Alias=TrackingMarker58>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 59,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker59>",
+    "string": "<Alias=TrackingMarker59>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 60,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker60>",
+    "string": "<Alias=TrackingMarker60>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 61,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker61>",
+    "string": "<Alias=TrackingMarker61>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 62,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker62>",
+    "string": "<Alias=TrackingMarker62>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 63,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker63>",
+    "string": "<Alias=TrackingMarker63>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 64,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker64>",
+    "string": "<Alias=TrackingMarker64>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 65,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker65>",
+    "string": "<Alias=TrackingMarker65>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 66,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker66>",
+    "string": "<Alias=TrackingMarker66>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 67,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker67>",
+    "string": "<Alias=TrackingMarker67>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 68,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker68>",
+    "string": "<Alias=TrackingMarker68>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 69,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker69>",
+    "string": "<Alias=TrackingMarker69>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 70,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker70>",
+    "string": "<Alias=TrackingMarker70>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 71,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker71>",
+    "string": "<Alias=TrackingMarker71>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 72,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker72>",
+    "string": "<Alias=TrackingMarker72>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 73,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker73>",
+    "string": "<Alias=TrackingMarker73>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 74,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker74>",
+    "string": "<Alias=TrackingMarker74>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 75,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker75>",
+    "string": "<Alias=TrackingMarker75>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 76,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker76>",
+    "string": "<Alias=TrackingMarker76>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 77,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker77>",
+    "string": "<Alias=TrackingMarker77>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 78,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker78>",
+    "string": "<Alias=TrackingMarker78>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 79,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker79>",
+    "string": "<Alias=TrackingMarker79>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 80,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker80>",
+    "string": "<Alias=TrackingMarker80>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 81,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker81>",
+    "string": "<Alias=TrackingMarker81>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 82,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker82>",
+    "string": "<Alias=TrackingMarker82>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 83,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker83>",
+    "string": "<Alias=TrackingMarker83>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 84,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker84>",
+    "string": "<Alias=TrackingMarker84>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 85,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker85>",
+    "string": "<Alias=TrackingMarker85>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 86,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker86>",
+    "string": "<Alias=TrackingMarker86>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 87,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker87>",
+    "string": "<Alias=TrackingMarker87>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 88,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker88>",
+    "string": "<Alias=TrackingMarker88>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 89,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker89>",
+    "string": "<Alias=TrackingMarker89>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 90,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker90>",
+    "string": "<Alias=TrackingMarker90>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 91,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker91>",
+    "string": "<Alias=TrackingMarker91>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 92,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker92>",
+    "string": "<Alias=TrackingMarker92>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 93,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker93>",
+    "string": "<Alias=TrackingMarker93>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 94,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker94>",
+    "string": "<Alias=TrackingMarker94>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 95,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker95>",
+    "string": "<Alias=TrackingMarker95>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 96,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker96>",
+    "string": "<Alias=TrackingMarker96>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 97,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker97>",
+    "string": "<Alias=TrackingMarker97>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 98,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker98>",
+    "string": "<Alias=TrackingMarker98>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "kxWhereAreYouQuest",
+    "form_id": "01000801|kxWhereAreYou.esp",
+    "index": 99,
+    "type": "QUST NNAM",
+    "original": "<Alias=TrackingMarker99>",
+    "string": "<Alias=TrackingMarker99>",
+    "status": "TranslationComplete"
+  }
+]

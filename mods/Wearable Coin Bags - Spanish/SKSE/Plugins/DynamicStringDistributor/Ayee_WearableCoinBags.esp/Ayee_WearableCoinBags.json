@@ -1,0 +1,704 @@
+[
+  {
+    "editor_id": "ACB_MagFortifyCarryConstantSelf",
+    "form_id": "01000806|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Coin Carry Weight",
+    "string": "Aumenta la capacidad de carga de monedas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_MagFortifyCarryConstantSelf",
+    "form_id": "01000806|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Carrying capacity increased by <mag> points.",
+    "string": "La capacidad de carga aumenta en <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_EnchCarry_5",
+    "form_id": "01000810|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Carry Weight",
+    "string": "Aumentar capacidad de carga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_EnchCarry_10",
+    "form_id": "01000812|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Carry Weight",
+    "string": "Aumentar capacidad de carga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_EnchCarry_20",
+    "form_id": "01000813|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Carry Weight",
+    "string": "Aumentar capacidad de carga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_EnchCarry_50",
+    "form_id": "01000838|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Fortify Carry Weight",
+    "string": "Aumentar capacidad de carga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Small_L",
+    "form_id": "01000804|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Small) - Front L",
+    "string": "Bolsa de monedas (Pequeña) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Small_R",
+    "form_id": "0100080D|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Small) - Front R",
+    "string": "Bolsa de monedas (Pequeña) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Medium_L",
+    "form_id": "0100081A|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Medium) - Side L",
+    "string": "Bolsa de monedas (Mediana) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Medium_R",
+    "form_id": "0100081B|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Medium) - Side R",
+    "string": "Bolsa de monedas (Mediana) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Large_L",
+    "form_id": "01000823|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Large) - Back L",
+    "string": "Bolsa de monedas (Grande) - Espalda I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Large_R",
+    "form_id": "01000824|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Large) - Back R",
+    "string": "Bolsa de monedas (Grande) - Espalda D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Medium_FrontL",
+    "form_id": "01000829|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Medium) - Front L",
+    "string": "Bolsa de monedas (Mediana) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Medium_FrontR",
+    "form_id": "0100082A|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Medium) - Front R",
+    "string": "Bolsa de monedas (Mediana) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Large_SideL",
+    "form_id": "0100082B|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Large) - Side L",
+    "string": "Bolsa de monedas (Grande) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Large_SideR",
+    "form_id": "0100082C|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Large) - Side R",
+    "string": "Bolsa de monedas (Grande) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_Huge_Back",
+    "form_id": "01000835|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Sack Huge) - Back",
+    "string": "Bolsa de monedas (Saco enorme) - Trasera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_S_Twin_SideL",
+    "form_id": "01000878|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Small Twin) - Side L",
+    "string": "Bolsa de monedas (Pequeña doble) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_S_Twin_SideR",
+    "form_id": "01000879|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Small Twin) - Side R",
+    "string": "Bolsa de monedas (Pequeña doble) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Small_L",
+    "form_id": "0100089B|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Small) - Front L",
+    "string": "Bolsa de monedas B (Pequeña) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Small_R",
+    "form_id": "0100089C|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Small) - Front R",
+    "string": "Bolsa de monedas B (Pequeña) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Medium_L",
+    "form_id": "0100089D|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Medium) - Side L",
+    "string": "Bolsa de monedas B (Mediana) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Medium_R",
+    "form_id": "0100089E|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Medium) - Side R",
+    "string": "Bolsa de monedas B (Mediana) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Large_L",
+    "form_id": "0100089F|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Large) - Back L",
+    "string": "Bolsa de monedas B (Grande) - Espalda I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Large_R",
+    "form_id": "010008A0|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Large) - Back R",
+    "string": "Bolsa de monedas B (Grande) - Espalda D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Medium_FrontL",
+    "form_id": "010008A1|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Medium) - Front L",
+    "string": "Bolsa de monedas B (Mediana) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Medium_FrontR",
+    "form_id": "010008A2|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Medium) - Front R",
+    "string": "Bolsa de monedas B (Mediana) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Large_SideL",
+    "form_id": "010008A3|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Large) - Side L",
+    "string": "Bolsa de monedas B (Grande) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Large_SideR",
+    "form_id": "010008A4|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Large) - Side R",
+    "string": "Bolsa de monedas B (Grande) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_Huge_Back",
+    "form_id": "010008A5|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Sack Huge) - Back",
+    "string": "Bolsa de monedas B (Saco enorme) - Espalda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_S_Twin_SideL",
+    "form_id": "010008A6|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Small Twin) - Side L",
+    "string": "Bolsa de monedas B (Pequeña doble) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_S_Twin_SideR",
+    "form_id": "010008A7|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Small Twin) - Side R",
+    "string": "Bolsa de monedas B (Pequeña doble) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Small_L",
+    "form_id": "010008DE|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Small) - Front L",
+    "string": "Bolsa de monedas C (Pequeña) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Small_R",
+    "form_id": "010008DF|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Small) - Front R",
+    "string": "Bolsa de monedas C (Pequeña) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Medium_L",
+    "form_id": "010008E0|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Medium) - Side L",
+    "string": "Bolsa de monedas C (Mediana) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Medium_R",
+    "form_id": "010008E1|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Medium) - Side R",
+    "string": "Bolsa de monedas C (Mediana) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Large_L",
+    "form_id": "010008E2|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Large) - Back L",
+    "string": "Bolsa de monedas C (Grande) - Espalda I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Large_R",
+    "form_id": "010008E3|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Large) - Back R",
+    "string": "Bolsa de monedas C (Grande) - Espalda D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Medium_FrontL",
+    "form_id": "010008E4|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Medium) - Front L",
+    "string": "Bolsa de monedas C (Mediana) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Medium_FrontR",
+    "form_id": "010008E5|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Medium) - Front R",
+    "string": "Bolsa de monedas C (Mediana) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Large_SideL",
+    "form_id": "010008E6|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Large) - Side L",
+    "string": "Bolsa de monedas C (Grande) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Large_SideR",
+    "form_id": "010008E7|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Large) - Side R",
+    "string": "Bolsa de monedas C (Grande) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_Huge_Back",
+    "form_id": "010008E8|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Sack Huge) - Back",
+    "string": "Bolsa de monedas C (Saco enorme) - Espalda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_S_Twin_SideL",
+    "form_id": "010008E9|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Small Twin) - Side L",
+    "string": "Bolsa de monedas C (Pequeña doble) - Lado I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_S_Twin_SideR",
+    "form_id": "010008EA|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Small Twin) - Side R",
+    "string": "Bolsa de monedas C (Pequeña doble) - Lado D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_S_Twin_FrontL",
+    "form_id": "0100091C|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Small Twin) - Front L",
+    "string": "Bolsa de monedas (Pequeña doble) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_S_Twin_FrontR",
+    "form_id": "0100091D|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag (Small Twin) - Front R",
+    "string": "Bolsa de monedas (Pequeña doble) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_S_Twin_FrontL",
+    "form_id": "0100091E|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Small Twin) - Front L",
+    "string": "Bolsa de monedas B (Pequeña doble) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_02_S_Twin_FrontR",
+    "form_id": "0100091F|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag B (Small Twin) - Front R",
+    "string": "Bolsa de monedas B (Pequeña doble) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_S_Twin_FrontL",
+    "form_id": "01000920|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Small Twin) - Front L",
+    "string": "Bolsa de monedas C (Pequeña doble) - Frente I",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AyeeCoinBag_03_S_Twin_FrontR",
+    "form_id": "01000921|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Coin Bag C (Small Twin) - Front R",
+    "string": "Bolsa de monedas C (Pequeña doble) - Frente D",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_Book_Recipe",
+    "form_id": "0100091A|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Recipe Book - Purse/Coin Bags (Ayee)",
+    "string": "Libro de recetas - Monedero/Bolsas de monedas (Ayee)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_Book_Recipe",
+    "form_id": "0100091A|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<p align=\"center\">\r\nHow to Craft a Purse\r\n(Or a Coin Bag)\r\n\r\nFor Nords\r\n\r\nby\r\n\r\nAyeedus Biggario\r\n[pagebreak]\r\nForeword\r\n<p align=\"left\">This is a short guide on how to create your very own coin purse, or as I like to call them sometimes, coin bags. I prefer the term \"coin bag\" in certain contexts for it is a size-agnostic term; whereas the term \"purse\" is not: it is a term specific to smaller coin holding device that is made of fabric, usually no larger than two closed fists of an adult male placed together.\r\n<p align=\"left\">A bag meant to hold coins that is the size of a mature cabbage can be called a coin bag, and no sane person would object to such application of the term.\r\n<p align=\"left\">However, if you call the same (cabbage sized) coin-holding fabric device a \"purse\", you will no doubt raise many eyebrows.\r\n<p align=\"left\">For this reason, I consider the term \"coin bag\" a more universally applicable term, but I'd like to remind my dear readers that this is no indication that I have any prejudice against the other term per se.\r\n<p align=\"left\">This is simply a recognition of the universal applicability of the term coin bag, no more, no less. Where appropriate, such as when referring to a less-than cabbage-sized coin-holding fabric device (but never exceeding the combined volume of two lemons), one may simply call it a \"purse\" to communicate his or her intent in a concise and more efficient manner.\r\n<p align=\"left\">For these reasons, as well as many other considerations which I unfortunately cannot discuss to my own, and I imagine to your, dear readers', disappointment, due to the constraints pages, I will probably will have used both terms interchangeably in the pages that follow.\r\n<p align=\"left\">Though I find it most unfortunate that I am unable to discuss the merits and de-merits of each of these terms at a greater length in this book, so as to make my current stance on this subject clear as the guidance of the nine, it is my intention to, one day, write a book purely devoted to this interesting subject, and contribute to the greater discussion of contemporary semantics.\r\n\r\nIt is my strong hope that readers find this book useful in their endeavour in creating his or her own fabric coin-holding devices, and I would like to extend my sincere gratitude to my friends, family and colleagues who provided me with the necessary aid, guidance, and encouragement in finishing this book.\r\n\r\nSecond Seed 23rd, 3E 38\r\n              \r\nAyeedus Biggario\r\nImperial Library Scribe\r\n[pagebreak]\r\n<p align='center'>How to Craft a Coin Holding Device\r\n\r\n<p align=\"left\">First step\r\nGet a piece of leather. Make sure it is of the appropriate size.\r\nIn a town or city, one can usually find decent quality leather at a general goods store, smithy, or a hunting supply stores. For a medium sized coin purse, two pieces of the most common size of leather should suffice (which is about the size of your two open palms placed together).\r\nThose with skills to craft their own leather from animal hide may do so at a tanning rack.\r\n\r\nSecond step\r\nGet a long string, one durable string, and a sewing needle.\r\nThe long string and sewing needle will be used tow sew the leather together to form a bag shape, and the durable string will be used to close the opening (\"mouth\") of the device.\r\n\r\nThird step\r\nLearn to sew. Ask someone who knows how.\r\n[pagebreak]\r\nThe step preceding the Fifth\r\nWith your hand, fold the leather and form a bag shape.\r\nThat is, a shape that is open on the top and closed at the bottom. This is so that you can place coins inside the device, from the top opening, and to make sure that placed coins will not fall through the bottom.\r\nIf you make this a tube shape, for example, that is a shape which is open on both top and bottom, or both left and right, coins will go in from one hole and fall from the other. The purpose of a Coin Holding Device is to hold your coins (or someone else's, if the purse belongs to another person) and keep them secure while carrying them on your person.\r\nTherefore, it would be counter-productive to have a device with two openings that form a tube.\r\nIf the shape isn't right, cut the piece as you see fit.\r\n\r\nStep Five\r\nIf you are unsure how well you can follow the next step, you may pray to the deity you worship, and ask for good luck.\r\n[pagebreak]\r\nThe Sixth Step\r\nWith the sewing needle and string, sew the edges that meet each other, but leave the top unsewed.\r\n\r\nSeventh Step\r\nWith a knife or a thick needle, punch some holes near the top of the opening.\r\n\r\nEighth Step\r\nPut the strong string through the holes.\r\n\r\nThe Final Step<p>\r\nIf you did everything right, you should now be holding your very own coin holding device.\r\nIf so, I would like to congratulate you on your success, and I hope you conglutinate yourself as well. If not, show this book to someone (preferably someone kind and patient) and ask them to help you create one. In such cases, however, it may be best to store your gold at a secure, hidden location in your home.",
+    "string": "<p align=\"center\">\r\nCómo fabricar un monedero\r\n(O una bolsa de monedas)\r\n\r\nPara nórdicos\r\n\r\npor\r\n\r\nAyeedus Biggario\r\n[pagebreak]\r\nPrólogo\r\n<p align=\"left\">Esta es una breve guía sobre cómo crear tu propio monedero o, como a veces me gusta llamarlos, bolsas de monedas. Prefiero el término \"bolsa de monedas\" en ciertos contextos, ya que es un término independiente del tamaño, mientras que el término \"monedero\" no lo es: es un término específico para un pequeño recipiente de tela destinado a guardar monedas, que por lo general no es más grande que dos puños cerrados de un hombre adulto colocados juntos.\r\n<p align=\"left\">Una bolsa destinada a guardar monedas del tamaño de un repollo maduro puede llamarse bolsa de monedas, y ninguna persona sensata objetaría ese uso del término.\r\n<p align=\"left\">Sin embargo, si llamas \"monedero\" al mismo recipiente de tela para monedas (del tamaño de un repollo), sin duda provocarás más de una mirada de sorpresa.\r\n<p align=\"left\">Por esta razón, considero que el término \"bolsa de monedas\" es más aplicable de forma universal, aunque me gustaría recordar a mis estimados lectores que esto no indica en absoluto que tenga algún prejuicio contra el otro término en sí.\r\n<p align=\"left\">Simplemente es un reconocimiento de la aplicabilidad universal del término bolsa de monedas, ni más ni menos. Cuando sea apropiado, como al referirse a un recipiente de tela para monedas de un tamaño inferior al de un repollo (pero que nunca exceda el volumen combinado de dos limones), uno puede llamarlo simplemente \"monedero\" para comunicar su intención de una manera más concisa y eficiente.\r\n<p align=\"left\">Por estas razones, así como por muchas otras consideraciones que, lamentablemente, no puedo exponer para decepción tanto mía como, imagino, de mis estimados lectores, debido a las limitaciones de espacio, probablemente habré usado ambos términos indistintamente en las páginas que siguen.\r\n<p align=\"left\">Aunque considero muy desafortunado no poder analizar con mayor profundidad las ventajas y desventajas de cada uno de estos términos en este libro, para dejar tan clara mi postura sobre este tema como la guía de los Nueve, tengo la intención de escribir algún día un libro dedicado exclusivamente a este interesante asunto y contribuir al debate más amplio sobre la semántica contemporánea.\r\n\r\nEspero sinceramente que los lectores encuentren útil este libro en su empeño por crear sus propios recipientes de tela para guardar monedas, y deseo expresar mi más profundo agradecimiento a mis amigos, familiares y colegas, quienes me brindaron la ayuda, orientación y ánimo necesarios para terminar esta obra.\r\n\r\n23 de Segundo Semilla, 3E 38\r\n              \r\nAyeedus Biggario\r\nEscriba de la Biblioteca Imperial\r\n[pagebreak]\r\n<p align='center'>Cómo fabricar un recipiente para guardar monedas\r\n\r\n<p align=\"left\">Primer paso\r\nConsigue un trozo de cuero. Asegúrate de que sea del tamaño adecuado.\r\nEn un pueblo o una ciudad, normalmente puedes encontrar cuero de buena calidad en una tienda de artículos generales, una herrería o una tienda de suministros de caza. Para un monedero de tamaño mediano, bastarán dos piezas del tamaño más común de cuero (aproximadamente del tamaño de las palmas de tus dos manos abiertas colocadas juntas).\r\nQuienes tengan la habilidad de fabricar su propio cuero a partir de pieles de animales pueden hacerlo en un curtidor.\r\n\r\nSegundo paso\r\nConsigue un cordel largo, un cordel resistente y una aguja de coser.\r\nEl cordel largo y la aguja de coser se usarán para coser el cuero y darle forma de bolsa, mientras que el cordel resistente se utilizará para cerrar la abertura (\"boca\") del recipiente.\r\n\r\nTercer paso\r\nAprende a coser. Pídele ayuda a alguien que sepa hacerlo.\r\n[pagebreak]\r\nEl paso anterior al quinto\r\nCon la mano, dobla el cuero y dale forma de bolsa.\r\nEs decir, una forma abierta por arriba y cerrada por abajo. Esto permitirá introducir monedas por la abertura superior y evitará que se caigan por la parte inferior.\r\nSi, por ejemplo, le das forma de tubo, es decir, una forma abierta tanto por arriba como por abajo, o por ambos lados, las monedas entrarán por un extremo y saldrán por el otro. El propósito de un recipiente para guardar monedas es conservar tus monedas (o las de otra persona, si el monedero le pertenece) y mantenerlas seguras mientras las llevas contigo.\r\nPor lo tanto, sería contraproducente tener un recipiente con dos aberturas que formen un tubo.\r\nSi la forma no es la correcta, corta la pieza como mejor te parezca.\r\n\r\nQuinto paso\r\nSi no estás seguro de poder seguir correctamente el siguiente paso, puedes rezarle a la deidad que veneres y pedirle buena suerte.\r\n[pagebreak]\r\nSexto paso\r\nCon la aguja de coser y el cordel, cose los bordes que se unen entre sí, pero deja la parte superior sin coser.\r\n\r\nSéptimo paso\r\nCon un cuchillo o una aguja gruesa, haz algunos agujeros cerca de la parte superior de la abertura.\r\n\r\nOctavo paso\r\nPasa el cordel resistente por los agujeros.\r\n\r\nPaso final<p>\r\nSi hiciste todo correctamente, ahora deberías tener en tus manos tu propio recipiente para guardar monedas.\r\nSi es así, me gustaría felicitarte por tu éxito y espero que también te felicites a ti mismo. Si no es así, muéstrale este libro a alguien (preferiblemente una persona amable y paciente) y pídele que te ayude a fabricar uno. Sin embargo, en esos casos, quizá sea mejor guardar tu oro en un lugar seguro y oculto dentro de tu hogar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_MiscCoinBag_Small",
+    "form_id": "01000814|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Small)",
+    "string": "Bolsa de monedas (Pequeña)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_MiscCoinBag_Medium",
+    "form_id": "01000815|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Medium)",
+    "string": "Bolsa de monedas (Mediana)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_MiscCoinBag_Large",
+    "form_id": "01000816|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Large)",
+    "string": "Bolsa de monedas (Grande)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_MiscCoinBag_Huge",
+    "form_id": "01000839|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Sack Huge)",
+    "string": "Bolsa de monedas (Saco enorme)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_BagOfCoins_250",
+    "form_id": "0100084D|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "250 Septims (Coin Bag)",
+    "string": "250 septims (Bolsa de monedas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_BagOfCoins_500",
+    "form_id": "0100084E|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "500 Septims (Coin Bag)",
+    "string": "500 septims (Bolsa de monedas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_BagOfCoins_1000",
+    "form_id": "0100084F|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "1000 Septims (Coin Bag)",
+    "string": "1000 septims (Bolsa de monedas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_BagOfCoins_5000",
+    "form_id": "01000850|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "5000 Septims (Coin Bag)",
+    "string": "5000 septims (Bolsa de monedas)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_MiscCoinBag_Small",
+    "form_id": "010008BD|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Small B)",
+    "string": "Bolsa de monedas (Pequeña B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_MiscCoinBag_Medium",
+    "form_id": "010008BE|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Medium B)",
+    "string": "Bolsa de monedas (Mediana B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_MiscCoinBag_Large",
+    "form_id": "010008BF|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Large B)",
+    "string": "Bolsa de monedas (Grande B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_MiscCoinBag_Huge",
+    "form_id": "010008C0|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Sack Huge B)",
+    "string": "Bolsa de monedas (Saco enorme B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_BagOfCoins_250",
+    "form_id": "010008C1|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "250 Septims (Coin Bag B)",
+    "string": "250 septims (Bolsa de monedas B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_BagOfCoins_500",
+    "form_id": "010008C2|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "500 Septims (Coin Bag B)",
+    "string": "500 septims (Bolsa de monedas B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_BagOfCoins_1000",
+    "form_id": "010008C3|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "1000 Septims (Coin Bag B)",
+    "string": "1000 septims (Bolsa de monedas B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_02_BagOfCoins_5000",
+    "form_id": "010008C4|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "5000 Septims (Coin Bag B)",
+    "string": "5000 septims (Bolsa de monedas B)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_MiscCoinBag_Small",
+    "form_id": "01000912|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Small C)",
+    "string": "Bolsa de monedas (Pequeña C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_MiscCoinBag_Medium",
+    "form_id": "01000913|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Medium C)",
+    "string": "Bolsa de monedas (Mediana C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_MiscCoinBag_Large",
+    "form_id": "01000914|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Large C)",
+    "string": "Bolsa de monedas (Grande C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_MiscCoinBag_Huge",
+    "form_id": "01000915|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Coin Bag (Sack Huge C)",
+    "string": "Bolsa de monedas (Saco enorme C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_BagOfCoins_250",
+    "form_id": "01000916|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "250 Septims (Coin Bag C)",
+    "string": "250 septims (Bolsa de monedas C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_BagOfCoins_500",
+    "form_id": "01000917|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "500 Septims (Coin Bag C)",
+    "string": "500 septims (Bolsa de monedas C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_BagOfCoins_1000",
+    "form_id": "01000918|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "1000 Septims (Coin Bag C)",
+    "string": "1000 septims (Bolsa de monedas C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_03_BagOfCoins_5000",
+    "form_id": "01000919|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "5000 Septims (Coin Bag C)",
+    "string": "5000 septims (Bolsa de monedas C)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ACB_Misc_SeptimGoldCoin",
+    "form_id": "0100092F|Ayee_WearableCoinBags.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Septim (Reserve)",
+    "string": "Septim (Reserva)",
+    "status": "TranslationComplete"
+  }
+]

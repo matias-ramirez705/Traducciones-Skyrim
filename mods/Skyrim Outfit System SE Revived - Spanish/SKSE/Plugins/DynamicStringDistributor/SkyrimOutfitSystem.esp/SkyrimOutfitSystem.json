@@ -1,0 +1,74 @@
+[
+  {
+    "editor_id": "SkyrimOutfitSystemQuickslotME",
+    "form_id": "02001830|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Change Outfit",
+    "string": "Cambia atuendo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemCombatDetection",
+    "form_id": "02002DB8|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Detect Combat State",
+    "string": "Detectar estado de combate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemCombatDetectionSpell",
+    "form_id": "02002DB9|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Combat Dection Spell",
+    "string": "Hechizo de deteccion de combate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemQuickslotSpell",
+    "form_id": "0200182F|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Change Outfit",
+    "string": "Cambia atuendo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemQuickslotSpell",
+    "form_id": "0200182F|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Cast to change your current Outfit to any of the three you have quickslotted. You can change your quickslots or remove this spell via the Skyrim Outfit System MCM.",
+    "string": "Lanza para cambiar tu atuendo actual a cualquiera de los tres que tengas en acceso rapido. Puedes cambiar tus accesos rapidos o eliminar este hechizo desde el MCM de Skyrim Outfit System.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemQuickslotMenuNameCell",
+    "form_id": "0200182A|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "hack for dynamic Message text",
+    "string": "hack para texto de mensaje dinámico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemQuickslotManager",
+    "form_id": "0200182E|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Skyrim Outfit System Quickslot Manager",
+    "string": "Administrador de ranuras rápidas del sistema de vestimenta Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkyrimOutfitSystemMCM",
+    "form_id": "02000D62|SkyrimOutfitSystem.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Skyrim Outfit System MCM",
+    "string": "Sistema de vestimenta Skyrim MCM",
+    "status": "TranslationComplete"
+  }
+]

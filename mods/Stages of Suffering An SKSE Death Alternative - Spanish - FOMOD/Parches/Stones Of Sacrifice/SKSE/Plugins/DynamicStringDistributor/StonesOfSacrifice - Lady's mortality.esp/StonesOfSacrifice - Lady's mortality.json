@@ -1,0 +1,101 @@
+[
+  {
+    "editor_id": "APO_doomLadyEffect02",
+    "form_id": "000E5F52|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lady's Favor",
+    "string": "Favor de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_doomLadyEffect01",
+    "form_id": "000E5F53|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lady's Favor",
+    "string": "Favor de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_doomLadyEffect01",
+    "form_id": "000E5F53|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Health, Magicka, and Stamina Regeneration is increased by <25>%. When you die, you instead expend <Global=StyyGoldTaxGlobal> gold to avoid any injury. However, if you can not pay this tax, you become affected by all accumulated injuries.",
+    "string": "Tu regeneración de Salud, Magia y Resistencia se incrementa en <25>%. Cuando mueras, en su lugar gastarás <Global=StyyGoldTaxGlobal> de oro para evitar cualquier lesión. Sin embargo, si no puedes pagar este impuesto, te verás afectado por todas las lesiones acumuladas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_doomLadyHealEffect01",
+    "form_id": "03000800|StonesOfSacrifice - Lady's mortality.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lady's Favor",
+    "string": "Favor de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_doomLadyStaminaEffect01",
+    "form_id": "03000801|StonesOfSacrifice - Lady's mortality.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lady's Favor",
+    "string": "Favor de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_doomLadyMagickaEffect01",
+    "form_id": "03000802|StonesOfSacrifice - Lady's mortality.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lady's Favor",
+    "string": "Favor de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "APO_doomLadyAbility",
+    "form_id": "000E5F54|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Lady Stone",
+    "string": "La piedra de la dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_dummyPerkLadyStone",
+    "form_id": "01000812|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Lady's Favor",
+    "string": "Favor de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLadyMSG",
+    "form_id": "00016837|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Lady are able to call upon the Lady to cheat death, in exchange for gold.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Aquellos bajo el signo de La Dama pueden invocar a la Dama para burlar la muerte, a cambio de oro.\r\n\r\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLadyMSG",
+    "form_id": "00016837|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLadyMSG",
+    "form_id": "00016837|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  }
+]

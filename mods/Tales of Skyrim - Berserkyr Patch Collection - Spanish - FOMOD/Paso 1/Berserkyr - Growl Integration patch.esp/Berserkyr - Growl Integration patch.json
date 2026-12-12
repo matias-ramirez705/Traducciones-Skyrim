@@ -1,0 +1,641 @@
+[
+  {
+    "editor_id": "DLC2WerebearBeastRace",
+    "form_id": "0201E17B|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Lycan_Effect_BeastForm",
+    "form_id": "00092C45|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Lycan_Effect_BeastForm",
+    "form_id": "00092C45|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Take on the form of the beast for <Global=HRI_Lycan_Global_BeastForm_Duration> seconds.",
+    "string": "Adopta la forma de la bestia durante <Global=HRI_Lycan_Global_BeastForm_Duration> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeEffect",
+    "form_id": "0300080B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeEffect",
+    "form_id": "0300080B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Take on the form of the bear for <Global=HRI_Lycan_Global_BeastForm_Duration> seconds.",
+    "string": "Adopta la forma del oso durante <Global=HRI_Lycan_Global_BeastForm_Duration> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeFXEffect",
+    "form_id": "0300080C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearVictimEffect",
+    "form_id": "03000895|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Feeding",
+    "string": "Alimentarse",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearVictimEffect",
+    "form_id": "03000895|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Gain experience and restore Health while feeding.",
+    "string": "Gana experiencia y recupera salud mientras te alimentas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Werewolf_Effect_WerebearAb_FortifyUnarmedAndScaling_Ab_BOS",
+    "form_id": "05000800|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify and Scaling",
+    "string": "Fortalecimiento y ampliación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Mortal_Effect_Beastblood_CallOfTheBlood_Ab",
+    "form_id": "05000803|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Call of the Blood",
+    "string": "La llamada de la sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Mortal_Effect_Beastblood_CallOfTheBlood_Ab",
+    "form_id": "05000803|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "At night, <Global=HRI_Mortal_Global_CallOfTheBlood_ChanceCurrent>% (based on the phases of the moon) chance that your curse manifests, forcing you to take the form of the beast.",
+    "string": "Por la noche, <Global=HRI_Mortal_Global_CallOfTheBlood_ChanceCurrent>% (basado en las fases de la luna) de probabilidad de que tu maldición se manifieste, obligándote a adoptar la forma de la bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Mortal_Effect_Beastblood_UtilityEffect_Ab",
+    "form_id": "05000804|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Unwerepeople and Add/Remove Abs",
+    "string": "Destransformar y Agregar/Eliminar abs",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Howl_Effect_RevertForm",
+    "form_id": "05000809|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Revert Form",
+    "string": "Recuperar forma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Howl_Effect_RevertForm",
+    "form_id": "05000809|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Revert to mortal form.",
+    "string": "Regresa a tu forma mortal.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Werewolf_Spell_WerebearSkin_Ab",
+    "form_id": "0203D471|Dragonborn.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Skin",
+    "string": "Piel de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Racial_Spell_Imperial_Ab",
+    "form_id": "040D0279|Growl - Werebeasts of Skyrim.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Pack Leader",
+    "string": "Jefe de Manada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Racial_Spell_HighElf_Ab",
+    "form_id": "040D0280|Growl - Werebeasts of Skyrim.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Golden Mane",
+    "string": "Melena de oro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChange",
+    "form_id": "03000809|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearFeed",
+    "form_id": "0300082F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Feed",
+    "string": "Alimentar Hombre Oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl10AndBelowAbility",
+    "form_id": "0300088B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl15AndBelowAbility",
+    "form_id": "0300088C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl20AndBelowAbility",
+    "form_id": "0300088D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl25AndBelowAbility",
+    "form_id": "0300088E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl30AndBelowAbility",
+    "form_id": "0300088F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl35AndBelowAbility",
+    "form_id": "03000890|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl40AndBelowAbility",
+    "form_id": "03000891|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl45AndBelowAbility",
+    "form_id": "03000892|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl50AndOverAbility",
+    "form_id": "03000893|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeedVictimSpell",
+    "form_id": "03000896|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Feed Victim",
+    "string": "Víctima comida por Hombre Oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Mortal_Spell_Beastblood_HuntersMoon_Ab",
+    "form_id": "05000802|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Call of the Blood",
+    "string": "La llamada de la sangre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Mortal_Spell_Beastblood_Benefits_Ab",
+    "form_id": "05000805|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Beastblood",
+    "string": "Sangre de bestia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Mortal_Spell_Beastblood_Benefits_Ab",
+    "form_id": "05000805|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "The beastblood grants immunity to disease.",
+    "string": "La sangre de bestia otorga inmunidad a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar3",
+    "form_id": "05000808|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Roar of Terror",
+    "string": "Rugido del terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Howl_Spell_RevertForm",
+    "form_id": "0500080A|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Revert Form",
+    "string": "Recuperar forma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Lycan_Ingredient_WerewolfBlood",
+    "form_id": "04029051|Growl - Werebeasts of Skyrim.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Werewolf Blood",
+    "string": "Sangre de hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Berserksgangr",
+    "string": "Berserksgangr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've read the berserker's journal and he talks about a cave, far away in the mountains of the Reach. This is where they would conduct their rituals to turn themselves into werebears. I should try to find it.",
+    "string": "He leído el diario del berserker y habla de una cueva, muy lejos, en las montañas del Reach. Allí es donde llevaban a cabo sus rituales para convertirse en hombres osos. Debería intentar encontrarla.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. From what I understand, this lair is inhabited by warriors able to take the form of a bear. The shaman who officiates the rituals should be in there as well.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. Por lo que sé, esta guarida está habitada por guerreros capaces de adoptar la forma de un oso. El chamán que oficia los rituales también debería estar allí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I will come back to the cave in three days.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Volveré a la cueva en tres días.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. I've killed the shaman responsible for transforming the warriors into werebears. Hopefully, these creatures won't be such a problem anymore.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. He matado al chamán responsable de transformar a los guerreros en hombres oso. Con suerte, estas criaturas ya no serán un problema.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. Now that three days have passed, I should go back to Roaring Cavern.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Ahora que han pasado tres días, debo volver a la Caverna Rugiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman accepted to let me do the ritual to become a berserker, but I changed my mind at the last moment. I left the place and let them be.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán aceptó dejarme hacer el ritual para convertirme en un berserker, pero cambié de opinión en el último momento. Abandoné el lugar y los dejé en paz.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 7,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. Now that three days have passed, I should go back to Roaring Cavern.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Ahora que han pasado tres días, debo volver a la Caverna Rugiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 8,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. Now that three days have passed, I should go back to Roaring Cavern.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Ahora que han pasado tres días, debo volver a la Caverna Rugiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 9,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I returned to Roaring Cavern after three days, and passed Tsun's trial. I am now able to take on the form of the bear.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Volví a la Caverna Rugiente después de tres días, y pasé la prueba de Tsun. Ahora puedo adoptar la forma del oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 10,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I returned to Roaring Cavern after three days, and passed Tsun's trial. I am now able to take on the form of the bear.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Volví a la Caverna Rugiente después de tres días, y pasé la prueba de Tsun. Ahora puedo adoptar la forma del oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 11,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I returned to Roaring Cavern after three days, and passed Tsun's trial. I am now able to take on the form of the bear. I am a berserker.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado dejarme hacer el ritual para convertirme en un berserker. Volví a la Caverna Rugiente después de tres días, y pasé la prueba de Tsun. Ahora soy capaz de adoptar la forma del oso. Soy un berserker.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the entrance of Roaring Cavern",
+    "string": "Encuentra la entrada de la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the shaman inside of Roaring Cavern",
+    "string": "Mata al chamán dentro de la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Talk to the shaman inside of Roaring Cavern (optional)",
+    "string": "Habla con el chamán dentro de la Caverna Rugiente (opcional)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Wait for three days before returning to Roaring Cavern",
+    "string": "Espera tres días antes de volver a la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 110,
+    "type": "QUST NNAM",
+    "original": "Accomplish the ritual to become a berserker",
+    "string": "Realiza el ritual para convertirte en un berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 115,
+    "type": "QUST NNAM",
+    "original": "Leave Roaring Cavern",
+    "string": "Sal de la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 150,
+    "type": "QUST NNAM",
+    "original": "Eat the shaman's heart",
+    "string": "Come el corazón del chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 170,
+    "type": "QUST NNAM",
+    "original": "Vanquish the Berserker Spirit",
+    "string": "Derrota al espíritu berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 175,
+    "type": "QUST NNAM",
+    "original": "Talk to the shaman",
+    "string": "Habla con el chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "03000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 180,
+    "type": "QUST NNAM",
+    "original": "Transform into a werebear",
+    "string": "Transfórmate en un hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Racial_Perk_Khajiit",
+    "form_id": "040D0293|Growl - Werebeasts of Skyrim.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Tooth and Claw",
+    "string": "Dientes y garras",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeed",
+    "form_id": "0300082E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Feed",
+    "string": "Alimentar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeed",
+    "form_id": "0300082E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Feed on dead NPCs and creatures to regenerate health.",
+    "string": "Aliméntate de PNJ y criaturas muertas para regenerar salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Werewolf_Perk_WerebearSpecificFeedPerk_BOS",
+    "form_id": "05000801|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Feed",
+    "string": "Alimentar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Werewolf_Perk_WerebearSpecificFeedPerk_BOS",
+    "form_id": "05000801|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Feed on dead NPCs to retain the beast form.",
+    "string": "Aliméntate de los PNJ muertos para mantener la forma de bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Werewolf_Perk_WerebearSpecificFeedPerk_BOS",
+    "form_id": "05000801|Berserkyr - Growl Integration patch.esp",
+    "index": 0,
+    "type": "PERK EPFD",
+    "original": "Feed",
+    "string": "Alimentar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Events_Message_WerebearTotem",
+    "form_id": "0403D479|Growl - Werebeasts of Skyrim.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Choose a werebeast form.",
+    "string": "Elige una forma de bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HRI_Events_Message_WerebearTotem",
+    "form_id": "0403D479|Growl - Werebeasts of Skyrim.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Werewolf",
+    "string": "Hombre lobo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_KillPointsMsg",
+    "form_id": "03000866|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Skill Experience and Werebear Perk Progress Increased",
+    "string": "Aumenta la experiencia en habilidades y el progreso de las pericias hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearPerkEarned",
+    "form_id": "0300086A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Werebear Perk Available",
+    "string": "Ventajas de Hombre Oso disponibles",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Roar2",
+    "form_id": "03000884|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "WOOP FULL",
+    "original": "Roar Of Terror",
+    "string": "Rugido del terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Roar3",
+    "form_id": "05000807|Berserkyr - Growl Integration patch.esp",
+    "index": 1,
+    "type": "WOOP FULL",
+    "original": "Roar Of Terror",
+    "string": "Rugido del terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar",
+    "form_id": "03000861|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SHOU FULL",
+    "original": "Roar of Terror",
+    "string": "Rugido del terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar",
+    "form_id": "03000861|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SHOU DESC",
+    "original": "Werebear roars instilling terror into all living creatures nearby.",
+    "string": "Los rugidos de los hombres oso infunden terror a todos los seres vivos cercanos.",
+    "status": "TranslationComplete"
+  }
+]

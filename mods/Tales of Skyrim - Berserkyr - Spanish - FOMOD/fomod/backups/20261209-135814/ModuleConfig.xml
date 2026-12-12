@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Tales of Skyrim - Berserkyr - Spanish</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Instalacion">
+			<optionalFileGroups>
+				<group name="Main" type="SelectAny">
+					<plugins order="Explicit">
+					</plugins>
+				</group>
+				<group name="Libro" type="SelectAny">
+					<plugins order="Explicit">
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

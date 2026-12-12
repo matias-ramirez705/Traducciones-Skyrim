@@ -1,0 +1,344 @@
+[
+  {
+    "editor_id": "FTYSTRMGEFActorCheck",
+    "form_id": "01000804|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Actor Check Effect",
+    "string": "Efecto de Verificación de Actor SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFActorCheck",
+    "form_id": "01000804|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Checks NPCs' weight slider value and applies keywords for SoStr perk effects to check against.",
+    "string": "Verifica el valor del deslizador de peso de los PNJs y aplica palabras clave para que los efectos de la habilidad SoStr puedan ser evaluados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFPlayerDisplayEffectLow",
+    "form_id": "01000810|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Increased Attack Damage",
+    "string": "Daño de Ataque Incrementado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFPlayerDisplayEffectLow",
+    "form_id": "01000810|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You are in better condition than the average person. \r\nAttack damage is increased by <5>% with two-handed weapons and bows, <10>% with one-handed weapons, and <10> points with your fists.",
+    "string": "Estás en mejor condición que la persona promedio.\r\nEl daño de ataque aumenta un <5>% con armas a dos manos y arcos, <10>% con armas a una mano, y <10> puntos con tus puños.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFPlayerDisplayEffectMed",
+    "form_id": "01000811|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Increased Attack Damage",
+    "string": "Daño de Ataque Incrementado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFPlayerDisplayEffectMed",
+    "form_id": "01000811|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your strikes have quite some power behind them.\r\n Attack damage is increased by <10>% with two-handed weapons and bows, <20>% with one-handed weapons, and <15> points with your fists.",
+    "string": "Tus golpes tienen bastante poder detrás.  \r\nEl daño de ataque aumenta un <10>% con armas a dos manos y arcos, <20>% con armas a una mano, y <15> puntos con tus puños.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFPlayerDisplayEffectHigh",
+    "form_id": "01000812|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Increased Attack Damage",
+    "string": "Daño de Ataque Incrementado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFPlayerDisplayEffectHigh",
+    "form_id": "01000812|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your enemies fear the might of your sword-arm. \r\nAttack damage is increased by <15>% with two-handed weapons and bows, <30>% with one-handed weapons, and <20> points with your fists.",
+    "string": "Tus enemigos temen la fuerza de tu brazo armado.  \r\nEl daño de ataque aumenta un <15>% con armas a dos manos y arcos, <30>% con armas a una mano, y <20> puntos con tus puños.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFNPCDisplayEffectLow",
+    "form_id": "01000818|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr NPC Attack Bonus Display Low",
+    "string": "Visualización de Bono de Ataque PNJ Bajo SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFNPCDisplayEffectLow",
+    "form_id": "01000818|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dummy effect to display NPC <10>% attack damage bonus.",
+    "string": "Efecto ficticio para mostrar un bono de <10>% de daño de ataque para PNJs.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFNPCDisplayEffectMed",
+    "form_id": "01000819|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr NPC Attack Bonus Display Medium",
+    "string": "Visualización de Bono de Ataque PNJ Medio SoStr ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFNPCDisplayEffectMed",
+    "form_id": "01000819|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dummy effect to display NPC <20>% attack damage bonus.",
+    "string": "Efecto ficticio para mostrar un bono de <20>% de daño de ataque para PNJs.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFNPCDisplayEffectHigh",
+    "form_id": "0100081A|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr NPC Attack Bonus Display High",
+    "string": "Visualización de Bono de Ataque PNJ Alto SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFNPCDisplayEffectHigh",
+    "form_id": "0100081A|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dummy effect to display NPC <30>% attack damage bonus.",
+    "string": "Efecto ficticio para mostrar un bono de <30>% de daño de ataque para PNJs.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFActorRefresh",
+    "form_id": "0100081D|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Actor Refresh Effect Self",
+    "string": "Efecto de Actualización del Actor SoStr (Jugador)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFActorRefresh",
+    "form_id": "0100081D|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Reapplies keyword check and main functional spells to this actor.",
+    "string": "Vuelve a aplicar la verificación de palabras clave y los hechizos funcionales principales a este actor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonus1H",
+    "form_id": "0100081F|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Fortify One-Handed",
+    "string": "Fortificar Daño con Armas a Una Mano SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonus1H",
+    "form_id": "0100081F|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "One-handed attacks deal <mag>% more damage.",
+    "string": "Los ataques con armas a una mano infligen <mag>% más de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonus2H",
+    "form_id": "01000820|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Fortify Two-Handed",
+    "string": "Fortificar Daño con Armas a Dos Manos SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonus2H",
+    "form_id": "01000820|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Two-handed attacks deal <mag>% more damage.",
+    "string": "Los ataques con armas a dos manos infligen <mag>% más de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonusUnarmed",
+    "form_id": "01000821|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Fortify Unarmed Damage",
+    "string": "Fortificar Daño Sin Armas SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonusUnarmed",
+    "form_id": "01000821|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Unarmed strikes deal <mag> additional damage.",
+    "string": "Los ataques sin armas infligen <mag> de daño adicional.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonusArchery",
+    "form_id": "01000823|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Fortify Archery",
+    "string": "Fortificar Daño con Arco SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFDamageBonusArchery",
+    "form_id": "01000823|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Attacks with bows deal <mag>% more damage.",
+    "string": "Los ataques con arco infligen <mag>% más de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFVisualRed",
+    "form_id": "01000825|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Dummy Red Effect",
+    "string": "Efecto Ficticio Rojo SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFVisualRed",
+    "form_id": "01000825|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dummy spell for red effect shader.",
+    "string": "Hechizo ficticio para el sombreado con efecto rojo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFVisualGreen",
+    "form_id": "01000826|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "SoStr Dummy Green Effect",
+    "string": "Efecto Ficticio Verde SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRMGEFVisualGreen",
+    "form_id": "01000826|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Dummy spell for green effect shader.",
+    "string": "Hechizo ficticio para el sombreado con efecto verde.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTREnchMassActorRefresh",
+    "form_id": "0100082E|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "SoStr Mass Actor Refresh Explosion Effect",
+    "string": "Efecto de Explosión para Actualización Masiva de Actores SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELActorCheck",
+    "form_id": "01000809|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "SoStr Actor Check Spell",
+    "string": "Hechizo de Verificación de Actor SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELPlayer",
+    "form_id": "01000813|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Warrior's Strength",
+    "string": "Fuerza del Guerrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELNPC",
+    "form_id": "0100081B|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Warrior's Strength (NPC)",
+    "string": "Fuerza del Guerrero (PNJ)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELActorRefresh",
+    "form_id": "0100081E|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "SoStr Actor Refresh Spell",
+    "string": "Hechizo de Actualización de Actor SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELVisualRed",
+    "form_id": "01000824|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "SoStr Dummy Red",
+    "string": "Ficticio Rojo SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELVisualGreen",
+    "form_id": "01000827|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "SoStr Dummy Green",
+    "string": "Ficticio Verde SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRSPELAreaRefresh",
+    "form_id": "0100082A|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "SoStr Actor Mass Refresh Spell",
+    "string": "Hechizo de Actualización Masiva de Actores SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRQUSTPlayerAlias",
+    "form_id": "01000817|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "SoStr Player Alias Quest",
+    "string": "Misión Alias del Jugador SoStr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FTYSTRQUSTMCM",
+    "form_id": "0100081C|SignificanceOfStrength.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "SoStr MCM Quest",
+    "string": "Misión MCM SoStr",
+    "status": "TranslationComplete"
+  }
+]

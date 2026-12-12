@@ -1,0 +1,105 @@
+# El nombre de la habilidad aparecera al mostrar el mensaje de subida de nivel de la habilidad y tambien en el menu de ventajas personalizadas
+Name = "Llave Esqueleto"
+
+# La descripcion de la habilidad aparecera en el menu de ventajas personalizadas bajo el nombre y el nivel, usa "" para borrarla si no quieres mostrar nada
+Description = "Poderes de la Llave Esqueleto"
+
+# Nif de fondo personalizado, INTVampirePerkSkydome.nif esta mostrando el fondo de hombre lobo, si usas un nif
+# personalizado que hiciste debe tener algunos nodos e imagenes, se recomienda editar este nif en lugar de crear uno
+# nuevo desde cero. Si usas "Interface/INTPerkSkydome.nif" como base entonces debes poner SkydomeNormalNif en true
+Skydome = "DLC01/Interface/INTVampirePerkSkydome.nif"
+SkydomeNormalNif = false
+
+# Esto debe apuntar a una variable global que contiene el nivel actual de la habilidad. Debe configurarse!
+LevelFile = "Skeleton Key CSF.esp"
+LevelId = 0xD63
+
+# Esto debe apuntar a una variable global que contiene la proporcion de subida de nivel de la habilidad (que tan cerca
+# esta la habilidad de subir). El valor siempre debe estar entre 0 y 1. Configura la variable global como tipo float. Debe configurarse!
+RatioFile = "Skeleton Key CSF.esp"
+RatioId = 0xD65
+
+# Esto debe apuntar a una variable global configurada en 0. Si la cambias a cualquier otro numero el juego mostrara
+# "SkillName ha aumentado a X", donde X es el valor que pongas. El juego luego devolvera el valor a 0 inmediatamente.
+# Esto debe configurarse!
+ShowLevelupFile = "Skeleton Key CSF.esp"
+ShowLevelupId = 0xD64
+
+# Esto debe apuntar a una variable global configurada en 0. Si la cambias a 1 se abrira el menu de ventajas personalizado
+# para esta habilidad (mientras los controles no esten bloqueados y el juego no este en pausa). Luego el juego devolvera
+# el valor a 0. Asi se controla cuando abrir el menu de ventajas. Esto debe configurarse!
+ShowMenuFile = "Skeleton Key CSF.esp"
+ShowMenuId = 0xD62
+
+# Opcional! Esto puede apuntar a una variable global que contiene la cantidad actual de puntos de ventaja solo para esta
+# habilidad. Si no se configura, se usaran los puntos de ventaja normales del jugador.
+PerkPointsFile = ""
+PerkPointsId = 0
+
+# Opcional! Esto puede apuntar a una variable global que contiene cuantas veces esta habilidad ha sido convertida en
+# legendaria. Si no se configura, la habilidad no podra hacerse legendaria.
+LegendaryFile = "Skeleton Key CSF.esp"
+LegendaryId = 0x806
+
+# Opcional! Esto puede apuntar a una variable global que contiene el color actual del nombre de la habilidad en el menu
+# de ventajas. Por ejemplo 0xFF0000 hara el nombre rojo. Si no se usa, el color sera blanco.
+ColorFile = ""
+ColorId = 0
+
+# Opcional! Esto permite recargar los archivos de configuracion sin cerrar el juego. Util para desarrollo. Crea una
+# variable global y ponla en 0, luego asignala aqui. En el juego, con el menu de ventajas cerrado, abre la consola,
+# escribe "set myglobalname to 1", cierra la consola y los archivos de configuracion seran recargados. No recomendado
+# para juego normal! Causa fugas de memoria o peor. El menu de ventajas debe estar cerrado al recargar.
+DebugReloadFile = "Skeleton Key CSF.esp"
+DebugReloadId = 0x805
+
+# Node0 es el nodo raiz. No debe tener coordenadas ni una ventaja asignada. Debe existir incluso si no quieres ventajas.
+# Usa Node0.Links para apuntar a la(s) primera(s) ventajas. Si no quieres ventajas, borra la linea o ponla en "".
+Node0.Enable = true
+Node0.Links = "1"
+
+# Las ventajas comienzan aqui. Para requerir un nivel especifico de habilidad usa GetGlobalValue con la variable
+# configurada en "Level". Usa GridX y GridY para posicionar el nodo (no se permiten negativos). X y Y permiten un
+# ajuste fino, pueden tener fracciones y ser negativos. GridX va de derecha a izquierda y GridY de abajo hacia arriba.
+
+Node1.Enable = true
+Node1.PerkFile = "Skeleton Key CSF.esp"
+Node1.PerkId = 0x800
+Node1.X = 0
+Node1.Y = 0
+Node1.GridX = 3
+Node1.GridY = 0
+Node1.Links = "2"
+
+Node2.Enable = true
+Node2.PerkFile = "Skeleton Key CSF.esp"
+Node2.PerkId = 0x80C
+Node2.X = 0
+Node2.Y = 0
+Node2.GridX = 3
+Node2.GridY = 1
+Node2.Links = "3 4 5"
+
+Node3.Enable = true
+Node3.PerkFile = "Skeleton Key CSF.esp"
+Node3.PerkId = 0x80D
+Node3.X = 0
+Node3.Y = 0
+Node3.GridX = 3
+Node3.GridY = 2
+
+Node4.Enable = true
+Node4.PerkFile = "Skeleton Key CSF.esp"
+Node4.PerkId = 0x80E
+Node4.X = 0
+Node4.Y = 0
+Node4.GridX = 2
+Node4.GridY = 3
+
+Node5.Enable = true
+Node5.PerkFile = "Skeleton Key CSF.esp"
+Node5.PerkId = 0x810
+Node5.X = 0
+Node5.Y = 0
+Node5.GridX = 4
+Node5.GridY = 2

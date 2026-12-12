@@ -1,0 +1,14 @@
+{
+  "description": "Se aplica mientras estás en un pueblo.",
+  "clauses": [
+    {
+      "function": "LocationHasKeyword",
+      "customConditionId": "",
+      "arg1": "LocTypeTown",
+      "arg2": "",
+      "comparator": "==",
+      "value": "1",
+      "join": "AND"
+    }
+  ]
+}

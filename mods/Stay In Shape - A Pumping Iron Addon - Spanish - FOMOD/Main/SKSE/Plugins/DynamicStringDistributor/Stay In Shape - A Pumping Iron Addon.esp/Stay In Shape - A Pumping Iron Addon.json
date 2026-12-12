@@ -1,0 +1,146 @@
+[
+  {
+    "editor_id": "_Training_Effect",
+    "form_id": "02000D62|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Stay In Shape",
+    "string": "Mantenerse en forma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_Training_Effect",
+    "form_id": "02000D62|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Push-up time!",
+    "string": "¡Tiempo de flexión!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_Training_Spell",
+    "form_id": "02000D63|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Stay In Shape",
+    "string": "Mantenerse en forma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_Training_Spell",
+    "form_id": "02000D63|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Exercise, warm up and build muscle.",
+    "string": "Hacer ejercicio, calentar y desarrollar los músculos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_Training_GiveSpell_MaleBruteTopic",
+    "form_id": "02000801|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You look strong. What's your secret?",
+    "string": "Te ves fuerte. ¿Cuál es tu secreto?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02000802|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Thanks. Heh. What can I say... I had to train.",
+    "string": "Gracias. Heh. ¿Qué puedo decir? Tuve que entrenar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_Training_GiveSpell_HowDoILook",
+    "form_id": "02000803|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "How do I look?",
+    "string": "¿Cómo me veo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02000805|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You'll do alright some day. Today, you need to keep training though.",
+    "string": "Lo harás bien algún día. Sin embargo, hoy debes seguir entrenando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02000806|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Not bad! You need to keep training though.",
+    "string": "¡Nada mal! Sin embargo, necesitas seguir entrenando.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02000807|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Impressive! My compliments. About time we got some more muscle in this city!",
+    "string": "¡Impresionante! Mis felicitaciones. ¡Ya era hora de que tuviéramos más músculo en esta ciudad!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "_Training_GiveSpell_Muscle",
+    "form_id": "02000804|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Can you teach me to build muscle?",
+    "string": "¿puedes enseñarme a desarrollar músculo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "02000808|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Sure. I'll teach you to exercise. Come on.",
+    "string": "Seguro. Te enseñaré a hacer ejercicio. Vamos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Thanksyougoodbye",
+    "form_id": "0200080A|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Thanks for the tips. Best keep this between us, I have a reputation to uphold.",
+    "string": "Gracias por los consejos. Mejor mantengamos esto entre nosotros, tengo una reputación que mantener.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0200080B|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Much appreciated. Don't worry, I won't tell a soul. Just keep at it.",
+    "string": "Muchas gracias. No te preocupes, no se lo diré a nadie. Sigue así.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PumpingIronSleepQuest",
+    "form_id": "010022ED|PumpingIron.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "PumpingIronSleepQuest",
+    "string": "PumpingIronSleepQuest",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StayInShape_Message",
+    "form_id": "02000839|Stay In Shape - A Pumping Iron Addon.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You have learned a new ability: Stay in Shape\r\n\r\nYour body grows stronger and more muscular as your physical skills improve. Rest regularly to see your training reflected in your body.\r\n\r\nWhen progress slows, use Stay in Shape to exercise and maintain your form.",
+    "string": "Has aprendido una nueva habilidad: Mantenerse en Forma  \r\n\r\nTu cuerpo se vuelve más fuerte y musculoso a medida que tus habilidades físicas mejoran. Descansa regularmente para ver tu entrenamiento reflejado en tu cuerpo.  \r\n\r\nCuando el progreso se detenga, usa Mantenerse en Forma para ejercitarte y mantener tu forma.",
+    "status": "TranslationComplete"
+  }
+]

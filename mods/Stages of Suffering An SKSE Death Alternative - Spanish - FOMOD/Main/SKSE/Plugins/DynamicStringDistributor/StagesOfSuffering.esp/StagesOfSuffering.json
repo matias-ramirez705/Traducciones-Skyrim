@@ -1,0 +1,722 @@
+[
+  {
+    "editor_id": "styy_InjuryDummyEffect",
+    "form_id": "02000304|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Injury Dummy",
+    "string": "Muñeco de Lesiones",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyBecomeEtherialEffect",
+    "form_id": "02000800|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Intervention",
+    "string": "Intervención",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyBecomeEtherialEffect",
+    "form_id": "02000800|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You become invulnerable, but unable to attack. ",
+    "string": "Te vuelves invulnerable, pero incapaz de atacar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyDeathHealEffect",
+    "form_id": "02000802|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Restore Health",
+    "string": "Restaurar salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyDeathHealEffect",
+    "form_id": "02000802|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Heals the caster for <mag> points.",
+    "string": "Cura al lanzador <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_InjuryDescription_Effect",
+    "form_id": "02000804|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shade of Mortality",
+    "string": "Sombra de Mortalidad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_InjuryDescription_Effect",
+    "form_id": "02000804|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You are injured, your Health, Stamina regeneration and Magicka regeneration is reduced by <mag>% and your skills increase <50>% slower",
+    "string": "Estás herido, tu regeneración de Salud, Aguante y Magia se reduce en un <mag>% y tus habilidades suben un <50>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_StaminaRegenEffect",
+    "form_id": "02000808|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Stamina Regeneration",
+    "string": "Daño a la regeneración del aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_StaminaRegenEffect",
+    "form_id": "02000808|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Stamina regenerates <mag>% slower.",
+    "string": "El aguante se regenera un <mag>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_MagickaRegenEffect",
+    "form_id": "0200080A|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka Regeneration",
+    "string": "Daño a la regeneración de la magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_MagickaRegenEffect",
+    "form_id": "0200080A|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka regenerates <mag>% slower.",
+    "string": "La Magia se regenera un <mag>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyBecomeEtherialNPCEffect",
+    "form_id": "0200080B|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shade of Mortality",
+    "string": "Sombra de Mortalidad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyBecomeEtherialNPCEffect",
+    "form_id": "0200080B|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You become invulnerable, but unable to attack. ",
+    "string": "Te vuelves invulnerable, pero incapaz de atacar. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_Shades_CalmEnemy_eff",
+    "form_id": "0200080D|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Calm",
+    "string": "Calma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_Shades_CalmEnemy_eff",
+    "form_id": "0200080D|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Creatures and people up to level <mag> won't fight for <dur> seconds.",
+    "string": "Las criaturas y las personas de hasta nivel <mag> no lucharán durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_StamInjuryEffect",
+    "form_id": "0200080E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Stamina Regeneration",
+    "string": "Daño a la regeneración del aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_StamInjuryEffect",
+    "form_id": "0200080E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Stamina regenerates <mag>% slower.",
+    "string": "El aguante se regenera un <mag>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_InjuryMagickaEffect",
+    "form_id": "0200080F|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka Regeneration",
+    "string": "Daño a la regeneración de la magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_InjuryMagickaEffect",
+    "form_id": "0200080F|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka regenerates <mag>% slower.",
+    "string": "La Magia se regenera un <mag>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_tempInjuryDummyEffect",
+    "form_id": "02000813|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Health",
+    "string": "Daño a la Salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_tempInjuryDummyEffect",
+    "form_id": "02000813|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Health is decreased by <mag> points for <dur> seconds.",
+    "string": "La Salud se reduce en <mag> puntos durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier0Effect",
+    "form_id": "02000818|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bruised Ribs",
+    "string": "Costillas Magulladas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier0Effect",
+    "form_id": "02000818|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "After your near-death experience, your Stamina recovers <25>% slower.",
+    "string": "Después de tu experiencia cercana a la muerte, tu Aguante se recupera un <25>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier0Effect",
+    "form_id": "0200081D|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Minor Concussion",
+    "string": "Conmoción Leve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier0Effect",
+    "form_id": "0200081D|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "After your near-death experience, your Magicka recovers <25>% slower.",
+    "string": "Después de tu experiencia cercana a la muerte, tu Magia se recupera un <25>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier0Effect",
+    "form_id": "0200081F|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Sprained Ankle",
+    "string": "Tobillo Torcido ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier0Effect",
+    "form_id": "0200081F|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "After your near-death experience, your Movement Speed is reduced by <mag>%.",
+    "string": "Después de tu experiencia cercana a la muerte, tu Velocidad de Movimiento se reduce en un <mag>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier0Effect",
+    "form_id": "02000821|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Deep Wounds",
+    "string": "Heridas profundas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier0Effect",
+    "form_id": "02000821|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "After your near-death experience, your Health recovers <25>% slower.",
+    "string": "Después de tu experiencia cercana a la muerte, tu Salud se recupera un <25>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1Effect",
+    "form_id": "02000826|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fractured Ribs",
+    "string": "Costillas Fracturadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1Effect",
+    "form_id": "02000826|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Stamina recovers <50>% slower and your spend <25>% more Stamina while power attacking or drawing a bow.",
+    "string": "Tu herida ha empeorado, tu Aguante se recupera un <50>% más lento y gastas un <25>% más de Aguante al hacer ataques poderosos o tensar un arco.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1Effect",
+    "form_id": "02000827|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Severe Concussion",
+    "string": "Conmoción Severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1Effect",
+    "form_id": "02000827|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Magicka recovers <50>% slower and your spells cost <10>% more Magicka.",
+    "string": "Tu herida ha empeorado, tu Magia se recupera un <50>% más lento y tus hechizos cuestan un <10>% más de Magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1Effect",
+    "form_id": "02000828|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Torn Ligament",
+    "string": "Ligamento Roto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1Effect",
+    "form_id": "02000828|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Movement Speed is reduced by <mag>% and sprinting consumes <50>% more Stamina.",
+    "string": "Tu herida ha empeorado, tu Velocidad de Movimiento se reduce en un <mag>% y esprintar consume un <50>% más de Aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier1Effect",
+    "form_id": "02000829|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Infected Wounds",
+    "string": "Heridas Infectadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier1Effect",
+    "form_id": "02000829|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Health recovers <50>% slower and healing spells and potions are half as effective.",
+    "string": "Tu herida ha empeorado, tu Salud se recupera un <50>% más lento y los hechizos y pociones de curación son la mitad de efectivos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2Effect",
+    "form_id": "0200082E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shattered Sternum",
+    "string": "Esternón Destrozado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2Effect",
+    "form_id": "0200082E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your body has reached its limit, your Stamina recovers <75>% slower and your spend <50>% more Stamina while power attacking and drawing a bow.",
+    "string": "Tu cuerpo ha llegado a su límite, tu Aguante se recupera un <75>% más lento y gastas un <50>% más de Aguante al hacer ataques poderosos o tensar un arco.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier2Effect",
+    "form_id": "0200082F|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Broken Mind",
+    "string": "Mente Rota",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier2Effect",
+    "form_id": "0200082F|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your body has reached its limit, your Magicka recovers <75>% slower and your spells cost <25>% more Magicka.",
+    "string": "Tu cuerpo ha llegado a su límite, tu Magia se recupera un <75>% más lento y tus hechizos cuestan un <25>% más de Magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2Effect",
+    "form_id": "02000830|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Broken Leg",
+    "string": "Pierna Rota",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2Effect",
+    "form_id": "02000830|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your body has reached its limit, your Movement Speed is reduced by <mag>% and sprinting consumes twice as much Stamina.",
+    "string": "Tu cuerpo ha llegado a su límite, tu Velocidad de Movimiento se reduce en un <mag>% y esprintar consume el doble de Aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier2Effect",
+    "form_id": "02000831|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Necrotic Wounds",
+    "string": "Heridas Necróticas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier2Effect",
+    "form_id": "02000831|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your body has reached its limit, your Health recovers <75>% slower and healing spells and potions have no effect on you.",
+    "string": "Tu cuerpo ha llegado a su límite, tu Salud se recupera un <75>% más lento y los hechizos y pociones de curación no tienen efecto sobre ti.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryDummySpell",
+    "form_id": "02000303|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Injury",
+    "string": "Lesión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyEtherealSpell",
+    "form_id": "02000801|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Divine Intervention",
+    "string": "Intervención Divina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyDeathHealSpell",
+    "form_id": "02000803|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Second Wind",
+    "string": "Segundo Aliento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_StyyInjuryTier1Spell",
+    "form_id": "02000805|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Death's Grip",
+    "string": "Agarre de la Muerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "UNUSED_StyyInjuryTier2Spell",
+    "form_id": "02000806|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Death's Grip",
+    "string": "Agarre de la Muerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_InjuryDescription_Spell",
+    "form_id": "02000807|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Death's Grip",
+    "string": "Agarre de la Muerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyEtherealSpellNPC",
+    "form_id": "0200080C|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Shade of Mortality",
+    "string": "Sombra de Mortalidad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "StyyShadesCalmSpell",
+    "form_id": "02000810|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Calm",
+    "string": "Calma",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_tempInjuryDummySpell",
+    "form_id": "02000814|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Injury",
+    "string": "Lesión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier0",
+    "form_id": "02000817|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Minor Injury",
+    "string": "Lesión Leve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier0",
+    "form_id": "0200081C|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Minor Injury",
+    "string": "Lesión Leve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier0",
+    "form_id": "0200081E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Minor Injury",
+    "string": "Lesión Leve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier0",
+    "form_id": "02000820|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Minor Injury",
+    "string": "Lesión Leve",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1",
+    "form_id": "02000822|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Moderate Injury",
+    "string": "Lesión Moderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1",
+    "form_id": "02000823|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Moderate Injury",
+    "string": "Lesión Moderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1",
+    "form_id": "02000824|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Moderate Injury",
+    "string": "Lesión Moderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier1",
+    "form_id": "02000825|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Moderate Injury",
+    "string": "Lesión Moderada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2",
+    "form_id": "0200082A|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Injury",
+    "string": "Lesión Grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier2",
+    "form_id": "0200082B|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Injury",
+    "string": "Lesión Grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2",
+    "form_id": "0200082C|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Injury",
+    "string": "Lesión Grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier2",
+    "form_id": "0200082D|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Severe Injury",
+    "string": "Lesión Grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CheatDeathToken",
+    "form_id": "02000809|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Shade of Mortality",
+    "string": "Sombra de Mortalidad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_InjuryLowerSkillRate",
+    "form_id": "02000811|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Death's Grip",
+    "string": "Agarre de la Muerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_dummyPerkLadyStone",
+    "form_id": "02000812|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Dummy Perk",
+    "string": "Ventaja de Prueba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_LowerAttackRating_InjuryPerk",
+    "form_id": "02000816|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Death's Grip",
+    "string": "Agarre de la Muerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1Perk",
+    "form_id": "02000832|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Fractured Ribs",
+    "string": "Costillas Fracturadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2Perk",
+    "form_id": "02000833|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Shattered Sternum",
+    "string": "Esternón Destrozado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1Perk",
+    "form_id": "02000834|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Severe Concussion",
+    "string": "Conmoción Severa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier2Perk",
+    "form_id": "02000835|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Fractured Mind",
+    "string": "Mente Fracturada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1Perk",
+    "form_id": "02000836|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Torn Ligament",
+    "string": "Ligamento Roto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2Perk",
+    "form_id": "02000837|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Broken Leg",
+    "string": "Pierna Rota",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier1Perk",
+    "form_id": "02000838|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Infected Wounds",
+    "string": "Heridas Infectadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier2Perk",
+    "form_id": "02000839|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Necrotic Wounds",
+    "string": "Heridas Necróticas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_DeathMsg",
+    "form_id": "02000DA1|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Your Health has reached 0, and you have died. A higher power has intervened and pulled you back from the edge; however, in the process, you have been injured.\r\n\r\nAfter each death, you will briefly become Ethereal. Nearby enemies will disengage from combat and fully heal. You may either continue fighting or retreat.\r\n\r\nIf left untreated, your injuries will get worse upon the next death. To recover from an injury, you must rest. \r\n\r\nThis message will not appear again. Good luck!",
+    "string": "Tu salud ha llegado a 0 y has muerto. Un poder superior ha intervenido y te ha rescatado del borde; sin embargo, en el proceso, has resultado herido.\r\n\r\nDespués de cada muerte, te volverás brevemente Etéreo. Los enemigos cercanos se retirarán del combate y se curarán por completo. Puedes seguir luchando o retirarte.\r\n\r\nSi no se tratan, tus heridas empeorarán con la próxima muerte. Para recuperarte de una herida, debes descansar.\r\n\r\nEste mensaje no volverá a aparecer. ¡Buena suerte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Styy_DeathMsg",
+    "form_id": "02000DA1|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MESG FULL",
+    "original": "You Have Died",
+    "string": "Has Muerto",
+    "status": "TranslationComplete"
+  }
+]

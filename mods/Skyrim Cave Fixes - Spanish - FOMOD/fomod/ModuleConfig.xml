@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Skyrim Cave Fixes - Spanish</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Main Plugin">
+			<optionalFileGroups>
+				<group name="Main" type="SelectExactlyOne">
+					<plugins order="Explicit">
+						<plugin name="Skyrim Cave Fixes (Partial Form)">
+							<description>Plugin ESPFE. Los registros de celda están marcados como «Partial Forms» (formas parciales), por lo que la iluminación, la ubicación y otros datos de celda provenientes de mods como Lux o True Light se conservan sin necesidad de un parche. Recomendado para la mayoría de los usuarios.
+(No requiere traduccion)</description>
+							<conditionFlags>
+								<flag name="SCF_Variant">Partial</flag>
+							</conditionFlags>
+							<typeDescriptor>
+								<type name="Recommended"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Skyrim Cave Fixes (Standard)">
+							<description>Plugin ESPFE. Este plugin requiere parches de compatibilidad para conservar los datos de celdas de otros mods. Úsalo si tienes problemas con la versión «Partial Form».</description>
+							<conditionFlags>
+								<flag name="SCF_Variant">Classic</flag>
+							</conditionFlags>
+							<files>
+								<folder source="main\Classic" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Patches">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="SCF_Variant" value="Partial"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Parches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="USSEP">
+							<description>Modifica un registro para utilizar el diseño original de la cueva.</description>
+							<image path="images\ussep.jpg"/>
+							<files>
+								<folder source="patches\USSEP" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="unofficial skyrim special edition patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Contenido Creation Club">
+							<description>Corrige problemas en parte del contenido del Creation Club de la Anniversary Edition. Úsalo solo si dispones de dicho contenido.</description>
+							<image path="images\CC.jpg"/>
+							<files>
+								<folder source="patches\CC" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="ccbgssse008-wraithguard.esl" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Patches">
+			<visible>
+				<dependencies operator="And">
+					<flagDependency flag="SCF_Variant" value="Classic"/>
+				</dependencies>
+			</visible>
+			<optionalFileGroups>
+				<group name="Patches" type="SelectAtMostOne">
+					<plugins order="Explicit">
+						<plugin name="USSEP">
+							<description>Modifica un registro para utilizar el diseño original de la cueva.</description>
+							<image path="images\ussep.jpg"/>
+							<files>
+								<folder source="patches\USSEP" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="unofficial skyrim special edition patch.esp" state="Active"/>
+												<fileDependency file="Lux.esp" state="Missing"/>
+												<fileDependency file="True Light.esp" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lux">
+							<description>Reenvía los registros de ubicación desde Lux a SCF, de modo que ambos funcionen de forma conjunta.</description>
+							<image path="images\lux.jpg"/>
+							<files>
+								<folder source="patches\Lux" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Lux.esp" state="Active"/>
+												<fileDependency file="unofficial skyrim special edition patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="USSEP-Lux">
+							<description>Modifica un registro para utilizar el diseño de cueva original y reenvía los registros Lux.</description>
+							<image path="images\ussep-lux.jpg"/>
+							<files>
+								<folder source="patches\USSEP-Lux" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="unofficial skyrim special edition patch.esp" state="Active"/>
+												<fileDependency file="Lux.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="TrueLight">
+							<description>Reenvía registros de ubicación desde True Light a SCF, de modo que ambos funcionen de manera conjunta.</description>
+							<image path="images\TrueLight.jpg"/>
+							<files>
+								<folder source="patches\TrueLight" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="True Light.esp" state="Active"/>
+												<fileDependency file="unofficial skyrim special edition patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="USSEP-TrueLight">
+							<description>Modifica un registro para utilizar el diseño original de la cueva y reenvía los registros de «Luz Verdadera» (True Light).</description>
+							<image path="images\ussep-truelight.jpg"/>
+							<files>
+								<folder source="patches\USSEP-TrueLight" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="True Light.esp" state="Active"/>
+												<fileDependency file="unofficial skyrim special edition patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Creation Club" type="SelectAtMostOne">
+					<plugins order="Explicit">
+						<plugin name="Contenido Creation Club">
+							<description>Corrige problemas en parte del contenido del Creation Club de la Anniversary Edition. Úsalo solo si dispones de dicho contenido.</description>
+							<image path="images\CC.jpg"/>
+							<files>
+								<folder source="patches\CC" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="ccbgssse008-wraithguard.esl" state="Active"/>
+												<fileDependency file="Lux.esp" state="Missing"/>
+												<fileDependency file="True Light.esp" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Contenido Creation Club con Lux">
+							<description>Corrige problemas en parte del contenido del Creation Club de la Anniversary Edition e incorpora los registros de Lux para las ubicaciones modificadas. Úsalo solo si dispones de dicho contenido.</description>
+							<image path="images\cc-lux.jpg"/>
+							<files>
+								<folder source="patches\CC-lux" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Lux.esp" state="Active"/>
+												<fileDependency file="ccbgssse008-wraithguard.esl" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Contenido Creation Club  con TrueLight">
+							<description>Corrige problemas en parte del contenido del Creation Club de la Anniversary Edition y traslada los registros «True Light» correspondientes a las ubicaciones modificadas. Úsalo solo si dispones de dicho contenido.</description>
+							<image path="images\cc-truelight.jpg"/>
+							<files>
+								<folder source="patches\CC-TrueLight" destination="" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="True Light.esp" state="Active"/>
+												<fileDependency file="ccbgssse008-wraithguard.esl" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

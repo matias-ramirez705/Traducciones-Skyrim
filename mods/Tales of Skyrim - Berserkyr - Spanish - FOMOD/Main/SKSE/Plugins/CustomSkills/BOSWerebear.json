@@ -1,0 +1,88 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/CustomSkills/main/docs/schema/CustomSkill.json",
+  "version": 1,
+  "skydome": {
+    "model": "COTN/Interface/perks/WerebearPerkSkydome.nif",
+    "cameraRightPoint": 2
+  },
+  "showMenu": "Tales of Skyrim - Berserkyr.esp|814",
+  "debugReload": "",
+  "perkPoints": "Tales of Skyrim - Berserkyr.esp|815",
+  "skills": [
+    {
+      "id": "BOSWerebear",
+      "name": "Tales of Skyrim - Berserkyr",
+      "description": "Se desbloquean nuevas ventajas tras eliminar a suficientes enemigos. Cada nueva ventaja requiere un mayor número de eliminaciones.",
+      "level": "",
+      "ratio": "",
+      "legendary": "",
+      "color": null,
+      "showLevelup": "",
+      "experienceFormula": {
+        "useMult": 1.0,
+        "useOffset": 0.0,
+        "improveMult": 1.0,
+        "improveOffset": 0.0,
+        "enableXPPerRank": false
+      },
+      "nodes": [
+        {
+          "id": "01_bestialResist",
+          "perk": "Tales of Skyrim - Berserkyr.esp|816",
+          "x": -1.5,
+          "y": -0.2,
+          "links": [ "02_thickSkin", "04_sweetTooth", "03_frenzyWarrior" ]
+        },
+        {
+          "id": "02_thickSkin",
+          "perk": "Tales of Skyrim - Berserkyr.esp|817",
+          "x": 0.0,
+          "y": 0.0,
+          "links": [ "02a_chillRoar", "02b_iceClaws" ]
+        },
+        {
+          "id": "02a_chillRoar",
+          "perk": "Tales of Skyrim - Berserkyr.esp|818",
+          "x": 0,
+          "y": 2.8,
+          "links": []
+        },
+        {
+          "id": "02b_iceClaws",
+          "perk": "Tales of Skyrim - Berserkyr.esp|819",
+          "x": 1.8,
+          "y": 2,
+          "links": []
+        },
+        {
+          "id": "04_sweetTooth",
+          "perk": "Tales of Skyrim - Berserkyr.esp|85A",
+          "x": -1.6,
+          "y": 1.1,
+          "links": []
+        },
+        {
+          "id": "03_frenzyWarrior",
+          "perk": "Tales of Skyrim - Berserkyr.esp|85B",
+          "x": -3.7,
+          "y": 1,
+          "links": [ "03a_bearKinship", "03b_berserkRage" ]
+        },
+        {
+          "id": "03a_bearKinship",
+          "perk": "Tales of Skyrim - Berserkyr.esp|85C",
+          "x": -3,
+          "y": 3.8,
+          "links": []
+        },
+        {
+          "id": "03b_berserkRage",
+          "perk": "Tales of Skyrim - Berserkyr.esp|85D",
+          "x": -6.0,
+          "y": 4.5,
+          "links": []
+        }
+      ]
+    }
+  ]
+}

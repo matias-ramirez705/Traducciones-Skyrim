@@ -1,0 +1,2270 @@
+[
+  {
+    "editor_id": "i329PlayerLanternToggleOnEffect",
+    "form_id": "01000832|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Toggle On Lantern Use",
+    "string": "i3p Activar uso de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleOnEffect",
+    "form_id": "01000832|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Toggle on dynamic lantern use.",
+    "string": "Activar el uso dinamico de la linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternHandEquipEffect",
+    "form_id": "0100087C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Hand Equip",
+    "string": "i3p Equipar en mano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleOffEffect",
+    "form_id": "0100087E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Toggle Off Lantern Use",
+    "string": "i3p Desactivar uso de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleOffEffect",
+    "form_id": "0100087E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Toggle off dynamic lantern use.",
+    "string": "Desactivar el uso dinamico de la linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternFuelDrainEffect",
+    "form_id": "0100087F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Lantern Fuel Drain",
+    "string": "i3p Drenaje de combustible de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternFuelDrainEffect",
+    "form_id": "0100087F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern uses fuel.",
+    "string": "La linterna usa combustible.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelDrainStartEffect",
+    "form_id": "01000880|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Lantern Drains Fuel",
+    "string": "i3p La linterna consume combustible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelDrainStartEffect",
+    "form_id": "01000880|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern drains fuel.",
+    "string": "La linterna consume combustible.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CastCandlelightEffect",
+    "form_id": "01000883|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Cast Candlelight",
+    "string": "i3 Lanzar Luz de vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleOffConstEffect",
+    "form_id": "01000888|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Toggle Off Lantern Use",
+    "string": "i3p Desactivar uso de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleOffConstEffect",
+    "form_id": "01000888|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Toggle off dynamic lantern use.",
+    "string": "Desactivar el uso dinamico de la linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerReEquipItemConstEffect",
+    "form_id": "0100088A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Re-equip Item",
+    "string": "i3p Reequipar objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NPCRemoveTorchEffect",
+    "form_id": "0100088B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Remove Torches",
+    "string": "i3 Quitar antorchas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerShowFuelLeftEffect",
+    "form_id": "0100088E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Check Current Fuel Level",
+    "string": "i3p Verificar nivel actual de combustible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerShowFuelLeftEffect",
+    "form_id": "0100088E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Check lantern fuel level.",
+    "string": "Comprobar nivel de combustible de la linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerReEquipItemFFEffect",
+    "form_id": "01000890|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Re-equip Item",
+    "string": "i3p Reequipar objeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ResetLanternHandOnEffect",
+    "form_id": "01000891|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Reset LanternHandOn",
+    "string": "i3p Restablecer LinternaManoActivada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ResetLastEquippedRightEffect",
+    "form_id": "01000892|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Reset LastEquippedRight",
+    "string": "i3p Restablecer UltimoEquipadoDerecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDunmerEffect",
+    "form_id": "01000895|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDunmerEffect",
+    "form_id": "01000895|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightCandleEffect",
+    "form_id": "0100089B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightCandleEffect",
+    "form_id": "0100089B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerToggleFuelFFEffect",
+    "form_id": "0100089D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Toggle Lantern Fuel Use",
+    "string": "i3p Alternar uso de combustible de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerToggleFuelFFEffect",
+    "form_id": "0100089D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Toggles lantern fuel use on and off.",
+    "string": "Activa o desactiva el uso de combustible de la linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightMagicEffect",
+    "form_id": "010008A1|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightMagicEffect",
+    "form_id": "010008A1|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDunmerGreenEffect",
+    "form_id": "010008A2|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDunmerGreenEffect",
+    "form_id": "010008A2|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDunmerBlueEffect",
+    "form_id": "010008A3|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDunmerBlueEffect",
+    "form_id": "010008A3|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternToHipEffect",
+    "form_id": "010008A4|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Hand To Hip",
+    "string": "i3 Mano a cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternToHandEffect",
+    "form_id": "010008A5|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Hip To Hand",
+    "string": "i3 Cadera a mano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternHipEquipEffect",
+    "form_id": "010008A6|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Hip Equip",
+    "string": "i3 Equipar en cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternHipUnequipEffect",
+    "form_id": "010008A7|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Hip Unequip",
+    "string": "i3 Desequipar de cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDwemerEffect",
+    "form_id": "010008A9|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightDwemerEffect",
+    "form_id": "010008A9|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipLockHipFFBlank",
+    "form_id": "010008AA|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Unequip Lock Hip Blank",
+    "string": "i3p Bloqueo de desequipar cadera vacio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightRustedEffect",
+    "form_id": "010008AF|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightRustedEffect",
+    "form_id": "010008AF|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternSMPRotateEquipEffect",
+    "form_id": "010008B1|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Equip SMP Rotate XML",
+    "string": "i3 Equipar SMP Rotar XML",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternSMPRotateUnEquipEffect",
+    "form_id": "010008B2|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Unequip SMP Rotate XML",
+    "string": "i3 Desequipar SMP Rotar XML",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerToggleLanternEffect",
+    "form_id": "010008B3|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Toggle Lantern Equipped",
+    "string": "i3p Alterna linterna equipada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipLockXMLFFBlank",
+    "form_id": "010008B4|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Unequip Lock XML Blank",
+    "string": "i3p Bloqueo de desequipar XML vacio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightGhostEffect",
+    "form_id": "010008B6|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightGhostEffect",
+    "form_id": "010008B6|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternSMPEquipEffect",
+    "form_id": "010008B9|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Equip SMP XML",
+    "string": "i3 Equipar SMP XML",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternSMPUnEquipEffect",
+    "form_id": "010008BA|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Unequip SMP XML",
+    "string": "i3 Desequipar SMP XML",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelMsgEmptyFFEffect",
+    "form_id": "010008BB|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Out of fuel",
+    "string": "Sin combustible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelMsgEmptyFFEffect",
+    "form_id": "010008BB|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Fuel is empty.",
+    "string": "El combustible esta vacio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternOffToHipEffect",
+    "form_id": "010008BC|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Off To Hip",
+    "string": "i3 Apagada a cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UpdateDaytimeOffEffect",
+    "form_id": "010008BD|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Not Daytime",
+    "string": "i3p No es de dia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleRemoveEffect",
+    "form_id": "010008BE|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Remove Lantern Toggle",
+    "string": "i3p Quitar alternar linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleRemoveEffect",
+    "form_id": "010008BE|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Remove lantern toggle.",
+    "string": "Quitar interruptor de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToHipEffect",
+    "form_id": "010008CC|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p To Hip",
+    "string": "i3p A cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightSwitchMagicEffect",
+    "form_id": "010008CE|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightSwitchMagicEffect",
+    "form_id": "010008CE|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightSwitchFuelEffect",
+    "form_id": "010008D4|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightSwitchFuelEffect",
+    "form_id": "010008D4|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToHandEffect",
+    "form_id": "010008DD|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p To Hand",
+    "string": "i3p A mano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerInterruptedEffect",
+    "form_id": "010008DE|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Hand Interrupted",
+    "string": "i3p Mano interrumpida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ResetPlayerHandEffect",
+    "form_id": "010008E0|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Reset PlayerHandEffect",
+    "string": "i3p Restablecer efecto de mano del jugador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ResetPlayerInterruptedEffect",
+    "form_id": "010008E2|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Reset PlayerHandInterrupted",
+    "string": "i3p Restablecer interrupcion de mano del jugador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternHipEquipEffect",
+    "form_id": "010008E4|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Hip Equip",
+    "string": "i3p Equipar en cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternHipUnequipEffect",
+    "form_id": "010008E5|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Hip Unequip",
+    "string": "i3p Desequipar de cadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggledEffect",
+    "form_id": "010008E6|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Lantern Is Toggled On",
+    "string": "i3p La linterna esta activada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternToOffEquipEffect",
+    "form_id": "0100091E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Hip To Off Equip",
+    "string": "i3 Cadera a apagada equipar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329BlankLightEffect",
+    "form_id": "0100091F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "No Light",
+    "string": "Sin luz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329BlankLightEffect",
+    "form_id": "0100091F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Unlit lantern.",
+    "string": "Linterna apagada.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UpdateDaytimeOnEffect",
+    "form_id": "01000922|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Is Daytime",
+    "string": "i3p Es de dia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternHipToOffEquipEffect",
+    "form_id": "01000923|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Equipped Hip To Off Equip",
+    "string": "i3 Equipado cadera a apagada equipar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329StartEquippedHandEffect",
+    "form_id": "01000925|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Start Equipped Hand",
+    "string": "i3p Iniciar equipado en mano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternHandUnequipEffect",
+    "form_id": "01000927|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Hand Unequip",
+    "string": "i3p Desequipar mano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternHipOffUnequipEffect",
+    "form_id": "01000929|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Unequip Hip Off",
+    "string": "i3 Desequipar cadera apagada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternToHipOffEffect",
+    "form_id": "0100092A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Hand Hip To Off",
+    "string": "i3 Mano cadera a apagada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternHipOffEquipEffect",
+    "form_id": "01000933|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Equip Hip Off",
+    "string": "i3 Equipar cadera apagada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DispelCandlelightEffect",
+    "form_id": "01000935|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Dispel Candlelight",
+    "string": "i3 Disipar Luz de vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightTorchbugEffect",
+    "form_id": "0100093A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LightTorchbugEffect",
+    "form_id": "0100093A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Lantern light.",
+    "string": "Luz de linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerToggleLanternOnEffect",
+    "form_id": "01000943|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Toggle Lantern Equipped",
+    "string": "i3p Alterna linterna equipada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipBlankFFEffect",
+    "form_id": "01000945|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Blank",
+    "string": "i3p Vacio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToHipOffEffect",
+    "form_id": "01000949|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Hand Hip To Off",
+    "string": "i3p Mano cadera a desactivado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NPCResetIdleEffect",
+    "form_id": "0100094A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Reset Idle",
+    "string": "i3 Reinicia Inactividad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipTorchFFEffect",
+    "form_id": "0100094B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p Torch Unequipped",
+    "string": "i3p Antorcha Desequipada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllTorchUnequippedEffect",
+    "form_id": "0100094D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3 Torch Unequipped",
+    "string": "i3 Antorcha Desequipada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerSneakTrueEffect",
+    "form_id": "01000950|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p PlayerIsSneaking",
+    "string": "i3p PlayerIsSneaking",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerSneakFalseEffect",
+    "form_id": "01000951|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "i3p PlayerNotSneaking",
+    "string": "i3p PlayerNotSneaking",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DwemerLanternEnchantment",
+    "form_id": "01000858|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RustedLanternEnchantment",
+    "form_id": "01000859|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329GhostLanternEnchantment",
+    "form_id": "0100085A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NoLightEnchantment",
+    "form_id": "01000920|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TorchbugLanternEnchantment",
+    "form_id": "0100093B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DunmerLanternEnchantment",
+    "form_id": "01000853|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DunmerLanternBlueEnchantment",
+    "form_id": "01000854|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DunmerLanternGreenEnchantment",
+    "form_id": "01000855|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CandleLanternEnchantment",
+    "form_id": "01000856|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MagicLanternEnchantment",
+    "form_id": "01000857|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Lantern Enchantment",
+    "string": "Encantamiento de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternSpell",
+    "form_id": "01000802|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Lantern Control",
+    "string": "Control de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternToggleSpell",
+    "form_id": "0100080B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Toggle Dynamic Lantern",
+    "string": "Alternar linterna dinamica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelDrainSpell",
+    "form_id": "01000881|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Player Lantern Fuel Drain",
+    "string": "Consumo de combustible de la linterna del jugador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CastCandlelightSpell",
+    "form_id": "01000882|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Cast Candlelight",
+    "string": "Lanzar Luz de vela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipLockHipSpell",
+    "form_id": "01000889|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Unequip Was Called",
+    "string": "Se llamo a la funcion de desequipar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RemoveTorchSpell",
+    "form_id": "0100088C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Remove Torches",
+    "string": "Quitar antorchas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerShowFuelLeftSpell",
+    "form_id": "0100088F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Check Lantern Oil Level",
+    "string": "Comprobar nivel de aceite de la linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerShowFuelLeftSpell",
+    "form_id": "0100088F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Display current fuel level.",
+    "string": "Mostrar nivel actual de combustible.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternManagerSpell",
+    "form_id": "0100089C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Lantern Managerment",
+    "string": "Gestion de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelToggleSpell",
+    "form_id": "0100089E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Toggle Lantern Fuel Use",
+    "string": "Alternar uso de combustible de la linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerFuelToggleSpell",
+    "form_id": "0100089E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Toggles lantern fuel use on and off.",
+    "string": "Activa o desactiva el uso de combustible de la linterna.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329AllLanternSpell",
+    "form_id": "010008A8|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Equip A Lantern",
+    "string": "Equipar una linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipLockXMLSpell",
+    "form_id": "010008AB|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Unequip Was Called",
+    "string": "Se llamo a la funcion de desequipar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternSpellTwo",
+    "form_id": "010008BF|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Lantern Control",
+    "string": "Control de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLanternSpellHip",
+    "form_id": "010008CA|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Lantern Control",
+    "string": "Control de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329PlayerLightSwitchSpell",
+    "form_id": "010008D0|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Lantern Light",
+    "string": "Luz de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329BlankLeftSpell",
+    "form_id": "01000944|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Unequipped Left",
+    "string": "Desequipa mano izquierda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequipTorchSpell",
+    "form_id": "0100094C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Unequip Was Called",
+    "string": "Se llamo a Desequipar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NavalLantern",
+    "form_id": "0100082E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Naval Lantern",
+    "string": "Linterna naval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NavalLantern",
+    "form_id": "0100082E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CandleLantern",
+    "form_id": "01000844|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Common Lantern",
+    "string": "Linterna comun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CandleLantern",
+    "form_id": "01000844|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVBasket",
+    "form_id": "01000845|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Basket Lantern",
+    "string": "Linterna de canasta dunmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVBasket",
+    "form_id": "01000845|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TribalLantern",
+    "form_id": "01000846|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Tribal Lantern",
+    "string": "Linterna tribal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TribalLantern",
+    "form_id": "01000846|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVButterfly",
+    "form_id": "01000847|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Butterfly Lantern",
+    "string": "Linterna dunmer de mariposa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVButterfly",
+    "form_id": "01000847|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVFlowers",
+    "form_id": "01000848|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Flower Lantern",
+    "string": "Linterna dunmer de flor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVFlowers",
+    "form_id": "01000848|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVVine",
+    "form_id": "01000849|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Vine Lantern",
+    "string": "Linterna dunmer de enredadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVVine",
+    "form_id": "01000849|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DwemerLantern",
+    "form_id": "0100084A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dwemer Lantern",
+    "string": "Linterna dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DwemerLantern",
+    "form_id": "0100084A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A bright lantern that requires lantern fuel to use.",
+    "string": "Una linterna brillante que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MagicLantern",
+    "form_id": "0100084B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Magic Lantern",
+    "string": "Linterna magica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MagicLantern",
+    "form_id": "0100084B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A magic lantern.",
+    "string": "Una linterna magica.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WhiterunLantern",
+    "form_id": "0100084C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Whiterun Lantern",
+    "string": "Linterna de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WhiterunLantern",
+    "form_id": "0100084C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329FalkreathLantern",
+    "form_id": "0100084D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Falkreath Lantern",
+    "string": "Linterna de Falkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329FalkreathLantern",
+    "form_id": "0100084D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ImperialLantern",
+    "form_id": "0100084E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Imperial Lantern",
+    "string": "Linterna imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ImperialLantern",
+    "form_id": "0100084E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternSMPRotate",
+    "form_id": "0100084F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Lantern SMP",
+    "string": "Linterna SMP",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternToggle",
+    "form_id": "01000850|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Toggle Light",
+    "string": "Alternar Luz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternToggle",
+    "form_id": "01000850|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Equips either a torch, a lantern, or casts candlelight.",
+    "string": "Equipa una antorcha, una linterna o lanza luz de vela.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternSMP",
+    "form_id": "010008B8|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Lantern SMP",
+    "string": "Linterna SMP",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriClear",
+    "form_id": "010008C1|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Clear Lantern",
+    "string": "Linterna dunmer clara",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriClear",
+    "form_id": "010008C1|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriFrost",
+    "form_id": "010008C6|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Frost Lantern",
+    "string": "Linterna dunmer helada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriFrost",
+    "form_id": "010008C6|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CandleLanternOff",
+    "form_id": "01000905|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Common Lantern Unlit",
+    "string": "Linterna comun sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CandleLanternOff",
+    "form_id": "01000905|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriClearOff",
+    "form_id": "01000906|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Clear Lantern Unlit",
+    "string": "Linterna Dunmer clara sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriClearOff",
+    "form_id": "01000906|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriFrostOff",
+    "form_id": "01000907|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Frost Lantern Unlit",
+    "string": "Linterna Dunmer de escarcha sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriFrostOff",
+    "form_id": "01000907|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVBasketOff",
+    "form_id": "01000908|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Basket Lantern Unlit",
+    "string": "Linterna Dunmer de cesta sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVBasketOff",
+    "form_id": "01000908|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVButterflyOff",
+    "form_id": "01000909|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Butterfly Lantern Unlit",
+    "string": "Linterna Dunmer de mariposa sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVButterflyOff",
+    "form_id": "01000909|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVFlowersOff",
+    "form_id": "0100090A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Flower Lantern Unlit",
+    "string": "Linterna Dunmer de flores sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVFlowersOff",
+    "form_id": "0100090A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVVineOff",
+    "form_id": "0100090B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Vine Lantern Unlit",
+    "string": "Linterna Dunmer de enredaderas sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVVineOff",
+    "form_id": "0100090B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfLanternOff",
+    "form_id": "0100090C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Lantern Unlit",
+    "string": "Linterna Dunmer sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfLanternOff",
+    "form_id": "0100090C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnguardLanternOff",
+    "form_id": "0100090D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dawnguard Lantern Unlit",
+    "string": "Linterna de la Guardia del Alba sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnguardLanternOff",
+    "form_id": "0100090D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnstarLanternOff",
+    "form_id": "0100090E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dawnstar Lantern Unlit",
+    "string": "Linterna de Estrella del Alba sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnstarLanternOff",
+    "form_id": "0100090E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DwemerLanternOff",
+    "form_id": "0100090F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dwemer Lantern Unlit",
+    "string": "Linterna enana sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DwemerLanternOff",
+    "form_id": "0100090F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A bright lantern that requires lantern fuel to use.",
+    "string": "Una linterna brillante que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329EastLanternOff",
+    "form_id": "01000910|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "East Empire Lantern Unlit",
+    "string": "Linterna de la Compania del Imperio Oriental sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329EastLanternOff",
+    "form_id": "01000910|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329FalkreathLanternOff",
+    "form_id": "01000911|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Falkreath Lantern Unlit",
+    "string": "Linterna de Falkreath sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329FalkreathLanternOff",
+    "form_id": "01000911|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ImperialLanternOff",
+    "form_id": "01000912|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Imperial Lantern Unlit",
+    "string": "Linterna imperial sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ImperialLanternOff",
+    "form_id": "01000912|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MagicLanternOff",
+    "form_id": "01000913|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Magic Lantern Unlit",
+    "string": "Linterna magica sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MagicLanternOff",
+    "form_id": "01000913|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A magic lantern.",
+    "string": "Una linterna magica.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MarkarthLanternOff",
+    "form_id": "01000914|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Markarth Lantern Unlit",
+    "string": "Linterna de Markarth sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MarkarthLanternOff",
+    "form_id": "01000914|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MorthalLanternOff",
+    "form_id": "01000915|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Morthal Lantern Unlit",
+    "string": "Linterna de Morthal sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MorthalLanternOff",
+    "form_id": "01000915|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NavalLanternOff",
+    "form_id": "01000916|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Naval Lantern Unlit",
+    "string": "Linterna naval sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NavalLanternOff",
+    "form_id": "01000916|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RiftenLanternOff",
+    "form_id": "01000917|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Riften Lantern Unlit",
+    "string": "Linterna de Riften sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RiftenLanternOff",
+    "form_id": "01000917|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RustedLanternOff",
+    "form_id": "01000918|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Basic Lantern Unlit",
+    "string": "Linterna basica sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RustedLanternOff",
+    "form_id": "01000918|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SolitudeLanternOff",
+    "form_id": "01000919|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Solitude Lantern Unlit",
+    "string": "Linterna de Soledad sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SolitudeLanternOff",
+    "form_id": "01000919|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SpikyLanternOff",
+    "form_id": "0100091A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ominous Lantern Unlit",
+    "string": "Linterna ominosa sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SpikyLanternOff",
+    "form_id": "0100091A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A magic lantern.",
+    "string": "Una linterna magica.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TribalLanternOff",
+    "form_id": "0100091B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Tribal Lantern Unlit",
+    "string": "Linterna tribal sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TribalLanternOff",
+    "form_id": "0100091B|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WhiterunLanternOff",
+    "form_id": "0100091C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Whiterun Lantern Unlit",
+    "string": "Linterna de Carrera Blanca sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WhiterunLanternOff",
+    "form_id": "0100091C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WindhelmLanternOff",
+    "form_id": "0100091D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Windhelm Lantern Unlit",
+    "string": "Linterna de Ventalia sin encender",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WindhelmLanternOff",
+    "form_id": "0100091D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TorchbugLantern",
+    "form_id": "0100093C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torchbug Lantern",
+    "string": "Linterna de luciernaga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TorchbugLantern",
+    "form_id": "0100093C|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A torchbug lantern.",
+    "string": "Una linterna de luciernaga.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TorchbugLanternOff",
+    "form_id": "0100093F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Torchbug Lantern Unlit",
+    "string": "Linterna de luciernaga apagada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TorchbugLanternOff",
+    "form_id": "0100093F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A torchbug lantern.",
+    "string": "Una linterna de luciernaga.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequippedHipLantern",
+    "form_id": "01000948|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Unequipped Lantern",
+    "string": "Desequipa linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RustedLantern",
+    "form_id": "01000803|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Basic Lantern",
+    "string": "Linterna basica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RustedLantern",
+    "form_id": "01000803|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfLantern",
+    "form_id": "01000807|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dunmer Lantern",
+    "string": "Linterna dunmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfLantern",
+    "form_id": "01000807|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A dunmer lantern.",
+    "string": "Una linterna dunmer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WindhelmLantern",
+    "form_id": "0100080A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Windhelm Lantern",
+    "string": "Linterna de Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WindhelmLantern",
+    "form_id": "0100080A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RiftenLantern",
+    "form_id": "0100080E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Riften Lantern",
+    "string": "Linterna de Riften",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RiftenLantern",
+    "form_id": "0100080E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SolitudeLantern",
+    "form_id": "01000812|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Solitude Lantern",
+    "string": "Linterna de Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SolitudeLantern",
+    "form_id": "01000812|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MarkarthLantern",
+    "form_id": "01000816|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Markarth Lantern",
+    "string": "Linterna de Markarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MarkarthLantern",
+    "form_id": "01000816|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MorthalLantern",
+    "form_id": "0100081A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Morthal Lantern",
+    "string": "Linterna de Morthal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MorthalLantern",
+    "form_id": "0100081A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnstarLantern",
+    "form_id": "0100081E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dawnstar Lantern",
+    "string": "Linterna de Lucero del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnstarLantern",
+    "form_id": "0100081E|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnguardLantern",
+    "form_id": "01000822|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Dawnguard Lantern",
+    "string": "Linterna de la Guardia del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnguardLantern",
+    "form_id": "01000822|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329EastLantern",
+    "form_id": "01000826|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "East Empire Lantern",
+    "string": "Linterna del Imperio Oriental",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329EastLantern",
+    "form_id": "01000826|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A lantern that requires lantern fuel to use.",
+    "string": "Una linterna que requiere combustible para usarse.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SpikyLantern",
+    "form_id": "0100082A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ominous Lantern",
+    "string": "Linterna ominosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SpikyLantern",
+    "form_id": "0100082A|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "A magic lantern.",
+    "string": "Una linterna magica.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329FalkreathLanternHand",
+    "form_id": "01000896|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Falkreath Lantern",
+    "string": "Linterna de Falkreath",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329ImperialLanternHand",
+    "form_id": "010008AE|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Imperial Lantern",
+    "string": "Linterna imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriClearHand",
+    "form_id": "010008C3|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Clear Lantern",
+    "string": "Linterna dunmer clara",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfBeriFrostHand",
+    "form_id": "010008C5|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Frost Lantern",
+    "string": "Linterna dunmer helada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TorchbugLanternHand",
+    "form_id": "01000937|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Torchbug Lantern",
+    "string": "Linterna de luciernaga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfLanternHand",
+    "form_id": "01000808|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Lantern",
+    "string": "Linterna dunmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329CandleLanternHand",
+    "form_id": "01000800|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Common Lantern",
+    "string": "Linterna comun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RustedLanternHand",
+    "form_id": "01000804|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Basic Lantern",
+    "string": "Linterna basica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVBasketHand",
+    "form_id": "01000806|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Basket Lantern",
+    "string": "Linterna de canasta dunmer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WindhelmLanternHand",
+    "form_id": "0100080D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Windhelm Lantern",
+    "string": "Linterna de Ventalia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVButterflyHand",
+    "form_id": "0100080F|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Butterfly Lantern",
+    "string": "Linterna dunmer de mariposa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329RiftenLanternHand",
+    "form_id": "01000811|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Riften Lantern",
+    "string": "Linterna de Riften",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SolitudeLanternHand",
+    "form_id": "01000814|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Solitude Lantern",
+    "string": "Linterna de Soledad",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MarkarthLanternHand",
+    "form_id": "01000819|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Markarth Lantern",
+    "string": "Linterna de Markarth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MorthalLanternHand",
+    "form_id": "0100081D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Morthal Lantern",
+    "string": "Linterna de Morthal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329EastLanternHand",
+    "form_id": "01000829|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "East Empire Lantern",
+    "string": "Linterna del Imperio Oriental",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnstarLanternHand",
+    "form_id": "01000821|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dawnstar Lantern",
+    "string": "Linterna de Lucero del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DawnguardLanternHand",
+    "form_id": "01000825|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dawnguard Lantern",
+    "string": "Linterna de la Guardia del Alba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVVineHand",
+    "form_id": "01000886|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Vine Lantern",
+    "string": "Linterna dunmer de enredadera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329SpikyLanternHand",
+    "form_id": "0100082D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Ominous Lantern",
+    "string": "Linterna ominosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329NavalLanternHand",
+    "form_id": "01000831|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Naval Lantern",
+    "string": "Linterna naval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329TribalLanternHand",
+    "form_id": "01000884|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Tribal Lantern",
+    "string": "Linterna tribal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DarkElfDVFlowersHand",
+    "form_id": "01000885|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dunmer Flower Lantern",
+    "string": "Linterna dunmer de flor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329DwemerLanternHand",
+    "form_id": "01000887|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Dwemer Lantern",
+    "string": "Linterna dwemer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329WhiterunLanternHand",
+    "form_id": "01000893|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Whiterun Lantern",
+    "string": "Linterna de Carrera Blanca",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329MagicLanternHand",
+    "form_id": "0100088D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "LIGH FULL",
+    "original": "Magic Lantern",
+    "string": "Linterna magica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329LanternOil",
+    "form_id": "0100087D|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Lantern Fuel",
+    "string": "Combustible de linterna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "i329UnequippedLeft",
+    "form_id": "01000947|TorchesCandlelightLanterns.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Left Hand",
+    "string": "Mano izquierda",
+    "status": "TranslationComplete"
+  }
+]

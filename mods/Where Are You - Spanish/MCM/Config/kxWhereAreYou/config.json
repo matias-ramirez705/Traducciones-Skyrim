@@ -1,0 +1,621 @@
+{
+  "modName": "kxWhereAreYou",
+  "displayName": "¿Dónde estás?",
+  "minMcmVersion": 9,
+  "cursorFillMode": "topToBottom",
+  "pluginRequirements": [
+    "SkyUI_SE.esp",
+    "MCMHelper.esp",
+    "UIExtensions.esp",
+    "kxWhereAreYou.esp"
+  ],
+  "pages": [
+    {
+      "pageDisplayName": "General",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "header",
+          "text": "Buscar"
+        },
+        {
+          "id": "uMaxResultCount:Search",
+          "type": "slider",
+          "text": "Recuento máximo de resultados",
+          "help": "El número máximo de NPC que pueden aparecer en la lista de resultados.",
+          "valueOptions": {
+            "min": 1,
+            "max": 128,
+            "step": 1,
+            "formatString": "{0} NPC(s)",
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "bSortResults:Search",
+          "type": "toggle",
+          "text": "Ordenar resultados",
+          "help": "Ordene la lista de búsqueda de resultados que se muestra cuando su búsqueda arroja múltiples coincidencias",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bUseRegex:Search",
+          "type": "toggle",
+          "text": "Usa expresiones regulares",
+          "help": "Utilice expresiones regulares (también conocidas como expresiones regulares) para filtrar los resultados. Cuando está deshabilitada, la búsqueda se realiza mediante comparación de subcadenas.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Comandos"
+        },
+        {
+          "id": "bKeepOpened:Commands",
+          "type": "toggle",
+          "text": "Mantener abierto",
+          "help": "Mantiene abierto el menú de comandos del NPC después de ejecutar un comando. Se mantiene abierto hasta que presionas [Tab] para cerrarlo.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Teletransportar"
+        },
+        {
+          "id": "fRange:Teleport",
+          "type": "slider",
+          "text": "Distancia",
+          "help": "Controla qué tan cerca/lejos estará el teletransporte del jugador/NPC",
+          "valueOptions": {
+            "min": 0,
+            "max": 1000,
+            "step": 10,
+            "formatString": "{0} unidades",
+            "sourceType": "ModSettingFloat"
+          }
+        },
+        {
+          "type": "header",
+          "text": "Seguir/Deshacer seguimiento",
+          "position": 1
+        },
+        {
+          "id": "bAlwaysActivateQuest:Track",
+          "type": "toggle",
+          "text": "Activa siempre la misión '¿Dónde estás?'",
+          "help": "Fuerza la misión de seguimiento '¿Dónde estás?' Estar activo al agregar o eliminar marcadores de seguimiento de NPC.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bNotifyOnDeath:Track",
+          "type": "toggle",
+          "text": "Notificar cuando la NPC rastreada muere",
+          "help": "Muestra una notificación cuando muere un NPC rastreado. Si se identifica a un asesino, también se incluirá su nombre.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bRemoveTrackingOnDeath:Track",
+          "type": "toggle",
+          "text": "Eliminar el marcador cuando el NPC rastreado muere",
+          "help": "Elimina el marcador cuando el NPC rastreado muere.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Hazme el favor"
+        },
+        {
+          "id": "bOnlyFollowers:DoFavor",
+          "type": "toggle",
+          "text": "Solo seguidores",
+          "help": "Solo los seguidores pueden hacer favores.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Consola"
+        },
+        {
+          "id": "bAutoPickByRefId:Console",
+          "type": "toggle",
+          "text": "Seleccionar NPC encontrado en la consola",
+          "help": "Establece el NPC encontrado como referencia del objeto en la ventana de la consola.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Teclas de acceso rápido",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "header",
+          "text": "Buscar"
+        },
+        {
+          "id": "uSearchKey:Hotkeys",
+          "type": "keymap",
+          "text": "tecla de acceso rápido",
+          "help": "Tecla de acceso rápido para abrir el cuadro de entrada para buscar el NPC",
+          "valueOptions": {
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "bSearchCtrlKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Ctrl]",
+          "help": "Utilice la tecla [Ctrl]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bSearchShiftKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Shift]",
+          "help": "Utilice la tecla [Shift]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bSearchAltKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Alt]",
+          "help": "Utilice la tecla [Alt]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Comandos"
+        },
+        {
+          "id": "uCommandsKey:Hotkeys",
+          "type": "keymap",
+          "text": "tecla de acceso rápido",
+          "help": "Tecla de acceso rápido para mostrar comandos para el NPC en la mira",
+          "valueOptions": {
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "bCommandsCtrlKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Ctrl]",
+          "help": "Utilice la tecla [Ctrl]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCommandsShiftKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Shift]",
+          "help": "Utilice la tecla [Shift]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bCommandsAltKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Alt]",
+          "help": "Utilice la tecla [Alt]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "header",
+          "text": "Seguir/Deshacer seguimiento",
+          "position": 1
+        },
+        {
+          "id": "uTrackKey:Hotkeys",
+          "type": "keymap",
+          "text": "tecla de acceso rápido",
+          "help": "Tecla de acceso rápido para agregar/eliminar marcador de seguimiento para el NPC en la mira",
+          "valueOptions": {
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "bTrackCtrlKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Ctrl]",
+          "help": "Utilice la tecla [Ctrl]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bTrackShiftKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Shift]",
+          "help": "Utilice la tecla [Shift]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bTrackAltKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Alt]",
+          "help": "Utilice la tecla [Alt]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Hazme el favor"
+        },
+        {
+          "id": "uDoFavorKey:Hotkeys",
+          "type": "keymap",
+          "text": "tecla de acceso rápido",
+          "help": "Tecla de acceso rápido para pedirle al NPC en el punto de mira que le haga un favor.",
+          "valueOptions": {
+            "sourceType": "ModSettingInt"
+          }
+        },
+        {
+          "id": "bDoFavorCtrlKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Ctrl]",
+          "help": "Utilice la tecla [Ctrl]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bDoFavorShiftKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Shift]",
+          "help": "Utilice la tecla [Shift]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bDoFavorAltKey:Hotkeys",
+          "type": "toggle",
+          "text": "[Alt]",
+          "help": "Utilice la tecla [Alt]",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "UI",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "header",
+          "text": "Colores"
+        },
+        {
+          "id": "sDefaultColor:Colors",
+          "type": "input",
+          "text": "Predeterminado",
+          "help": "Color de icono predeterminado.\\nSólo disponible para rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Iconos"
+        },
+        {
+          "id": "sStatsIcon:Icons",
+          "type": "input",
+          "text": "Estadísticas",
+          "help": "Icono de estadísticas.\\nSólo disponible para la rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sInfoIcon:Icons",
+          "type": "input",
+          "text": "Información",
+          "help": "Icono de información.\\nSólo disponible para la rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sEnableDisableIcon:Icons",
+          "type": "input",
+          "text": "Activar/Desactivar",
+          "help": "Icono de activación/desactivación.\\nSólo disponible para la rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sTeleportIcon:Icons",
+          "type": "input",
+          "text": "Teletransportar",
+          "help": "Icono de teletransporte.\\nSólo disponible para rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sVisitIcon:Icons",
+          "type": "input",
+          "text": "Visitar",
+          "help": "Icono de visita.\\nSólo disponible para la rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sInventoryIcon:Icons",
+          "type": "input",
+          "text": "Inventario",
+          "help": "Icono de inventario.\\nSólo disponible para rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sTrackIcon:Icons",
+          "type": "input",
+          "text": "Seguir/Deshacer seguimiento",
+          "help": "Icono de pista/sin pista.\\nSólo disponible para rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "id": "sDoFavorIcon:Icons",
+          "type": "input",
+          "text": "Hazme el favor",
+          "help": "Icono de favor.\\nSólo disponible para rueda como tipo de visualización.",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "type": "header",
+          "text": "Buscar",
+          "position": 1
+        },
+        {
+          "id": "sEntryFormat:Search",
+          "type": "input",
+          "text": "Formato de la lista",
+          "help": "Cómo debe ser cada línea de la lista de búsqueda de resultados\\nVariables disponibles: [name], [mod], [race], [gender], [refid], [baseid], [location] y [tracking].",
+          "valueOptions": {
+            "sourceType": "ModSettingString"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Comandos"
+        },
+        {
+          "id": "bShowStats:Commands",
+          "type": "toggle",
+          "text": "Mostrar estadísticas",
+          "help": "Mostrar la opción Estadísticas en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowInfo:Commands",
+          "type": "toggle",
+          "text": "Mostrar información",
+          "help": "Mostrar la opción Info en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowEnableDisable:Commands",
+          "type": "toggle",
+          "text": "Mostrar Activar/Desactivar",
+          "help": "Mostrar la opción Activar/Desactivar en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowTeleport:Commands",
+          "type": "toggle",
+          "text": "Mostrar teletransporte",
+          "help": "Mostrar la opción Teletransporte en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowVisit:Commands",
+          "type": "toggle",
+          "text": "Mostrar visita",
+          "help": "Mostrar la opción Visitar en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowInventory:Commands",
+          "type": "toggle",
+          "text": "Mostrar inventario",
+          "help": "Mostrar la opción Inventario en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowTrack:Commands",
+          "type": "toggle",
+          "text": "Mostrar pista/sin pista",
+          "help": "Mostrar la opción Pista/Sin pista en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "bShowDoFavor:Commands",
+          "type": "toggle",
+          "text": "Mostrar Hacer Favor",
+          "help": "Mostrar la opción Hacer Favor en los comandos.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        },
+        {
+          "id": "uVisualizationType:Commands",
+          "type": "enum",
+          "text": "Visualización",
+          "help": "Tipo de visualización de los comandos.",
+          "valueOptions": {
+            "options": [
+              "Wheel",
+              "List"
+            ],
+            "sourceType": "ModSettingInt"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Sistema",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "header",
+          "text": "Zona de peligro"
+        },
+        {
+          "id": "bEnabled:System",
+          "type": "toggle",
+          "text": "Mod habilitado",
+          "help": "Activar/desactivar el mod.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          },
+          "groupControl": 1
+        },
+        {
+          "type": "header",
+          "text": "Debug",
+          "position": 1
+        },
+        {
+          "id": "bEnabled:Debug",
+          "type": "toggle",
+          "text": "Debug mode",
+          "help": "Activa/desactiva el debug mode.",
+          "valueOptions": {
+            "sourceType": "ModSettingBool"
+          }
+        }
+      ]
+    },
+    {
+      "pageDisplayName": "Acerca de",
+      "cursorFillMode": "topToBottom",
+      "content": [
+        {
+          "type": "header",
+          "text": "Información",
+          "position": 1
+        },
+        {
+          "type": "text",
+          "valueOptions": {
+            "value": "Where Are You?"
+          }
+        },
+        {
+          "type": "text",
+          "valueOptions": {
+            "value": "Version 2.0.2"
+          }
+        },
+        {
+          "type": "text",
+          "valueOptions": {
+            "value": "- k0mp1ex -"
+          }
+        },
+        {
+          "type": "empty"
+        },
+        {
+          "type": "header",
+          "text": "Requisitos"
+        },
+        {
+          "type": "text",
+          "text": "SKSE64"
+        },
+        {
+          "type": "text",
+          "text": "SkyUI"
+        },
+        {
+          "type": "text",
+          "text": "MCM Helper"
+        },
+        {
+          "type": "text",
+          "text": "UIExtensions"
+        }
+      ]
+    }
+  ],
+  "customContent": {
+    "source": "kxWhereAreYou/kxWhereAreYou.dds"
+  }
+}

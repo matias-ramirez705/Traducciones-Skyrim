@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>By Time A Clock HUD - Multilingual support</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Install">
+			<optionalFileGroups>
+				<group name="main" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Modified Arc Widget">
+							<description></description>
+							<image path="imagen\Arc-estaciones.png"/>
+							<files>
+								<folder source="Main\Con widget" destination="Interface\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Original Arc Widget">
+							<description></description>
+							<image path="imagen\Arc original.png"/>
+							<files>
+								<folder source="Main\Sin widget" destination="Interface\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Language" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Opción 1">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Opción 2">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Opción 3">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Opción 4">
+							<description></description>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

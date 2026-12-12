@@ -1,0 +1,151 @@
+{
+  "modName": "TrueHUDFocus",
+  "displayName": "Enfoque de TrueHUD",
+  "minMcmVersion": 2,
+  "cursorFillMode": "topToBottom",
+  "content": [
+    {
+      "text": "General",
+      "type": "header"
+    },
+    {
+      "id": "bEnabled:Main",
+      "text": "Activar",
+      "type": "toggle",
+      "help": "Interruptor principal. Al desactivarlo, el comportamiento original de las barras de información de TrueHUD se restablece de inmediato.",
+      "valueOptions": {
+        "sourceType": "ModSettingBool"
+      },
+      "groupControl": 1
+    },
+    {
+      "id": "bCombatOnly:Main",
+      "text": "Solo durante el combate",
+      "type": "toggle",
+      "help": "Muestra las barras solo mientras estés en combate. Si está desactivado, apuntar a un enemigo fuera de combate también mostrará una barra.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "sourceType": "ModSettingBool"
+      }
+    },
+    {
+      "text": "Ventana de apuntado",
+      "type": "header",
+      "groupCondition": 1
+    },
+    {
+      "id": "fConeHorizontal:Main",
+      "text": "Ancho del cono (horizontal)",
+      "type": "slider",
+      "help": "Semiángulo a cada lado de la mira. Un valor mayor detecta enemigos más alejados del lugar al que estás apuntando.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "min": 1.0,
+        "max": 60.0,
+        "step": 1.0,
+        "formatString": "{0} grados",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "id": "fConeVertical:Main",
+      "text": "Alto del cono (vertical)",
+      "type": "slider",
+      "help": "Semiángulo por encima y por debajo de la mira. Normalmente conviene que sea mayor que el valor horizontal, porque la pantalla es más ancha que alta y mueves la cámara verticalmente más de lo que la giras horizontalmente.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "min": 1.0,
+        "max": 75.0,
+        "step": 1.0,
+        "formatString": "{0} grados",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "id": "fConeHysteresis:Main",
+      "text": "Persistencia",
+      "type": "slider",
+      "help": "Cuánto más ancho es el cono para un enemigo que ya tiene una barra. Evita que las barras aparezcan y desaparezcan cuando un enemigo está justo en el borde. Cero significa sin persistencia.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "min": 0.0,
+        "max": 25.0,
+        "step": 1.0,
+        "formatString": "+{0} grados",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "id": "fMaxRangeFeet:Main",
+      "text": "Alcance máximo",
+      "type": "slider",
+      "help": "Los enemigos más allá de esta distancia nunca mostrarán una barra, sin importar lo bien que les apuntes.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "min": 10.0,
+        "max": 200.0,
+        "step": 5.0,
+        "formatString": "{0} pies",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "id": "iMaxBars:Main",
+      "text": "Máximo de barras",
+      "type": "slider",
+      "help": "Como máximo esta cantidad de enemigos mostrará una barra al mismo tiempo, priorizando a los más cercanos a la mira. 0 significa sin límite.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "min": 0.0,
+        "max": 10.0,
+        "step": 1.0,
+        "formatString": "{0}",
+        "sourceType": "ModSettingInt"
+      }
+    },
+    {
+      "text": "Línea de visión",
+      "type": "header",
+      "groupCondition": 1
+    },
+    {
+      "id": "bRequireLineOfSight:Main",
+      "text": "Requerir línea de visión",
+      "type": "toggle",
+      "help": "Oculta la barra cuando el enemigo esté detrás de una cobertura. Desactivar esta opción vuelve a permitir ver las barras de salud a través de las paredes.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "sourceType": "ModSettingBool"
+      }
+    },
+    {
+      "id": "fLosGrace:Main",
+      "text": "Período de gracia",
+      "type": "slider",
+      "help": "Tiempo que una barra permanece visible tras perder la línea de visión. Un pequeño retraso evita que la barra parpadee cuando algo pasa brevemente entre tú y el enemigo.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "min": 0.0,
+        "max": 2.0,
+        "step": 0.1,
+        "formatString": "{2} s",
+        "sourceType": "ModSettingFloat"
+      }
+    },
+    {
+      "text": "Compatibilidad",
+      "type": "header",
+      "groupCondition": 1
+    },
+    {
+      "id": "bTDMLockAlwaysShows:Main",
+      "text": "Mostrar siempre el objetivo fijado",
+      "type": "toggle",
+      "help": "Con True Directional Movement, un objetivo fijado mantiene su barra independientemente de dónde esté la mira. La línea de visión sigue aplicándose.",
+      "groupCondition": 1,
+      "valueOptions": {
+        "sourceType": "ModSettingBool"
+      }
+    }
+  ]
+}

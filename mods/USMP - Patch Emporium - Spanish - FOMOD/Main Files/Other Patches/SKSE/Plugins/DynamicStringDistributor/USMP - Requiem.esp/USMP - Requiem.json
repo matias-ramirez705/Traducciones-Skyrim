@@ -1,0 +1,2144 @@
+[
+  {
+    "editor_id": "CreatureFaction",
+    "form_id": "00000013|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Creature Faction",
+    "string": "Facción de criaturas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BanditFaction",
+    "form_id": "0001BCC0|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "BanditFaction",
+    "string": "Facción de bandidos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IsGuardFaction",
+    "form_id": "00086EEE|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "GuardFaction (makes an actor a guard)",
+    "string": "FacciónGuardia (convierte a un guardia en actor)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRace",
+    "form_id": "00013740|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Argonian",
+    "string": "Argoniano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRace",
+    "form_id": "00013740|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "At home in water and on land, the Argonians of Black Marsh are well-suited to the treacherous swamps of their homeland, with natural immunities protecting them from disease and poison. The female life-phase is highly intelligent, and gifted in the magical arts. The more aggressive male phase has the traits of the hunter: stealth, speed, and agility. Argonians are reserved with strangers, yet fiercely loyal to those they accept as friends.",
+    "string": "Como en casa tanto en el agua como en tierra, los argonianos de la Ciénaga Negra están bien adaptados a los traicioneros pantanos de su patria, con inmunidades naturales que los protegen de enfermedades y venenos. La fase vital femenina es altamente inteligente y dotada en las artes mágicas. La fase masculina, más agresiva, posee los rasgos del cazador: sigilo, velocidad y agilidad. Los argonianos son reservados con los extraños, pero ferozmente leales con aquellos a quienes aceptan como amigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRace",
+    "form_id": "00013741|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRace",
+    "form_id": "00013741|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Passionate and eccentric, poetic and flamboyant, intelligent and willful, the Bretons feel an inborn, instinctive bond with the mercurial forces of magic and the supernatural. Many great sorcerers have come out of their home province of High Rock, and in addition to their quick and perceptive grasp of spellcraft, enchantment, and alchemy, even the humblest of Bretons can boast a high resistance to destructive and dominating magical energies.",
+    "string": "Apasionados y excéntricos, poéticos y extravagantes, inteligentes y decididos, los bretones sienten un vínculo innato e instintivo con las fuerzas cambiantes de la magia y lo sobrenatural. Muchos grandes hechiceros han surgido de su provincia natal de High Rock y, además de su rápida y perceptiva comprensión de la hechicería, el encantamiento y la alquimia, incluso el más humilde de los bretones puede presumir de una gran resistencia a las energías mágicas destructivas y dominantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRace",
+    "form_id": "00013742|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Dunmer",
+    "string": "Elfo oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRace",
+    "form_id": "00013742|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "In the Empire, \"Dark Elves\" is the common usage, but in their Morrowind homeland, they call themselves the \"Dunmer\". The dark-skinned, red-eyed Dark Elves combine powerful intellect with strong and agile physiques, producing superior warriors and sorcerers. On the battlefield, Dark Elves are noted for their skilled and balanced integration of swordsmen, marksmen, and war wizards. In character, they are grim, distrusting, and disdainful of other races.",
+    "string": "En el Imperio, \"Elfos Oscuros\" es el término común, pero en su patria de Morrowind se llaman a sí mismos \"Dunmer\". Los elfos oscuros de piel oscura y ojos rojos combinan un poderoso intelecto con físicos fuertes y ágiles, produciendo guerreros y hechiceros superiores. En el campo de batalla, los elfos oscuros son conocidos por su hábil y equilibrada integración de espadachines, tiradores y magos de guerra. En carácter, son sombríos, desconfiados y despectivos con las demás razas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRace",
+    "form_id": "00013743|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Altmer",
+    "string": "Alto elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRace",
+    "form_id": "00013743|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The High Elves, known as \"Altmer\" in their homeland of Summerset Isle, consider themselves the most civilized culture of Tamriel; the common tongue of the Empire, Tamrielic, is based on Altmer speech and writing, and most of the Empire's arts, crafts, and sciences derive from High Elven traditions. Deft, intelligent, and strong-willed, High Elves are often gifted in the arcane arts.",
+    "string": "Los altos elfos, conocidos como \"Altmer\" en su patria de la Isla de Summerset, se consideran la cultura más civilizada de Tamriel; la lengua común del Imperio, el tamriélico, está basada en el habla y la escritura altmer, y la mayoría de las artes, oficios y ciencias del Imperio derivan de las tradiciones de los altos elfos. Diestros, inteligentes y de fuerte voluntad, los altos elfos suelen estar dotados en las artes arcanas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRace",
+    "form_id": "00013744|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Imperial",
+    "string": "Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRace",
+    "form_id": "00013744|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The well-educated and well-spoken native of Cyrodiil are known for the discipline and training of their citizen armies. Though physically less imposing than the other races, Imperials are shrewd diplomats and traders, and these traits, along with their remarkable skill and training as light infantry, have enabled them to subdue all the other nations and races, and to have erected the monument to peace and prosperity that comprises the Glorious Empire.",
+    "string": "Los nativos de Cyrodiil, bien educados y elocuentes, son conocidos por la disciplina y el entrenamiento de sus ejércitos ciudadanos. Aunque físicamente son menos imponentes que las otras razas, los imperiales son diplomáticos y comerciantes astutos y estos rasgos, junto con su notable habilidad y entrenamiento como infantería ligera, les han permitido someter a todas las demás naciones y razas, y erigir el monumento a la paz y prosperidad que constituye el Glorioso Imperio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRace",
+    "form_id": "00013745|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRace",
+    "form_id": "00013745|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The Khajiit of Elsweyr can vary in appearance from nearly Elven to the Cathay-raht \"jaguar men\" to the great Senche-Tiger. The most common breed found in Skyrim, the Cathay, is strong, quick, and agile. Khajiit of all breeds have a weakness for sweets, especially the drug known as skooma. Many Khajiit disdain weapons in favor of their natural claws.",
+    "string": "Los khajiitas de Elsweyr pueden variar en apariencia desde casi élficos hasta los Cathay-raht, los \"hombres jaguar\", o los grandes Senche-Tigre. La raza más común encontrada en Skyrim, los Cathay, es fuerte, rápida y ágil. Los khajiitas de todas las razas tienen debilidad por los dulces, especialmente por la droga conocida como skooma. Muchos khajiitas desprecian las armas y prefieren sus garras naturales.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRace",
+    "form_id": "00013746|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRace",
+    "form_id": "00013746|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The citizens of Skyrim are aggressive and fearless in war, industrious and enterprising in trade and exploration. Strong, stubborn, and hardy, Nords are famous for their resistance to cold, even magical frost. Violence is an accepted and comfortable aspect of Nord culture; Nords of all classes are skilled with a variety of weapon and armor styles, and they cheerfully face battle with an ecstatic ferocity that shocks and appalls their enemies.",
+    "string": "Los ciudadanos de Skyrim son agresivos y temerarios en la guerra, industriosos y emprendedores en el comercio y la exploración. Fuertes, tercos y resistentes, los nórdicos son famosos por su resistencia al frío, incluso al hielo mágico. La violencia es un aspecto aceptado y cómodo de la cultura nórdica; los nórdicos de todas las clases son hábiles con una variedad de armas y estilos de armadura, y enfrentan la batalla alegremente con una ferocidad extática que sorprende y horroriza a sus enemigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRace",
+    "form_id": "00013747|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Orc",
+    "string": "Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRace",
+    "form_id": "00013747|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "These sophisticated barbarian beast peoples of the Wrothgarian and Dragontail Mountains are noted for their unshakeable courage in war and their unflinching endurance of hardships. Orc warriors in heavy armor are among the finest front-line troops in the Empire. Most Imperial citizens regard Orc society as rough and cruel, but there is much to admire in their fierce tribal loyalties and generous equality of rank and respect among the sexes.",
+    "string": "Estos sofisticados pueblos bestiales bárbaros de las montañas Wrothgarianas y Cola de Dragón son conocidos por su inquebrantable valentía en la guerra y su imperturbable resistencia a las dificultades. Los guerreros orcos con armadura pesada están entre las mejores tropas de primera línea del Imperio. La mayoría de los ciudadanos imperiales consideran que la sociedad orca es ruda y cruel, pero hay mucho que admirar en sus feroces lealtades tribales y en su generosa igualdad de rango y respeto entre ambos sexos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRace",
+    "form_id": "00013748|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Redguard",
+    "string": "Guardia rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRace",
+    "form_id": "00013748|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The most naturally talented warriors in Tamriel, the dark-skinned, wiry-haired Redguards of Hammerfell seem born to battle, though their pride and fierce independence of spirit makes them more suitable as scouts or skirmishers, or as free-ranging heroes and adventurers, than as rank-and-file soldiers. In addition to their cultural affinities for many weapon and armor styles, Redguards are also physically blessed with hardy constitutions and quickness of foot.",
+    "string": "Los guerreros con más talento natural de todo Tamriel, los guardias rojos de Hammerfell, de piel oscura y cabello ensortijado, parecen haber nacido para la batalla, aunque su orgullo y feroz independencia de espíritu los hacen más adecuados como exploradores o hostigadores, o como héroes y aventureros errantes, que como soldados regulares. Además de sus afinidades culturales con muchos estilos de armas y armaduras, los guardias rojos también están físicamente bendecidos con constituciones resistentes y rapidez de pies.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRace",
+    "form_id": "00013749|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Bosmer",
+    "string": "Elfo del bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRace",
+    "form_id": "00013749|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Also known as \"Bosmer\", the Wood Elves are the various barbarian Elven clanfolk of the Western Valenwood forests. These country cousins of the High Elves and Dark Elves are nimble and quick in body and wit, and because of their curious natures and natural agility, Wood Elves are especially suitable as scouts, agents, and thieves. But most of all, the Wood Elves are known for their skills with bows; there are no finer archers in all of Tamriel.",
+    "string": "También conocidos como \"Bosmer\", los elfos del bosque son los diversos clanes élficos bárbaros de los bosques occidentales de Bosque Valen. Estos primos rurales de los altos elfos y los elfos oscuros son ágiles y rápidos tanto de cuerpo como de mente y, debido a su naturaleza curiosa y agilidad natural, los elfos del bosque son especialmente adecuados como exploradores, agentes y ladrones. Pero, sobre todo, los elfos del bosque son conocidos por su habilidad con el arco; no hay mejores arqueros en todo Tamriel.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ElderRace",
+    "form_id": "00067CD8|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Old People Race",
+    "string": "Raza de los ancianos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRaceVampire",
+    "form_id": "00088794|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Nord",
+    "string": "Nórdico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NordRaceVampire",
+    "form_id": "00088794|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The citizens of Skyrim are aggressive and fearless in war, industrious and enterprising in trade and exploration. Strong, stubborn, and hardy, Nords are famous for their resistance to cold, even magical frost. Violence is an accepted and comfortable aspect of Nord culture; Nords of all classes are skilled with a variety of weapon and armor styles, and they cheerfully face battle with an ecstatic ferocity that shocks and appalls their enemies.",
+    "string": "Los ciudadanos de Skyrim son agresivos y temerarios en la guerra, industriosos y emprendedores en el comercio y la exploración. Fuertes, tercos y resistentes, los nórdicos son famosos por su resistencia al frío, incluso al hielo mágico. La violencia es un aspecto aceptado y cómodo de la cultura nórdica; los nórdicos de todas las clases son hábiles con una variedad de armas y estilos de armadura, y enfrentan la batalla alegremente con una ferocidad extática que sorprende y horroriza a sus enemigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRaceVampire",
+    "form_id": "0008883A|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Argonian",
+    "string": "Argoniano",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ArgonianRaceVampire",
+    "form_id": "0008883A|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "At home in water and on land, the Argonians of Black Marsh are well-suited to the treacherous swamps of their homeland, with natural immunities protecting them from disease and poison. The female life-phase is highly intelligent, and gifted in the magical arts. The more aggressive male phase has the traits of the hunter: stealth, speed, and agility. Argonians are reserved with strangers, yet fiercely loyal to those they accept as friends.",
+    "string": "Como en casa tanto en el agua como en tierra, los argonianos de la Ciénaga Negra están bien adaptados a los traicioneros pantanos de su patria, con inmunidades naturales que los protegen de enfermedades y venenos. La fase vital femenina es altamente inteligente y dotada en las artes mágicas. La fase masculina, más agresiva, posee los rasgos del cazador: sigilo, velocidad y agilidad. Los argonianos son reservados con los extraños, pero ferozmente leales con aquellos a quienes aceptan como amigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceVampire",
+    "form_id": "0008883C|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceVampire",
+    "form_id": "0008883C|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Passionate and eccentric, poetic and flamboyant, intelligent and willful, the Bretons feel an inborn, instinctive bond with the mercurial forces of magic and the supernatural. Many great sorcerers have come out of their home province of High Rock, and in addition to their quick and perceptive grasp of spellcraft, enchantment, and alchemy, even the humblest of Bretons can boast a high resistance to destructive and dominating magical energies.",
+    "string": "Apasionados y excéntricos, poéticos y extravagantes, inteligentes y decididos, los bretones sienten un vínculo innato e instintivo con las fuerzas cambiantes de la magia y lo sobrenatural. Muchos grandes hechiceros han surgido de su provincia natal de High Rock y, además de su rápida y perceptiva comprensión de la hechicería, el encantamiento y la alquimia, incluso el más humilde de los bretones puede presumir de una gran resistencia a las energías mágicas destructivas y dominantes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRaceVampire",
+    "form_id": "0008883D|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Dunmer",
+    "string": "Elfo oscuro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DarkElfRaceVampire",
+    "form_id": "0008883D|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "In the Empire, \"Dark Elves\" is the common usage, but in their Morrowind homeland, they call themselves the \"Dunmer\". The dark-skinned, red-eyed Dark Elves combine powerful intellect with strong and agile physiques, producing superior warriors and sorcerers. On the battlefield, Dark Elves are noted for their skilled and balanced integration of swordsmen, marksmen, and war wizards. In character, they are grim, distrusting, and disdainful of other races.",
+    "string": "En el Imperio, \"Elfos Oscuros\" es el término común, pero en su patria de Morrowind se llaman a sí mismos \"Dunmer\". Los elfos oscuros de piel oscura y ojos rojos combinan un poderoso intelecto con físicos fuertes y ágiles, produciendo guerreros y hechiceros superiores. En el campo de batalla, los elfos oscuros son conocidos por su hábil y equilibrada integración de espadachines, tiradores y magos de guerra. En carácter, son sombríos, desconfiados y despectivos con las demás razas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRaceVampire",
+    "form_id": "00088840|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Altmer",
+    "string": "Alto elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HighElfRaceVampire",
+    "form_id": "00088840|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The High Elves, known as \"Altmer\" in their homeland of Summerset Isle, consider themselves the most civilized culture of Tamriel; the common tongue of the Empire, Tamrielic, is based on Altmer speech and writing, and most of the Empire's arts, crafts, and sciences derive from High Elven traditions. Deft, intelligent, and strong-willed, High Elves are often gifted in the arcane arts.",
+    "string": "Los altos elfos, conocidos como \"Altmer\" en su patria de la Isla de Summerset, se consideran la cultura más civilizada de Tamriel; la lengua común del Imperio, el tamriélico, está basada en el habla y la escritura altmer, y la mayoría de las artes, oficios y ciencias del Imperio derivan de las tradiciones de los altos elfos. Diestros, inteligentes y de fuerte voluntad, los altos elfos suelen estar dotados en las artes arcanas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRaceVampire",
+    "form_id": "00088844|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Imperial",
+    "string": "Imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ImperialRaceVampire",
+    "form_id": "00088844|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The well-educated and well-spoken native of Cyrodiil are known for the discipline and training of their citizen armies. Though physically less imposing than the other races, Imperials are shrewd diplomats and traders, and these traits, along with their remarkable skill and training as light infantry, have enabled them to subdue all the other nations and races, and to have erected the monument to peace and prosperity that comprises the Glorious Empire.",
+    "string": "Los nativos de Cyrodiil, bien educados y elocuentes, son conocidos por la disciplina y el entrenamiento de sus ejércitos ciudadanos. Aunque físicamente son menos imponentes que las otras razas, los imperiales son diplomáticos y comerciantes astutos y estos rasgos, junto con su notable habilidad y entrenamiento como infantería ligera, les han permitido someter a todas las demás naciones y razas, y erigir el monumento a la paz y prosperidad que constituye el Glorioso Imperio.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Khajiit",
+    "string": "Khajiita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KhajiitRaceVampire",
+    "form_id": "00088845|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The Khajiit of Elsweyr can vary in appearance from nearly Elven to the Cathay-raht \"jaguar men\" to the great Senche-Tiger. The most common breed found in Skyrim, the Cathay, is strong, quick, and agile. Khajiit of all breeds have a weakness for sweets, especially the drug known as skooma. Many Khajiit disdain weapons in favor of their natural claws.",
+    "string": "Los khajiitas de Elsweyr pueden variar en apariencia desde casi élficos hasta los Cathay-raht, los \"hombres jaguar\", o los grandes Senche-Tigre. La raza más común encontrada en Skyrim, los Cathay, es fuerte, rápida y ágil. Los khajiitas de todas las razas tienen debilidad por los dulces, especialmente por la droga conocida como skooma. Muchos khajiitas desprecian las armas y prefieren sus garras naturales.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRaceVampire",
+    "form_id": "00088846|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Redguard",
+    "string": "Guardia rojo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "RedguardRaceVampire",
+    "form_id": "00088846|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "The most naturally talented warriors in Tamriel, the dark-skinned, wiry-haired Redguards of Hammerfell seem born to battle, though their pride and fierce independence of spirit makes them more suitable as scouts or skirmishers, or as free-ranging heroes and adventurers, than as rank-and-file soldiers. In addition to their cultural affinities for many weapon and armor styles, Redguards are also physically blessed with hardy constitutions and quickness of foot.",
+    "string": "Los guerreros con más talento natural de todo Tamriel, los guardias rojos de Hammerfell, de piel oscura y cabello ensortijado, parecen haber nacido para la batalla, aunque su orgullo y feroz independencia de espíritu los hacen más adecuados como exploradores o hostigadores, o como héroes y aventureros errantes, que como soldados regulares. Además de sus afinidades culturales con muchos estilos de armas y armaduras, los guardias rojos también están físicamente bendecidos con constituciones resistentes y rapidez de pies.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRaceVampire",
+    "form_id": "00088884|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Bosmer",
+    "string": "Elfo del bosque",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WoodElfRaceVampire",
+    "form_id": "00088884|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "Also known as \"Bosmer\", the Wood Elves are the various barbarian Elven clanfolk of the Western Valenwood forests. These country cousins of the High Elves and Dark Elves are nimble and quick in body and wit, and because of their curious natures and natural agility, Wood Elves are especially suitable as scouts, agents, and thieves. But most of all, the Wood Elves are known for their skills with bows; there are no finer archers in all of Tamriel.",
+    "string": "También conocidos como \"Bosmer\", los elfos del bosque son los diversos clanes élficos bárbaros de los bosques occidentales de Bosque Valen. Estos primos rurales de los altos elfos y los elfos oscuros son ágiles y rápidos tanto de cuerpo como de mente y, debido a su naturaleza curiosa y agilidad natural, los elfos del bosque son especialmente adecuados como exploradores, agentes y ladrones. Pero, sobre todo, los elfos del bosque son conocidos por su habilidad con el arco; no hay mejores arqueros en todo Tamriel.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRaceVampire",
+    "form_id": "000A82B9|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Orc",
+    "string": "Orco",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "OrcRaceVampire",
+    "form_id": "000A82B9|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "These sophisticated barbarian beast peoples of the Wrothgarian and Dragontail Mountains are noted for their unshakeable courage in war and their unflinching endurance of hardships. Orc warriors in heavy armor are among the finest front-line troops in the Empire. Most Imperial citizens regard Orc society as rough and cruel, but there is much to admire in their fierce tribal loyalties and generous equality of rank and respect among the sexes.",
+    "string": "Estos sofisticados pueblos bestiales bárbaros de las montañas Wrothgarianas y Cola de Dragón son conocidos por su inquebrantable valentía en la guerra y su imperturbable resistencia a las dificultades. Los guerreros orcos con armadura pesada están entre las mejores tropas de primera línea del Imperio. La mayoría de los ciudadanos imperiales consideran que la sociedad orca es ruda y cruel, pero hay mucho que admirar en sus feroces lealtades tribales y en su generosa igualdad de rango y respeto entre ambos sexos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ElderRaceVampire",
+    "form_id": "000A82BA|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Old People Race",
+    "string": "Raza de los ancianos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ManikinRace",
+    "form_id": "0010760A|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Manikin",
+    "string": "Maniquí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ManikinRace",
+    "form_id": "0010760A|Skyrim.esm",
+    "index": 1,
+    "type": "RACE DESC",
+    "original": "A model of the human form used to display clothing and armor.",
+    "string": "Un modelo de la forma humana utilizado para exhibir ropa y armaduras.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BretonRaceChildVampire",
+    "form_id": "00108272|Skyrim.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Breton",
+    "string": "Bretón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SkeletonArmorRace",
+    "form_id": "020023E2|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Skeleton",
+    "string": "Esqueleto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SnowElfRace",
+    "form_id": "0200377D|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Snow Elf",
+    "string": "Elfo de las Nieves",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SoulCairnKeeperRace",
+    "form_id": "02007AF3|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Keeper",
+    "string": "Guardián",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SoulCairnSkeletonArmorRace",
+    "form_id": "0200894D|Dawnguard.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Wrathman",
+    "string": "Colérico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2AshSpawnRace",
+    "form_id": "0401B637|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Ash Spawn",
+    "string": "Engendro de ceniza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2WerebearBeastRace",
+    "form_id": "0401E17B|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_DamageMagicka",
+    "form_id": "0003A2B6|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Magicka",
+    "string": "Dañar magia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_DamageMagicka",
+    "form_id": "0003A2B6|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Immediately drains the target's magicka by <mag>.",
+    "string": "Drena inmediatamente la magia del objetivo en <mag>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_DamageStamina",
+    "form_id": "0003A2C6|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Stamina",
+    "string": "Dañar aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_DamageStamina",
+    "form_id": "0003A2C6|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Immediately drains the target's stamina by <mag> points.",
+    "string": "Drena inmediatamente el aguante del objetivo en <mag> puntos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_DamageHealth",
+    "form_id": "0003EB42|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Damage Health",
+    "string": "Dañar salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_DamageHealth",
+    "form_id": "0003EB42|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Immediately drains the target's health by <mag>.",
+    "string": "Drena inmediatamente la salud del objetivo en <mag>.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_Fear",
+    "form_id": "00073F20|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fear",
+    "string": "Miedo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_Fear",
+    "form_id": "00073F20|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Creatures and people up to level <mag> flee from combat for <dur> seconds.",
+    "string": "Las criaturas y las personas de hasta nivel <mag> huyen del combate durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_Frenzy",
+    "form_id": "00073F29|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Frenzy",
+    "string": "Frenesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_Frenzy",
+    "form_id": "00073F29|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Creatures and people up to level <mag> will attack anything nearby for <dur> seconds.",
+    "string": "Las criaturas y las personas de hasta nivel <mag> atacarán cualquier cosa que esté cerca durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AbsorbHealthConcAimed",
+    "form_id": "0008D5BE|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AbsorbHealthConcAimed",
+    "form_id": "0008D5BE|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health per second from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud por segundo del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alteration_AbsorbHealth_Vampire",
+    "form_id": "0008D5C5|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alteration_AbsorbHealth_Vampire",
+    "form_id": "0008D5C5|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health per second from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud por segundo del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_ResistPoison",
+    "form_id": "00090041|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Resist Poison",
+    "string": "Resistencia al veneno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_ResistPoison",
+    "form_id": "00090041|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Poison deals <mag>% less damage to you for <dur> seconds.",
+    "string": "El veneno te causa un <mag>% menos de daño durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchAbsorbHealthFFContact",
+    "form_id": "000AA155|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchAbsorbHealthFFContact",
+    "form_id": "000AA155|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alteration_AbsorbHealth_VampirePlayer",
+    "form_id": "000F5B57|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alteration_AbsorbHealth_VampirePlayer",
+    "form_id": "000F5B57|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health per second from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud por segundo del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_NULL_dunHagsEndEnchAbsorbHealthFFContact",
+    "form_id": "000FB409|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Hag's End Drain Health",
+    "string": "Absorción de salud de Punta de la Arpía",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_LingeringDamageHealth",
+    "form_id": "0010AA4A|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lingering Damage Health",
+    "string": "Daño a la salud duradero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_LingeringDamageHealth",
+    "form_id": "0010AA4A|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains the target's health by <mag> per second for <dur> seconds.",
+    "string": "Drena la salud del objetivo en <mag> por segundo durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_LingeringDamageStamina",
+    "form_id": "0010DE5E|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lingering Damage Stamina",
+    "string": "Daño al aguante duradero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_LingeringDamageStamina",
+    "form_id": "0010DE5E|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains the target's stamina by <mag> per second for <dur> seconds.",
+    "string": "Drena el aguante del objetivo en <mag> por segundo durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_LingeringDamageMagicka",
+    "form_id": "0010DE5F|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lingering Damage Magicka",
+    "string": "Daño a la magia duradero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alch_LingeringDamageMagicka",
+    "form_id": "0010DE5F|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Drains the target's magicka by <mag> per second for <dur> seconds.",
+    "string": "Drena la magia del objetivo en <mag> por segundo durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Ench_EbonyBlade_AbsorbHealth",
+    "form_id": "0010FAF1|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Ench_EbonyBlade_AbsorbHealth",
+    "form_id": "0010FAF1|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1CrystalAbsorbHealthConcAimed",
+    "form_id": "02008B33|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Drain Health",
+    "string": "Absorción de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1CrystalAbsorbHealthConcAimed",
+    "form_id": "02008B33|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health per second from the target. ",
+    "string": "Absorbe <mag> de salud por segundo del objetivo. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_NULL_DLC1PCVampireAbsorbHealthConcAimed",
+    "form_id": "0200A26B|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Drain Health",
+    "string": "Absorción de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_NULL_DLC1PCVampireAbsorbHealthConcAimed",
+    "form_id": "0200A26B|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorb <mag> points of health, magicka, and stamina per second from the target.",
+    "string": "Le absorbe al objetivo <mag> puntos de salud, magia y aguante por segundo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alteration_AbsorbHealth_Harkon",
+    "form_id": "0200FC75|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Alteration_AbsorbHealth_Harkon",
+    "form_id": "0200FC75|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health per second from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud por segundo del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Gargoyle_AbsorbHealth",
+    "form_id": "02011A1B|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Gargoyle_AbsorbHealth",
+    "form_id": "02011A1B|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_NULL_DLC1SeranaAbsorbHealthConcAimed",
+    "form_id": "02011F2B|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Drain Health",
+    "string": "Absorción de salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_NULL_DLC1SeranaAbsorbHealthConcAimed",
+    "form_id": "02011F2B|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorb <mag> points of Health per second from the target. Only equipped in the left hand.",
+    "string": "Le absorbe al objetivo <mag> puntos de salud por segundo. Solo se puede equipar en la mano izquierda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1CrystalAbsorbHealthConcAimedVisualFX",
+    "form_id": "020154AC|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Crystal Drain Visual",
+    "string": "Efecto visual de absorción de cristal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1CrystalAbsorbHealthConcAimedVisualFX",
+    "form_id": "020154AC|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health per second from the target. ",
+    "string": "Absorbe <mag> de salud por segundo del objetivo. ",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1PCVampireAbsorbHealthFFAimed",
+    "form_id": "02019321|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1PCVampireAbsorbHealthFFAimed",
+    "form_id": "02019321|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health, magicka, and stamina per second from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud, magia y aguante por segundo del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HarkonAbsorbHealthFFAimed",
+    "form_id": "0201A935|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Absorb Health",
+    "string": "Absorber salud",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HarkonAbsorbHealthFFAimed",
+    "form_id": "0201A935|Dawnguard.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Absorbs <mag> health, magicka, and stamina per second from the target, but doesn't affect constructs.",
+    "string": "Absorbe <mag> de salud, magia y aguante por segundo del objetivo, pero no afecta a los constructos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Vampire_Drain05Alt",
+    "form_id": "02019324|Dawnguard.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vampiric Drain",
+    "string": "Absorción vampírica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Vampire_Drain06Alt",
+    "form_id": "02019326|Dawnguard.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vampiric Drain",
+    "string": "Absorción vampírica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Vampire_Drain07Alt",
+    "form_id": "02019AD5|Dawnguard.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vampiric Drain",
+    "string": "Absorción vampírica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Vampire_Drain08Alt",
+    "form_id": "02019AD6|Dawnguard.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vampiric Drain",
+    "string": "Absorción vampírica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Vampire_Drain09Alt",
+    "form_id": "02019AD7|Dawnguard.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Vampiric Drain",
+    "string": "Absorción vampírica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Cloth_Child_Body_Green",
+    "form_id": "000467BF|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Child Clothes",
+    "string": "Ropa de niño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Cloth_Child_Body_Blue",
+    "form_id": "000467C0|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Child Clothes",
+    "string": "Ropa de niño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Cloth_Child_Body_Red",
+    "form_id": "0006D92C|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Child Clothes",
+    "string": "Ropa de niño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Var_Heavy_Iron_Hands_Forgemaster",
+    "form_id": "000C3CE6|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "The Forgemaster's Fingers",
+    "string": "Los Dedos del herrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Var_Ring_Gold_Marriage",
+    "form_id": "000C5809|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "The Bond of Matrimony",
+    "string": "El lazo del matrimonio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Cloth_Child_Body_Grey",
+    "form_id": "0300C73E|HearthFires.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Child Clothes",
+    "string": "Ropa de niño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Cloth_Child_Body_Yellow",
+    "form_id": "0300C740|HearthFires.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Child Clothes",
+    "string": "Ropa de niño",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_VendorChest_General_Volkihar",
+    "form_id": "0201047A|Dawnguard.esm",
+    "index": 1,
+    "type": "CONT FULL",
+    "original": "Chest",
+    "string": "Cofre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Arrow_Forsworn",
+    "form_id": "000CEE9E|Skyrim.esm",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Forsworn Arrow",
+    "string": "Flecha de Renegado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ahtar",
+    "form_id": "0001325F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ahtar",
+    "string": "Ahtar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Mjoll",
+    "form_id": "0001336B|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mjoll the Lioness",
+    "string": "Mjoll la Leona",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Cosnach",
+    "form_id": "00013390|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Cosnach",
+    "string": "Cosnach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Sven",
+    "form_id": "0001347F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Sven",
+    "string": "Sven",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Faendal",
+    "form_id": "00013480|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Faendal",
+    "string": "Faendal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Benor",
+    "form_id": "000135E8|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Benor",
+    "string": "Benor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Annekke",
+    "form_id": "00013666|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Annekke Crag-Jumper",
+    "string": "Annekke Saltadora de Riscos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Annekke",
+    "form_id": "00013666|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Annekke",
+    "string": "Annekke",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ghorbash",
+    "form_id": "00013B81|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ghorbash the Iron Hand",
+    "string": "Ghorbash Mano de Hierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ghorbash",
+    "form_id": "00013B81|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Ghorbash",
+    "string": "Ghorbash",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Derkeethus",
+    "form_id": "0001403E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Derkeethus",
+    "string": "Derkeeto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Roggi",
+    "form_id": "0001403F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Roggi Knot-Beard",
+    "string": "Roggi Barba Anudada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Roggi",
+    "form_id": "0001403F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Roggi",
+    "string": "Roggi",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Adelaisa",
+    "form_id": "0001411D|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Adelaisa Vendicci",
+    "string": "Adelaisa Vendicci",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Adelaisa",
+    "form_id": "0001411D|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Adelaisa",
+    "string": "Adelaisa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DBInitiate1",
+    "form_id": "00015CFA|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Harlend",
+    "string": "Harlend",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DBInitiate2",
+    "form_id": "00015CFE|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Adelinda",
+    "string": "Adelinda",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Eola",
+    "form_id": "0001990F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Eola",
+    "string": "Eola",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Borgakh",
+    "form_id": "00019959|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Borgakh the Steel Heart",
+    "string": "Borgakh Corazón de Acero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Borgakh",
+    "form_id": "00019959|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Borgakh",
+    "string": "Borgakh",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ugor",
+    "form_id": "00019E1A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ugor",
+    "string": "Ugor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Lob",
+    "form_id": "00019E1E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Lob",
+    "string": "Lob",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ogol",
+    "form_id": "00019E22|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ogol",
+    "string": "Ogol",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Golldir",
+    "form_id": "00019FE8|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Golldir",
+    "string": "Golldir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Farkas",
+    "form_id": "0001A692|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Farkas",
+    "string": "Farkas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Vilkas",
+    "form_id": "0001A694|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Vilkas",
+    "string": "Vilkas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AelaTheHuntress",
+    "form_id": "0001A696|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Aela the Huntress",
+    "string": "Aela la Cazadora",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "AelaTheHuntress",
+    "form_id": "0001A696|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Aela",
+    "string": "Aela",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Athis",
+    "form_id": "0001A6D5|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Athis",
+    "string": "Athis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Ria",
+    "form_id": "0001A6D7|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ria",
+    "string": "Ria",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NjadaStonearm",
+    "form_id": "0001A6D9|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Njada Stonearm",
+    "string": "Njada Brazo de Piedra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "NjadaStonearm",
+    "form_id": "0001A6D9|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Njada",
+    "string": "Njada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Torvar",
+    "form_id": "0001A6DB|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Torvar",
+    "string": "Torvar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Kharjo",
+    "form_id": "0001B1D2|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Kharjo",
+    "string": "Kharjo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Onmund",
+    "form_id": "0001C194|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Onmund",
+    "string": "Onmund",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Jzargo",
+    "form_id": "0001C195|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "J'zargo",
+    "string": "J'zargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BrelynaMaryon",
+    "form_id": "0001C196|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Brelyna Maryon",
+    "string": "Brelyna Maryon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BrelynaMaryon",
+    "form_id": "0001C196|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Brelyna",
+    "string": "Brelyna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Erandur",
+    "form_id": "0002427D|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Erandur",
+    "string": "Erandur",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA01Aranea",
+    "form_id": "00028AD0|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Aranea Ienith",
+    "string": "Aranea Ienith",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA01Aranea",
+    "form_id": "00028AD0|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Aranea",
+    "string": "Aranea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon03Frost",
+    "form_id": "000351C3|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BleakFallsDragon",
+    "form_id": "000354CA|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunDarklightIllia",
+    "form_id": "00048C2F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Illia",
+    "string": "Illia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingErikTheSlayer",
+    "form_id": "00065657|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Erik the Slayer",
+    "string": "Erik the Slayer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingErikTheSlayer",
+    "form_id": "00065657|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Erik",
+    "string": "Erik",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Actor_Conjuration_Arniel",
+    "form_id": "0006A152|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Shade of Arniel Gane",
+    "string": "Sombra de Arniel Gane",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "TG02EncMercenaryTemplate",
+    "form_id": "0007EB38|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mercenary",
+    "string": "Mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Uthgerd",
+    "form_id": "000918E2|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Uthgerd the Unbroken",
+    "string": "Uthgerd la Indómita",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunLabyrinthianUndeadDragon",
+    "form_id": "0009192C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Skeletal Dragon",
+    "string": "Dragón esqueleto",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "CiceroDawnstar",
+    "form_id": "0009BCAF|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Cicero",
+    "string": "Cicerón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlTheReach",
+    "form_id": "000A2C8C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Argis the Bulwark",
+    "string": "Argis el Baluarte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlTheReach",
+    "form_id": "000A2C8C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Argis",
+    "string": "Argis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlWhiterun",
+    "form_id": "000A2C8E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Lydia",
+    "string": "Lydia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlWhiterun",
+    "form_id": "000A2C8E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Lydia",
+    "string": "Lydia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HouseCarlHaafingar",
+    "form_id": "000A2C8F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Jordis the Sword-Maiden",
+    "string": "Jordis la Espadachina",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HouseCarlHaafingar",
+    "form_id": "000A2C8F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Jordis",
+    "string": "Jordis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HouseCarlEastmarch",
+    "form_id": "000A2C90|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Calder",
+    "string": "Calder",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HouseCarlEastmarch",
+    "form_id": "000A2C90|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Calder",
+    "string": "Calder",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlTheRift",
+    "form_id": "000A2C91|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Iona",
+    "string": "Iona",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HousecarlTheRift",
+    "form_id": "000A2C91|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Iona",
+    "string": "Iona",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingVorstag",
+    "form_id": "000B997F|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Vorstag",
+    "string": "Vorstag",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingMarcurio",
+    "form_id": "000B9980|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Marcurio",
+    "string": "Marcurio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingBelrand",
+    "form_id": "000B9981|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Belrand",
+    "string": "Belrand",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingJenassa",
+    "form_id": "000B9982|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Jenassa",
+    "string": "Jenassa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HirelingStenvar",
+    "form_id": "000B9983|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Stenvar",
+    "string": "Stenvar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Rune",
+    "form_id": "000D4FDE|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Rune",
+    "string": "Runa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunDawnstarSanctuary_LvlBrotherhoodSentryMissile",
+    "form_id": "000D5451|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Sanctuary Guardian",
+    "string": "Guardián del santuario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "dunPOITundraMarshDog",
+    "form_id": "000D95E9|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Meeko",
+    "string": "Meeko",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon02Fire",
+    "form_id": "000F80FD|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon04Frost",
+    "form_id": "000F811A|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon04Fire",
+    "form_id": "000F811B|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon05Fire",
+    "form_id": "000F811C|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon05Frost",
+    "form_id": "000F811E|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EncDragon03FireNoScript",
+    "form_id": "000FEA9B|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WEAssassinTemplate",
+    "form_id": "001051FB|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Assassin",
+    "string": "Asesino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WEFollowerDog",
+    "form_id": "00109487|Skyrim.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Stray Dog",
+    "string": "Perro callejero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Serana",
+    "form_id": "02002B6C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Serana",
+    "string": "Serana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Serana",
+    "form_id": "02002B6C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Serana",
+    "string": "Serana",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Durnehviir",
+    "form_id": "020030D8|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Durnehviir",
+    "string": "Durnehviir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Agmaer",
+    "form_id": "0200336E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Agmaer",
+    "string": "Agmaer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Agmaer",
+    "form_id": "0200336E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Agmaer",
+    "string": "Agmaer",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncDragon06Fire",
+    "form_id": "02008431|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncDragon07Fire",
+    "form_id": "0200C5F5|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncDragon07Frost",
+    "form_id": "0200C5FD|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DurnehviirSummon",
+    "form_id": "0200C71A|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Durnehviir",
+    "string": "Durnehviir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncTrollArmored",
+    "form_id": "0200D0B8|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Armored Troll",
+    "string": "Trol acorazado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1EncTrollFrostArmored",
+    "form_id": "0200D0B9|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Armored Frost Troll",
+    "string": "Trol de la escarcha acorazado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Ingjard",
+    "form_id": "0201541B|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ingjard",
+    "string": "Ingjard",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Ingjard",
+    "form_id": "0201541B|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Ingjard",
+    "string": "Ingjard",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Beleval",
+    "form_id": "0201541C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Beleval",
+    "string": "Beleval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Beleval",
+    "form_id": "0201541C|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Beleval",
+    "string": "Beleval",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Durak",
+    "form_id": "0201541D|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Durak",
+    "string": "Durak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Durak",
+    "form_id": "0201541D|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Durak",
+    "string": "Durak",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Celann",
+    "form_id": "0201541E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Celann",
+    "string": "Celann",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Celann",
+    "form_id": "0201541E|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Celann",
+    "string": "Celann",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HireableHunterDog1",
+    "form_id": "0201AA74|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Bran",
+    "string": "Bran",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HireableHunterDog2",
+    "form_id": "0201AA76|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Sceolang",
+    "string": "Sceolang",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HireableVampireDeathhound1",
+    "form_id": "0201AA77|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Garmr",
+    "string": "Garmr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HireableVampireDeathhound2",
+    "form_id": "0201AA78|Dawnguard.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "CuSith",
+    "string": "Cusith",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlFalkreath",
+    "form_id": "03005215|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Rayya",
+    "string": "Rayya",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlFalkreath",
+    "form_id": "03005215|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Rayya",
+    "string": "Rayya",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlHjaalmarch",
+    "form_id": "0300521B|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Valdimar",
+    "string": "Valdimar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHousecarlThePale",
+    "form_id": "0300521E|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Gregor",
+    "string": "Gregor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Talvas",
+    "form_id": "04017777|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Talvas Fathryon",
+    "string": "Talvas Fathryon",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Talvas",
+    "form_id": "04017777|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Talvas",
+    "string": "Talvas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Frea",
+    "form_id": "04017934|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Frea",
+    "string": "Frea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2Frea",
+    "form_id": "04017934|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Frea",
+    "string": "Frea",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2dunKolbjornRalis",
+    "form_id": "040179C7|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ralis Sedarys",
+    "string": "Ralis Sedarys",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2dunKolbjornRalis",
+    "form_id": "040179C7|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ SHRT",
+    "original": "Ralis",
+    "string": "Ralis",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncTribalWerebearA",
+    "form_id": "0401E17C|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_NULL_DLC2DragonSkeleton",
+    "form_id": "0402BF3B|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Dragon",
+    "string": "Dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncDragon06Frost",
+    "form_id": "0402C88A|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Serpentine Dragon",
+    "string": "Dragón serpentino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2KagrumezDwarvenSpiderPet",
+    "form_id": "04031D94|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Steadfast Dwarven Spider",
+    "string": "Araña enana firme",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2KagrumezDwarvenSpherePet",
+    "form_id": "04031D95|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Steadfast Dwarven Sphere",
+    "string": "Esfera enana firme",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncWerebear",
+    "form_id": "040322B1|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2SummonWerebear",
+    "form_id": "040322B3|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncDragon06Fire",
+    "form_id": "0403612E|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Serpentine Dragon",
+    "string": "Dragón serpentino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncDragon06FrostNoScript",
+    "form_id": "04036133|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Serpentine Dragon",
+    "string": "Dragón serpentino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncDragon06FireNoScript",
+    "form_id": "04036134|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Serpentine Dragon",
+    "string": "Dragón serpentino",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRTeldrynSero",
+    "form_id": "04038560|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Teldryn Sero",
+    "string": "Teldryn Sero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncTribalWerebearB",
+    "form_id": "0403D2D9|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2EncTribalWerebearC",
+    "form_id": "0403D2DA|Dragonborn.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1HunterCave01",
+    "form_id": "02009BDE|Dawnguard.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dead Drop Falls",
+    "string": "Cataratas de la Caída Letal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BlackreachZCell10",
+    "form_id": "000EEC55|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Sinderion's Field Laboratory",
+    "string": "Laboratorio de campo de Sinderion",
+    "status": "TranslationComplete"
+  }
+]

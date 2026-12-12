@@ -1,0 +1,1352 @@
+[
+  {
+    "editor_id": "SS_Mage_Eff",
+    "form_id": "000E5F48|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Mage",
+    "string": "El Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Mage_Eff",
+    "form_id": "000E5F48|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "All your Mage skills become <10>% more effective and grow <20>% faster, but your attachment to Magic reduces your ability to regenerate Health and Stamina by <25>%.",
+    "string": "Todas tus habilidades de Mago son un <10>% más efectivas y aumentan un <20>% más rápido, pero tu apego a la magia reduce tu capacidad para regenerar Salud y Aguante en un <25>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_Eff",
+    "form_id": "000E5F4B|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Warrior",
+    "string": "El Guerrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_Eff",
+    "form_id": "000E5F4B|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "All your Warrior skills become <10>% more effective and grow <20>% faster. Your short temper makes your Magicka regenerate <50>% slowler.",
+    "string": "Todas tus habilidades de Guerrero son un <10>% más efectivas y aumentan un <20>% más rápido. Tu mal genio hace que tu Magia se regenere un <50>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Eff",
+    "form_id": "000E5F50|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Atronach",
+    "string": "El Atronach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Eff",
+    "form_id": "000E5F50|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Destruction spells are <25>% more effective and the cost of all spells is reduced by <25>%, however, you cannot recover Magicka naturally except by killing enemies.",
+    "string": "Tus hechizos de Destrucción son un <25>% más efectivos y el costo de todos los hechizos se reduce un <25>%, pero no puedes recuperar Magia de forma natural, excepto al matar enemigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Eff",
+    "form_id": "000E5F55|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Lord",
+    "string": "El Señor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Eff",
+    "form_id": "000E5F55|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your power attacks and power bashing are <25>% stronger and power attacks require <25>% less Stamina while regenerating Health <50>% faster, but your Trollkin makes you <25>% more vulnerable to Fire.",
+    "string": "Tus ataques de poder y golpes de escudo son un <25>% más fuertes y los ataques de poder requieren un <25>% menos de Aguante. Además, regeneras Salud un <50>% más rápido, pero tu linaje de troll te hace un <25>% más vulnerable al fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Trollkin_Eff",
+    "form_id": "000E5F56|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Trollkin",
+    "string": "Linaje de troll",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Trollkin_Eff",
+    "form_id": "000E5F56|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You are <mag>% more weaker to Fire.",
+    "string": "Eres un <mag>% más vulnerable al fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Haste_Eff",
+    "form_id": "0001BAC8|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Haste",
+    "string": "Prisa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Haste_Eff",
+    "form_id": "0001BAC8|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your haste reduces your Sneak skill by <15>% and your movement noise is doubled.",
+    "string": "Tu velocidad reduce tu habilidad de Sigilo en un <15>% y duplica el ruido que haces al moverte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_Eff",
+    "form_id": "000369C9|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Ritual",
+    "string": "El Ritual",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_Eff",
+    "form_id": "000369C9|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Restoration and Conjuration spells are <25>% more effective and the blessings of shrines are doubled, but you are <25>% more vulnerable to Diseases and Poisons.",
+    "string": "Tus hechizos de Restauración y Conjuración son un <25>% más efectivos y los beneficios de los altares se duplican, pero eres un <25>% más vulnerable a las enfermedades y los venenos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_Eff",
+    "form_id": "000E5F44|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Thief",
+    "string": "El Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_Eff",
+    "form_id": "000E5F44|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "All your Thief skills become <10>% more effective and grow <20>% faster, but with your bad luck, there is a <5>% chance that you will take twice as much physical or magical damage.",
+    "string": "Todas tus habilidades de Ladrón son un <10>% más efectivas y aumentan un <20>% más rápido, pero tu mala suerte hace que tengas un <5>% de probabilidad de recibir el doble de daño físico o mágico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_Eff",
+    "form_id": "000E732B|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Shadow",
+    "string": "La Sombra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_Eff",
+    "form_id": "000E732B|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "While sneaking, you are <25>% faster and more efficient, and move <50>% more silent, but you regenerate Magicka and Stamina <50>% slower when in a particularly bright area.",
+    "string": "Mientras estás en sigilo, te mueves un <25>% más rápido y con mayor eficacia, y haces un <50>% menos de ruido al moverte, pero regeneras Magia y Aguante un <50>% más lento cuando estás en una zona especialmente iluminada.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Eff",
+    "form_id": "0010F20E|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Apprentice",
+    "string": "El Aprendiz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Eff",
+    "form_id": "0010F20E|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Magicka regenerates <mag>% faster and you regenerate an additional <5> points of Magicka per second while casting a spell, however, your carelessness makes you <25>% more vulnerable to Magic.",
+    "string": "Tu Magia se regenera un <mag>% más rápido y regeneras <5> puntos adicionales de Magia por segundo mientras lanzas un hechizo, pero tu descuido te hace un <25>% más vulnerable a la magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Mage_Detraining_Eff",
+    "form_id": "05000D62|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Detraining",
+    "string": "Pérdida de entrenamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Mage_Detraining_Eff",
+    "form_id": "05000D62|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You regenerate Health and Stamina <mag>% slower.",
+    "string": "Regeneras Salud y Aguante un <mag>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Regen_Eff",
+    "form_id": "000E5F52|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Lady`s Regeneration",
+    "string": "Regeneración de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Regen_Eff",
+    "form_id": "000E5F52|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Magicka and Stamina regenerate <mag>% faster.",
+    "string": "Tu Magia y Aguante se regeneran un <mag>% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Eff",
+    "form_id": "000E5F53|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Lady",
+    "string": "La Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Eff",
+    "form_id": "000E5F53|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You have <15>% Magic resistance and you block hits <25>% more effectively, but the Lady's peacefulness reduces your physical and magical damage dealt by <15>%.",
+    "string": "Tienes un <15>% de resistencia a la magia y bloqueas los golpes un <25>% más eficazmente, pero la serenidad de la Dama reduce el daño físico y mágico que infliges en un <15>%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_SneakSpeedEff",
+    "form_id": "050022F3|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shadow Speed",
+    "string": "Velocidad de la Sombra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_SneakSpeedEff",
+    "form_id": "050022F3|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Movement speed increased by <mag>% in sneak mode.",
+    "string": "La velocidad de movimiento aumenta un <mag>% en modo sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Cloak_Eff",
+    "form_id": "05014C30|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Atronach Cloak",
+    "string": "Capa del Atronach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Cloak_Eff",
+    "form_id": "05014C30|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Killing enemies within <mag> feet restores your Magicka based on their level.",
+    "string": "Matar enemigos a menos de <mag> pies restaura tu Magia según el nivel de estos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lover_Eff",
+    "form_id": "000E5F59|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Lover",
+    "string": "El Amante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lover_Eff",
+    "form_id": "000E5F59|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Illusion and Speech skill is <25>% more efficient and your prices are <15>% more profitable, but your arousal robs you of sleep bonuses.",
+    "string": "Tus habilidades de Ilusión y Elocuencia son un <25>% más eficaces y tus precios de compra y venta son un <15>% más favorables, pero tu excitación te priva de las bonificaciones por dormir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Eff",
+    "form_id": "000E5F5D|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Steed",
+    "string": "El Corcel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Eff",
+    "form_id": "000E5F5D|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You regenerate Stamina <mag>% faster and you also regenerate up to <5> points of Stamina per second while sprinting, but your haste reduces your Sneak skill by <15>% and your movement noise is doubled.",
+    "string": "Regeneras Aguante un <mag>% más rápido y también regeneras hasta <5> puntos de Aguante por segundo mientras corres a toda velocidad, pero tu prisa reduce tu habilidad de Sigilo en un <15>% y duplica el ruido que haces al moverte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Tower_Eff",
+    "form_id": "000E7327|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Tower",
+    "string": "La Torre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Tower_Eff",
+    "form_id": "000E7327|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You reflect up to <25>% damage back at the attacker. The effectiveness of Lockpicking and Pickpocket skill are increased by <25>%, but your unattractiveness makes prices less favorable by <20>%.",
+    "string": "Reflejas hasta un <25>% del daño de vuelta al atacante. La eficacia de las habilidades de Ganzúa y Carterista aumenta un <25>%, pero tu falta de atractivo hace que los precios sean un <20>% menos favorables.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Careless_Eff",
+    "form_id": "0502EBD5|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Careless",
+    "string": "Descuidado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Careless_Eff",
+    "form_id": "0502EBD5|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You are <mag>% more weaker to Magic.",
+    "string": "Eres un <mag>% más vulnerable a la magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Killing_Eff",
+    "form_id": "0503323B|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Atronach Killing",
+    "string": "Matanza del Atronach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Endurance_Eff",
+    "form_id": "0503DED9|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Endurance",
+    "string": "Resistencia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Endurance_Eff",
+    "form_id": "0503DED9|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You regenerate up to <mag> points of Stamina per second while sprinting.",
+    "string": "Regeneras hasta <mag> puntos de Aguante por segundo mientras corres a toda velocidad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_BadLuck_Eff",
+    "form_id": "05000D64|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Bad Luck",
+    "string": "Mala suerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_BadLuck_Eff",
+    "form_id": "05000D64|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "<5>% chance that you will take twice as much physical and magical damage.",
+    "string": "Tienes un <5>% de probabilidad de recibir el doble de daño físico y mágico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Serpent_Eff",
+    "form_id": "050012C7|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "The Serpent",
+    "string": "La Serpiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Serpent_Eff",
+    "form_id": "050012C7|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your physical and magical damage is increased by <50>% if your target is weakened, staggered, paralyzed or unaware of your presence. However, due to your penchant for sneaky combat, you take <25>% more damage when fighting against multiple opponents.",
+    "string": "Tu daño físico y mágico aumenta un <50>% si tu objetivo está debilitado, aturdido, paralizado o no es consciente de tu presencia. Sin embargo, debido a tu predilección por el combate sigiloso, recibes un <25>% más de daño cuando luchas contra varios oponentes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_SlowRate_Eff",
+    "form_id": "056306C3|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Slow Magicka and Stamina Regen",
+    "string": "Regeneración lenta de Magia y Aguante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_SlowRate_Eff",
+    "form_id": "056306C3|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka and Stamina regenerate <mag>% slowler in bright areas.",
+    "string": "La Magia y el Aguante se regeneran un <mag>% más lento en zonas iluminadas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_ShortTemper_Eff",
+    "form_id": "057D5356|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Short Temper",
+    "string": "Mal genio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_ShortTemper_Eff",
+    "form_id": "057D5356|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your Magicka regenerate <50>% slowler.",
+    "string": "Tu Magia se regenera un <50>% más lento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_DisPoisonWeak_Eff",
+    "form_id": "0501A7D0|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Weakness to Disease and Poison",
+    "string": "Debilidad a las enfermedades y los venenos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_DisPoisonWeak_Eff",
+    "form_id": "0501A7D0|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You are <mag>% more weaker to Diseases and Poisons.",
+    "string": "Eres un <mag>% más vulnerable a las enfermedades y los venenos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_StuntedMagicka_Eff",
+    "form_id": "0501A7D1|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Stunted Magicka",
+    "string": "Magia atrofiada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_StuntedMagicka_Eff",
+    "form_id": "0501A7D1|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Magicka doesn`t regenerate.",
+    "string": "La Magia no se regenera.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Casting_Eff",
+    "form_id": "0502EBD4|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Apprentice Casting Regen",
+    "string": "Regeneración de Magia al lanzar hechizos del Aprendiz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Casting_Eff",
+    "form_id": "0502EBD4|SuperiorStones.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You regenerate a <mag> points of Magicka per second while casting a spell.",
+    "string": "Regeneras <mag> puntos de Magia por segundo mientras lanzas un hechizo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Tower_Ab",
+    "form_id": "000E7328|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Tower Stone",
+    "string": "Piedra de la Torre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_Ab",
+    "form_id": "000E7329|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Ritual Stone",
+    "string": "Piedra del Ritual",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_Ab",
+    "form_id": "000E732A|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Shadow Stone",
+    "string": "Piedra de la Sombra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Careless_Ab",
+    "form_id": "0010E439|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Careless Apprentice",
+    "string": "Aprendiz descuidado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Killing_SP",
+    "form_id": "0503323D|SuperiorStones.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Atronach Killing",
+    "string": "Matanza del Atronach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_Ab",
+    "form_id": "000E5F45|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Thief Stone",
+    "string": "Piedra del Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Mage_Ab",
+    "form_id": "000E5F47|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Mage Stone",
+    "string": "Piedra del Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_Ab",
+    "form_id": "000E5F4C|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Warrior Stone",
+    "string": "Piedra del Guerrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Apprentice_Ab",
+    "form_id": "000E5F4E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Apprentice Stone",
+    "string": "Piedra del Aprendiz",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Ab",
+    "form_id": "000E5F51|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Atronach Stone",
+    "string": "Piedra del Atronach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Ab",
+    "form_id": "000E5F54|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Lady Stone",
+    "string": "Piedra de la Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Ab",
+    "form_id": "000E5F58|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Lord Stone",
+    "string": "Piedra del Señor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lover_Ab",
+    "form_id": "000E5F5A|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Lover Stone",
+    "string": "Piedra del Amante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Ab",
+    "form_id": "000E5F5E|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Steed Stone",
+    "string": "Piedra del Corcel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Serpent_Ab",
+    "form_id": "000E5F61|Skyrim.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "The Serpent Stone",
+    "string": "Piedra de la Serpiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneWarriorTip",
+    "form_id": "0001E59B|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Warrior Stone ability improves your Warrior skills and lets you learn them more quickly, however, you have a short temper, which will make you to slower to regenerate it.",
+    "string": "La habilidad de la Piedra del Guerrero mejora tus habilidades de Guerrero y te permite aprenderlas más rápido. Sin embargo, tienes mal genio, lo que ralentiza su regeneración.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneMageTip",
+    "form_id": "0001E5CA|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Mage Stone ability improves your Mage skills and lets you learn them more quickly, however, your commitment to Magic slows down your recovery of Health and Stamina.",
+    "string": "La habilidad de la Piedra del Mago mejora tus habilidades de Mago y te permite aprenderlas más rápido. Sin embargo, tu dedicación a la magia ralentiza la recuperación de Salud y Aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneThiefTip",
+    "form_id": "0001E6BB|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Thief Stone ability improves your Thief skills and lets you learn them more quickly, however, you will become more unlucky, that makes it possible to take you random crushing damage.",
+    "string": "La habilidad de la Piedra del Ladrón mejora tus habilidades de Ladrón y te permite aprenderlas más rápido. Sin embargo, tendrás peor suerte, lo que puede hacer que recibas daño aplastante de forma aleatoria.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneApprenticeTip",
+    "form_id": "0001E745|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Apprentice Stone ability increases your Magicka regeneration speed even while casting a spell, but makes you more susceptible to Magic.",
+    "string": "La habilidad de la Piedra del Aprendiz aumenta tu velocidad de regeneración de Magia incluso mientras lanzas hechizos, pero te hace más vulnerable a la magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneAtronachTip",
+    "form_id": "0001E748|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Atronach Stone ability improves your Destruction spells and reduces the cost of all spells, but allows you to restore Magicka only by killing opponents.",
+    "string": "La habilidad de la Piedra del Atronach mejora tus hechizos de Destrucción y reduce el costo de todos los hechizos, pero solo te permite restaurar Magia al matar oponentes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneLadyTip",
+    "form_id": "0001E797|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Lady Stone gives you increased resistance to Magic and allows you to and allows you to block hits more effectively, but the peacefulness of the Lady reduces the physical and magical damage done.",
+    "string": "La Piedra de la Dama te otorga mayor resistencia a la magia y te permite bloquear los golpes con mayor eficacia, pero la serenidad de la Dama reduce el daño físico y mágico que infliges.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneLoverTip",
+    "form_id": "0001E7C4|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Lover Stone ability allows you to use Speech, Illusion, and buy and sell goods more efficiently, but the Lover's ardor will deprive you of sleep bonuses.",
+    "string": "La habilidad de la Piedra del Amante te permite utilizar Elocuencia e Ilusión, así como comprar y vender bienes con mayor eficacia, pero el ardor del Amante te priva de las bonificaciones por dormir.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneRitualTip",
+    "form_id": "0001E7C5|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Ritual Stone ability enhances your Restoration and Conjuration spells and allows you to receive more powerful shrine blessings, but also increases your vulnerability to Diseases and Poisons.",
+    "string": "La habilidad de la Piedra del Ritual potencia tus hechizos de Restauración y Conjuración y te permite recibir bendiciones más poderosas de los altares, pero también aumenta tu vulnerabilidad a las enfermedades y los venenos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneSerpentTip",
+    "form_id": "0001E7FE|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Serpent Stone allows you to deal increased physical and magical damage to weakened targets, but take more damage when fighting more than one enemy.",
+    "string": "La Piedra de la Serpiente te permite infligir más daño físico y mágico a objetivos debilitados, pero recibes más daño cuando luchas contra más de un enemigo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneShadowTip",
+    "form_id": "0001E823|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Shadow Stone ability lets you will be able to sneak faster and more efficiently, and your tread will become quieter, but your Magicka and Stamina regenerate more slowly in brightly lit areas.",
+    "string": "La habilidad de la Piedra de la Sombra te permite moverte más rápido y con mayor eficacia en sigilo, y tus pasos hacen menos ruido, pero tu Magia y Aguante se regeneran más lentamente en zonas muy iluminadas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneSteedTip",
+    "form_id": "0001E825|Skyrim.esm",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Steed Stone ability allows you to recover faster from fatigue and sprint much longer, but because of haste, your Sneak skill will suffer, and your steps will become more noisy.",
+    "string": "La habilidad de la Piedra del Corcel te permite recuperarte más rápido del cansancio y correr durante mucho más tiempo, pero debido a tu prisa, tu habilidad de Sigilo se ve perjudicada y tus pasos hacen más ruido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneTowerTip",
+    "form_id": "05101D62|SuperiorStones.esp",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Tower Stone ability improves your Lockpicking and Pickpocketing skills, and your unattractiveness will allow you to reflect incoming physical damage, but it will also impair your ability to buy and sell goods.",
+    "string": "La habilidad de la Piedra de la Torre mejora tus habilidades de Ganzúa y Carterista. Además, tu falta de atractivo te permite reflejar el daño físico recibido, pero también perjudica tu capacidad para comprar y vender bienes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DoomstoneLordTip",
+    "form_id": "0501F8D2|SuperiorStones.esp",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "The Lord Stone improves your power attacks and power bashes, and allows you to get tired less of them, as well as recover faster from wounds, but the kinship of the Lord with trolls will make you more vulnerable to Fire.",
+    "string": "La Piedra del Señor mejora tus ataques de poder y golpes de escudo, y hace que consumas menos Aguante al realizarlos. También te permite recuperarte más rápido de las heridas, pero el parentesco del Señor con los trolls te hace más vulnerable al fuego.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Haste_Perk",
+    "form_id": "0001BAC9|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Steed",
+    "string": "El Corcel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Haste_Perk",
+    "form_id": "0001BAC9|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your haste reduces your Sneak skill by 15%.",
+    "string": "Tu velocidad reduce tu habilidad de Sigilo en un 15%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_Perk",
+    "form_id": "000E5F46|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Thief",
+    "string": "El Ladrón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_Perk",
+    "form_id": "000E5F46|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "All your Thief skills become 10% more effective and grow 20% faster.",
+    "string": "Todas tus habilidades de Ladrón son un 10% más efectivas y aumentan un 20% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Mage_Perk",
+    "form_id": "000E5F49|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Mage",
+    "string": "El Mago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Mage_Perk",
+    "form_id": "000E5F49|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "All your Mage skills become 10% more effective and grow 20% faster.",
+    "string": "Todas tus habilidades de Mago son un 10% más efectivas y aumentan un 20% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_Perk",
+    "form_id": "000E5F4A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Warrior",
+    "string": "El Guerrero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Warrior_Perk",
+    "form_id": "000E5F4A|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "All your Warrior skills become 10% more effective and grow 20% faster.",
+    "string": "Todas tus habilidades de Guerrero son un 10% más efectivas y aumentan un 20% más rápido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Perk",
+    "form_id": "000E5F4F|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Atronach",
+    "string": "El Atronach",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Atronach_Perk",
+    "form_id": "000E5F4F|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your Destruction spells are 25% more effective and the cost of all spells is reduced by 25%.",
+    "string": "Tus hechizos de Destrucción son un 25% más efectivos y el costo de todos los hechizos se reduce un 25%.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lover_Perk",
+    "form_id": "000E5F57|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Lover",
+    "string": "El Amante",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lover_Perk",
+    "form_id": "000E5F57|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your Illusion skill is 25% more efficient and your prices are 15% more profitable",
+    "string": "Tu habilidad de Ilusión es un 25% más eficaz y tus precios de compra y venta son un 15% más favorables.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Perk",
+    "form_id": "000E5F60|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Steed",
+    "string": "El Corcel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Steed_Perk",
+    "form_id": "000E5F60|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your armor weighs nothing and does not slow you down.",
+    "string": "Tu armadura no pesa nada y no reduce tu velocidad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_Perk",
+    "form_id": "00106092|Skyrim.esm",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Ritual",
+    "string": "El Ritual",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Ritual_Perk",
+    "form_id": "00106092|Skyrim.esm",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your Restoration and Conjuration spells are 25% more effective and the blessings of shrines are doubled.",
+    "string": "Tus hechizos de Restauración y Conjuración son un 25% más efectivos y los beneficios de los altares se duplican.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_BadLuck_Perk",
+    "form_id": "05000D63|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bad Luck",
+    "string": "Mala suerte",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Thief_BadLuck_Perk",
+    "form_id": "05000D63|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "5% chance that you will take twice as much physical and magical damage.",
+    "string": "Tienes un 5% de probabilidad de recibir el doble de daño físico y mágico.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_Perk",
+    "form_id": "050012C8|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Shadow",
+    "string": "La Sombra",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Shadow_Perk",
+    "form_id": "050012C8|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 25% harder to detect while sneaking.",
+    "string": "Eres un 25% más difícil de detectar mientras estás en sigilo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Tower_Perk",
+    "form_id": "050012CA|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Tower",
+    "string": "La Torre",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Tower_Perk",
+    "form_id": "050012CA|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "The effectiveness of Lockpicking and Pickpocket skill are increased by 25%, but your unattractiveness makes prices less favorable by 20%.",
+    "string": "La eficacia de las habilidades de Ganzúa y Carterista aumenta un 25%, pero tu falta de atractivo hace que los precios sean un 20% menos favorables.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Serpent_Perk",
+    "form_id": "050012CB|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Serpent",
+    "string": "La Serpiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Serpent_Perk",
+    "form_id": "050012CB|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your physical and magical damage is increased by 50% if your target is weakened, staggered, paralyzed or unaware of your presence. However, due to your penchant for sneaky combat, you take 25% more damage when fighting against multiple opponents.",
+    "string": "Tu daño físico y mágico aumenta un 50% si tu objetivo está debilitado, aturdido, paralizado o no es consciente de tu presencia. Sin embargo, debido a tu predilección por el combate sigiloso, recibes un 25% más de daño cuando luchas contra varios oponentes.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Perk",
+    "form_id": "05029AD3|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Lady",
+    "string": "La Dama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lady_Perk",
+    "form_id": "05029AD3|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You block hits 25% more effectively and your physical and magical attacks deal 15% less damage.",
+    "string": "Bloqueas los golpes un 25% más eficazmente y tus ataques físicos y mágicos infligen un 15% menos de daño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Perk",
+    "form_id": "0569FD01|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "The Lord",
+    "string": "El Señor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "SS_Lord_Perk",
+    "form_id": "0569FD01|SuperiorStones.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your power attacks and power bashing are 25% stronger and power attacks require 25% less Stamina.",
+    "string": "Tus ataques de poder y golpes de escudo son un 25% más fuertes y los ataques de poder requieren un 25% menos de Aguante.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomSteedMSG",
+    "form_id": "00016866|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Steed restores lost Stamina faster and can sprint much longer, but their haste lowers their Sneak skill and makes them noisier.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Corcel recuperan el Aguante perdido más rápido y pueden correr a toda velocidad durante mucho más tiempo, pero su prisa reduce su habilidad de Sigilo y hace que sean más ruidosos.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomSteedMSG",
+    "form_id": "00016866|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomSteedMSG",
+    "form_id": "00016866|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomMageMSG",
+    "form_id": "0001683A|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Mage use theurgical skills more efficiently and learn them faster, however, their physical lack of training slows down their recovery of Health and Stamina.\r\n\r\nYou may only have one sign blessing at a time.\r\n",
+    "string": "Quienes están bajo el signo de El Mago utilizan las habilidades mágicas con mayor eficacia y las aprenden más rápido. Sin embargo, su falta de entrenamiento físico ralentiza la recuperación de Salud y Aguante.\n\nSolo puedes tener una bendición de signo a la vez.\n",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomMageMSG",
+    "form_id": "0001683A|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomMageMSG",
+    "form_id": "0001683A|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomApprenticeMSG",
+    "form_id": "00016835|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Apprentice recover Magicka faster, even while casting spells, but are more susceptible to Magic.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Aprendiz recuperan Magia más rápido, incluso mientras lanzan hechizos, pero son más vulnerables a la magia.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomApprenticeMSG",
+    "form_id": "00016835|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomApprenticeMSG",
+    "form_id": "00016835|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomWarriorMSG",
+    "form_id": "00016869|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Warrior use martial skills more efficiently and learn them faster, however they have a short temper, which makes them slower to regenerate Magicka.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Guerrero utilizan las habilidades de combate con mayor eficacia y las aprenden más rápido. Sin embargo, tienen mal genio, lo que ralentiza la regeneración de Magia.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomWarriorMSG",
+    "form_id": "00016869|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomWarriorMSG",
+    "form_id": "00016869|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLadyMSG",
+    "form_id": "00016837|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Lady have increased resistance to Magic and block hits more effectively, but their peacefulness reduces their physical and magical damage dealt.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de La Dama tienen mayor resistencia a la magia y bloquean los golpes con más eficacia, pero su serenidad reduce el daño físico y mágico que infligen.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLadyMSG",
+    "form_id": "00016837|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLadyMSG",
+    "form_id": "00016837|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomTowerMSG",
+    "form_id": "00016868|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Tower are much better at picking locks and pickpocketing, and their repulsive appearance allows them to reflect physical damage, but it also impairs their trading skills.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de La Torre son mucho mejores forzando cerraduras y robando bolsillos, y su aspecto repulsivo les permite reflejar el daño físico, pero también perjudica sus habilidades comerciales.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomTowerMSG",
+    "form_id": "00016868|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomTowerMSG",
+    "form_id": "00016868|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomRitualMSG",
+    "form_id": "0001683B|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Ritual use Restoration and Conjuration spells more effectively, and gain more powerful shrine blessings, but are more vulnerable to Diseases and Poisons.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Ritual utilizan los hechizos de Restauración y Conjuración con mayor eficacia y reciben bendiciones más poderosas de los altares, pero son más vulnerables a las enfermedades y los venenos.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomRitualMSG",
+    "form_id": "0001683B|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomRitualMSG",
+    "form_id": "0001683B|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomSerpentMSG",
+    "form_id": "00016844|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Serpent deal increased physical and magical damage to weakened targets, but take more damage themselves when fighting more than one opponent.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de La Serpiente infligen más daño físico y mágico a los objetivos debilitados, pero reciben más daño cuando luchan contra más de un oponente.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomSerpentMSG",
+    "form_id": "00016844|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomSerpentMSG",
+    "form_id": "00016844|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLordMSG",
+    "form_id": "00016838|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Lord deal more devastating power attacks and power bashing, and are less tired from them, as well as recover from wounds faster, but their kinship with trolls makes them more vulnerable to Fire.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Señor infligen ataques de poder y golpes de escudo más devastadores y se cansan menos al ejecutarlos. Además, se recuperan de las heridas más rápido, pero su parentesco con los trolls los hace más vulnerables al fuego.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLordMSG",
+    "form_id": "00016838|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLordMSG",
+    "form_id": "00016838|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomShadowMSG",
+    "form_id": "00016865|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Shadow can sneak faster and more efficiently, and their tread is significantly quieter, but their Magicka and Stamina regenerates more slowly in brightly lit areas.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de La Sombra pueden moverse en sigilo más rápido y con mayor eficacia, y sus pasos hacen mucho menos ruido, pero su Magia y Aguante se regeneran más lentamente en zonas muy iluminadas.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomShadowMSG",
+    "form_id": "00016865|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomShadowMSG",
+    "form_id": "00016865|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomThiefMSG",
+    "form_id": "00016867|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Thief uses stealth skills more efficiently and learn them faster, however, they experience an inherent bad luck that makes it possible to take random crushing damage.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Ladrón utilizan las habilidades de sigilo con mayor eficacia y las aprenden más rápido. Sin embargo, sufren una mala suerte innata que puede hacer que reciban daño aplastante de forma aleatoria.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomThiefMSG",
+    "form_id": "00016867|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomThiefMSG",
+    "form_id": "00016867|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLoverMSG",
+    "form_id": "00016839|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Lover have more effective Speech and Illusion skills, as well as a better ability to buy and sell goods more profitably, but their arousal robs them of their wakefulness from sleep.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Amante tienen habilidades de Elocuencia e Ilusión más eficaces, así como una mayor capacidad para comprar y vender bienes a precios más favorables, pero su excitación les impide obtener los beneficios del descanso.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLoverMSG",
+    "form_id": "00016839|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomLoverMSG",
+    "form_id": "00016839|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomAtronachMSG",
+    "form_id": "00016836|Skyrim.esm",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Those under the sign of The Atronach have more powerful Destruction spells and reduced spell cost, but can only restore their Magicka by killing opponents.\r\n\r\nYou may only have one sign blessing at a time.",
+    "string": "Quienes están bajo el signo de El Atronach tienen hechizos de Destrucción más poderosos y un menor costo de hechizos, pero solo pueden restaurar su Magia al matar oponentes.\n\nSolo puedes tener una bendición de signo a la vez.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomAtronachMSG",
+    "form_id": "00016836|Skyrim.esm",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Accept Sign",
+    "string": "Aceptar señal",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "doomAtronachMSG",
+    "form_id": "00016836|Skyrim.esm",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Cancel",
+    "string": "Cancelar",
+    "status": "TranslationComplete"
+  }
+]

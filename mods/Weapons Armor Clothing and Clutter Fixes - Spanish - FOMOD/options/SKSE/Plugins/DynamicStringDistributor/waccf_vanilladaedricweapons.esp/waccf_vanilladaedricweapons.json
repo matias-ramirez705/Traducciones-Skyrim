@@ -1,0 +1,5627 @@
+[
+  {
+    "editor_id": "DaedricWarAxe",
+    "form_id": "000139B3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe",
+    "string": "Hacha de guerra daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricBattleaxe",
+    "form_id": "000139B4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe",
+    "string": "Hacha de combate daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricBow",
+    "form_id": "000139B5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow",
+    "string": "Arco daédrico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricDagger",
+    "form_id": "000139B6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger",
+    "string": "Daga daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricGreatsword",
+    "form_id": "000139B7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword",
+    "string": "Mandoble daédrico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricMace",
+    "form_id": "000139B8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace",
+    "string": "Maza daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricSword",
+    "form_id": "000139B9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword",
+    "string": "Espada daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricWarhammer",
+    "form_id": "000139BA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer",
+    "string": "Martillo de guerra daédrico",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordDremoraFire06",
+    "form_id": "00017009|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of the Inferno",
+    "string": "Mandoble daédrico de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbH04",
+    "form_id": "0001DD38|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Devouring",
+    "string": "Hacha de combate daédrica de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbH05",
+    "form_id": "0001DD39|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Leeching",
+    "string": "Hacha de combate daédrica de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbH06",
+    "form_id": "0001DD41|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of the Vampire",
+    "string": "Hacha de combate daédrica de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbM04",
+    "form_id": "0001DD42|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Winnowing",
+    "string": "Hacha de combate daédrica de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbM05",
+    "form_id": "0001DD47|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Evoking",
+    "string": "Hacha de combate daédrica de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbM06",
+    "form_id": "0001DD4A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of the Sorcerer",
+    "string": "Hacha de combate daédrica de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbS04",
+    "form_id": "0001DD4E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Harvesting",
+    "string": "Hacha de combate daédrica de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbS05",
+    "form_id": "0001DD54|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Garnering",
+    "string": "Hacha de combate daédrica de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeAbsorbS06",
+    "form_id": "0001DD95|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Subsuming",
+    "string": "Hacha de combate daédrica de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeBanish04",
+    "form_id": "0001DD96|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Banishing",
+    "string": "Hacha de combate daédrica de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeBanish05",
+    "form_id": "0001DD97|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Expelling",
+    "string": "Hacha de combate daédrica de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeBanish06",
+    "form_id": "0001DD9C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Annihilating",
+    "string": "Hacha de combate daédrica de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFear04",
+    "form_id": "0001DD9F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Despair",
+    "string": "Hacha de combate daédrica de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFear05",
+    "form_id": "0001DDA0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Dread",
+    "string": "Hacha de combate daédrica de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFear06",
+    "form_id": "0001DDA1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Terror",
+    "string": "Hacha de combate daédrica de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFire04",
+    "form_id": "0001DDA2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Fire",
+    "string": "Hacha de combate daédrica de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFire05",
+    "form_id": "0001DDC8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of the Blaze",
+    "string": "Hacha de combate daédrica de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFire06",
+    "form_id": "0001DDFB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of the Inferno",
+    "string": "Hacha de combate daédrica de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFrost04",
+    "form_id": "0001DE10|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Freezing",
+    "string": "Hacha de combate daédrica de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFrost05",
+    "form_id": "0001DE68|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Blizzards",
+    "string": "Hacha de combate daédrica de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeFrost06",
+    "form_id": "0001DED0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Winter",
+    "string": "Hacha de combate daédrica de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeMagicka04",
+    "form_id": "0001DF09|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Depleting",
+    "string": "Hacha de combate daédrica de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeMagicka05",
+    "form_id": "0001DFA9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Enervating",
+    "string": "Hacha de combate daédrica de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeMagicka06",
+    "form_id": "0001DFB9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Nullifying",
+    "string": "Hacha de combate daédrica de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeParalyze04",
+    "form_id": "0001DFC6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Stunning",
+    "string": "Hacha de combate daédrica de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeParalyze05",
+    "form_id": "0001DFC7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Immobilizing",
+    "string": "Hacha de combate daédrica de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeParalyze06",
+    "form_id": "0001DFC8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Petrifying",
+    "string": "Hacha de combate daédrica de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeShock04",
+    "form_id": "0001DFC9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Thunderbolts",
+    "string": "Hacha de combate daédrica de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeShock05",
+    "form_id": "0001DFCA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Lightning",
+    "string": "Hacha de combate daédrica de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeShock06",
+    "form_id": "0001DFCB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Storms",
+    "string": "Hacha de combate daédrica de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeSoulTrap04",
+    "form_id": "0001DFCC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Animus",
+    "string": "Hacha de combate daédrica de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeSoulTrap05",
+    "form_id": "0001DFCD|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Malediction",
+    "string": "Hacha de combate daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeSoulTrap06",
+    "form_id": "0001DFCE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Damnation",
+    "string": "Hacha de combate daédrica de condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeStamina04",
+    "form_id": "0001DFCF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Debilitation",
+    "string": "Hacha de combate daédrica de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeStamina05",
+    "form_id": "0001DFD0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Lethargy",
+    "string": "Hacha de combate daédrica de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeStamina06",
+    "form_id": "0001DFD1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Exhaustion",
+    "string": "Hacha de combate daédrica de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeTurn04",
+    "form_id": "0001DFD2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Repulsion",
+    "string": "Hacha de batalla daédrica de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeTurn05",
+    "form_id": "0001DFD3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Turning",
+    "string": "Hacha de batalla daédrica de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBattleaxeTurn06",
+    "form_id": "0001DFD4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Battleaxe of Holy Light",
+    "string": "Hacha de batalla daédrica de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowBanish04",
+    "form_id": "0001DFDE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Banishing",
+    "string": "Arco daédrico de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowBanish05",
+    "form_id": "0001DFDF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Expelling",
+    "string": "Arco daédrico de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowBanish06",
+    "form_id": "0001DFE0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Annihilating",
+    "string": "Arco daédrico de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFear04",
+    "form_id": "0001DFE1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Despair",
+    "string": "Arco daédrico de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFear05",
+    "form_id": "0001DFE2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Dread",
+    "string": "Arco daédrico de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFear06",
+    "form_id": "0001DFE3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Terror",
+    "string": "Arco daédrico de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFire04",
+    "form_id": "0001DFE4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Fire",
+    "string": "Arco daédrico de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFire05",
+    "form_id": "0001DFE5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of the Blaze",
+    "string": "Arco daédrico de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFire06",
+    "form_id": "0001DFE6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of the Inferno",
+    "string": "Arco daédrico de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFrost04",
+    "form_id": "0001DFE7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Freezing",
+    "string": "Arco daédrico de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFrost05",
+    "form_id": "0001DFE8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Blizzards",
+    "string": "Arco daédrico de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowFrost06",
+    "form_id": "0001DFE9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Winter",
+    "string": "Arco daédrico de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowMagicka04",
+    "form_id": "0001DFEA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Depleting",
+    "string": "Arco daédrico de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowMagicka05",
+    "form_id": "0001DFEB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Enervating",
+    "string": "Arco daédrico de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowMagicka06",
+    "form_id": "0001DFEC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Nullifying",
+    "string": "Arco daédrico de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowParalyze04",
+    "form_id": "0001DFED|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Stunning",
+    "string": "Arco daédrico de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowParalyze05",
+    "form_id": "0001DFEE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Immobilizing",
+    "string": "Arco daédrico de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowParalyze06",
+    "form_id": "0001DFEF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Petrifying",
+    "string": "Arco daédrico de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowShock04",
+    "form_id": "0001DFF0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Thunderbolts",
+    "string": "Arco daédrico de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowShock05",
+    "form_id": "0001DFF1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Lightning",
+    "string": "Arco daédrico de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowShock06",
+    "form_id": "0001DFF2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Storms",
+    "string": "Arco daédrico de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowSoulTrap04",
+    "form_id": "0001DFF3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Animus",
+    "string": "Arco daédrico de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowSoulTrap05",
+    "form_id": "0001DFF4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Malediction",
+    "string": "Arco daédrico de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowSoulTrap06",
+    "form_id": "0001DFF5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Damnation",
+    "string": "Arco daédrico de condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowStamina04",
+    "form_id": "0001DFF7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Debilitation",
+    "string": "Arco daédrico de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowStamina05",
+    "form_id": "0001DFF8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Lethargy",
+    "string": "Arco daédrico de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowStamina06",
+    "form_id": "0001DFF9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Exhaustion",
+    "string": "Arco daédrico de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowTurn04",
+    "form_id": "0001DFFA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Repulsion",
+    "string": "Arco daédrico de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowTurn05",
+    "form_id": "0001DFFB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Turning",
+    "string": "Arco daédrico de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricBowTurn06",
+    "form_id": "0001DFFC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Bow of Holy Light",
+    "string": "Arco daédrico de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbH04",
+    "form_id": "0001DFFD|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Devouring",
+    "string": "Daga daédrica de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbH05",
+    "form_id": "0001DFFE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Leeching",
+    "string": "Daga daédrica de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbH06",
+    "form_id": "0001DFFF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of the Vampire",
+    "string": "Daga daédrica de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbM04",
+    "form_id": "0001E000|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Winnowing",
+    "string": "Daga daédrica de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbM05",
+    "form_id": "0001E001|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Evoking",
+    "string": "Daga daédrica de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbM06",
+    "form_id": "0001E002|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of the Sorcerer",
+    "string": "Daga daédrica de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbS04",
+    "form_id": "0001E003|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Harvesting",
+    "string": "Daga daédrica de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbS05",
+    "form_id": "0001E004|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Garnering",
+    "string": "Daga daédrica de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerAbsorbS06",
+    "form_id": "0001E005|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Subsuming",
+    "string": "Daga daédrica de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerBanish04",
+    "form_id": "0001E006|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Banishing",
+    "string": "Daga daédrica de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerBanish05",
+    "form_id": "0001E007|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Expelling",
+    "string": "Daga daédrica de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerBanish06",
+    "form_id": "0001E008|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Annihilating",
+    "string": "Daga daédrica de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFear04",
+    "form_id": "0001E009|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Despair",
+    "string": "Daga daédrica de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFear05",
+    "form_id": "0001E018|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Dread",
+    "string": "Daga daédrica de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFear06",
+    "form_id": "0001E022|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Terror",
+    "string": "Daga daédrica de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFire04",
+    "form_id": "0001E023|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Fire",
+    "string": "Daga daédrica de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFire05",
+    "form_id": "0001E024|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of the Blaze",
+    "string": "Daga daédrica de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFire06",
+    "form_id": "0001E033|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of the Inferno",
+    "string": "Daga daédrica de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFrost04",
+    "form_id": "0001E05B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Freezing",
+    "string": "Daga daédrica de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFrost05",
+    "form_id": "0001E05C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Blizzards",
+    "string": "Daga daédrica de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerFrost06",
+    "form_id": "0001E05D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Winter",
+    "string": "Daga daédrica de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerMagicka04",
+    "form_id": "0001E071|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Depleting",
+    "string": "Daga daédrica de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerMagicka05",
+    "form_id": "0001E081|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Enervating",
+    "string": "Daga daédrica de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerMagicka06",
+    "form_id": "0001E082|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Nullifying",
+    "string": "Daga daédrica de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerParalyze04",
+    "form_id": "0001E083|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Stunning",
+    "string": "Daga daédrica de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerParalyze05",
+    "form_id": "0001E084|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Immobilizing",
+    "string": "Daga daédrica de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerParalyze06",
+    "form_id": "0001E085|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Petrifying",
+    "string": "Daga daédrica de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerShock04",
+    "form_id": "0001E086|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Thunderbolts",
+    "string": "Daga daédrica de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerShock05",
+    "form_id": "0001E087|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Lightning",
+    "string": "Daga daédrica de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerShock06",
+    "form_id": "0001E088|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Storms",
+    "string": "Daga daédrica de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerSoulTrap04",
+    "form_id": "0001E089|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Animus",
+    "string": "Daga daédrica de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerSoulTrap05",
+    "form_id": "0001E09F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Malediction",
+    "string": "Daga daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerSoulTrap06",
+    "form_id": "0001E0D6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Damnation",
+    "string": "Daga daédrica de condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerStamina04",
+    "form_id": "0001E0D7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Debilitation",
+    "string": "Daga daédrica de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerStamina05",
+    "form_id": "0001E0D8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Lethargy",
+    "string": "Daga daédrica de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerStamina06",
+    "form_id": "0001E0D9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Exhaustion",
+    "string": "Daga daédrica de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerTurn04",
+    "form_id": "0001E0DA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Repulsion",
+    "string": "Daga daédrica de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerTurn05",
+    "form_id": "0001E0E6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Turning",
+    "string": "Daga daédrica de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricDaggerTurn06",
+    "form_id": "0001E0E7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Dagger of Holy Light",
+    "string": "Daga daédrica de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbH04",
+    "form_id": "00028D5E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Devouring",
+    "string": "Mandoble daédrico de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbH05",
+    "form_id": "00028D5F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Leeching",
+    "string": "Mandoble daédrico de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbH06",
+    "form_id": "00028D60|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of the Vampire",
+    "string": "Mandoble daédrico de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbM04",
+    "form_id": "00028D61|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Winnowing",
+    "string": "Mandoble daédrico de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbM05",
+    "form_id": "00028D62|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Evoking",
+    "string": "Mandoble daédrico de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbM06",
+    "form_id": "00028D63|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of the Sorcerer",
+    "string": "Mandoble daédrico de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbS04",
+    "form_id": "00028D64|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Harvesting",
+    "string": "Mandoble daédrico de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbS05",
+    "form_id": "00028D65|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Garnering",
+    "string": "Mandoble daédrico de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordBanish04",
+    "form_id": "00028D66|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Banishing",
+    "string": "Mandoble daédrico de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordBanish05",
+    "form_id": "00028D67|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Expelling",
+    "string": "Mandoble daédrico de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordBanish06",
+    "form_id": "00028D68|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Annihilating",
+    "string": "Mandoble daédrico de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFear04",
+    "form_id": "00028D69|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Despair",
+    "string": "Mandoble daédrico de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFear05",
+    "form_id": "00028D6A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Dread",
+    "string": "Mandoble daédrico de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFear06",
+    "form_id": "00028D6B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Terror",
+    "string": "Mandoble daédrico de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFire04",
+    "form_id": "00028D6C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Fire",
+    "string": "Mandoble daédrico de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFire05",
+    "form_id": "00028D6D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of the Blaze",
+    "string": "Mandoble daédrico de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFire06",
+    "form_id": "00028D6E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of the Inferno",
+    "string": "Mandoble daédrico de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFrost04",
+    "form_id": "00028D6F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Freezing",
+    "string": "Mandoble daédrico de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFrost05",
+    "form_id": "00028D70|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Blizzards",
+    "string": "Mandoble daédrico de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordFrost06",
+    "form_id": "00028D71|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Winter",
+    "string": "Mandoble daédrico de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordMagicka04",
+    "form_id": "00028D72|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Depleting",
+    "string": "Mandoble daédrico de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordMagicka05",
+    "form_id": "00028D73|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Enervating",
+    "string": "Mandoble daédrico de prejuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordMagicka06",
+    "form_id": "00028D74|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Nullifying",
+    "string": "Mandoble daédrico de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordParalyze04",
+    "form_id": "00028D75|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Stunning",
+    "string": "Mandoble daédrico de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordParalyze05",
+    "form_id": "00028D76|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Immobilizing",
+    "string": "Mandoble daédrico de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordParalyze06",
+    "form_id": "00028D77|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Petrifying",
+    "string": "Mandoble daédrico de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordShock04",
+    "form_id": "00028D78|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Thunderbolts",
+    "string": "Mandoble daédrico de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordShock05",
+    "form_id": "00028D7A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Lightning",
+    "string": "Mandoble daédrico de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordShock06",
+    "form_id": "00028D7B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Storms",
+    "string": "Mandoble daédrico de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordSoulTrap04",
+    "form_id": "00028D7C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Animus",
+    "string": "Mandoble daédrico de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordSoulTrap05",
+    "form_id": "00028D80|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Malediction",
+    "string": "Mandoble daédrico de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordSoulTrap06",
+    "form_id": "00028D81|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Damnation",
+    "string": "Mandoble daédrico de condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordStamina04",
+    "form_id": "00028D82|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Debilitation",
+    "string": "Mandoble daédrico de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordStamina05",
+    "form_id": "00028D83|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Lethargy",
+    "string": "Mandoble daédrico de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordStamina06",
+    "form_id": "00028D84|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Exhaustion",
+    "string": "Mandoble daédrico de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordTurn04",
+    "form_id": "00028D88|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Repulsion",
+    "string": "Mandoble daédrico de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordTurn05",
+    "form_id": "00028D8D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Turning",
+    "string": "Mandoble daédrico de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordTurn06",
+    "form_id": "00028D92|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Holy Light",
+    "string": "Mandoble daédrico de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbH04",
+    "form_id": "00028DC6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Devouring",
+    "string": "Maza daédrica de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbH05",
+    "form_id": "00028DC9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Leeching",
+    "string": "Maza daédrica de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbH06",
+    "form_id": "00028DD4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of the Vampire",
+    "string": "Maza daédrica de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbM04",
+    "form_id": "00028DD9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Winnowing",
+    "string": "Maza daédrica de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbM05",
+    "form_id": "00028DDB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Evoking",
+    "string": "Maza daédrica de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbM06",
+    "form_id": "00028DDC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of the Sorcerer",
+    "string": "Maza daédrica de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbS04",
+    "form_id": "00028DDE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Harvesting",
+    "string": "Maza daédrica de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbS05",
+    "form_id": "00028DDF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Garnering",
+    "string": "Maza daédrica de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricGreatswordAbsorbS06",
+    "form_id": "00028DE0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Greatsword of Subsuming",
+    "string": "Mandoble daédrico de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceAbsorbS06",
+    "form_id": "00028DE1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Subsuming",
+    "string": "Maza daédrica de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceBanish04",
+    "form_id": "00028DE2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Banishing",
+    "string": "Maza daédrica de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceBanish05",
+    "form_id": "00028DE3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Expelling",
+    "string": "Maza daédrica de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceBanish06",
+    "form_id": "00028DE4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Annihilating",
+    "string": "Maza daédrica de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFear04",
+    "form_id": "00028DE5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Despair",
+    "string": "Maza daédrica de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFear05",
+    "form_id": "00028DE6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Dread",
+    "string": "Maza daédrica de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFear06",
+    "form_id": "00028DE7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Terror",
+    "string": "Maza daédrica de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFire04",
+    "form_id": "00028DE8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Fire",
+    "string": "Maza daédrica de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFire05",
+    "form_id": "00028DE9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of the Blaze",
+    "string": "Maza daédrica de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFire06",
+    "form_id": "00028DEA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of the Inferno",
+    "string": "Maza daédrica de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFrost04",
+    "form_id": "00028DEB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Freezing",
+    "string": "Maza daédrica de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFrost05",
+    "form_id": "00028DEC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Blizzards",
+    "string": "Maza daédrica de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceFrost06",
+    "form_id": "00028DED|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Winter",
+    "string": "Maza daédrica de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceMagicka04",
+    "form_id": "00028DEE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Depleting",
+    "string": "Maza daédrica de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceMagicka05",
+    "form_id": "00028DEF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Enervating",
+    "string": "Maza daédrica de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceMagicka06",
+    "form_id": "00028DF0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Nullifying",
+    "string": "Maza daédrica de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceParalyze04",
+    "form_id": "00028DF1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Stunning",
+    "string": "Maza daédrica de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceParalyze05",
+    "form_id": "00028DF2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Immobilizing",
+    "string": "Maza daédrica de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceParalyze06",
+    "form_id": "00028DF4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Petrifying",
+    "string": "Maza daédrica de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceShock04",
+    "form_id": "00028DF5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Thunderbolts",
+    "string": "Maza daédrica de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceShock05",
+    "form_id": "00028DF6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Lightning",
+    "string": "Maza daédrica de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceShock06",
+    "form_id": "00028DF7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Storms",
+    "string": "Maza daédrica de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceSoulTrap04",
+    "form_id": "00028DFF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Animus",
+    "string": "Maza daédrica de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceSoulTrap05",
+    "form_id": "00028E00|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Malediction",
+    "string": "Maza daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceSoulTrap06",
+    "form_id": "00028E28|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Damnation",
+    "string": "Maza daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceStamina04",
+    "form_id": "00028E32|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Debilitation",
+    "string": "Maza daédrica de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceStamina05",
+    "form_id": "00028E33|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Lethargy",
+    "string": "Maza daédrica de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceStamina06",
+    "form_id": "00028E5D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Exhaustion",
+    "string": "Maza daédrica de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceTurn04",
+    "form_id": "00028E6A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Repulsion",
+    "string": "Maza daédrica de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceTurn05",
+    "form_id": "00028E75|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Turning",
+    "string": "Maza daédrica de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricMaceTurn06",
+    "form_id": "00028E76|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Mace of Holy Light",
+    "string": "Maza daédrica de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbH04",
+    "form_id": "00028E78|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Devouring",
+    "string": "Espada daédrica de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbH05",
+    "form_id": "00028E79|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Leeching",
+    "string": "Espada daédrica de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbH06",
+    "form_id": "00028E7A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of the Vampire",
+    "string": "Espada daédrica de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbM04",
+    "form_id": "00028E7B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Winnowing",
+    "string": "Espada daédrica de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbM05",
+    "form_id": "00028E7C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Evoking",
+    "string": "Espada daédrica de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbM06",
+    "form_id": "00028E7D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of the Sorcerer",
+    "string": "Espada daédrica de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbS04",
+    "form_id": "00028E7E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Harvesting",
+    "string": "Espada daédrica de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbS05",
+    "form_id": "00028E7F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Garnering",
+    "string": "Espada daédrica de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordAbsorbS06",
+    "form_id": "00028E80|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Subsuming",
+    "string": "Espada daédrica de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordBanish04",
+    "form_id": "00028E81|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Banishing",
+    "string": "Espada daédrica de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordBanish05",
+    "form_id": "00028E82|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Expelling",
+    "string": "Espada daédrica de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordBanish06",
+    "form_id": "00028E83|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Annihilating",
+    "string": "Espada daédrica de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFear04",
+    "form_id": "00028E84|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Despair",
+    "string": "Espada daédrica de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFear05",
+    "form_id": "00028E85|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Dread",
+    "string": "Espada daédrica de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFear06",
+    "form_id": "00028E86|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Terror",
+    "string": "Espada daédrica de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFire04",
+    "form_id": "00028E87|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Fire",
+    "string": "Espada daédrica de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFire05",
+    "form_id": "00028E89|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of the Blaze",
+    "string": "Espada daédrica de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFire06",
+    "form_id": "00028E96|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of the Inferno",
+    "string": "Espada daédrica de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFrost04",
+    "form_id": "00028EDB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Freezing",
+    "string": "Espada daédrica de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFrost05",
+    "form_id": "00028EDC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Blizzards",
+    "string": "Espada daédrica de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordFrost06",
+    "form_id": "00028EE9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Winter",
+    "string": "Espada daédrica de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordMagicka04",
+    "form_id": "00028EF9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Depleting",
+    "string": "Espada daédrica de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordMagicka05",
+    "form_id": "00028EFB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Enervating",
+    "string": "Espada daédrica de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordMagicka06",
+    "form_id": "00028F46|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Nullifying",
+    "string": "Espada daédrica de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordParalyze04",
+    "form_id": "00028F8C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Stunning",
+    "string": "Espada daédrica de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordParalyze05",
+    "form_id": "00028F8D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Immobilizing",
+    "string": "Espada daédrica de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordParalyze06",
+    "form_id": "00028FDD|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Petrifying",
+    "string": "Espada daédrica de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordShock04",
+    "form_id": "00028FDE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Thunderbolts",
+    "string": "Espada daédrica de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordShock05",
+    "form_id": "00028FE1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Lightning",
+    "string": "Espada daédrica de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordShock06",
+    "form_id": "00028FEC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Storms",
+    "string": "Espada daédrica de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordSoulTrap04",
+    "form_id": "00028FED|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Animus",
+    "string": "Espada daédrica de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordSoulTrap05",
+    "form_id": "00029043|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Malediction",
+    "string": "Espada daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordSoulTrap06",
+    "form_id": "0002950E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Damnation",
+    "string": "Espada daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordStamina04",
+    "form_id": "00029527|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Debilitation",
+    "string": "Espada daédrica de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordStamina05",
+    "form_id": "00029543|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Lethargy",
+    "string": "Espada daédrica de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordStamina06",
+    "form_id": "0002954B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Exhaustion",
+    "string": "Espada daédrica de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordTurn04",
+    "form_id": "0002955B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Repulsion",
+    "string": "Espada daédrica de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordTurn05",
+    "form_id": "0002955F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Turning",
+    "string": "Espada daédrica de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricSwordTurn06",
+    "form_id": "00029560|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Sword of Holy Light",
+    "string": "Espada daédrica de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbH04",
+    "form_id": "00029561|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Devouring",
+    "string": "Hacha de combate daédrica de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbH05",
+    "form_id": "00029562|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Leeching",
+    "string": "Hacha de combate daédrica de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbH06",
+    "form_id": "00029563|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of the Vampire",
+    "string": "Hacha de combate daédrica de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbM04",
+    "form_id": "00029567|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Winnowing",
+    "string": "Hacha de combate daédrica de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbM05",
+    "form_id": "00029571|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Evoking",
+    "string": "Hacha de combate daédrica de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbM06",
+    "form_id": "00029572|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of the Sorcerer",
+    "string": "Hacha de combate daédrica de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbS04",
+    "form_id": "00029573|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Harvesting",
+    "string": "Hacha de combate daédrica de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbS05",
+    "form_id": "00029574|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Garnering",
+    "string": "Hacha de combate daédrica de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeAbsorbS06",
+    "form_id": "00029575|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Subsuming",
+    "string": "Hacha de combate daédrica de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeBanish04",
+    "form_id": "00029576|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Banishing",
+    "string": "Hacha de combate daédrica de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeBanish05",
+    "form_id": "00029577|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Expelling",
+    "string": "Hacha de combate daédrica de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeBanish06",
+    "form_id": "00029578|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Annihilating",
+    "string": "Hacha de combate daédrica de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFear04",
+    "form_id": "00029579|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Despair",
+    "string": "Hacha de combate daédrica de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFear05",
+    "form_id": "0002957A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Dread",
+    "string": "Hacha de combate daédrica de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFear06",
+    "form_id": "0002957B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Terror",
+    "string": "Hacha de combate daédrica de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFire04",
+    "form_id": "0002957C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Fire",
+    "string": "Hacha de combate daédrica de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFire05",
+    "form_id": "0002957D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of the Blaze",
+    "string": "Hacha de combate daédrica de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFire06",
+    "form_id": "0002957E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of the Inferno",
+    "string": "Hacha de combate daédrica de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFrost04",
+    "form_id": "0002957F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Freezing",
+    "string": "Hacha de combate daédrica de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFrost05",
+    "form_id": "00029580|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Blizzards",
+    "string": "Hacha de combate daédrica de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeFrost06",
+    "form_id": "00029581|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Winter",
+    "string": "Hacha de combate daédrica de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeMagicka04",
+    "form_id": "00029582|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Depleting",
+    "string": "Hacha de combate daédrica de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeMagicka05",
+    "form_id": "00029583|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Enervating",
+    "string": "Hacha de combate daédrica de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeMagicka06",
+    "form_id": "00029584|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Nullifying",
+    "string": "Hacha de combate daédrica de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeParalyze04",
+    "form_id": "00029585|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Stunning",
+    "string": "Hacha de combate daédrica de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeParalyze05",
+    "form_id": "00029586|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Immobilizing",
+    "string": "Hacha de combate daédrica de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeParalyze06",
+    "form_id": "00029587|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Petrifying",
+    "string": "Hacha de combate daédrica de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeShock04",
+    "form_id": "00029588|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Thunderbolts",
+    "string": "Hacha de combate daédrica de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeShock05",
+    "form_id": "00029589|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Lightning",
+    "string": "Hacha de combate daédrica del relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeShock06",
+    "form_id": "0002958A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Storms",
+    "string": "Hacha de combate daédrica de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeSoulTrap04",
+    "form_id": "0002958C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Animus",
+    "string": "Hacha de combate daédrica de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeSoulTrap05",
+    "form_id": "0002958D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Malediction",
+    "string": "Hacha de combate daédrica de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeSoulTrap06",
+    "form_id": "0002958E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Damnation",
+    "string": "Hacha de combate daédrica de condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeStamina04",
+    "form_id": "0002958F|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Debilitation",
+    "string": "Hacha de combate daédrica de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeStamina05",
+    "form_id": "00029591|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Lethargy",
+    "string": "Hacha de combate daédrica de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeStamina06",
+    "form_id": "00029594|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Exhaustion",
+    "string": "Hacha de combate daédrica de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeTurn04",
+    "form_id": "00029595|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Repulsion",
+    "string": "Hacha de guerra daédrica de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeTurn05",
+    "form_id": "00029596|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Turning",
+    "string": "Hacha de guerra daédrica de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarAxeTurn06",
+    "form_id": "00029597|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric War Axe of Holy Light",
+    "string": "Hacha de guerra daédrica de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbH04",
+    "form_id": "00029598|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Devouring",
+    "string": "Martillo de guerra daédrico de avidez",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbH05",
+    "form_id": "00029599|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Leeching",
+    "string": "Martillo de guerra daédrico de sangría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbH06",
+    "form_id": "0002959A|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of the Vampire",
+    "string": "Martillo de guerra daédrico de vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbM04",
+    "form_id": "0002959B|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Winnowing",
+    "string": "Martillo de guerra daédrico de mitigación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbM05",
+    "form_id": "0002959C|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Evoking",
+    "string": "Martillo de guerra daédrico de evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbM06",
+    "form_id": "0002959D|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of the Sorcerer",
+    "string": "Martillo de guerra daédrico de brujo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbS04",
+    "form_id": "0002959E|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Harvesting",
+    "string": "Martillo de guerra daédrico de recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbS05",
+    "form_id": "000295A0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Garnering",
+    "string": "Martillo de guerra daédrico de cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerAbsorbS06",
+    "form_id": "000295A1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Subsuming",
+    "string": "Martillo de guerra daédrico de incorporación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerBanish04",
+    "form_id": "000295A2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Banishing",
+    "string": "Martillo de guerra daédrico de destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerBanish05",
+    "form_id": "000295A3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Expelling",
+    "string": "Martillo de guerra daédrico de exilio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerBanish06",
+    "form_id": "000295A4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Annihilating",
+    "string": "Martillo de guerra daédrico de aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFear04",
+    "form_id": "000295A5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Despair",
+    "string": "Martillo de guerra daédrico de desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFear05",
+    "form_id": "000295A6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Dread",
+    "string": "Martillo de guerra daédrico de pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFear06",
+    "form_id": "000295A7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Terror",
+    "string": "Martillo de guerra daédrico de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFire04",
+    "form_id": "000295A8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Fire",
+    "string": "Martillo de guerra daédrico de fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFire05",
+    "form_id": "000295A9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of the Blaze",
+    "string": "Martillo de guerra daédrico de resplandor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFire06",
+    "form_id": "000295AA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of the Inferno",
+    "string": "Martillo de guerra daédrico de infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFrost04",
+    "form_id": "000295AB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Freezing",
+    "string": "Martillo de guerra daédrico de congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFrost05",
+    "form_id": "000295AC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Blizzards",
+    "string": "Martillo de guerra daédrico de ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerFrost06",
+    "form_id": "000295AD|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Winter",
+    "string": "Martillo de guerra daédrico de invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerMagicka04",
+    "form_id": "000295AE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Depleting",
+    "string": "Martillo de guerra daédrico de agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerMagicka05",
+    "form_id": "000295AF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Enervating",
+    "string": "Martillo de guerra daédrico de perjuicio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerMagicka06",
+    "form_id": "000295B0|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Nullifying",
+    "string": "Martillo de guerra daédrico de anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerParalyze04",
+    "form_id": "000295B1|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Stunning",
+    "string": "Martillo de guerra daédrico de aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerParalyze05",
+    "form_id": "000295B2|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Immobilizing",
+    "string": "Martillo de guerra daédrico de inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerParalyze06",
+    "form_id": "000295B3|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Petrifying",
+    "string": "Martillo de guerra daédrico de petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerShock04",
+    "form_id": "000295B4|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Thunderbolts",
+    "string": "Martillo de guerra daédrico de rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerShock05",
+    "form_id": "000295B5|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Lightning",
+    "string": "Martillo de guerra daédrico de relámpago",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerShock06",
+    "form_id": "000295B6|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Storms",
+    "string": "Martillo de guerra daédrico de tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerSoulTrap04",
+    "form_id": "000295B7|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Animus",
+    "string": "Martillo de guerra daédrico de ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerSoulTrap05",
+    "form_id": "000295B8|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Malediction",
+    "string": "Martillo de guerra daédrico de maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerSoulTrap06",
+    "form_id": "000295B9|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Damnation",
+    "string": "Martillo de guerra daédrico de condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerStamina04",
+    "form_id": "000295BA|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Debilitation",
+    "string": "Martillo de guerra daédrico de debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerStamina05",
+    "form_id": "000295BB|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Lethargy",
+    "string": "Martillo de guerra daédrico de letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerStamina06",
+    "form_id": "000295BC|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Exhaustion",
+    "string": "Martillo de guerra daédrico de extenuación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerTurn04",
+    "form_id": "000295BD|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Repulsion",
+    "string": "Martillo de guerra daédrico de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerTurn05",
+    "form_id": "000295BE|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Turning",
+    "string": "Martillo de guerra daédrico de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDaedricWarhammerTurn06",
+    "form_id": "000295BF|Skyrim.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Daedric Warhammer of Holy Light",
+    "string": "Martillo de guerra daédrico de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneBattleaxe",
+    "form_id": "02014FC3|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe",
+    "string": "Hacha de combate de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneDagger",
+    "form_id": "02014FCB|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger",
+    "string": "Daga de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneGreatsword",
+    "form_id": "02014FCC|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword",
+    "string": "Mandoble de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneMace",
+    "form_id": "02014FCD|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace",
+    "string": "Maza de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneSword",
+    "form_id": "02014FCE|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword",
+    "string": "Espada de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneWarAxe",
+    "form_id": "02014FCF|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe",
+    "string": "Hacha de guerra de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneWarhammer",
+    "form_id": "02014FD0|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer",
+    "string": "Martillo de guerra de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneBow",
+    "form_id": "020176F1|Dawnguard.esm",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow",
+    "string": "Arco de hueso de dragón",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeSoulTrap04_WAF",
+    "form_id": "042E3294|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Animus",
+    "string": "Hacha de batalla de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeBanish06_WAF",
+    "form_id": "042E3295|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Annihilating",
+    "string": "Hacha de batalla de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeBanish04_WAF",
+    "form_id": "042E3296|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Banishing",
+    "string": "Hacha de batalla de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFrost05_WAF",
+    "form_id": "042E3297|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Blizzards",
+    "string": "Hacha de batalla de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeSoulTrap06_WAF",
+    "form_id": "042E3298|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Damnation",
+    "string": "Hacha de batalla de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeStamina04_WAF",
+    "form_id": "042E3299|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Debilitation",
+    "string": "Hacha de batalla de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeMagicka04_WAF",
+    "form_id": "042E329A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Depleting",
+    "string": "Hacha de batalla de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFear04_WAF",
+    "form_id": "042E329B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Despair",
+    "string": "Hacha de batalla de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbH04_WAF",
+    "form_id": "042E329C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Devouring",
+    "string": "Hacha de batalla de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFear05_WAF",
+    "form_id": "042E329D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Dread",
+    "string": "Hacha de batalla de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeMagicka05_WAF",
+    "form_id": "042E329E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Enervating",
+    "string": "Hacha de batalla de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbM05_WAF",
+    "form_id": "042E329F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Evoking",
+    "string": "Hacha de batalla de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeStamina06_WAF",
+    "form_id": "042E32A0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Exhaustion",
+    "string": "Hacha de batalla de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeBanish05_WAF",
+    "form_id": "042E32A1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Expelling",
+    "string": "Hacha de batalla de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFire04_WAF",
+    "form_id": "042E32A2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Fire",
+    "string": "Hacha de batalla de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFrost04_WAF",
+    "form_id": "042E32A3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Freezing",
+    "string": "Hacha de batalla de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbS05_WAF",
+    "form_id": "042E32A4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Garnering",
+    "string": "Hacha de batalla de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbS04_WAF",
+    "form_id": "042E32A5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Harvesting",
+    "string": "Hacha de batalla de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeParalyze05_WAF",
+    "form_id": "042E32A6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Immobilizing",
+    "string": "Hacha de batalla de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbH05_WAF",
+    "form_id": "042E32A7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Leeching",
+    "string": "Hacha de batalla de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeStamina05_WAF",
+    "form_id": "042E32A8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Lethargy",
+    "string": "Hacha de batalla de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeShock05_WAF",
+    "form_id": "042E32A9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Lightning",
+    "string": "Hacha de batalla de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeSoulTrap05_WAF",
+    "form_id": "042E32AA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Malediction",
+    "string": "Hacha de batalla de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeMagicka06_WAF",
+    "form_id": "042E32AB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Nullifying",
+    "string": "Hacha de batalla de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeParalyze06_WAF",
+    "form_id": "042E32AC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Petrifying",
+    "string": "Hacha de batalla de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeTurn04_WAF",
+    "form_id": "042E32AD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Repulsion",
+    "string": "Hacha de batalla de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeShock06_WAF",
+    "form_id": "042E32AE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Storms",
+    "string": "Hacha de batalla de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeParalyze04_WAF",
+    "form_id": "042E32AF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Stunning",
+    "string": "Hacha de batalla de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbS06_WAF",
+    "form_id": "042E32B0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Subsuming",
+    "string": "Hacha de batalla de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFear06_WAF",
+    "form_id": "042E32B1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Terror",
+    "string": "Hacha de batalla de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFire05_WAF",
+    "form_id": "042E32B2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of the Blaze",
+    "string": "Hacha de batalla de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFire06_WAF",
+    "form_id": "042E32B3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of the Inferno",
+    "string": "Hacha de batalla de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbM06_WAF",
+    "form_id": "042E32B4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of the Sorcerer",
+    "string": "Hacha de batalla de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeTurn06_WAF",
+    "form_id": "042E32B5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Holy Light",
+    "string": "Hacha de batalla de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbH06_WAF",
+    "form_id": "042E32B6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of the Vampire",
+    "string": "Hacha de batalla de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeShock04_WAF",
+    "form_id": "042E32B7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Thunderbolts",
+    "string": "Hacha de batalla de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeTurn05_WAF",
+    "form_id": "042E32B8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Turning",
+    "string": "Hacha de batalla de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeAbsorbM04_WAF",
+    "form_id": "042E32B9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Winnowing",
+    "string": "Hacha de batalla de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBattleaxeFrost06_WAF",
+    "form_id": "042E32BA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Battleaxe of Winter",
+    "string": "Hacha de batalla de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowSoulTrap04_WAF",
+    "form_id": "042E32BB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Animus",
+    "string": "Arco de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowBanish06_WAF",
+    "form_id": "042E32BC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Annihilating",
+    "string": "Arco de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowBanish04_WAF",
+    "form_id": "042E32BD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Banishing",
+    "string": "Arco de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFrost05_WAF",
+    "form_id": "042E32BE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Blizzards",
+    "string": "Arco de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowSoulTrap06_WAF",
+    "form_id": "042E32BF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Damnation",
+    "string": "Arco de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowStamina04_WAF",
+    "form_id": "042E32C0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Debilitation",
+    "string": "Arco de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowMagicka04_WAF",
+    "form_id": "042E32C1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Depleting",
+    "string": "Arco de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFear04_WAF",
+    "form_id": "042E32C2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Despair",
+    "string": "Arco de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFear05_WAF",
+    "form_id": "042E32C3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Dread",
+    "string": "Arco de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowMagicka05_WAF",
+    "form_id": "042E32C4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Enervating",
+    "string": "Arco de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowStamina06_WAF",
+    "form_id": "042E32C5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Exhaustion",
+    "string": "Arco de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowBanish05_WAF",
+    "form_id": "042E32C6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Expelling",
+    "string": "Arco de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFire04_WAF",
+    "form_id": "042E32C7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Fire",
+    "string": "Arco de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFrost04_WAF",
+    "form_id": "042E32C8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Freezing",
+    "string": "Arco de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowParalyze05_WAF",
+    "form_id": "042E32C9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Immobilizing",
+    "string": "Arco de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowStamina05_WAF",
+    "form_id": "042E32CA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Lethargy",
+    "string": "Arco de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowShock05_WAF",
+    "form_id": "042E32CB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Lightning",
+    "string": "Arco de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowSoulTrap05_WAF",
+    "form_id": "042E32CC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Malediction",
+    "string": "Arco de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowMagicka06_WAF",
+    "form_id": "042E32CD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Nullifying",
+    "string": "Arco de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowParalyze06_WAF",
+    "form_id": "042E32CE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Petrifying",
+    "string": "Arco de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowTurn04_WAF",
+    "form_id": "042E32CF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Repulsion",
+    "string": "Arco de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowShock06_WAF",
+    "form_id": "042E32D0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Storms",
+    "string": "Arco de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowParalyze04_WAF",
+    "form_id": "042E32D1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Stunning",
+    "string": "Arco de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFear06_WAF",
+    "form_id": "042E32D2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Terror",
+    "string": "Arco de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFire05_WAF",
+    "form_id": "042E32D3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of the Blaze",
+    "string": "Arco de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFire06_WAF",
+    "form_id": "042E32D4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of the Inferno",
+    "string": "Arco de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowTurn06_WAF",
+    "form_id": "042E32D5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Holy Light",
+    "string": "Arco de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowShock04_WAF",
+    "form_id": "042E32D6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Thunderbolts",
+    "string": "Arco de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowTurn05_WAF",
+    "form_id": "042E32D7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Turning",
+    "string": "Arco de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneBowFrost06_WAF",
+    "form_id": "042E32D8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Bow of Winter",
+    "string": "Arco de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerSoulTrap04_WAF",
+    "form_id": "042E32D9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Animus",
+    "string": "Daga de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerBanish06_WAF",
+    "form_id": "042E32DA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Annihilating",
+    "string": "Daga de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerBanish04_WAF",
+    "form_id": "042E32DB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Banishing",
+    "string": "Daga de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFrost05_WAF",
+    "form_id": "042E32DC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Blizzards",
+    "string": "Daga de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerSoulTrap06_WAF",
+    "form_id": "042E32DD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Damnation",
+    "string": "Daga de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerStamina04_WAF",
+    "form_id": "042E32DE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Debilitation",
+    "string": "Daga de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerMagicka04_WAF",
+    "form_id": "042E32DF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Depleting",
+    "string": "Daga de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFear04_WAF",
+    "form_id": "042E32E0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Despair",
+    "string": "Daga de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbH04_WAF",
+    "form_id": "042E32E1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Devouring",
+    "string": "Daga de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFear05_WAF",
+    "form_id": "042E32E2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Dread",
+    "string": "Daga de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerMagicka05_WAF",
+    "form_id": "042E32E3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Enervating",
+    "string": "Daga de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbM05_WAF",
+    "form_id": "042E32E4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Evoking",
+    "string": "Daga de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerStamina06_WAF",
+    "form_id": "042E32E5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Exhaustion",
+    "string": "Daga de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerBanish05_WAF",
+    "form_id": "042E32E6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Expelling",
+    "string": "Daga de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFire04_WAF",
+    "form_id": "042E32E7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Fire",
+    "string": "Daga de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFrost04_WAF",
+    "form_id": "042E32E8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Freezing",
+    "string": "Daga de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbS05_WAF",
+    "form_id": "042E32E9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Garnering",
+    "string": "Daga de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbS04_WAF",
+    "form_id": "042E32EA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Harvesting",
+    "string": "Daga de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerParalyze05_WAF",
+    "form_id": "042E32EB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Immobilizing",
+    "string": "Daga de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbH05_WAF",
+    "form_id": "042E32EC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Leeching",
+    "string": "Daga de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerStamina05_WAF",
+    "form_id": "042E32ED|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Lethargy",
+    "string": "Daga de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerShock05_WAF",
+    "form_id": "042E32EE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Lightning",
+    "string": "Daga de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerSoulTrap05_WAF",
+    "form_id": "042E32EF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Malediction",
+    "string": "Daga de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerMagicka06_WAF",
+    "form_id": "042E32F0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Nullifying",
+    "string": "Daga de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerParalyze06_WAF",
+    "form_id": "042E32F1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Petrifying",
+    "string": "Daga de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerTurn04_WAF",
+    "form_id": "042E32F2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Repulsion",
+    "string": "Daga de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerShock06_WAF",
+    "form_id": "042E32F3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Storms",
+    "string": "Daga de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerParalyze04_WAF",
+    "form_id": "042E32F4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Stunning",
+    "string": "Daga de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbS06_WAF",
+    "form_id": "042E32F5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Subsuming",
+    "string": "Daga de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFear06_WAF",
+    "form_id": "042E32F6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Terror",
+    "string": "Daga de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFire05_WAF",
+    "form_id": "042E32F7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of the Blaze",
+    "string": "Daga de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFire06_WAF",
+    "form_id": "042E32F8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of the Inferno",
+    "string": "Daga de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbM06_WAF",
+    "form_id": "042E32F9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of the Sorcerer",
+    "string": "Daga de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerTurn06_WAF",
+    "form_id": "042E32FA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Holy Light",
+    "string": "Daga de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbH06_WAF",
+    "form_id": "042E32FB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of the Vampire",
+    "string": "Daga de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerShock04_WAF",
+    "form_id": "042E32FC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Thunderbolts",
+    "string": "Daga de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerTurn05_WAF",
+    "form_id": "042E32FD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Turning",
+    "string": "Daga de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerAbsorbM04_WAF",
+    "form_id": "042E32FE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Winnowing",
+    "string": "Daga de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneDaggerFrost06_WAF",
+    "form_id": "042E32FF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Dagger of Winter",
+    "string": "Daga de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordSoulTrap04_WAF",
+    "form_id": "042E3300|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Animus",
+    "string": "Mandoble de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordBanish06_WAF",
+    "form_id": "042E3301|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Annihilating",
+    "string": "Mandoble de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordBanish04_WAF",
+    "form_id": "042E3302|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Banishing",
+    "string": "Mandoble de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFrost05_WAF",
+    "form_id": "042E3303|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Blizzards",
+    "string": "Mandoble de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordSoulTrap06_WAF",
+    "form_id": "042E3304|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Damnation",
+    "string": "Mandoble de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordStamina04_WAF",
+    "form_id": "042E3305|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Debilitation",
+    "string": "Mandoble de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordMagicka04_WAF",
+    "form_id": "042E3306|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Depleting",
+    "string": "Mandoble de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFear04_WAF",
+    "form_id": "042E3307|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Despair",
+    "string": "Mandoble de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbH04_WAF",
+    "form_id": "042E3308|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Devouring",
+    "string": "Mandoble de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFear05_WAF",
+    "form_id": "042E3309|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Dread",
+    "string": "Mandoble de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordMagicka05_WAF",
+    "form_id": "042E330A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Enervating",
+    "string": "Mandoble de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbM05_WAF",
+    "form_id": "042E330B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Evoking",
+    "string": "Mandoble de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordStamina06_WAF",
+    "form_id": "042E330C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Exhaustion",
+    "string": "Mandoble de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordBanish05_WAF",
+    "form_id": "042E330D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Expelling",
+    "string": "Mandoble de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFire04_WAF",
+    "form_id": "042E330E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Fire",
+    "string": "Mandoble de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFrost04_WAF",
+    "form_id": "042E330F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Freezing",
+    "string": "Mandoble de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbS05_WAF",
+    "form_id": "042E3310|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Garnering",
+    "string": "Mandoble de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbS04_WAF",
+    "form_id": "042E3311|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Harvesting",
+    "string": "Mandoble de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordParalyze05_WAF",
+    "form_id": "042E3312|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Immobilizing",
+    "string": "Mandoble de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbH05_WAF",
+    "form_id": "042E3313|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Leeching",
+    "string": "Mandoble de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordStamina05_WAF",
+    "form_id": "042E3314|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Lethargy",
+    "string": "Mandoble de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordShock05_WAF",
+    "form_id": "042E3315|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Lightning",
+    "string": "Mandoble de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordSoulTrap05_WAF",
+    "form_id": "042E3316|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Malediction",
+    "string": "Mandoble de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordMagicka06_WAF",
+    "form_id": "042E3317|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Nullifying",
+    "string": "Mandoble de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordParalyze06_WAF",
+    "form_id": "042E3318|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Petrifying",
+    "string": "Mandoble de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordTurn04_WAF",
+    "form_id": "042E3319|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Repulsion",
+    "string": "Mandoble de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordShock06_WAF",
+    "form_id": "042E331A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Storms",
+    "string": "Mandoble de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordParalyze04_WAF",
+    "form_id": "042E331B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Stunning",
+    "string": "Mandoble de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbS06_WAF",
+    "form_id": "042E331C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Subsuming",
+    "string": "Mandoble de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFear06_WAF",
+    "form_id": "042E331D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Terror",
+    "string": "Mandoble de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFire05_WAF",
+    "form_id": "042E331E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of the Blaze",
+    "string": "Mandoble de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFire06_WAF",
+    "form_id": "042E3320|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of the Inferno",
+    "string": "Mandoble de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbM06_WAF",
+    "form_id": "042E3321|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of the Sorcerer",
+    "string": "Mandoble de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordTurn06_WAF",
+    "form_id": "042E3322|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Holy Light",
+    "string": "Mandoble de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbH06_WAF",
+    "form_id": "042E3323|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of the Vampire",
+    "string": "Mandoble de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordShock04_WAF",
+    "form_id": "042E3324|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Thunderbolts",
+    "string": "Mandoble de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordTurn05_WAF",
+    "form_id": "042E3325|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Turning",
+    "string": "Mandoble de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordAbsorbM04_WAF",
+    "form_id": "042E3326|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Winnowing",
+    "string": "Mandoble de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneGreatswordFrost06_WAF",
+    "form_id": "042E3327|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Greatsword of Winter",
+    "string": "Mandoble de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceSoulTrap04_WAF",
+    "form_id": "042E3328|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Animus",
+    "string": "Maza de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceBanish06_WAF",
+    "form_id": "042E3329|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Annihilating",
+    "string": "Maza de hueso de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceBanish04_WAF",
+    "form_id": "042E332A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Banishing",
+    "string": "Maza de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFrost05_WAF",
+    "form_id": "042E332B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Blizzards",
+    "string": "Maza de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceSoulTrap06_WAF",
+    "form_id": "042E332C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Damnation",
+    "string": "Maza de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceStamina04_WAF",
+    "form_id": "042E332D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Debilitation",
+    "string": "Maza de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceMagicka04_WAF",
+    "form_id": "042E332E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Depleting",
+    "string": "Maza de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFear04_WAF",
+    "form_id": "042E332F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Despair",
+    "string": "Maza de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbH04_WAF",
+    "form_id": "042E3330|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Devouring",
+    "string": "Maza de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFear05_WAF",
+    "form_id": "042E3331|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Dread",
+    "string": "Maza de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceMagicka05_WAF",
+    "form_id": "042E3332|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Enervating",
+    "string": "Maza de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbM05_WAF",
+    "form_id": "042E3333|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Evoking",
+    "string": "Maza de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceStamina06_WAF",
+    "form_id": "042E3334|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Exhaustion",
+    "string": "Maza de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceBanish05_WAF",
+    "form_id": "042E3335|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Expelling",
+    "string": "Maza de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFire04_WAF",
+    "form_id": "042E3336|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Fire",
+    "string": "Maza de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFrost04_WAF",
+    "form_id": "042E3337|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Freezing",
+    "string": "Maza de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbS05_WAF",
+    "form_id": "042E3338|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Garnering",
+    "string": "Maza de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbS04_WAF",
+    "form_id": "042E3339|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Harvesting",
+    "string": "Maza de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceParalyze05_WAF",
+    "form_id": "042E333A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Immobilizing",
+    "string": "Maza de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbH05_WAF",
+    "form_id": "042E333B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Leeching",
+    "string": "Maza de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceStamina05_WAF",
+    "form_id": "042E333C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Lethargy",
+    "string": "Maza de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceShock05_WAF",
+    "form_id": "042E333D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Lightning",
+    "string": "Maza de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceSoulTrap05_WAF",
+    "form_id": "042E333E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Malediction",
+    "string": "Maza de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceMagicka06_WAF",
+    "form_id": "042E333F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Nullifying",
+    "string": "Maza de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceParalyze06_WAF",
+    "form_id": "042E3340|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Petrifying",
+    "string": "Maza de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceTurn04_WAF",
+    "form_id": "042E3341|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Repulsion",
+    "string": "Maza de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceShock06_WAF",
+    "form_id": "042E3342|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Storms",
+    "string": "Maza de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceParalyze04_WAF",
+    "form_id": "042E3343|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Stunning",
+    "string": "Maza de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbS06_WAF",
+    "form_id": "042E3344|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Subsuming",
+    "string": "Maza de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFear06_WAF",
+    "form_id": "042E3345|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Terror",
+    "string": "Maza de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFire05_WAF",
+    "form_id": "042E3346|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of the Blaze",
+    "string": "Maza de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFire06_WAF",
+    "form_id": "042E3347|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of the Inferno",
+    "string": "Maza de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbM06_WAF",
+    "form_id": "042E3348|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of the Sorcerer",
+    "string": "Maza de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceTurn06_WAF",
+    "form_id": "042E3349|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Holy Light",
+    "string": "Maza de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbH06_WAF",
+    "form_id": "042E334A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of the Vampire",
+    "string": "Maza de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceShock04_WAF",
+    "form_id": "042E334B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Thunderbolts",
+    "string": "Maza de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceTurn05_WAF",
+    "form_id": "042E334C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Turning",
+    "string": "Maza de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceAbsorbM04_WAF",
+    "form_id": "042E334D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Winnowing",
+    "string": "Maza de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneMaceFrost06_WAF",
+    "form_id": "042E334E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Mace of Winter",
+    "string": "Maza de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordSoulTrap04_WAF",
+    "form_id": "042E334F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Animus",
+    "string": "Espada de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordBanish06_WAF",
+    "form_id": "042E3350|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Annihilating",
+    "string": "Espada de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordBanish04_WAF",
+    "form_id": "042E3351|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Banishing",
+    "string": "Espada de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFrost05_WAF",
+    "form_id": "042E3352|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Blizzards",
+    "string": "Espada de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordSoulTrap06_WAF",
+    "form_id": "042E3353|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Damnation",
+    "string": "Espada de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordStamina04_WAF",
+    "form_id": "042E3354|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Debilitation",
+    "string": "Espada de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordMagicka04_WAF",
+    "form_id": "042E3355|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Depleting",
+    "string": "Espada de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFear04_WAF",
+    "form_id": "042E3356|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Despair",
+    "string": "Espada de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbH04_WAF",
+    "form_id": "042E3357|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Devouring",
+    "string": "Espada de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFear05_WAF",
+    "form_id": "042E3358|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Dread",
+    "string": "Espada de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordMagicka05_WAF",
+    "form_id": "042E3359|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Enervating",
+    "string": "Espada de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbM05_WAF",
+    "form_id": "042E335A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Evoking",
+    "string": "Espada de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordStamina06_WAF",
+    "form_id": "042E335B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Exhaustion",
+    "string": "Espada de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordBanish05_WAF",
+    "form_id": "042E335C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Expelling",
+    "string": "Espada de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFire04_WAF",
+    "form_id": "042E335D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Fire",
+    "string": "Espada de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFrost04_WAF",
+    "form_id": "042E335E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Freezing",
+    "string": "Espada de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbS05_WAF",
+    "form_id": "042E335F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Garnering",
+    "string": "Espada de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbS04_WAF",
+    "form_id": "042E3360|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Harvesting",
+    "string": "Espada de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordParalyze05_WAF",
+    "form_id": "042E3361|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Immobilizing",
+    "string": "Espada de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbH05_WAF",
+    "form_id": "042E3362|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Leeching",
+    "string": "Espada de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordStamina05_WAF",
+    "form_id": "042E3363|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Lethargy",
+    "string": "Espada de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordShock05_WAF",
+    "form_id": "042E3364|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Lightning",
+    "string": "Espada de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordSoulTrap05_WAF",
+    "form_id": "042E3365|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Malediction",
+    "string": "Espada de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordMagicka06_WAF",
+    "form_id": "042E3366|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Nullifying",
+    "string": "Espada de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordParalyze06_WAF",
+    "form_id": "042E3367|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Petrifying",
+    "string": "Espada de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordTurn04_WAF",
+    "form_id": "042E3368|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Repulsion",
+    "string": "Espada de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordShock06_WAF",
+    "form_id": "042E3369|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Storms",
+    "string": "Espada de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordParalyze04_WAF",
+    "form_id": "042E336A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Stunning",
+    "string": "Espada de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbS06_WAF",
+    "form_id": "042E336B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Subsuming",
+    "string": "Espada de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFear06_WAF",
+    "form_id": "042E336C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Terror",
+    "string": "Espada de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFire05_WAF",
+    "form_id": "042E336D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of the Blaze",
+    "string": "Espada de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFire06_WAF",
+    "form_id": "042E336E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of the Inferno",
+    "string": "Espada de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbM06_WAF",
+    "form_id": "042E336F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of the Sorcerer",
+    "string": "Espada de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordTurn06_WAF",
+    "form_id": "042E3370|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Holy Light",
+    "string": "Espada de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbH06_WAF",
+    "form_id": "042E3371|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of the Vampire",
+    "string": "Espada de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordShock04_WAF",
+    "form_id": "042E3372|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Thunderbolts",
+    "string": "Espada de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordTurn05_WAF",
+    "form_id": "042E3373|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Turning",
+    "string": "Espada de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordAbsorbM04_WAF",
+    "form_id": "042E3374|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Winnowing",
+    "string": "Espada de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneSwordFrost06_WAF",
+    "form_id": "042E3375|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Sword of Winter",
+    "string": "Espada de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeSoulTrap04_WAF",
+    "form_id": "042E3376|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Animus",
+    "string": "Hacha de guerra de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeBanish06_WAF",
+    "form_id": "042E3377|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Annihilating",
+    "string": "Hacha de guerra de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeBanish04_WAF",
+    "form_id": "042E3378|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Banishing",
+    "string": "Hacha de guerra de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFrost05_WAF",
+    "form_id": "042E3379|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Blizzards",
+    "string": "Hacha de guerra de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeSoulTrap06_WAF",
+    "form_id": "042E337A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Damnation",
+    "string": "Hacha de guerra de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeStamina04_WAF",
+    "form_id": "042E337B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Debilitation",
+    "string": "Hacha de guerra de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeMagicka04_WAF",
+    "form_id": "042E337C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Depleting",
+    "string": "Hacha de guerra de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFear04_WAF",
+    "form_id": "042E337D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Despair",
+    "string": "Hacha de guerra de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbH04_WAF",
+    "form_id": "042E337E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Devouring",
+    "string": "Hacha de guerra de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFear05_WAF",
+    "form_id": "042E337F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Dread",
+    "string": "Hacha de guerra de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeMagicka05_WAF",
+    "form_id": "042E3380|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Enervating",
+    "string": "Hacha de guerra de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbM05_WAF",
+    "form_id": "042E3381|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Evoking",
+    "string": "Hacha de guerra de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeStamina06_WAF",
+    "form_id": "042E3382|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Exhaustion",
+    "string": "Hacha de guerra de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeBanish05_WAF",
+    "form_id": "042E3383|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Expelling",
+    "string": "Hacha de guerra de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFire04_WAF",
+    "form_id": "042E3384|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Fire",
+    "string": "Hacha de guerra de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFrost04_WAF",
+    "form_id": "042E3385|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Freezing",
+    "string": "Hacha de guerra de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbS05_WAF",
+    "form_id": "042E3386|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Garnering",
+    "string": "Hacha de guerra de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbS04_WAF",
+    "form_id": "042E3387|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Harvesting",
+    "string": "Hacha de guerra de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeParalyze05_WAF",
+    "form_id": "042E3388|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Immobilizing",
+    "string": "Hacha de guerra de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbH05_WAF",
+    "form_id": "042E3389|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Leeching",
+    "string": "Hacha de guerra de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeStamina05_WAF",
+    "form_id": "042E338A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Lethargy",
+    "string": "Hacha de guerra de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeShock05_WAF",
+    "form_id": "042E338B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Lightning",
+    "string": "Hacha de guerra de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeSoulTrap05_WAF",
+    "form_id": "042E338C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Malediction",
+    "string": "Hacha de guerra de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeMagicka06_WAF",
+    "form_id": "042E338D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Nullifying",
+    "string": "Hacha de guerra de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeParalyze06_WAF",
+    "form_id": "042E338E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Petrifying",
+    "string": "Hacha de guerra de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeTurn04_WAF",
+    "form_id": "042E338F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Repulsion",
+    "string": "Hacha de guerra de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeShock06_WAF",
+    "form_id": "042E3390|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Storms",
+    "string": "Hacha de guerra de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeParalyze04_WAF",
+    "form_id": "042E3391|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Stunning",
+    "string": "Hacha de guerra de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbS06_WAF",
+    "form_id": "042E3392|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Subsuming",
+    "string": "Hacha de guerra de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFear06_WAF",
+    "form_id": "042E3393|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Terror",
+    "string": "Hacha de guerra de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFire05_WAF",
+    "form_id": "042E3394|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of the Blaze",
+    "string": "Hacha de guerra de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFire06_WAF",
+    "form_id": "042E3395|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of the Inferno",
+    "string": "Hacha de guerra de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbM06_WAF",
+    "form_id": "042E3396|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of the Sorcerer",
+    "string": "Hacha de guerra de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeTurn06_WAF",
+    "form_id": "042E3397|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Holy Light",
+    "string": "Hacha de guerra de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbH06_WAF",
+    "form_id": "042E3398|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of the Vampire",
+    "string": "Hacha de guerra de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeShock04_WAF",
+    "form_id": "042E3399|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Thunderbolts",
+    "string": "Hacha de guerra de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeTurn05_WAF",
+    "form_id": "042E339A|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Turning",
+    "string": "Hacha de guerra de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeAbsorbM04_WAF",
+    "form_id": "042E339B|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Winnowing",
+    "string": "Hacha de guerra de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarAxeFrost06_WAF",
+    "form_id": "042E339C|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone War Axe of Winter",
+    "string": "Hacha de guerra de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerSoulTrap04_WAF",
+    "form_id": "042E339D|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Animus",
+    "string": "Martillo de guerra de hueso de dragón de Ánima",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerBanish06_WAF",
+    "form_id": "042E339E|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Annihilating",
+    "string": "Martillo de guerra de hueso de dragón de Aniquilación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerBanish04_WAF",
+    "form_id": "042E339F|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Banishing",
+    "string": "Martillo de guerra de hueso de dragón de Destierro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFrost05_WAF",
+    "form_id": "042E33A0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Blizzards",
+    "string": "Martillo de guerra de hueso de dragón de Ventiscas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerSoulTrap06_WAF",
+    "form_id": "042E33A1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Damnation",
+    "string": "Martillo de guerra de hueso de dragón de Condenación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerStamina04_WAF",
+    "form_id": "042E33A2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Debilitation",
+    "string": "Martillo de guerra de hueso de dragón de Debilitación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerMagicka04_WAF",
+    "form_id": "042E33A3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Depleting",
+    "string": "Martillo de guerra de hueso de dragón de Agotamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFear04_WAF",
+    "form_id": "042E33A4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Despair",
+    "string": "Martillo de guerra de hueso de dragón de Desesperación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbH04_WAF",
+    "form_id": "042E33A5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Devouring",
+    "string": "Martillo de guerra de hueso de dragón de Devoración",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFear05_WAF",
+    "form_id": "042E33A6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Dread",
+    "string": "Martillo de guerra de hueso de dragón de Pavor",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerMagicka05_WAF",
+    "form_id": "042E33A7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Enervating",
+    "string": "Martillo de guerra de hueso de dragón de Debilitamiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbM05_WAF",
+    "form_id": "042E33A8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Evoking",
+    "string": "Martillo de guerra de hueso de dragón de Evocación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerStamina06_WAF",
+    "form_id": "042E33A9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Exhaustion",
+    "string": "Martillo de guerra de hueso de dragón de Fatiga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerBanish05_WAF",
+    "form_id": "042E33AA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Expelling",
+    "string": "Martillo de guerra de hueso de dragón de Expulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFire04_WAF",
+    "form_id": "042E33AB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Fire",
+    "string": "Martillo de guerra de hueso de dragón de Fuego",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFrost04_WAF",
+    "form_id": "042E33AC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Freezing",
+    "string": "Martillo de guerra de hueso de dragón de Congelación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbS05_WAF",
+    "form_id": "042E33AD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Garnering",
+    "string": "Martillo de guerra de hueso de dragón de Recolección",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbS04_WAF",
+    "form_id": "042E33AE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Harvesting",
+    "string": "Martillo de guerra de hueso de dragón de Cosecha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerParalyze05_WAF",
+    "form_id": "042E33AF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Immobilizing",
+    "string": "Martillo de guerra de hueso de dragón de Inmovilización",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbH05_WAF",
+    "form_id": "042E33B0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Leeching",
+    "string": "Martillo de guerra de hueso de dragón de Absorción",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerStamina05_WAF",
+    "form_id": "042E33B1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Lethargy",
+    "string": "Martillo de guerra de hueso de dragón de Letargo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerShock05_WAF",
+    "form_id": "042E33B2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Lightning",
+    "string": "Martillo de guerra de hueso de dragón de Descarga",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerSoulTrap05_WAF",
+    "form_id": "042E33B3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Malediction",
+    "string": "Martillo de guerra de hueso de dragón de Maldición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerMagicka06_WAF",
+    "form_id": "042E33B4|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Nullifying",
+    "string": "Martillo de guerra de hueso de dragón de Anulación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerParalyze06_WAF",
+    "form_id": "042E33B5|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Petrifying",
+    "string": "Martillo de guerra de hueso de dragón de Petrificación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerTurn04_WAF",
+    "form_id": "042E33B6|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Repulsion",
+    "string": "Martillo de guerra de hueso de dragón de Repulsión",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerShock06_WAF",
+    "form_id": "042E33B7|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Storms",
+    "string": "Martillo de guerra de hueso de dragón de Tormentas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerParalyze04_WAF",
+    "form_id": "042E33B8|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Stunning",
+    "string": "Martillo de guerra de hueso de dragón de Aturdimiento",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbS06_WAF",
+    "form_id": "042E33B9|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Subsuming",
+    "string": "Martillo de guerra de hueso de dragón de Subyugación",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFear06_WAF",
+    "form_id": "042E33BA|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Terror",
+    "string": "Martillo de guerra de hueso de dragón de Terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFire05_WAF",
+    "form_id": "042E33BB|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of the Blaze",
+    "string": "Martillo de guerra de hueso de dragón de la Llama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFire06_WAF",
+    "form_id": "042E33BC|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of the Inferno",
+    "string": "Martillo de guerra de hueso de dragón del Infierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbM06_WAF",
+    "form_id": "042E33BD|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of the Sorcerer",
+    "string": "Martillo de guerra de hueso de dragón del Hechicero",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerTurn06_WAF",
+    "form_id": "042E33BE|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Holy Light",
+    "string": "Martillo de guerra de hueso de dragón de Luz Sagrada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbH06_WAF",
+    "form_id": "042E33BF|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of the Vampire",
+    "string": "Martillo de guerra de hueso de dragón del Vampiro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerShock04_WAF",
+    "form_id": "042E33C0|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Thunderbolts",
+    "string": "Martillo de guerra de hueso de dragón de Rayos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerTurn05_WAF",
+    "form_id": "042E33C1|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Turning",
+    "string": "Martillo de guerra de hueso de dragón de Giro",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerAbsorbM04_WAF",
+    "form_id": "042E33C2|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Winnowing",
+    "string": "Martillo de guerra de hueso de dragón de Criba",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchDragonboneWarhammerFrost06_WAF",
+    "form_id": "042E33C3|Weapons Armor Clothing & Clutter Fixes.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Dragonbone Warhammer of Winter",
+    "string": "Martillo de guerra de hueso de dragón de Invierno",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DaedricArrow",
+    "form_id": "000139C0|Skyrim.esm",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Daedric Arrow",
+    "string": "Flecha daédrica",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1DragonboneArrow",
+    "form_id": "020176F4|Dawnguard.esm",
+    "index": 1,
+    "type": "AMMO FULL",
+    "original": "Dragonbone Arrow",
+    "string": "Flecha de hueso de dragón",
+    "status": "TranslationComplete"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "editor_id": "REQ_Effect_Mechanics_Stress_UntrainedArmor_Wearing_",
+    "form_id": "028D05A3|Requiem.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Exhaustion from wearing heavy armor",
+    "string": "Agotamiento por llevar armadura pesada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "REQ_Effect_Mechanics_Stress_UntrainedArmor_Wearing_",
+    "form_id": "028D05A3|Requiem.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You're not trained in using heavy armor, therefore wearing it will exhaust you quickly.",
+    "string": "No tienes entrenamiento en el uso de armaduras pesadas, por lo que llevar una te agotará rápidamente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1Effect",
+    "form_id": "03000826|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fractured Ribs",
+    "string": "Costillas fracturadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1Effect",
+    "form_id": "03000826|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Stamina recovers <50>% slower and your spend <25>% more Stamina for attacking, jumping and swimming.",
+    "string": "Tu lesión ha empeorado, tu Aguante se recupera un <50>% más lento y consumes un <25>% más de Aguante al atacar, saltar y nadar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1Effect",
+    "form_id": "03000827|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Severe Concussion",
+    "string": "Conmoción cerebral grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1Effect",
+    "form_id": "03000827|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Magicka recovers <50>% slower and your spells cost <10>% more Magicka.",
+    "string": "Tu lesión ha empeorado, tu Magia se recupera un <50>% más lento y tus hechizos cuestan un <10>% más de Magia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1Effect",
+    "form_id": "03000828|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Torn Ligament",
+    "string": "Ligamento desgarrado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1Effect",
+    "form_id": "03000828|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your injury has worsened, your Movement Speed is reduced by <mag>% and wearing heavy armor will exhaust you quickly.",
+    "string": "Tu lesión ha empeorado, tu velocidad de movimiento se reduce un <mag>% y llevar armadura pesada te agotará rápidamente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2Effect",
+    "form_id": "0300082E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shattered Sternum",
+    "string": "Esternón destrozado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2Effect",
+    "form_id": "0300082E|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your body has reached its limit, your Stamina recovers <75>% slower and your spend <50>% more Stamina for attacking, jumping and swimming.",
+    "string": "Tu cuerpo ha llegado a su límite, tu Aguante se recupera un <75>% más lento y consumes un <50>% más de Aguante al atacar, saltar y nadar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2Effect",
+    "form_id": "03000830|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Broken Leg",
+    "string": "Pierna rota",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2Effect",
+    "form_id": "03000830|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Your body has reached its limit, your Movement Speed is reduced by <mag>% and wearing heavy armor will exhaust you fastly.",
+    "string": "Tu cuerpo ha llegado a su límite, tu velocidad de movimiento se reduce un <mag>% y llevar armadura pesada te agotará rápidamente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier1Perk",
+    "form_id": "03000832|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Fractured Ribs",
+    "string": "Costillas fracturadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryChestTier2Perk",
+    "form_id": "03000833|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Shattered Sternum",
+    "string": "Esternón destrozado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier1Perk",
+    "form_id": "03000834|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Severe Concussion",
+    "string": "Conmoción cerebral grave",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryHeadTier2Perk",
+    "form_id": "03000835|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Fractured Mind",
+    "string": "Mente fracturada",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier1Perk",
+    "form_id": "03000836|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Torn Ligament",
+    "string": "Ligamento desgarrado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryLegTier2Perk",
+    "form_id": "03000837|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Broken Leg",
+    "string": "Pierna rota",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier1Perk",
+    "form_id": "03000838|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Infected Wounds",
+    "string": "Heridas infectadas",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "styy_InjuryOrganTier2Perk",
+    "form_id": "03000839|StagesOfSuffering.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Necrotic Wounds",
+    "string": "Heridas necróticas",
+    "status": "TranslationComplete"
+  }
+]

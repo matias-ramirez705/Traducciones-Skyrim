@@ -1,0 +1,112 @@
+# ==============================================================================
+#  By Time A Clock HUD v1.5 - Archivo de idioma para probar: INGLÉS
+#  Idioma: English
+#
+#  INSTALACIÓN: copia ESTE archivo (ya tiene el nombre correcto) en
+#      Data\Interface\Translations\
+#  reemplazando el que haya (guarda antes una copia del actual), y reinicia
+#  el juego POR COMPLETO (cargar una partida no basta).
+#
+#  COMPROBACIÓN: dejando debug.lang=true como viene, la marca de la era
+#  en la línea de fecha (donde dice "4E") muestra:
+#      [txt*]   este archivo se leyó bien: todo lo que ponga aquí se ve
+#      [txt]    NO se leyó: revisa la ruta y que siga en codificación UTF-8
+#  Cuando el reloj ya se vea como quieres, pon debug.lang=false y la marca
+#  de era volverá a "4E".
+#
+#  Este archivo ES el original en inglés, listo para usar: restaura el reloj tal como era el mod en inglés.
+#  Cuando una línea está traducida, su original en inglés va al final
+#  ("# EN: ..."). Formato: una pareja clave=valor por línea; '#' inicia
+#  un comentario. Vale igual para el pack v1.5 normal y el AMOT (ambos
+#  leen este mismo archivo único). Los ByTimeAClockHUD_english.txt /
+#  _spanish.txt de la v1.4 y su clave "language" ya no se usan.
+# ==============================================================================
+
+# Diagnóstico: true muestra [txt*] en la marca de era si el archivo cargó bien.
+debug.lang=false
+
+# ---- Hora ----------------------------------------------------------------------
+# Con true, "7:45 PM" se convierte a 24 horas ("19:45").
+time.24h=false
+# Meridianos: solo se usan con time.24h=false.
+time.am=AM
+time.pm=PM
+
+# ---- Fecha ---------------------------------------------------------------------
+# Con true se quitan los ordinales ingleses ("17th" -> "17").
+date.ordinals=false
+# Conector entre día y mes: "17th of Last Seed" -> "17 <conector> <Mes>".
+date.connector=of
+# Marca de la era que acompaña al año (se ve con debug.lang=false).
+date.era=4E
+
+# ---- 泰姆瑞尔月份 ----------------------------------------------------------
+month.01=晨星
+month.02=太阳之 dawn
+month.03=初种
+month.04=雨之手
+month.05=次种
+month.06=年中
+month.07=太阳之高
+month.08=末种
+month.09=炉火
+month.10=霜降
+month.11=太阳之暮
+month.12=晚星
+
+# ---- 星期 ------------------------------------------------------------------
+day.01=太阳日
+day.02=月亮日
+day.03=提尔日
+day.04=米达斯日
+day.05=图尔达斯日
+day.06=弗雷达斯日
+day.07=洛雷达斯日
+
+# ---- 一天中的时段（添加到日期行） -----------------------------------------
+daypart.01=深夜
+daypart.02=清晨
+daypart.03=早晨
+daypart.04=正午
+daypart.05=下午
+daypart.06=傍晚
+daypart.07=夜晚
+
+# ---- 季节（日期行和徽章；搭配 AMOT Sky，22 风格景观） ----------------------
+season.01=春季
+season.02=夏季
+season.03=秋季
+season.04=冬季
+
+# ---- 现实日期（DLL 推送的星期和月份缩写） ----------------------------------
+realdow.01=周日
+realdow.02=周一
+realdow.03=周二
+realdow.04=周三
+realdow.05=周四
+realdow.06=周五
+realdow.07=周六
+realmon.01=1月
+realmon.02=2月
+realmon.03=3月
+realmon.04=4月
+realmon.05=5月
+realmon.06=6月
+realmon.07=7月
+realmon.08=8月
+realmon.09=9月
+realmon.10=10月
+realmon.11=11月
+realmon.12=12月
+
+# ---- 月相（Masser；18 双月风格和 AMOT Sky 22 风格） ------------------------
+# true 会在日期行末尾添加月相。
+moon.phaseText=false
+moon.phase.01=新月
+moon.phase.02=蛾眉月
+moon.phase.03=上弦月
+moon.phase.04=盈凸月
+moon.phase.05=满月
+moon.phase.06=亏凸月
+moon.phase.07=下弦月
+moon.phase.08=残月

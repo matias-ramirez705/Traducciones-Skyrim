@@ -1,0 +1,3224 @@
+[
+  {
+    "editor_id": "BearFaction",
+    "form_id": "000FBBF3|Skyrim.esm",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Bear Faction",
+    "string": "Facción de los osos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearFaction",
+    "form_id": "05000810|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FACT FULL",
+    "original": "Berserkyr Faction",
+    "string": "Facción de los berserkyr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2WerebearBeastRace",
+    "form_id": "0401E17B|Dragonborn.esm",
+    "index": 1,
+    "type": "RACE FULL",
+    "original": "Werebear",
+    "string": "Hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "EnchSilverSwordFFContact",
+    "form_id": "0010B116|Skyrim.esm",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Silvered",
+    "string": "Plateado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EnchantTsunsWill",
+    "form_id": "05000001|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Tsun's Will",
+    "string": "Voluntad de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EnchantTsunsWill",
+    "form_id": "05000001|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Prevents involuntary werebear transformations.",
+    "string": "Evita las transformaciones involuntarias en hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeEffect",
+    "form_id": "0500080B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeEffect",
+    "form_id": "0500080B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Take on the form of the bear.",
+    "string": "Adopta la forma de un oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeFXEffect",
+    "form_id": "0500080C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeFXEffect",
+    "form_id": "0500080C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Take on the form of the bear.",
+    "string": "Adopta la forma de un oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BearsPawEffectFX",
+    "form_id": "05000824|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Berserker Rage",
+    "string": "Furia berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRage",
+    "form_id": "05000827|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Berserker Rage",
+    "string": "Furia berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRage",
+    "form_id": "05000827|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "You do triple damage for <dur> seconds.",
+    "string": "Infliges el triple de daño durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeEffectDisease",
+    "form_id": "0500082B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Berserker",
+    "string": "Berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeEffectDisease",
+    "form_id": "0500082B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Take on the form of the bear.",
+    "string": "Adopta la forma de un oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearFeedRestoreHealth",
+    "form_id": "05000830|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Werebear Feed Health Restore",
+    "string": "Restauración de salud al alimentarse como hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoarEffect",
+    "form_id": "05000863|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Werebear Fear Roar",
+    "string": "Rugido aterrador del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FortifyLightArmorFFSelf",
+    "form_id": "05000872|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Fortify Light Armor",
+    "string": "Fortificar armadura ligera",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FortifyLightArmorFFSelf",
+    "form_id": "05000872|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "+<mag> Light Armor.",
+    "string": "+<mag> de armadura ligera.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_SummonBearEffect",
+    "form_id": "05000876|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Summon Bear",
+    "string": "Invocar oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_SummonBearEffect",
+    "form_id": "05000876|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Summon a bear for <dur> seconds.",
+    "string": "Invoca un oso durante <dur> segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerWerebearChangeEffect",
+    "form_id": "0500087C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearFeedDamageResist",
+    "form_id": "05000883|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Werebear Feed Resist Damage",
+    "string": "Resistencia al daño al alimentarse como hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearIceClawsEffect",
+    "form_id": "05000886|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Ice Claws",
+    "string": "Garras de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearVictimEffect",
+    "form_id": "05000895|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Werebear Victim Effect",
+    "string": "Efecto sobre la víctima del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_TsunsWill",
+    "form_id": "0500089C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Tsun's Will",
+    "string": "Voluntad de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_TsunsWill",
+    "form_id": "0500089C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Prevents involuntary werebear transformations.",
+    "string": "Evita las transformaciones involuntarias en hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ShamansHeartEffectFX",
+    "form_id": "05000C64|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Shaman's Heart",
+    "string": "Corazón del chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerWerebearShamanChangeEffect",
+    "form_id": "05000C68|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_SummonBearNPC",
+    "form_id": "05000C87|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Conjure Familiar",
+    "string": "Invocar familiar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_SummonBearNPC",
+    "form_id": "05000C87|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MGEF DNAM",
+    "original": "Summons a Familiar for <dur> seconds wherever the caster is pointing.",
+    "string": "Invoca un familiar durante <dur> segundos en la dirección hacia la que apunta el lanzador.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EnchReligiousTsun",
+    "form_id": "0500087A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Blessing of Tsun",
+    "string": "Bendición de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearIceClawsEnch",
+    "form_id": "05000888|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ENCH FULL",
+    "original": "Ice Claws",
+    "string": "Garras de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRageSpell",
+    "form_id": "05000828|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Berserker Rage",
+    "string": "Furia berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearDisease",
+    "form_id": "0500082C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Berserker's Curse",
+    "string": "Maldición del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearDisease",
+    "form_id": "0500082C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Your beast blood grants you the form of the bear when you are in difficulty.",
+    "string": "Tu sangre bestial te permite adoptar la forma de un oso cuando estás en apuros.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearFeed",
+    "form_id": "0500082F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Feed",
+    "string": "Alimentación del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar1",
+    "form_id": "05000862|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Roar of Terror",
+    "string": "Rugido de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_AltarTsunSpell",
+    "form_id": "0500086D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Blessing of Tsun",
+    "string": "Bendición de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_SummonBear",
+    "form_id": "05000877|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Summon Bear",
+    "string": "Invocar oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerWerebearDisease",
+    "form_id": "0500087D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Berserker's Curse",
+    "string": "Maldición del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar2",
+    "form_id": "05000885|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Roar of Ice",
+    "string": "Rugido de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearIceClaws",
+    "form_id": "05000887|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Ice Claws",
+    "string": "Garras de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl10AndBelowAbility",
+    "form_id": "0500088B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl15AndBelowAbility",
+    "form_id": "0500088C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl20AndBelowAbility",
+    "form_id": "0500088D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl25AndBelowAbility",
+    "form_id": "0500088E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl30AndBelowAbility",
+    "form_id": "0500088F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl35AndBelowAbility",
+    "form_id": "05000890|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl40AndBelowAbility",
+    "form_id": "05000891|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl45AndBelowAbility",
+    "form_id": "05000892|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearLvl50AndOverAbility",
+    "form_id": "05000893|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Claws",
+    "string": "Garras del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeedVictimSpell",
+    "form_id": "05000896|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Feed Victim",
+    "string": "Víctima de la alimentación del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearImmunity",
+    "form_id": "0500089F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Resist Disease",
+    "string": "Resistencia a las enfermedades",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearImmunity",
+    "form_id": "0500089F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL DESC",
+    "original": "Your beast blood gives you 100% resistance to disease.",
+    "string": "Tu sangre bestial te otorga un 100% de resistencia a las enfermedades.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeRingOfHircine",
+    "form_id": "050008A0|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Ring of Hircine",
+    "string": "Anillo de Hircine",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ShamansHeartEffect",
+    "form_id": "05000C63|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Shaman's Heart Effect",
+    "string": "Efecto del corazón del chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerWerebearDiseaseShaman",
+    "form_id": "05000C67|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Berserker's Curse",
+    "string": "Maldición del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestSummonBearShaman",
+    "form_id": "05000C6B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Summon Bear",
+    "string": "Invocar oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ConjureBearrRightHand",
+    "form_id": "05000C86|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Conjure Familiar",
+    "string": "Invocar familiar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2AbWerebear",
+    "form_id": "0403D471|Dragonborn.esm",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Werebear Abilities",
+    "string": "Habilidades del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChange",
+    "form_id": "05000809|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearChangeFX",
+    "form_id": "0500080A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Beast Form",
+    "string": "Forma bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BearsPawEffect",
+    "form_id": "05000823|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "Bear's Paw Effect",
+    "string": "Efecto de la pata del oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ShrineofTsun",
+    "form_id": "0500086B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Shrine of Tsun",
+    "string": "Santuario de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05HircinesRingCursed",
+    "form_id": "000F82FE|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Cursed Ring of Hircine",
+    "string": "Anillo maldito de Hircine",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05HircinesRingCursed",
+    "form_id": "000F82FE|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Causes the wearer to randomly become a werebeast.",
+    "string": "Hace que quien lo lleve se transforme aleatoriamente en una bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ReligiousTsunBear",
+    "form_id": "05000879|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Amulet of Tsun",
+    "string": "Amuleto de Tsun",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ReligiousTsunBear",
+    "form_id": "05000879|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Prevents the wearer from unwillingly becoming a werebear.",
+    "string": "Evita que quien lo lleve se transforme involuntariamente en un hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ArmorBerserkerHelmet",
+    "form_id": "05000881|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Bear Fur Helmet",
+    "string": "Casco de piel de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ArmorBerserkerFur",
+    "form_id": "05000882|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Bear Fur Armor",
+    "string": "Armadura de piel de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ClothesShamanHat",
+    "form_id": "050008AE|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Shaman Hat",
+    "string": "Sombrero de chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05HircinesRing",
+    "form_id": "0002AC60|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO FULL",
+    "original": "Ring of Hircine",
+    "string": "Anillo de Hircine",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05HircinesRing",
+    "form_id": "0002AC60|Skyrim.esm",
+    "index": 1,
+    "type": "ARMO DESC",
+    "original": "Provides additional transformations for werebeasts.",
+    "string": "Proporciona transformaciones adicionales para los hombres bestia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Book2CommonBearWarriorsOfSkyrim",
+    "form_id": "050008BC|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "The Mysterious Bear-Warriors of Skyrim",
+    "string": "Los misteriosos guerreros oso de Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Book2CommonBearWarriorsOfSkyrim",
+    "form_id": "050008BC|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "[pagebreak]\r\n<p align=\"center\">\r\n\r\n\r\nThe Mysterious Bear-Warriors of Skyrim\r\n\r\n\r\n\r\n\r\n\r\n</p>\r\n\r\n\r\n\r\n[pagebreak]\r\n<p align=\"left\">\r\n<img src='img://Textures/Interface/Books/Illuminated_Letters/T_letter.png'>he berserkers of Skyrim (or berserkyr as the Nords call them) are as frightening as they are poorly documented. May this tome serve as a collection of accumulated knowledge surrounding these rare and fascinating specimens.\r\n\r\nBerserkers are said to be highly skilled warriors with the ability to transform into a fearsome variant of lycanthrope known as the werebear. Clad in bear furs and little else, they do battle in a state of trance where they are unable to feel pain nor fear, always fighting to the death.\r\n\r\nIt is difficult to determine when the first accounts of these formidable combatants emerged. Some Nord legends pretend that berserkers descended from Atmora with Ysgramor himself, and that a number of them could be found among the ranks of the five-hundred companions. They have, however, scant evidence to support these claims. This scholar will note that no chronicle dating back to Ysgramor's time mentions the existence of berserkers.\r\n\r\nIt is certain nonetheless that, at some point during the second era, certain Jarls began to select elite warriors from their holdings to function as a personal guard. In some instances, these large, hulking warriors may have been referred to as bear-sarks, berserks, or even bear-singers. But nowhere to be found is any mention of an ability to change form, bear or otherwise, a detail the bards surely wouldn't have omitted from their songs.\r\n\r\nFrenzied warriors swinging their axes around near naked is a well-documented, if uncouth, facet of Nordic tradition. It is the berserker's ties with lycanthropy that prove difficult for scholars to accept. Werebears, although extremely rare, are known to exist in the northernmost regions of Tamriel. The idea that warriors could learn to tame this inner beast well enough to summon at will in battle, without ever turning feral or becoming mindless servants of Hircine, is unheard of.\r\n\r\nEven more surprising is the belief that these fabled warriors might owe their unnatural powers to the Nordic god Tsun, rather than the daedric prince of the Hunt. As far as we mortals understand these supranatural phenomena, all werebeasts are tied to the Huntsman and condemned to do his biddings - willingly or not. That said, an unbelievable feat would most likely require a similarly unbelievable source for its power. \r\n\r\nIn conclusion, even though their existence has not been shown outside of song and legend, berserkers are still an interesting if lesser-known part of Skyrim's mythology. Their tale offers a unique perspective on the northerners' psyche, on their reverence for strength, courage, even brutality. It has always struck me how, when talking about berserkers, you can see in some Nords' eyes not only fear, but also respect, and a deep sense of pride.\r\n\r\n- Lionel of Shornhelm",
+    "string": "[pagebreak]\n<p align=\"center\">\n\n\nLos misteriosos guerreros oso de Skyrim\n\n\n\n\n\n</p>\n\n\n\n[pagebreak]\n<p align=\"left\">\n<img src='img://Textures/Interface/Books/Illuminated_Letters/T_letter.png'>os berserkers de Skyrim (o berserkyr, como los llaman los nórdicos) son tan aterradores como poco documentados. Que este tomo sirva como recopilación de los conocimientos acumulados sobre estos especímenes tan raros y fascinantes.\n\nSe dice que los berserkers son guerreros muy hábiles, capaces de transformarse en una temible variante de licantropía conocida como hombre oso. Vestidos con pieles de oso y poco más, combaten en un estado de trance en el que no sienten dolor ni miedo y siempre luchan hasta la muerte.\n\nEs difícil determinar cuándo aparecieron los primeros relatos sobre estos formidables combatientes. Algunas leyendas nórdicas afirman que los berserkers llegaron de Atmora junto al mismísimo Ysgramor y que varios de ellos formaban parte de las filas de los quinientos compañeros. Sin embargo, hay muy pocas pruebas que respalden estas afirmaciones. Este estudioso señala que ninguna crónica de la época de Ysgramor menciona la existencia de los berserkers.\n\nNo obstante, es seguro que, en algún momento de la Segunda Era, ciertos jarl comenzaron a seleccionar guerreros de élite de sus dominios para que sirvieran como guardia personal. En algunos casos, es posible que a estos guerreros corpulentos y robustos se los conociera como pieles de oso, berserks o incluso cantores del oso. Pero no se encuentra mención alguna a una capacidad para cambiar de forma, ya fuera en oso o en cualquier otra criatura. Sin duda, los bardos no habrían omitido semejante detalle en sus canciones.\n\nLos relatos sobre guerreros enloquecidos que blandían sus hachas casi desnudos están bien documentados y constituyen una faceta, aunque poco refinada, de la tradición nórdica. Lo que a los estudiosos les cuesta aceptar son los vínculos de los berserkers con la licantropía. Se sabe que los hombres oso existen, aunque son extremadamente raros, en las regiones más septentrionales de Tamriel. La idea de que los guerreros puedan aprender a dominar a esta bestia interior lo suficiente como para invocarla a voluntad en combate, sin volverse salvajes ni convertirse en siervos sin voluntad de Hircine, no tiene precedentes.\n\nAún más sorprendente es la creencia de que estos guerreros legendarios podrían deber sus poderes sobrenaturales al dios nórdico Tsun, en lugar de al príncipe daédrico de la Cacería. Según lo que nosotros, los mortales, comprendemos de estos fenómenos sobrenaturales, todas las bestias cambiaformas están vinculadas al Cazador y condenadas a cumplir su voluntad, quieran o no. Dicho esto, una hazaña increíble probablemente exigiría una fuente de poder igualmente increíble.\n\nEn conclusión, aunque su existencia no se ha demostrado más allá de canciones y leyendas, los berserkers siguen siendo una parte interesante, aunque poco conocida, de la mitología de Skyrim. Su historia ofrece una perspectiva única sobre la mentalidad de los pueblos del norte y su reverencia por la fuerza, el valor e incluso la brutalidad. Siempre me ha llamado la atención que, al hablar de los berserkers, se pueda ver en los ojos de algunos nórdicos no solo miedo, sino también respeto y un profundo sentimiento de orgullo.\n\n- Lionel de Shornhelm",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerJournal",
+    "form_id": "050009C2|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Berserker's Journal",
+    "string": "Diario del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerJournal",
+    "form_id": "050009C2|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\" size=\"20\">\r\n[pagebreak]\r\nThese days, there's more fighting around here. Feels like we're inching closer to a big, scary war. I don't understand much about those high-up folks and their politics. All I know is my world starts and ends with my wife, Brunhilde, and our little lad, Torolf.\r\n[pagebreak]\r\nAn officer came asking for folks to join the fight, but I'm no soldier. Hafnir's family left too, thinking our village isn't safe no more. The empire wants more and more food, making things tough for us farmers.\r\n[pagebreak]\r\nMost of the folks have left the village now. Some strangers settled in Hafnir's old place, but we're getting ready to move. Found us a cozy little cabin in the woods, surrounded by nothing but trees and mountains. Brunhilde's been resting, and I've been out hunting to keep our bellies full.\r\n[pagebreak]\r\nHad a close shave with some bandits not too long ago, and it was a close one. I didn't let Brunhilde know about it because I didn't want her to fret none. It was just me against a bunch of them, and I thought it was all over. I was already saying my prayers when I remembered those blue mushrooms I'd found in the woods, the ones with that sweet honey smell. I'd heard tales about their powers from my ma when I was just a boy. I figured there was no harm in trying, so I took a bite. Next thing I knew, I was in another world, fighting alongside Ysgramor himself on those freezing plains up north. I can't rightly say how long it lasted, but when I came to, two of those bandits were down for the count, and the others had fled.\r\n[pagebreak]\r\nI didn't tell Brunhilde the truth about what happened. I just said my wounds were from a tussle with a pesky wolf. This here is our home, and if those bandits think they can take it from us, they've got another thing coming.\r\nTorolf's starting to get the hang of surviving out here, and it warms my heart to see him growing up strong. Brunhilde's been having a tough time with her health, and it's been hard on all of us. But we have to stay strong. Better days are coming.\r\n[pagebreak]\r\nNot long ago, I met this peculiar woman in the woods. She claimed to be an alchemist and was gathering those same blue mushrooms that I have been munching on for so long now. She offered to help with our bandit problem, but her deal came with a condition. She wanted me to stop spreading canis root around our cabin. When I asked her how she knew about it, she just pointed to the burn marks on my hands.\r\n[pagebreak]\r\nThings took a turn I never saw coming one night. I followed her deep into the woods, a good few days' walk from our home. We got to this place she called the \"roaring cavern\". Inside, there were all these barbarians dressed in bear pelts meditating. I had a feeling I knew what was coming, but I just couldn't believe it was real.\r\n[pagebreak]\r\nI woke up in my bed the next morning, not remembering a lick of what happened, with Brunhilde holding onto my hand like her life depended on it. The worry etched on her face told me something serious went down.\r\n[pagebreak]\r\nNow, I know it's real. I can feel it in my bones. I can't rightly say if it's a blessing or a curse, but there's something inside me, something wild and powerful. It's like I'm part beast now, both in how I look and how I feel. I've been saying my prayers to Tsun every night, thanking him for giving me the strength to shield my family from harm and provide for them, even though I know sooner or later, I'll have to tell Brunhilde the truth. I just hope she'll understand why I did it, for her and for our boy, so we can finally find some peace.</Font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\n[pagebreak]\nHoy en día hay más peleas por aquí. Parece que nos acercamos poco a poco a una guerra grande y aterradora. No entiendo mucho de esos peces gordos y sus asuntos políticos. Lo único que sé es que mi mundo empieza y termina con mi esposa, Brunhilde, y nuestro pequeño, Torolf.\n[pagebreak]\nUn oficial vino a reclutar gente para la lucha, pero yo no soy soldado. La familia de Hafnir también se marchó, porque creen que nuestra aldea ya no es segura. El Imperio exige cada vez más comida y eso nos pone las cosas difíciles a los granjeros.\n[pagebreak]\nLa mayoría de la gente ya ha abandonado la aldea. Unos desconocidos se instalaron en la antigua casa de Hafnir, pero nosotros nos estamos preparando para mudarnos. Encontramos una acogedora cabaña en el bosque, rodeada únicamente de árboles y montañas. Brunhilde ha estado descansando y yo he salido a cazar para que no nos falte comida.\n[pagebreak]\nHace poco estuve a punto de acabar mal por culpa de unos bandidos. No se lo conté a Brunhilde porque no quería preocuparla. Estaba solo contra un grupo de ellos y pensé que todo había terminado. Ya estaba rezando mis últimas oraciones cuando recordé aquellos hongos azules que había encontrado en el bosque, los que tenían un dulce olor a miel. Mi madre me había contado historias sobre sus poderes cuando yo era apenas un niño. Pensé que no perdía nada con intentarlo y les di un mordisco. Lo siguiente que recuerdo es que estaba en otro mundo, luchando junto al mismísimo Ysgramor en aquellas heladas llanuras del norte. No sabría decir cuánto duró, pero cuando volví en mí, dos de aquellos bandidos estaban fuera de combate y los demás habían huido.\n[pagebreak]\nNo le conté a Brunhilde la verdad sobre lo ocurrido. Solo le dije que mis heridas se debían a una pelea con un lobo molesto. Este es nuestro hogar y, si esos bandidos creen que pueden arrebatárnoslo, se llevarán una sorpresa.\nTorolf está empezando a aprender cómo sobrevivir aquí y me llena de alegría verlo crecer fuerte. Brunhilde ha estado teniendo problemas de salud y eso ha sido difícil para todos. Pero tenemos que mantenernos fuertes. Vendrán tiempos mejores.\n[pagebreak]\nHace poco conocí a una mujer peculiar en el bosque. Afirmó ser alquimista y estaba recogiendo esos mismos hongos azules que llevo tanto tiempo comiendo. Se ofreció a ayudarnos con el problema de los bandidos, pero puso una condición. Quería que dejara de esparcir raíz de canis alrededor de nuestra cabaña. Cuando le pregunté cómo lo sabía, se limitó a señalar las quemaduras de mis manos.\n[pagebreak]\nUna noche, las cosas tomaron un rumbo que jamás habría imaginado. La seguí hasta lo más profundo del bosque, a varios días de camino de nuestro hogar. Llegamos a un lugar al que ella llamaba la \"Caverna Rugiente\". Dentro había un montón de bárbaros vestidos con pieles de oso que estaban meditando. Tuve la sensación de saber lo que iba a ocurrir, pero sencillamente no podía creer que fuera real.\n[pagebreak]\nMe desperté en mi cama a la mañana siguiente, sin recordar absolutamente nada de lo sucedido, con Brunhilde aferrada a mi mano como si su vida dependiera de ello. La preocupación marcada en su rostro me indicó que había ocurrido algo grave.\n[pagebreak]\nAhora sé que es real. Lo siento en los huesos. No sabría decir si es una bendición o una maldición, pero hay algo dentro de mí, algo salvaje y poderoso. Es como si ahora fuera en parte una bestia, tanto por mi aspecto como por lo que siento. Cada noche le rezo a Tsun y le doy las gracias por concederme la fuerza necesaria para proteger a mi familia y mantenerla, aunque sé que tarde o temprano tendré que contarle la verdad a Brunhilde. Solo espero que entienda por qué lo hice, por ella y por nuestro hijo, para que por fin podamos vivir en paz.</Font>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FriendsNote",
+    "form_id": "050009E1|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Berserker's Letter",
+    "string": "Carta del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FriendsNote",
+    "form_id": "050009E1|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "<font face=\"$HandwrittenFont\" size=\"20\">\r\nBerserkyr, you don't know me but I know you well. I've been hunting in these woods for months and have observed you and your family on many occasions. I know that you only aspire to live here in peace.\r\nUnfortunatly, word in town is that a monster roams Hjaalmarch's western forests. It certainly won't take long until someone puts a bounty on your head. I fear you are in danger. \r\nMay Tsun be with you.\r\n\r\n- A Friend\r\n</font>",
+    "string": "<font face=\"$HandwrittenFont\" size=\"20\">\nBerserkyr, no me conoces, pero yo te conozco bien. Llevo meses cazando en estos bosques y te he observado a ti y a tu familia en muchas ocasiones. Sé que tu único deseo es vivir aquí en paz.\nPor desgracia, en el pueblo se rumorea que un monstruo merodea por los bosques occidentales de Marca de Hjaal. No tardarán mucho en poner precio a tu cabeza. Temo que estés en peligro.\nQue Tsun te acompañe.\n\n- Un amigo\n</font>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BearMushroom",
+    "form_id": "0500081D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ShamansHeart",
+    "form_id": "05000C62|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INGR FULL",
+    "original": "Shaman's Heart",
+    "string": "Corazón del chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BYOHHouseIngrdBearMushroom",
+    "form_id": "05000DA5|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall",
+    "form_id": "0500081F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall",
+    "form_id": "0500081F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomNoGround",
+    "form_id": "05000832|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomNoGround",
+    "form_id": "05000832|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_PineForest",
+    "form_id": "05000835|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_PineForest",
+    "form_id": "05000835|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_Snow",
+    "form_id": "05000838|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_Snow",
+    "form_id": "05000838|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_PineForest03",
+    "form_id": "05000842|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_PineForest03",
+    "form_id": "05000842|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom",
+    "form_id": "0500081E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom",
+    "form_id": "0500081E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_FallForestLeaves",
+    "form_id": "05000C94|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroom_FallForestLeaves",
+    "form_id": "05000C94|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall_FallForestLeaves",
+    "form_id": "05000C9B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall_FallForestLeaves",
+    "form_id": "05000C9B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall_Snow",
+    "form_id": "05000C9E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall_Snow",
+    "form_id": "05000C9E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall_PineForest",
+    "form_id": "05000834|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR FULL",
+    "original": "Bear's Paw",
+    "string": "Pata de oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FloraBearMushroomSmall_PineForest",
+    "form_id": "05000834|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "FLOR RNAM",
+    "original": "Harvest",
+    "string": "Cosechar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WeaponIceClaws",
+    "form_id": "05000889|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ice Claws",
+    "string": "Garras de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WeaponIceClawsLeft",
+    "form_id": "0500088A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "WEAP FULL",
+    "original": "Ice Claws",
+    "string": "Garras de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerMercenary",
+    "form_id": "050009D9|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Mercenary",
+    "string": "Mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerWerebear",
+    "form_id": "050009FA|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Berserker",
+    "string": "Berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerRudir",
+    "form_id": "05000A19|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Rudir",
+    "string": "Rudir",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestShaman",
+    "form_id": "05000C02|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Shaman",
+    "string": "Chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBearPeaceful",
+    "form_id": "05000C05|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Yrsa",
+    "string": "Yrsa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestRitualWerebearSpirit",
+    "form_id": "05000C6C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Berserker Spirit",
+    "string": "Espíritu berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EncSummonFamiliar",
+    "form_id": "05000C88|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Familiar",
+    "string": "Familiar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EncSummonBear",
+    "form_id": "05000878|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Familiar",
+    "string": "Familiar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EncBerserker2HTemplate",
+    "form_id": "05000800|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Berserker",
+    "string": "Berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerSon",
+    "form_id": "050009CB|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Torolf",
+    "string": "Torolf",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserkerWife",
+    "form_id": "050009C5|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Brunhilde",
+    "string": "Brunhilde",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EncBerserker01Shaman1HNordF",
+    "form_id": "050008B2|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Berserker Shaman",
+    "string": "Chamán berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_FeralWerebear",
+    "form_id": "050008BD|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Feral Berserker",
+    "string": "Berserker salvaje",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestBerserker",
+    "form_id": "050009C3|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Ingar",
+    "string": "Ingar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FoodHoney",
+    "form_id": "0010394D|Skyrim.esm",
+    "index": 1,
+    "type": "ALCH FULL",
+    "original": "Honey",
+    "string": "Miel",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOSRoaringCavern",
+    "form_id": "05000A69|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Roaring Cavern",
+    "string": "Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DragonBridgeFourShieldsTavern",
+    "form_id": "00013A7C|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Four Shields Tavern",
+    "string": "Taberna de los Cuatro Escudos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Tamriel",
+    "form_id": "0000003C|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050008DA|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Berserker's Cabin",
+    "string": "Cabaña del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C00|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "REFR FULL",
+    "original": "Roaring Cavern",
+    "string": "Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2SolstheimWorld",
+    "form_id": "04000800|Dragonborn.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Solstheim",
+    "string": "Solstheim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SurgeryYes",
+    "form_id": "02006967|Dawnguard.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Yes, I'd like you to change my appearance. (<Global=DLC1SurgeryCost> gold)",
+    "string": "Sí, me gustaría que cambiaras mi apariencia. (<Global=DLC1SurgeryCost> de oro)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0200696F|Dawnguard.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hmm. Very well. Just tell me what you desire - beauty or hideous deformity, nothing is beyond my skill.",
+    "string": "Mmm. Muy bien. Solo dime qué deseas: belleza o una deformidad espantosa. Nada está fuera de mi alcance.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SurgeryBranchTopic",
+    "form_id": "02006969|Dawnguard.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I understand you know how to change someone's appearance.",
+    "string": "Entiendo que sabes cómo cambiar la apariencia de alguien.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0200F36D|Dawnguard.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is true, but my techniques only work on the living. You've chosen a different path to remake yourself.",
+    "string": "Así es, pero mis técnicas solo funcionan con los vivos. Has elegido un camino diferente para transformarte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1SurgeryIntroB1",
+    "form_id": "02007017|Dawnguard.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What do you do?",
+    "string": "¿Qué haces?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0200701D|Dawnguard.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "So are you here as a client? Shall I remake your face?",
+    "string": "Entonces, ¿vienes como cliente? ¿Quieres que cambie tu rostro?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_MeetingMercenaryBranchTopic",
+    "form_id": "050009DE|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "What happened here?",
+    "string": "¿Qué pasó aquí?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050009DF|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This damn beast killed the poor woman and her child before escaping. Its own family... I arrived too late, couldn't do anything...",
+    "string": "Esta maldita bestia mató a la pobre mujer y a su hijo antes de escapar. ¡A su propia familia! Llegué demasiado tarde, no pude hacer nada...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_MeetingMercenaryBranch02Topic",
+    "form_id": "050009E5|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Who are you?",
+    "string": "¿Quién eres?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050009E6|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm a mercenary. I've been hired by an old guy in Dragon Bridge to kill the werebear living here. An exciting contract for sure, and it pays well.",
+    "string": "Soy un mercenario. Un anciano de Puente del Dragón me contrató para matar al hombre oso que vive aquí. Sin duda, es un contrato emocionante y está bien pagado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_MeetingMercenaryBranch03Topic",
+    "form_id": "050009E8|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm here to kill the werebear.",
+    "string": "Estoy aquí para matar al hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050009E9|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You and I both then. The beast ran south after its killing spree. I'm gonna follow its tracks, feel free to come with me.",
+    "string": "Entonces estamos en la misma situación. La bestia huyó hacia el sur después de su matanza. Voy a seguir sus huellas, puedes acompañarme si quieres.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_MeetingMercenaryFollow01",
+    "form_id": "050009EA|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Let's go then.",
+    "string": "Vamos entonces.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050009EB|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Good. Any help is welcome in order to fight this thing.",
+    "string": "Bien. Toda ayuda es bienvenida para luchar contra esta cosa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_MeetingMercenaryInvestigate01",
+    "form_id": "050009EC|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I just want to have a look at this place first.",
+    "string": "Primero quiero echar un vistazo a este lugar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "050009ED|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Huh... You do you, then. I'll take care of the beast myself.",
+    "string": "Eh... Como quieras. Me encargaré de la bestia yo solo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrBounty03",
+    "form_id": "05000A06|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Are you kidding me? We'll do 50-50. (Persuade)",
+    "string": "¿Estás bromeando? Nos repartiremos la recompensa a partes iguales. (Persuadir)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A07|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're right, I'm not being fair. Let's share evenly.",
+    "string": "Tienes razón, no estoy siendo justo. Repartámosla por igual.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A27|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "No way, friend.",
+    "string": "Ni hablar, amigo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A0B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Nice job, partner. Thank you for your help.",
+    "string": "Buen trabajo, compañero. Gracias por tu ayuda.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrBounty02Topic",
+    "form_id": "05000A0E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I admit you did better in this fight, 70-30 seems fair.",
+    "string": "Admito que luchaste mejor que yo. Un reparto de 70-30 me parece justo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A0F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Good, I wish more people could be like you. My job would be easier.",
+    "string": "Bien, ojalá más personas fueran como tú. Mi trabajo sería más fácil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrNegociation01Topic",
+    "form_id": "05000A11|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "So, concerning the bounty...",
+    "string": "Entonces, sobre la recompensa...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A12|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Let's be honest here. You helped my quite a bit but I did the heavy lifting. We'll do 70-30, and I'm being generous.",
+    "string": "Seamos sinceros. Me ayudaste bastante, pero yo hice el trabajo más duro. Nos repartiremos la recompensa 70-30, y estoy siendo generoso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrBounty06Topic",
+    "form_id": "05000A14|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'll rather take the whole thing and let you walk alive. (Intimidate)",
+    "string": "Prefiero quedármelo todo y dejarte marchar con vida. (Intimidar)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A15|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Alright, alright. You can have everything, just... just let me go. Please.",
+    "string": "Está bien, está bien. Puedes quedártelo todo, solo... solo déjame ir. Por favor.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A16|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hah! You're a funny one.",
+    "string": "¡Ja! Eres muy gracioso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrNegociation02",
+    "form_id": "05000A17|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "So, concerning the bounty...",
+    "string": "Entonces, sobre la recompensa...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A18|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Let's be honest here. You helped my quite a bit but I did the heavy lifting. We'll do 70-30, and I'm being generous.",
+    "string": "Seamos sinceros. Me ayudaste bastante, pero yo hice el trabajo más duro. Nos repartiremos la recompensa 70-30, y estoy siendo generoso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrRewardBranch01Topic",
+    "form_id": "05000A1D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I've killed the berserker with the help of the other mercenary.",
+    "string": "He matado al berserker con la ayuda del otro mercenario.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A1E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is fantastic! You did the people of Hjaalmarch a great service.",
+    "string": "¡Fantástico! Has prestado un gran servicio a los habitantes de Marca de Hjaal.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserksgangrRewardBranch02Topic",
+    "form_id": "05000A20|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I've killed the berserker, all by myself.",
+    "string": "He matado al berserker yo solo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A21|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Nice try. Can't say I wouldn't have given it a shot myself.",
+    "string": "Buen intento. No puedo decir que yo no lo hubiera intentado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A25|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "So you managed to kill the monster all by yourself... Incredible...",
+    "string": "Así que conseguiste matar al monstruo tú solo... Increíble...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A23|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The other man I hired already came here to get his share. So here is what remains for you.",
+    "string": "El otro hombre que contraté ya vino a cobrar su parte. Así que aquí tienes lo que queda para ti.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A26|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here is your well deserved gold, mercenary.",
+    "string": "Aquí tienes el oro que te has ganado, mercenario.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestBranch01Topic",
+    "form_id": "05000A2B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Kind of. Do you need help with anything?",
+    "string": "Más o menos. ¿Necesitas ayuda con algo?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A2E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I do indeed. But this is not your average contract. We're not talking about a pack of wolves here...",
+    "string": "Así es. Pero este no es un contrato cualquiera. No estamos hablando de una manada de lobos...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestBranch02Topic",
+    "form_id": "05000A30|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'm none of that, sorry.",
+    "string": "No soy nada de eso, lo siento.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A31|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh... That's too bad then. If you ever change your career path, come see me.",
+    "string": "Oh... Qué lástima. Si alguna vez cambias de profesión, ven a verme.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestBranch03Topic",
+    "form_id": "05000A33|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "This is your lucky day. What kind of beast is it about?",
+    "string": "Hoy es tu día de suerte. ¿De qué tipo de bestia se trata?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A34|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh, this is not your average contract. We're not talking about a pack of wolves here...",
+    "string": "Oh, este no es un contrato cualquiera. No estamos hablando de una manada de lobos...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A36|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Tell me, have you ever heard of the berserkers?",
+    "string": "Dime, ¿alguna vez has oído hablar de los berserkers?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestTOpic05",
+    "form_id": "05000A37|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have. But if I must kill a berserker, this won't be cheap.",
+    "string": "Sí, he oído hablar de ellos. Pero si tengo que matar a un berserker, no será barato.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A3C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm well aware of that. Trust me: if you succeed, you won't have to worry about your finances for quite some time. ",
+    "string": "Soy muy consciente de ello. Créeme: si tienes éxito, no tendrás que preocuparte por el dinero durante bastante tiempo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestTopic06",
+    "form_id": "05000A38|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Yes, but this is just a myth.",
+    "string": "Sí, pero solo son un mito.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A3B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh, you think so? Well, this one myth has sharp teeth as you will see. If you don't believe me, go have a look by yourself. What do you say?",
+    "string": "Oh, ¿eso crees? Pues este mito tiene dientes afilados, como pronto verás. Si no me crees, ve a comprobarlo por ti mismo. ¿Qué dices?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestTopic07",
+    "form_id": "05000A39|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Barely, I'm no expert. Tell me more.",
+    "string": "Apenas, no soy un experto. Cuéntame más.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A3A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Berserkers are a kind of warriors whose existence is sometimes debated nowadays. They are said to be able to transform into werebears at will.",
+    "string": "Los berserkers son una clase de guerreros cuya existencia todavía se pone en duda hoy en día. Se dice que pueden transformarse en hombres oso a voluntad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestTopic08",
+    "form_id": "05000A3D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "No and I don't care. Just tell me where to find it.",
+    "string": "No, y no me importa. Solo dime dónde encontrarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A3E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Hm... Alright. You seem to be the type that will do just fine!",
+    "string": "Mmm... Está bien. ¡Parece que eres el tipo de persona que necesitamos!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A40|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "They live far away from civilization for the most part. But some will use their abilities to plunder villages or ambush well-traveled roads.",
+    "string": "Por lo general, viven lejos de la civilización. Pero algunos utilizan sus habilidades para saquear aldeas o emboscar a los viajeros en caminos transitados.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A42|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "One of these has been sighted in the region, and this could quickly become problematic. I want you to kill this berserker. What do you say?",
+    "string": "Se ha avistado a uno de ellos en la región, y esto podría convertirse rápidamente en un problema. Quiero que mates a este berserker. ¿Qué dices?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestTopicAccept",
+    "form_id": "05000A43|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Alright, I'll take the contract.",
+    "string": "Está bien, aceptaré el contrato.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A44|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Excellent! ",
+    "string": "¡Excelente!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A46|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The monster has been sighted in western Hjaalmarch, deep into the woods. I suggest you take some silver weaponry with you. But you are the expert! ",
+    "string": "Se ha avistado al monstruo en el oeste de Marca de Hjaal, en lo más profundo del bosque. Te recomiendo que lleves armas de plata. ¡Pero tú eres el experto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A48|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Come find me when you're done. I'll be here.",
+    "string": "Ven a buscarme cuando hayas terminado. Estaré aquí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_StartBerserkerQuestTopicDenied01",
+    "form_id": "05000A49|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I'll need some time to think about it.",
+    "string": "Necesitaré algo de tiempo para pensarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A4A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Alright then. Come find me if you decide to take the contract. I'll be here.",
+    "string": "Muy bien. Ven a verme si decides aceptar el contrato. Estaré aquí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ConfrontMercenaryBranchTopic01Topic",
+    "form_id": "05000A53|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Wait!",
+    "string": "¡Espera!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A54|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What? Don't you see I'm about to finish the job? Go bother someone else.",
+    "string": "¿Qué? ¿No ves que estoy a punto de terminar el trabajo? Ve a molestar a otro.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ConfrontMercenaryBranchTopic02",
+    "form_id": "05000A55|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You are the one who killed the woman and the child.",
+    "string": "Tú eres quien mató a la mujer y al niño.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A56|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What if I am? For all I know, they were worthless monsters. Just as this thing.",
+    "string": "¿Y si lo soy? Por lo que sé, eran monstruos despreciables. Igual que esta cosa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_ConfrontMercenaryBranchTopic03",
+    "form_id": "05000A57|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I only see one monster here.",
+    "string": "Aquí solo veo un monstruo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A58|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh, is that so? ",
+    "string": "Ah, ¿sí?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A5C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You... You saved me... Why?",
+    "string": "Tú... Me has salvado... ¿Por qué?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerFInalTOpic02",
+    "form_id": "05000A5D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I was at your cabin. I understood the mercenary killed your family.",
+    "string": "Estuve en tu cabaña. Entendí que el mercenario había matado a tu familia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A5E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "My cabin... You were hired to kill me as well, right? Go ahead then, finish the job.",
+    "string": "Mi cabaña... También te contrataron para matarme, ¿verdad? Adelante, termina el trabajo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerFinalTopic03",
+    "form_id": "05000A61|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I won't kill you.",
+    "string": "No voy a matarte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A62|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I doesn't matter anyway. I've lost too much blood already.",
+    "string": "De todos modos, ya no importa. He perdido demasiada sangre.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A64|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "And my son... my wife... Killed in front of my eyes. There is nothing I cherish in this world anymore. ",
+    "string": "Y mi hijo... mi esposa... Los mataron delante de mis ojos. Ya no queda nada en este mundo que aprecie.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A66|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I can only feel sadness and rage... It consumes me...",
+    "string": "Solo puedo sentir tristeza y rabia... Me consumen...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000A68|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Such is the curse of the berserkyr...",
+    "string": "Esa es la maldición de los berserkyr...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestShamanBranch01Topic",
+    "form_id": "05000C10|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Are you the one transforming people into bears?",
+    "string": "¿Eres tú quien está transformando a la gente en osos?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C11|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "In some sense, yes. One of Skyrim's most ancient and honorable traditions.",
+    "string": "En cierto sentido, sí. Es una de las tradiciones más antiguas y honorables de Skyrim.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestShamanBranch02Topic",
+    "form_id": "05000C13|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "You are creating monsters and I'm here to stop you.",
+    "string": "Estás creando monstruos y yo estoy aquí para detenerte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C14|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Are you sure this is what you want? Do you know anything about us, stranger?",
+    "string": "¿Estás seguro de que esto es lo que quieres? ¿Sabes algo de nosotros, forastero?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestShamanBranch03Topic",
+    "form_id": "05000C16|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I want to become a berserker.",
+    "string": "Quiero convertirme en un berserker.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C17|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Yes, I see in your eyes that you have it in you. Come back in three days and we will perform the ritual.",
+    "string": "Sí, veo en tus ojos que tienes lo necesario. Regresa dentro de tres días y realizaremos el ritual.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestShamanBranch02Topic02",
+    "form_id": "05000C18|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I know that you are a danger. Now you will die.",
+    "string": "Sé que eres un peligro. Ahora morirás.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C19|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Try, then.",
+    "string": "Inténtalo, entonces.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestShamanBranch02Topic03",
+    "form_id": "05000C1A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Why would I spare you?",
+    "string": "¿Por qué debería perdonarte la vida?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C1B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Because we are the guardians of our people's traditions. We don't bother anyone as long as they let us live in peace. ",
+    "string": "Porque somos los guardianes de las tradiciones de nuestro pueblo. No molestamos a nadie mientras nos dejen vivir en paz.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C1D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "And this power that we have... We could even share it with you. ",
+    "string": "Y este poder que tenemos... Incluso podríamos compartirlo contigo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C1F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What do you say, kinsman?",
+    "string": "¿Qué dices, hermano?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C31|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What do you say?",
+    "string": "¿Qué dices?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestShamanBranch02Topic07",
+    "form_id": "05000C20|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "No way. Any last words?",
+    "string": "Ni hablar. ¿Alguna última palabra?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C21|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "As you wish.",
+    "string": "Como desees.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C54|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The ritual is dangerous. Most of those who have come to me seeking the bear's strength have suffered painful deaths.",
+    "string": "El ritual es peligroso. La mayoría de quienes han acudido a mí en busca de la fuerza del oso han sufrido muertes dolorosas.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000CA4|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "But I can sense something else in you... Another strong, bestial presence... If you go through with the ritual, the bear will take its place.",
+    "string": "Pero percibo algo más en ti... Otra presencia poderosa y bestial... Si completas el ritual, el oso ocupará su lugar.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C56|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Tsun's trial is unforgiving.",
+    "string": "La prueba de Tsun no tiene piedad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestBossBranch01Topic04",
+    "form_id": "05000C57|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I am ready. Tell me what I have to do.",
+    "string": "Estoy listo. Dime qué tengo que hacer.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C58|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "It is quite simple. You will have to eat my heart.",
+    "string": "Es bastante sencillo. Tendrás que comerte mi corazón.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestBossBranch01Topic05",
+    "form_id": "05000C59|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Let me think about it.",
+    "string": "Déjame pensarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C5A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You don't have that luxury. It is now or never",
+    "string": "No tienes ese lujo. Es ahora o nunca.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestBossBranch01Topic06",
+    "form_id": "05000C5B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Then it will be never. Goodbye.",
+    "string": "Entonces será nunca. Adiós.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C5C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "What a shame. It looks like I was wrong about you.",
+    "string": "Qué lástima. Parece que me equivoqué contigo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestBossBranch01Topic08",
+    "form_id": "05000C5D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I have to what?",
+    "string": "¿Tengo que hacer qué?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C5E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Do not worry too much about it, I'll be fine. And you too, if you fight well.",
+    "string": "No te preocupes demasiado por eso, estaré bien. Y tú también, si luchas bien.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestBossBranch01Topic09",
+    "form_id": "05000C5F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Quite simple indeed. Let's do it.",
+    "string": "Bastante sencillo, en efecto. Hagámoslo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C60|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Tsun be with you.",
+    "string": "Que Tsun te acompañe.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestTopic",
+    "form_id": "05000C69|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I am ready to become a berserker.",
+    "string": "Estoy listo para convertirme en un berserker.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C6A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Good. Although I must warn you.",
+    "string": "Bien. Aunque debo advertirte...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C76|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You've done it, impressive. A true warrior of the bear.",
+    "string": "Lo has conseguido, impresionante. Un verdadero guerrero del oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestFinalTOpic02",
+    "form_id": "05000C77|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Wait, how... I just killed you.",
+    "string": "Espera, ¿cómo...? Acabo de matarte.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C78|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I have abilities that go beyond your comprehension, my child. ",
+    "string": "Tengo habilidades que van más allá de tu comprensión, hijo mío.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestFinalTopic03",
+    "form_id": "05000C79|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "It was not that hard.",
+    "string": "No fue tan difícil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C7A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Do not let overconfidence blind you, my child. In the end, you survived because Tsun allowed it.",
+    "string": "No dejes que el exceso de confianza te ciegue, hijo mío. Al final, sobreviviste porque Tsun así lo permitió.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestFinalTOpic04",
+    "form_id": "05000C7B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "I am honored to be one of your warriors.",
+    "string": "Es un honor ser uno de tus guerreros.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C7C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You are no warrior of mine, my child. Each berserker follows its own path and those who come to me do it of their own will. You have no master.",
+    "string": "No eres uno de mis guerreros, hijo mío. Cada berserker sigue su propio camino, y quienes acuden a mí lo hacen por voluntad propia. No tienes ningún amo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuestFinalTopic05",
+    "form_id": "05000C7D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "And what about my new abilities?",
+    "string": "¿Y qué hay de mis nuevas habilidades?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C7E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Here, have a look at this.",
+    "string": "Aquí tienes, échale un vistazo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C80|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Maybe you've already seen it out there. This is called the Bear's Paw, a mushroom with powerful effects on the mind.",
+    "string": "Quizá ya lo hayas visto por ahí. Esto se llama Pata de oso, un hongo con poderosos efectos sobre la mente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C82|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "For normal people, it plunges them into a state of blind rage during a brief moment. For berserkers, well... See for yourself.",
+    "string": "En las personas normales, provoca un estado de furia ciega durante un breve instante. En los berserkers, bueno... Compruébalo por ti mismo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C8E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Be on your way then.",
+    "string": "Ahora sigue tu camino.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "05000C96|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You there! Are you a monster hunter or a mercenary by any chance?",
+    "string": "¡Eh, tú! ¿Eres cazador de monstruos o mercenario, por casualidad?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Berserksgangr",
+    "string": "Berserksgangr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I've read the berserker's journal and he talks about a cave, far away in the mountains of the Reach. This is where they would conduct their rituals to turn themselves into werebears. I should try to find it.",
+    "string": "He leído el diario del berserker y habla de una cueva, lejos en las montañas de la Cuenca. Allí realizaban sus rituales para transformarse en hombres oso. Debería intentar encontrarla.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. From what I understand, this lair is inhabited by warriors able to take the form of a bear. The shaman who officiates the rituals should be in there as well.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. Por lo que entiendo, esta guarida está habitada por guerreros capaces de adoptar la forma de un oso. El chamán que dirige los rituales también debería estar allí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I will come back to the cave in three days.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Regresaré a la cueva dentro de tres días.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. I've killed the shaman responsible for transforming the warriors into werebears. Hopefully, these creatures won't be such a problem anymore.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. He matado al chamán responsable de transformar a los guerreros en hombres oso. Con suerte, estas criaturas dejarán de ser un problema.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. Now that three days have passed, I should go back to Roaring Cavern.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Ahora que han pasado tres días, debería regresar a la Caverna Rugiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman accepted to let me do the ritual to become a berserker, but I changed my mind at the last moment. I left the place and let them be.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán había aceptado permitirme realizar el ritual para convertirme en un berserker, pero cambié de opinión en el último momento. Me marché del lugar y los dejé en paz.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 7,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. Now that three days have passed, I should go back to Roaring Cavern.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Ahora que han pasado tres días, debería regresar a la Caverna Rugiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 8,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. Now that three days have passed, I should go back to Roaring Cavern.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Ahora que han pasado tres días, debería regresar a la Caverna Rugiente.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 9,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I returned to Roaring Cavern after three days, and passed Tsun's trial. I am now able to take on the form of the bear.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Regresé a la Caverna Rugiente después de tres días y superé la prueba de Tsun. Ahora puedo adoptar la forma de un oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 10,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I returned to Roaring Cavern after three days, and passed Tsun's trial. I am now able to take on the form of the bear.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Regresé a la Caverna Rugiente después de tres días y superé la prueba de Tsun. Ahora puedo adoptar la forma de un oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 11,
+    "type": "QUST CNAM",
+    "original": "I've found the cave mentioned in the berserker's journal. The shaman has accepted to let me do the ritual to become a berserker. I returned to Roaring Cavern after three days, and passed Tsun's trial. I am now able to take on the form of the bear. I am a berserker.",
+    "string": "He encontrado la cueva mencionada en el diario del berserker. El chamán ha aceptado permitirme realizar el ritual para convertirme en un berserker. Regresé a la Caverna Rugiente después de tres días y superé la prueba de Tsun. Ahora puedo adoptar la forma de un oso. Soy un berserker.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the entrance of Roaring Cavern",
+    "string": "Encuentra la entrada de la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the shaman inside of Roaring Cavern",
+    "string": "Mata al chamán que está dentro de la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Talk to the shaman inside of Roaring Cavern (optional)",
+    "string": "Habla con el chamán que está dentro de la Caverna Rugiente (opcional)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Wait for three days before returning to Roaring Cavern",
+    "string": "Espera tres días antes de regresar a la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 110,
+    "type": "QUST NNAM",
+    "original": "Accomplish the ritual to become a berserker",
+    "string": "Completa el ritual para convertirte en un berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 115,
+    "type": "QUST NNAM",
+    "original": "Leave Roaring Cavern",
+    "string": "Sal de la Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 150,
+    "type": "QUST NNAM",
+    "original": "Eat the shaman's heart",
+    "string": "Cómete el corazón del chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 170,
+    "type": "QUST NNAM",
+    "original": "Vanquish the Berserker Spirit",
+    "string": "Derrota al espíritu berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 175,
+    "type": "QUST NNAM",
+    "original": "Talk to the shaman",
+    "string": "Habla con el chamán",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkerRitualQuest",
+    "form_id": "05000C08|Tales of Skyrim - Berserkyr.esp",
+    "index": 180,
+    "type": "QUST NNAM",
+    "original": "Transform into a werebear",
+    "string": "Transfórmate en un hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Ill Met By Moonlight",
+    "string": "Un encuentro fortuito a la luz de la luna",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "There are stories in Falkreath of a strange vagrant who savagely killed a little girl. ",
+    "string": "En Falkreath circulan historias sobre un extraño vagabundo que asesinó brutalmente a una niña.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I've met Sinding, a werewolf who the Daedric Lord Hircine has punished by preventing his transformations. He's given me the ring he stole and asked me to entreat Hircine for forgiveness.",
+    "string": "He conocido a Sinding, un hombre lobo a quien el príncipe daédrico Hircine castigó impidiéndole transformarse. Me ha entregado el anillo que robó y me ha pedido que interceda ante Hircine para que lo perdone.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I've met Sinding, a werewolf who the Daedric Lord Hircine has punished by preventing his transformations. Hircine has asked me to finish the job and gain his favor by killing Sinding.",
+    "string": "He conocido a Sinding, un hombre lobo a quien el príncipe daédrico Hircine castigó impidiéndole transformarse. Hircine me ha pedido que termine el trabajo y me gane su favor matando a Sinding.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I've met Sinding, a werewolf who the Daedric Lord Hircine has punished by preventing his transformations. I'm going to defend him against the hunters that Hircine has sent to end his life. ",
+    "string": "He conocido a Sinding, un hombre lobo a quien el príncipe daédrico Hircine castigó impidiéndole transformarse. Voy a defenderlo de los cazadores que Hircine ha enviado para acabar con su vida.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "I met Sinding, a werewolf who the Daedric Lord Hircine had punished by preventing his transformations. I helped kill him as a service to Hircine, and have been rewarded with the Savior's Hide.",
+    "string": "Conocí a Sinding, un hombre lobo a quien el príncipe daédrico Hircine había castigado impidiéndole transformarse. Ayudé a matarlo como un servicio a Hircine y he recibido como recompensa la Piel del Salvador.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "I met Sinding, a werewolf who the Daedric Lord Hircine had punished by preventing his transformations. I defended him against the hunters that Hircine sent to end his life, and earned his friendship.",
+    "string": "Conocí a Sinding, un hombre lobo a quien el príncipe daédrico Hircine había castigado impidiéndole transformarse. Lo defendí de los cazadores que Hircine envió para acabar con su vida y me gané su amistad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Speak to Sinding",
+    "string": "Habla con Sinding",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Kill the great beast",
+    "string": "Mata a la gran bestia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Begin the hunt",
+    "string": "Comienza la cacería",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 55,
+    "type": "QUST NNAM",
+    "original": "Join the hunt",
+    "string": "Únete a la cacería",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 60,
+    "type": "QUST NNAM",
+    "original": "Kill Sinding",
+    "string": "Mata a Sinding",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 61,
+    "type": "QUST NNAM",
+    "original": "Skin Sinding",
+    "string": "Desuella a Sinding",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 65,
+    "type": "QUST NNAM",
+    "original": "Speak with Hircine",
+    "string": "Habla con Hircine",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 70,
+    "type": "QUST NNAM",
+    "original": "Kill the Hunters",
+    "string": "Mata a los cazadores",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DA05",
+    "form_id": "0002A49A|Skyrim.esm",
+    "index": 80,
+    "type": "QUST NNAM",
+    "original": "Talk to Sinding",
+    "string": "Habla con Sinding",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Surgery",
+    "form_id": "0200697C|Dawnguard.esm",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Locate the face sculptor in Riften",
+    "string": "Encuentra a la escultora de rostros en Riften",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC1Surgery",
+    "form_id": "0200697C|Dawnguard.esm",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Talk to the face sculptor in the Ragged Flagon",
+    "string": "Habla con la escultora de rostros en El Jarro Ajado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Curse of the Berserker",
+    "string": "La maldición del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. Apparently, he is hiding in the woods somewhere between Dragon Bridge and Morthal.",
+    "string": "Me han contratado para matar a un hombre oso. Al parecer, se esconde en algún lugar de los bosques entre Puente del Dragón y Morthal.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 2,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear and found the creature's cabin. There is blood everywhere and a dead woman and child lie on the floor. There is someone else inside, a warrior it seems. I should ask him what happened.",
+    "string": "Me han contratado para matar a un hombre oso y he encontrado la cabaña de la criatura. Hay sangre por todas partes y los cadáveres de una mujer y un niño yacen en el suelo. Hay alguien más dentro, parece ser un guerrero. Debería preguntarle qué ha ocurrido.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 3,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. He decided to go find the werebear in order to kill him. I want to investigate the cabin to understand more clearly what happened before I arrived. ",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidió ir en busca del hombre oso para matarlo. Quiero investigar la cabaña para comprender mejor lo que ocurrió antes de mi llegada.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 4,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. ",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario allí. Decidimos unir fuerzas para encontrar al hombre oso y matarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 5,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was there as well. I have investigated the cabin and it seems that the family was killed by conventional weapons, not by a werebear. I also found a note warning the berserker about a bounty being put on his head. Something isn't right. I must find the mercenary and confront him.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. También había un mercenario allí. He investigado la cabaña y parece que la familia fue asesinada con armas convencionales, no por un hombre oso. También encontré una nota que advertía al berserker de que habían puesto precio a su cabeza. Algo no está bien. Debo encontrar al mercenario y enfrentarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 6,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was there as well. I have investigated the cabin and it seems that the family was killed by conventional weapons, not by a werebear. I also found a note warning the berserker about a bounty being put on his head. Something isn't right. I must find the mercenary and confront him.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. También había un mercenario allí. He investigado la cabaña y parece que la familia fue asesinada con armas convencionales, no por un hombre oso. También encontré una nota que advertía al berserker de que habían puesto precio a su cabeza. Algo no está bien. Debo encontrar al mercenario y enfrentarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 7,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. Now it's time to discuss how we will share the bounty.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Ahora es momento de decidir cómo repartiremos la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 8,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. Now it's time to discuss how we will share the bounty.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Ahora es momento de decidir cómo repartiremos la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 9,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was there as well. I have investigated the cabin and it seems that the family was killed by conventional weapons, not by a werebear. I also found a note warning the berserker about a bounty being put on his head. It turns out the mercenary murdered them. When I confronted him, he attacked me and I had to kill him.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. También había un mercenario allí. He investigado la cabaña y parece que la familia fue asesinada con armas convencionales, no por un hombre oso. También encontré una nota que advertía al berserker de que habían puesto precio a su cabeza. Resulta que el mercenario los asesinó. Cuando lo confronté, me atacó y tuve que matarlo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 10,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. When it was time to negociate our share of the bounty, he proposed an unfair split. The negociations turned sour and the mercenary attacked me.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Cuando llegó el momento de negociar nuestra parte de la recompensa, propuso un reparto injusto. Las negociaciones se torcieron y el mercenario me atacó.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 11,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. When it was time to negociate our share of the bounty, he proposed an unfair split. However, after some negociation, we found a common ground. Now, I must find the old man who hired me to get my reward.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Cuando llegó el momento de negociar nuestra parte de la recompensa, propuso un reparto injusto. Sin embargo, después de negociar un poco, llegamos a un acuerdo. Ahora debo encontrar al anciano que me contrató para recibir mi recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 12,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. When it was time to negociate our share of the bounty, he proposed an unfair split. The negociations turned sour and the mercenary attacked me. I had to kill him. Now, I must find the old man who hired me to get my reward.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Cuando llegó el momento de negociar nuestra parte de la recompensa, propuso un reparto injusto. Las negociaciones se torcieron y el mercenario me atacó. Tuve que matarlo. Ahora debo encontrar al anciano que me contrató para recibir mi recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 13,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was there as well. I have investigated the cabin and it seems that the family was killed by conventional weapons, not by a werebear. I also found a note warning the berserker about a bounty being put on his head. It turns out the mercenary murdered them. When I confronted him, he attacked me and I had to kill him. The berserker died afterwards from his injuries. I should find the old man who hired me to get the reward.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. También había un mercenario allí. He investigado la cabaña y parece que la familia fue asesinada con armas convencionales, no por un hombre oso. También encontré una nota que advertía al berserker de que habían puesto precio a su cabeza. Resulta que el mercenario los asesinó. Cuando lo confronté, me atacó y tuve que matarlo. El berserker murió después a causa de sus heridas. Debería encontrar al anciano que me contrató para cobrar la recompensa.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 14,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. When it was time to negociate our share of the bounty, he proposed an unfair split. However, after some negociation, we found a common ground. Now that the monster has been dealt with, the people of Hjaalmarch will be a bit safer.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Cuando llegó el momento de negociar nuestra parte de la recompensa, propuso un reparto injusto. Sin embargo, después de negociar un poco, llegamos a un acuerdo. Ahora que el monstruo ha sido eliminado, los habitantes de Marca de Hjaal estarán un poco más seguros.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 15,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was there as well. I have investigated the cabin and it seems that the family was killed by conventional weapons, not by a werebear. I also found a note warning the berserker about a bounty being put on his head. It turns out the mercenary murdered them. When I confronted him, he attacked me and I had to kill him. The berserker died afterwards from his injuries, and I received my reward for the job.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. También había un mercenario allí. He investigado la cabaña y parece que la familia fue asesinada con armas convencionales, no por un hombre oso. También encontré una nota que advertía al berserker de que habían puesto precio a su cabeza. Resulta que el mercenario los asesinó. Cuando lo confronté, me atacó y tuve que matarlo. El berserker murió después a causa de sus heridas y recibí mi recompensa por el trabajo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 16,
+    "type": "QUST CNAM",
+    "original": "I have been hired to kill a werebear. When I found the creature's cabin, there was blood everywhere and a dead woman and child lied on the floor. A mercenary was already inside. We decided to team up in order to find the werebear and kill him. When it was time to negociate our share of the bounty, he proposed an unfair split. The negociations turned sour and the mercenary attacked me. I had to kill him. Now that the monster has been dealt with, the people of Hjaalmarch will be a bit safer.",
+    "string": "Me han contratado para matar a un hombre oso. Cuando encontré la cabaña de la criatura, había sangre por todas partes y los cadáveres de una mujer y un niño yacían en el suelo. Ya había un mercenario dentro. Decidimos unir fuerzas para encontrar al hombre oso y matarlo. Cuando llegó el momento de negociar nuestra parte de la recompensa, propuso un reparto injusto. Las negociaciones se torcieron y el mercenario me atacó. Tuve que matarlo. Ahora que el monstruo ha sido eliminado, los habitantes de Marca de Hjaal estarán un poco más seguros.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 10,
+    "type": "QUST NNAM",
+    "original": "Find the werebear's hiding place",
+    "string": "Encuentra el escondite del hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 20,
+    "type": "QUST NNAM",
+    "original": "Talk to the mercenary",
+    "string": "Habla con el mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 30,
+    "type": "QUST NNAM",
+    "original": "Investigate the scene (<Global=BOS_InvestigatedTotal>/4)",
+    "string": "Investiga la escena (<Global=BOS_InvestigatedTotal>/4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 40,
+    "type": "QUST NNAM",
+    "original": "Follow the mercenary",
+    "string": "Sigue al mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 50,
+    "type": "QUST NNAM",
+    "original": "Find and confront the mercenary",
+    "string": "Encuentra al mercenario y enfréntalo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 75,
+    "type": "QUST NNAM",
+    "original": "Kill the berserker",
+    "string": "Mata al berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 80,
+    "type": "QUST NNAM",
+    "original": "Talk to the mercenary",
+    "string": "Habla con el mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 120,
+    "type": "QUST NNAM",
+    "original": "Talk to the berserker",
+    "string": "Habla con el berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 150,
+    "type": "QUST NNAM",
+    "original": "Kill the mercenary",
+    "string": "Mata al mercenario",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 200,
+    "type": "QUST NNAM",
+    "original": "Talk to Rudir to get your reward",
+    "string": "Habla con Rudir para recibir tu recompensa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Berserksgangr",
+    "form_id": "050009CF|Tales of Skyrim - Berserkyr.esp",
+    "index": 250,
+    "type": "QUST NNAM",
+    "original": "Search the berserker's corpse (optional)",
+    "string": "Registra el cadáver del berserker (opcional)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_DialogueWerebearBlock",
+    "form_id": "05000831|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Blocking dialogue for transformed werebears",
+    "string": "Bloquea el diálogo de los hombres oso transformados",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearPerks",
+    "form_id": "050008AD|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Werebear perks are earned by killing enemies, monsters or animals. Each perk takes more killings to earn than the previous one.",
+    "string": "Las ventajas de hombre oso se obtienen al matar enemigos, monstruos o animales. Cada ventaja requiere más muertes que la anterior.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_GodTsun",
+    "form_id": "050008AC|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "Tsun is the Nordic god of trials against adversity. His cult was once extremely prominent among Nords, but is now almost forgotten. Old shrines dedicated to him can be found in remote places, away from civilization. ",
+    "string": "Tsun es el dios nórdico de las pruebas ante la adversidad. Su culto fue en otro tiempo muy importante entre los nórdicos, pero ahora está casi olvidado. Pueden encontrarse antiguos santuarios dedicados a él en lugares remotos, lejos de la civilización.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_CreatureBerserker",
+    "form_id": "050008A6|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "LSCR DESC",
+    "original": "There are tales of frenzied warriors roaming the untamed regions of Skyrim, said to transform into werebears when overwhelmed by rage. But most Nords consider these stories nothing more than old tales invented to scare children.",
+    "string": "Existen relatos sobre guerreros enloquecidos que recorren las regiones salvajes de Skyrim y que, según se dice, se transforman en hombres oso cuando la ira los domina. Pero la mayoría de los nórdicos consideran que estas historias no son más que viejos cuentos inventados para asustar a los niños.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W22_FrenziedWarrior",
+    "form_id": "0500085B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Frenzied Warrior",
+    "string": "Guerrero enloquecido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W22_FrenziedWarrior",
+    "form_id": "0500085B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "War Axes and Battleaxes deal 50% more damage while not wearing Heavy Armor.",
+    "string": "Las hachas de guerra y las hachas de batalla infligen un 50% más de daño mientras no lleves armadura pesada.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2231BearKinship",
+    "form_id": "0500085C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bear Kinship",
+    "string": "Afinidad con los osos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2231BearKinship",
+    "form_id": "0500085C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Once per day, summon a bear to help you in combat.",
+    "string": "Una vez al día, invoca un oso para que te ayude en combate.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2232_BerserkerRage",
+    "form_id": "0500085D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Berserker Rage",
+    "string": "Furia berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2232_BerserkerRage",
+    "form_id": "0500085D|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Once a day, enter a trance-like fury and deal triple damage to your enemies.",
+    "string": "Una vez al día, entra en un estado de furia similar al trance e inflige el triple de daño a tus enemigos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance02",
+    "form_id": "0500085E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bestial Resistance",
+    "string": "Resistencia bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance02",
+    "form_id": "0500085E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Take 50% less physical damage as a werebear.",
+    "string": "Recibe un 50% menos de daño físico en forma de hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance03",
+    "form_id": "0500085F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bestial Resistance",
+    "string": "Resistencia bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance03",
+    "form_id": "0500085F|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Take 75% less physical damage as a werebear.",
+    "string": "Recibe un 75% menos de daño físico en forma de hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance04",
+    "form_id": "05000860|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bestial Resistance",
+    "string": "Resistencia bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance04",
+    "form_id": "05000860|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Take 90% less physical damage as a werebear. Feeding on corpses increases damage resistance by 5% for 30 seconds.",
+    "string": "Recibe un 90% menos de daño físico en forma de hombre oso. Alimentarte de cadáveres aumenta tu resistencia al daño un 5% durante 30 segundos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_QuestInvestigatePerk",
+    "form_id": "050009E3|Tales of Skyrim - Berserkyr.esp",
+    "index": 0,
+    "type": "PERK EPFD",
+    "original": "Inspect",
+    "string": "Inspeccionar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance01",
+    "form_id": "05000816|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Bestial Resistance",
+    "string": "Resistencia bestial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W01BestialResistance01",
+    "form_id": "05000816|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Take 25% less physical damage as a werebear.",
+    "string": "Recibe un 25% menos de daño físico en forma de hombre oso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2031ChillingRoar",
+    "form_id": "05000818|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Chilling Roar",
+    "string": "Rugido gélido",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2031ChillingRoar",
+    "form_id": "05000818|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your roar freezes the air around you for 5 seconds, dealing frost damage and Stamina damage to opponents in melee range.",
+    "string": "Tu rugido congela el aire a tu alrededor durante 5 segundos, lo que inflige daño de escarcha y daño de Aguante a los oponentes que estén a corta distancia.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2032_IceClaws",
+    "form_id": "05000819|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Ice Claws",
+    "string": "Garras de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W2032_IceClaws",
+    "form_id": "05000819|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Your claws have 10% chance to freeze enemies on hit.",
+    "string": "Tus garras tienen un 10% de probabilidad de congelar a los enemigos al golpearlos.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_EffectBerserkerRage",
+    "form_id": "05000829|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Berserker Rage",
+    "string": "Furia berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeed",
+    "form_id": "0500082E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Feed",
+    "string": "Alimentarse",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeed",
+    "form_id": "0500082E|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Feed on dead NPCs and creatures to regenerate health.",
+    "string": "Aliméntate de PNJ y criaturas muertos para regenerar Salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_PlayerWerebearFeed",
+    "form_id": "0500082E|Tales of Skyrim - Berserkyr.esp",
+    "index": 0,
+    "type": "PERK EPFD",
+    "original": "Feed",
+    "string": "Alimentarse",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W21_SweetTooth",
+    "form_id": "0500085A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Sweet Tooth",
+    "string": "Dulce afición",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W21_SweetTooth",
+    "form_id": "0500085A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "Eating honey cures all diseases and removes all poison effects.",
+    "string": "Comer miel cura todas las enfermedades y elimina todos los efectos de veneno.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W20ThickSkin",
+    "form_id": "05000817|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Thick Skin",
+    "string": "Piel gruesa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_W20ThickSkin",
+    "form_id": "05000817|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "PERK DESC",
+    "original": "You are 50% more resistant to arrows and bolts, and immune to poison as a werebear.",
+    "string": "En forma de hombre oso, tienes un 50% más de resistencia a las flechas y los virotes, y eres inmune al veneno.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MilitaryCampFalkreathImperialLocation",
+    "form_id": "00019270|Skyrim.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Imperial Military Camp",
+    "string": "Campamento militar imperial",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_BerserkersCabinLocation",
+    "form_id": "050009D8|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Berserker's Cabin",
+    "string": "Cabaña del berserker",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_RoaringCavernLocation",
+    "form_id": "05000BF6|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Roaring Cavern",
+    "string": "Caverna Rugiente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DragonBridgeFourShieldsTavernLocation",
+    "form_id": "00020008|Skyrim.esm",
+    "index": 1,
+    "type": "LCTN FULL",
+    "original": "Four Shields Tavern",
+    "string": "Taberna de los Cuatro Escudos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearTutorialTransform",
+    "form_id": "0500089B|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You are now a werebear. During combat, when your health is low, your anger will make you take on the form of the bear. You will turn back as soon as the fight is over.\r\n\r\nAs a werebear, you can feed on dead people and creatures. Feeding allows you to regenerate health.\r\n",
+    "string": "Ahora eres un hombre oso. Durante el combate, cuando tu Salud sea baja, la ira te hará adoptar la forma de un oso. Volverás a tu forma original en cuanto termine la lucha.\n\nEn forma de hombre oso, puedes alimentarte de personas y criaturas muertas. Alimentarte te permite regenerar Salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_InvestigateWife",
+    "form_id": "050009F2|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "You see a hole in the woman's left arm. A bolt is lodged in her chest.",
+    "string": "Ves un agujero en el brazo izquierdo de la mujer. Tiene un virote clavado en el pecho.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_AltarTsunMsg",
+    "form_id": "0500086C|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Blessing of Tsun added",
+    "string": "Bendición de Tsun añadida",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_KillPointsMsg",
+    "form_id": "05000866|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Enemy killed, werebear perk progress increased",
+    "string": "Enemigo asesinado, progreso de ventajas de hombre oso aumentado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearPerkEarned",
+    "form_id": "0500086A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Werebear perk available",
+    "string": "Ventaja de hombre oso disponible",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_InvestigateSon",
+    "form_id": "050009F3|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The child presents an open wound on the top of his head. The skull is broken.",
+    "string": "El niño tiene una herida abierta en la parte superior de la cabeza. Tiene el cráneo fracturado.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearTutorialPerks",
+    "form_id": "05000898|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "Press [Tween Menu] to view the Werebear perk tree",
+    "string": "Presiona [Tween Menu] para ver el árbol de ventajas de hombre oso",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearTutorialFeeding",
+    "form_id": "0500089A|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "As a werebear, you can feed on dead people and creatures. Feeding allows you to regenerate health.",
+    "string": "En forma de hombre oso, puedes alimentarte de personas y criaturas muertas. Alimentarte te permite regenerar Salud.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_InvestigateTankard",
+    "form_id": "050009F4|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The tankard is covered in blood. Shards of bone can be seen on its edge.",
+    "string": "La jarra está cubierta de sangre. Se pueden ver fragmentos de hueso en el borde.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Roar1",
+    "form_id": "05000864|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "WOOP FULL",
+    "original": "Roar Of Terror",
+    "string": "Rugido de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_Roar2",
+    "form_id": "05000884|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "WOOP FULL",
+    "original": "Roar Of Ice",
+    "string": "Rugido de hielo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar",
+    "form_id": "05000861|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SHOU FULL",
+    "original": "Roar of Terror",
+    "string": "Rugido de terror",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BOS_WerebearRoar",
+    "form_id": "05000861|Tales of Skyrim - Berserkyr.esp",
+    "index": 1,
+    "type": "SHOU DESC",
+    "original": "Werebear roars instilling terror into all living creatures nearby.",
+    "string": "Los rugidos del hombre oso infunden terror a todas las criaturas vivientes cercanas.",
+    "status": "TranslationComplete"
+  }
+]

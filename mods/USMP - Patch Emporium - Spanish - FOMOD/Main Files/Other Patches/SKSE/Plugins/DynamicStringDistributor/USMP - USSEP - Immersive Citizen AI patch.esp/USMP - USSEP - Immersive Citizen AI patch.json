@@ -1,0 +1,902 @@
+[
+  {
+    "editor_id": "WindhelmPalaceUpstairs02",
+    "form_id": "00097298|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Palace of the Kings, Upstairs",
+    "string": "Palacio de los Reyes, piso superior",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunHouseGrayMane",
+    "form_id": "000165B2|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "House Gray-Mane",
+    "string": "Casa de Melena Gris",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MarkarthUnderStoneKeep",
+    "form_id": "00016DF2|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Understone Keep",
+    "string": "Fortaleza de Piedra Baja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmAtheronResidence",
+    "form_id": "00016781|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Atheron Residence",
+    "string": "Residencia de Atheron",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunJorrvaskr",
+    "form_id": "000165B5|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Jorrvaskr",
+    "string": "Jorrvaskr",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunDrunkenHuntsman",
+    "form_id": "000165B7|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "The Drunken Huntsman",
+    "string": "El Cazador Ebrio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "FalkreathDeadMansDrink",
+    "form_id": "0003A184|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Dead Man's Drink",
+    "string": "El trago del finado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WinterholdJarlsLonghouse",
+    "form_id": "00013818|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Jarl's Longhouse",
+    "string": "Casa comunal del jarl",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WhiterunHouseBattleBorn",
+    "form_id": "000165AF|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "House of Clan Battle-Born",
+    "string": "Casa del clan Batallador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MorthalGuardhouse",
+    "form_id": "000138CD|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Guardhouse",
+    "string": "Cuartel de la guardia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "WindhelmHalloftheDead",
+    "form_id": "00016786|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Hall of the Dead",
+    "string": "Salón de los Muertos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Tamriel",
+    "form_id": "0000003C|Skyrim.esm",
+    "index": 1,
+    "type": "WRLD FULL",
+    "original": "Skyrim",
+    "string": "Skyrim",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00017F2F|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "So Mikael, what'll it be tonight, hmm? Something upbeat? A Breton jig, maybe?",
+    "string": "Entonces, Mikael, ¿qué será esta noche, hmm? ¿Algo animado? ¿Tal vez una danza bretona?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0006CED5|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're as good as dead!",
+    "string": "¡Estás más que muerto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000854C2|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Never should have come here...",
+    "string": "¡Nunca debiste venir aquí...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0006CE58|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Time to end this little game!",
+    "string": "¡Es hora de terminar este pequeño juego!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000284A8|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You should try the venison. It's delicious.",
+    "string": "Deberías probar el venado. Está delicioso.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00038740|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "My father, Mralki, manages the inn. He used to be a soldier, but he left that life behind.",
+    "string": "Mi padre, Mralki, administra la posada. Solía ser soldado, pero dejó esa vida atrás.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00065524|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You talk to Reldith yet? She's like a mother to me.",
+    "string": "¿Ya hablaste con Reldith? Es como una madre para mí.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00065525|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Reldith is the hardest working farmer in Rorikstead, but I'm the one with a head for business.",
+    "string": "Reldith es la granjera más trabajadora de Rorikstead, pero yo soy quien tiene cabeza para los negocios.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00039C84|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Do enjoy your time in Rorikstead. This close to The Reach, well, we are truly blessed to have such fertile ground.",
+    "string": "Disfruta tu estadía en Rorikstead. Tan cerca de La Cuenca, bueno, realmente somos bendecidos por tener una tierra tan fértil.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004543D|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I work at the lumber mill, but I escape into the forest whenever possible.",
+    "string": "Trabajo en el aserradero, pero escapo al bosque siempre que puedo.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494A0|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll carve you into pieces!",
+    "string": "¡Te haré pedazos!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494A2|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Ha ha! I love a challenge!",
+    "string": "¡Ja, ja! ¡Me encantan los desafíos!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494A4|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "True Nords never back down!",
+    "string": "¡Los verdaderos nórdicos nunca retroceden!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494A9|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're dead! Dead!",
+    "string": "¡Estás muerto! ¡Muerto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494AB|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Damn you...",
+    "string": "¡Maldito seas...",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494AE|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Prepare to die!",
+    "string": "¡Prepárate para morir!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494AF|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is the end for you!",
+    "string": "¡Este es tu final!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049B9C|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I can take you!",
+    "string": "¡Puedo derrotarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494B1|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You can't beat me!",
+    "string": "¡No puedes vencerme!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494B2|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This ends now!",
+    "string": "¡Esto termina ahora!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494B6|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll see you in pieces!",
+    "string": "¡Haré pedazos de ti!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0006D94E|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Come on!",
+    "string": "¡Vamos!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0006D950|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I've fought worse than you!",
+    "string": "¡He peleado contra cosas peores que tú!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0006D952|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I can do this all day!",
+    "string": "¡Puedo hacer esto todo el día!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0006D953|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is what I've trained for!",
+    "string": "¡Para esto he entrenado!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049B9D|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll kill you if I have to!",
+    "string": "¡Te mataré si es necesario!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049B9E|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You won't get the best of me!",
+    "string": "¡No podrás conmigo!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049B9F|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Now you'll pay!",
+    "string": "¡Ahora pagarás!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494C7|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're good as dead!",
+    "string": "¡Estás más que muerto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494C8|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm gonna kill you!",
+    "string": "¡Voy a matarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494CA|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're making me angry!",
+    "string": "¡Me estás haciendo enojar!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494CB|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Graaah! I'll get you!",
+    "string": "¡Graaah! ¡Te atraparé!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494CC|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Why won't you die!",
+    "string": "¡¿Por qué no mueres?!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494CD|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I can take you!",
+    "string": "¡Puedo derrotarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494CE|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is the end for you!",
+    "string": "¡Este es tu final!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494D0|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "This is the part where you fall down and bleed to death!",
+    "string": "¡Esta es la parte en la que caes y te desangras hasta morir!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BA9|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're outmatched!",
+    "string": "¡No estás a mi nivel!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BAA|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Enjoy your last breath!",
+    "string": "¡Disfruta tu último aliento!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004270C|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll bathe in your blood!",
+    "string": "¡Me bañaré en tu sangre!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494D7|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You can't beat me!",
+    "string": "¡No puedes vencerme!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004270E|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll gut you like a horker!",
+    "string": "¡Te destriparé como a un horker!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042716|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're going to pay!",
+    "string": "¡Vas a pagar!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004270F|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I won't hold back!",
+    "string": "¡No me contendré!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494D9|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll kill you, I swear it!",
+    "string": "¡Te mataré, lo juro!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004271B|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I won't back down!",
+    "string": "¡No retrocederé!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494DB|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I can take you!",
+    "string": "¡Puedo derrotarte!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494DC|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You won't get me!",
+    "string": "¡No me atraparás!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042710|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Your end draws near!",
+    "string": "¡Tu final se acerca!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494DE|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You dare challenge me?",
+    "string": "¡¿Te atreves a desafiarme?!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042719|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're no match for me!",
+    "string": "¡No eres rival para mí!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E0|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You've already lost!",
+    "string": "¡Ya has perdido!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042712|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "The White take you!",
+    "string": "¡Que los Blancos te lleven!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042714|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're as good as dead!",
+    "string": "¡Estás más que muerto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E2|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I love a good fight!",
+    "string": "¡Me encanta una buena pelea!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E3|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Think you can take me?",
+    "string": "¡¿Crees que puedes derrotarme?!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E4|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Your end draws near!",
+    "string": "¡Tu final se acerca!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E6|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Death awaits you!",
+    "string": "¡La muerte te espera!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E7|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I haven't lived this long to be beaten by you!",
+    "string": "¡No he vivido tanto para ser derrotado por ti!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E8|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I can still put up a fight!",
+    "string": "¡Todavía puedo dar pelea!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494E9|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I've fought colds tougher than you!",
+    "string": "¡He luchado contra resfriados más duros que tú!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494EA|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I've got some fight left in me!",
+    "string": "¡Todavía me queda pelea!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494EB|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I may be old, but I can put up a fight!",
+    "string": "¡Puede que sea viejo, pero todavía puedo luchar!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494EC|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I won't go down so easily!",
+    "string": "¡No caeré tan fácilmente!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494EE|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I've outlived worse than this!",
+    "string": "¡He sobrevivido a cosas peores que esto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494F1|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I've still got some fight in me!",
+    "string": "¡Todavía me queda algo de pelea!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494F2|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You brought this on yourself!",
+    "string": "¡Tú te buscaste esto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042718|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll see you burn!",
+    "string": "¡Te veré arder!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BAC|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll end your miserable life!",
+    "string": "¡Pondré fin a tu miserable vida!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00013EED|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You don't stand a chance!",
+    "string": "¡No tienes ninguna oportunidad!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004271C|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're outmatched!",
+    "string": "¡No estás a mi nivel!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "0004271D|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You're already dead.",
+    "string": "¡Ya estás muerto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494F4|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Come on, fight back!",
+    "string": "¡Vamos, defiéndete!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BAE|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I. Will. Destroy you!",
+    "string": "¡Yo... te... destruiré!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BAF|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Come on! Let's see you put up a fight!",
+    "string": "¡Vamos! ¡Veamos si puedes dar pelea!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BB1|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You think I'm afraid of you?",
+    "string": "¡¿Crees que te tengo miedo?!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494F5|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'm going to enjoy this!",
+    "string": "¡Voy a disfrutar esto!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000494F6|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "I'll kill you where you stand!",
+    "string": "¡Te mataré donde estás!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00091705|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Everybody pushes me around. Well no more!",
+    "string": "Todos me pasan a llevar. ¡Pues ya no más!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049501|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Time for you to die!",
+    "string": "¡Es hora de que mueras!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BB4|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "You think you stand a chance?",
+    "string": "¡¿Crees que tienes alguna oportunidad?!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00049BB6|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Going to enjoy killing you!",
+    "string": "¡Voy a disfrutar matándote!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "00042711|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Shor have mercy on you!",
+    "string": "¡Que Shor tenga misericordia de ti!",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DialogueWhiterunAnoriathTopicsBranch1Topic",
+    "form_id": "000C2463|Skyrim.esm",
+    "index": 1,
+    "type": "DIAL FULL",
+    "original": "Did you kill all this game yourself?",
+    "string": "¿Has matado tú todas estas presas?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000C2469|Skyrim.esm",
+    "index": 1,
+    "type": "INFO NAM1",
+    "original": "Oh, yes. Hunting is my great passion.",
+    "string": "Vaya que sí. Cazar es mi gran pasión.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000C2469|Skyrim.esm",
+    "index": 2,
+    "type": "INFO NAM1",
+    "original": "That's why my brother and I opened a shop to sell hunting supplies. It's the Drunken Huntsman, down by the main gate.",
+    "string": "Por eso mi hermano y yo abrimos una tienda de artículos de caza. El Cazador Ebrio. Está junto a la puerta principal de la ciudad.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "null",
+    "form_id": "000C2469|Skyrim.esm",
+    "index": 3,
+    "type": "INFO NAM1",
+    "original": "He tends the store, and I've got this stall.",
+    "string": "Él está en la tienda y yo tengo este puesto.",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DialogueSolitudePalaceScene4",
+    "form_id": "000367FA|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Blue Palace Scene 1",
+    "string": "Blue Palace Scene 1",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DialogueWhiterunHeimskrPreachScene",
+    "form_id": "0003A15A|Skyrim.esm",
+    "index": 1,
+    "type": "QUST FULL",
+    "original": "Heimskr Repeating Preaching Scene",
+    "string": "Heimskr Repeating Preaching Scene",
+    "status": "TranslationComplete"
+  }
+]

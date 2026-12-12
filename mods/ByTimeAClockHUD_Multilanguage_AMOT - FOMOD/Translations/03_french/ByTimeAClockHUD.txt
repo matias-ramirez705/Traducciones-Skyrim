@@ -1,0 +1,112 @@
+# ==============================================================================
+#  By Time A Clock HUD v1.5 - Archivo de idioma para probar: FRANCÉS
+#  Idioma: Français
+#
+#  INSTALACIÓN: copia ESTE archivo (ya tiene el nombre correcto) en
+#      Data\Interface\Translations\
+#  reemplazando el que haya (guarda antes una copia del actual), y reinicia
+#  el juego POR COMPLETO (cargar una partida no basta).
+#
+#  COMPROBACIÓN: dejando debug.lang=true como viene, la marca de la era
+#  en la línea de fecha (donde dice "4E") muestra:
+#      [txt*]   este archivo se leyó bien: todo lo que ponga aquí se ve
+#      [txt]    NO se leyó: revisa la ruta y que siga en codificación UTF-8
+#  Cuando el reloj ya se vea como quieres, pon debug.lang=false y la marca
+#  de era volverá a "4E".
+#
+#  Nombres de meses tomados de la wiki FR de The Elder Scrolls; ajústalos si tu juego usa otros.
+#  Cuando una línea está traducida, su original en inglés va al final
+#  ("# EN: ..."). Formato: una pareja clave=valor por línea; '#' inicia
+#  un comentario. Vale igual para el pack v1.5 normal y el AMOT (ambos
+#  leen este mismo archivo único). Los ByTimeAClockHUD_english.txt /
+#  _spanish.txt de la v1.4 y su clave "language" ya no se usan.
+# ==============================================================================
+
+# Diagnóstico: true muestra [txt*] en la marca de era si el archivo cargó bien.
+debug.lang=false
+
+# ---- Hora ----------------------------------------------------------------------
+# Con true, "7:45 PM" se convierte a 24 horas ("19:45").
+time.24h=true
+# Meridianos: solo se usan con time.24h=false.
+time.am=AM
+time.pm=PM
+
+# ---- Fecha ---------------------------------------------------------------------
+# Con true se quitan los ordinales ingleses ("17th" -> "17").
+date.ordinals=true
+# Conector entre día y mes: "17th of Last Seed" -> "17 <conector> <Mes>".
+date.connector=de                                   # EN: of
+# Marca de la era que acompaña al año (se ve con debug.lang=false).
+date.era=4E
+
+# ---- Meses de Tamriel ----------------------------------------------------------
+month.01=Primétoile                                 # EN: Morning Star
+month.02=Clairciel                                  # EN: Sun's Dawn
+month.03=Semailles                                  # EN: First Seed
+month.04=Ondepluie                                  # EN: Rain's Hand
+month.05=Plantaisons                                # EN: Second Seed
+month.06=Mi-l'An                                    # EN: Midyear
+month.07=Hautzénith                                 # EN: Sun's Height
+month.08=Vifazur                                    # EN: Last Seed
+month.09=Âtrefeu                                    # EN: Hearthfire
+month.10=Soufflegivre                               # EN: Frostfall
+month.11=Sombreciel                                 # EN: Sun's Dusk
+month.12=Soirétoile                                 # EN: Evening Star
+
+# ---- Días de la semana ---------------------------------------------------------
+day.01=Sundas
+day.02=Morndas
+day.03=Tirdas
+day.04=Middas
+day.05=Turdas
+day.06=Fredas
+day.07=Loredas
+
+# ---- Partes del día (se añaden a la línea de fecha) ----------------------------
+daypart.01=Fin de nuit                              # EN: Late Night
+daypart.02=Tôt le matin                             # EN: Early Morning
+daypart.03=Matin                                    # EN: Morning
+daypart.04=Midi                                     # EN: Midday
+daypart.05=Après-midi                               # EN: Afternoon
+daypart.06=Soirée                                   # EN: Evening
+daypart.07=Nuit                                     # EN: Night
+
+# ---- Estaciones (línea de fecha y distintivo; con AMOT Sky, paisaje del 22) ----
+season.01=Printemps                                 # EN: Spring
+season.02=Été                                       # EN: Summer
+season.03=Automne                                   # EN: Autumn
+season.04=Hiver                                     # EN: Winter
+
+# ---- Fecha real (abreviaturas de día y mes que empuja el DLL) ------------------
+realdow.01=dim                                      # EN: Sun
+realdow.02=lun                                      # EN: Mon
+realdow.03=mar                                      # EN: Tue
+realdow.04=mer                                      # EN: Wed
+realdow.05=jeu                                      # EN: Thu
+realdow.06=ven                                      # EN: Fri
+realdow.07=sam                                      # EN: Sat
+realmon.01=janv                                     # EN: Jan
+realmon.02=févr                                     # EN: Feb
+realmon.03=mars                                     # EN: Mar
+realmon.04=avr                                      # EN: Apr
+realmon.05=mai                                      # EN: May
+realmon.06=juin                                     # EN: Jun
+realmon.07=juil                                     # EN: Jul
+realmon.08=août                                     # EN: Aug
+realmon.09=sept                                     # EN: Sep
+realmon.10=oct                                      # EN: Oct
+realmon.11=nov                                      # EN: Nov
+realmon.12=déc                                      # EN: Dec
+
+# ---- Fases lunares (Masser; estilo 18 Lunas Gemelas y AMOT Sky estilo 22) ------
+# true añade la fase al final de la línea de fecha.
+moon.phaseText=false
+moon.phase.01=Nouvelle lune                         # EN: New Moon
+moon.phase.02=Premier croissant                     # EN: Waxing Crescent
+moon.phase.03=Premier quartier                      # EN: First Quarter
+moon.phase.04=Lune gibbeuse croissante              # EN: Waxing Gibbous
+moon.phase.05=Pleine lune                           # EN: Full Moon
+moon.phase.06=Lune gibbeuse décroissante            # EN: Waning Gibbous
+moon.phase.07=Dernier quartier                      # EN: Last Quarter
+moon.phase.08=Dernier croissant                     # EN: Waning Crescent

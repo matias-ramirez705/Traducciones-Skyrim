@@ -1,0 +1,693 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Created with XIMOD Architect 2.3.0 [https://www.nexusmods.com/site/mods/2141] -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Tales of Skyrim - Berserkyr Patch Collection - Spanish</moduleName>
+	<installSteps order="Explicit">
+		<installStep name="Paso 1">
+			<optionalFileGroups>
+				<group name="Parches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Berserkyr - Artificer patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Artificer patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Artificer patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Artificer patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Artificer patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Artificer patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Better Quest Objectives patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Better Quest Objectives patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Better Quest Objectives patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Better Quest Objectives patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Better Quest Objectives patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Better Quest Objectives patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - CACO patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - CACO patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - CACO patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - CACO patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - CACO patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - CACO patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Canis Hysteria patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Canis Hysteria patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Canis Hysteria patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Canis Hysteria patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Optional"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Canis Hysteria patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Canis Hysteria patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - CCOR patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - CCOR patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - CCOR patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - CCOR patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - CCOR patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - CCOR patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - CRF patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - CRF patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - CRF patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - CRF patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - CRF patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - CRF patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Gourmet patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Gourmet patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Gourmet patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Gourmet patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Gourmet patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Gourmet patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Growl Integration patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Growl Integration patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Growl Integration patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Growl Integration patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Growl Integration patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Growl Integration patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Growl Integration WSR patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Growl Integration WSR patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Growl Integration WSR patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Growl Integration WSR patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Growl Integration WSR patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Growl Integration WSR patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Growl patch">
+							<description></description>
+							<files>
+								<folder source="Paso 1\Berserkyr - Growl patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Growl patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Growl patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Growl patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Growl patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Paso 2">
+			<optionalFileGroups>
+				<group name="Parches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Berserkyr - Growl WSR patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Growl WSR patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Growl WSR patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Growl WSR patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Growl WSR patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Growl WSR patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - JS Unique Utopia Rings patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - JS Unique Utopia Rings patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - JS Unique Utopia Rings patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - JS Unique Utopia Rings patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - JS Unique Utopia Rings patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - JS Unique Utopia Rings patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Know Your Enemy 2 patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Know Your Enemy 2 patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Know Your Enemy 2 patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Know Your Enemy 2 patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Know Your Enemy 2 patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Know Your Enemy 2 patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Know Your Enemy Redux patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Know Your Enemy Redux patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Know Your Enemy Redux patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Know Your Enemy Redux patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Know Your Enemy Redux patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Know Your Enemy Redux patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Left Hand Rings patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Left Hand Rings patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Left Hand Rings patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Left Hand Rings patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Left Hand Rings patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Left Hand Rings patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Manbeast patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Manbeast patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Manbeast patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Manbeast patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Manbeast patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Manbeast patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Moonlight Tales patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Moonlight Tales patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Moonlight Tales patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Moonlight Tales patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Moonlight Tales patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Moonlight Tales patch.esp" state=""/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Rare Curios (CC) patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Rare Curios (CC) patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Rare Curios (CC) patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Rare Curios (CC) patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Rare Curios (CC) patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Rare Curios (CC) patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Requiem patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Requiem patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Requiem patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Requiem patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Requiem patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Requiem patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Ring Swap patch">
+							<description></description>
+							<files>
+								<folder source="Paso 2\Berserkyr - Ring Swap patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Ring Swap patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Ring Swap patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Ring Swap patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Ring Swap patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+		<installStep name="Paso 3">
+			<optionalFileGroups>
+				<group name="Grupo 1" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Berserkyr - Rodryk&apos;s Dragon Bridge patch">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - Rodryk&apos;s Dragon Bridge patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - Rodryk&apos;s Dragon Bridge patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - Rodryk&apos;s Dragon Bridge patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - Rodryk&apos;s Dragon Bridge patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - Rodryk&apos;s Dragon Bridge patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="NotUsable"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - RoM patch">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - RoM patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\Berserkyr - RoM patch.esp" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="Optional"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Berserkyr - RoM patch.esp" state="Active"/>
+											</dependencies>
+											<type name="Optional"/>
+										</pattern>
+										<pattern>
+											<dependencies operator="Or">
+												<fileDependency file="Berserkyr - RoM patch.esp" state="Inactive"/>
+												<fileDependency file="Berserkyr - RoM patch.esp" state="Missing"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Ryn&apos;s Alchemist Shack.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - Ryn&apos;s Alchemist Shack.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Shadowrend (CC) patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - Shadowrend (CC) patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - SkyTEST patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - SkyTEST patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - SkyTEST Redux patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - SkyTEST Redux patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - SRCEO patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - SRCEO patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Trua patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - Trua patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - WACCF patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - WACCF patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Werebear Sounds Revamped patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - Werebear Sounds Revamped patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Berserkyr - Wintersun patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Berserkyr - Wintersun patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Lux - Tales of Skyrim - Berserkyr patch.esp">
+							<description></description>
+							<files>
+								<folder source="Paso 3\Lux - Tales of Skyrim - Berserkyr patch.esp" destination="SKSE\Plugins\DynamicStringDistributor\" priority="0"/>
+							</files>
+							<typeDescriptor>
+								<type name="Optional"/>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

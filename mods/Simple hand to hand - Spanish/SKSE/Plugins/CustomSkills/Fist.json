@@ -1,0 +1,94 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/CustomSkills/main/docs/schema/CustomSkill.json",
+  "version": 1,
+  "skydome": {
+    "model": "Interface/SHTH/SHTHskydome.nif",
+    "cameraRightPoint": 2
+  },
+  "showMenu": "SimpleFist.esp|87A",
+  "debugReload": "SimpleFist.esp|85F",
+  "perkPoints": "null",
+  "skills": [
+    {
+      "id": "Fist",
+      "name": "Puño",
+      "description": "Fist Fighting!",
+      "level": "SimpleFist.esp|87B",
+      "ratio": "SimpleFist.esp|87D",
+      "legendary": "SimpleFist.esp|860",
+      "color": null,
+      "showLevelup": "SimpleFist.esp|87C",
+      "experienceFormula": {
+        "useMult": 1.0,
+        "useOffset": 0.0,
+        "improveMult": 1.0,
+        "improveOffset": 0.0,
+        "enableXPPerRank": false
+      },
+      "nodes": [
+        {
+          "id": "HammerFistsPerk",
+          "perk": "SimpleFist.esp|85A",
+          "x": 0,
+          "y": 0,
+          "links": [ "SwiftKnucklesPerk" ]
+        },
+        {
+          "id": "SwiftKnucklesPerk",
+          "perk": "SimpleFist.esp|85D",
+          "x": 0,
+          "y": 0.5,
+          "links": [ "StaminaBreakPerk" ]
+        },
+        {
+          "id": "StaminaBreakPerk",
+          "perk": "SimpleFist.esp|861",
+          "x": 0,
+          "y": 1,
+          "links": [ "IronGuardPerk", "PressurePointPerk"]		  
+        },        
+		{
+          "id": "IronGuardPerk",
+          "perk": "SimpleFist.esp|862",
+          "x": 1,
+          "y": 1.5,
+          "links": [ "BlitzStepPerk" ]
+        },
+        {
+          "id": "BlitzStepPerk",
+          "perk": "SimpleFist.esp|863",
+          "x": 1,
+          "y": 2,
+          "links": [ "InnerPulsePerk" ]
+        },
+        {
+          "id": "PressurePointPerk",
+          "perk": "SimpleFist.esp|865",
+          "x": -1,
+          "y": 1.5,
+          "links": [ "SilentImpactPerk" ]		  
+        },	  
+        {
+          "id": "SilentImpactPerk",
+          "perk": "SimpleFist.esp|867",
+          "x": -1,
+          "y": 2,
+          "links": [ "InnerPulsePerk" ]
+        },
+        {
+          "id": "InnerPulsePerk",
+          "perk": "SimpleFist.esp|869",
+          "x": 0,
+          "y": 2.5,
+          "links": [ "TitanFistPerk" ]
+        },
+        {
+          "id": "TitanFistPerk",
+          "perk": "SimpleFist.esp|86A",
+          "x": 0,
+          "y": 3,
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Exit-9B/CustomSkills/main/docs/schema/CustomSkill.json",
+  "version": 1,
+  "skydome": {
+    "model": "DLC01/Interface/INTVampirePerkSkydome.nif",
+    "cameraRightPoint": 2
+  },
+  "showMenu": "Skeleton Key CSF.esp|D62",
+  "debugReload": "Skeleton Key CSF.esp|805",
+  "perkPoints": null,
+  "skills": [
+    {
+      "id": "Skeleton Key",
+      "name": "Llave Esqueleto",
+      "description": "Poderes de la Llave Esqueleto",
+      "level": "Skeleton Key CSF.esp|D63",
+      "ratio": "Skeleton Key CSF.esp|D65",
+      "legendary": "Skeleton Key CSF.esp|806",
+      "color": null,
+      "showLevelup": "Skeleton Key CSF.esp|D64",
+      "experienceFormula": {
+        "useMult": 1.0,
+        "useOffset": 0.0,
+        "improveMult": 1.0,
+        "improveOffset": 0.0,
+        "enableXPPerRank": false
+      },
+      "nodes": [
+        {
+          "id": "perk01",
+          "perk": "Skeleton Key CSF.esp|800",
+          "x": 1.5,
+          "y": 0,
+          "links": [
+            "perk02"
+          ]
+        },
+        {
+          "id": "perk02",
+          "perk": "Skeleton Key CSF.esp|80C",
+          "x": 1.5,
+          "y": 1,
+          "links": [
+            "perk03_0",
+            "perk03_1",
+            "perk03_2"
+          ]
+        },
+        {
+          "id": "perk03_0",
+          "perk": "Skeleton Key CSF.espp|80D",
+          "x": 1.5,
+          "y": 2,
+          "links": []
+        },
+        {
+          "id": "perk03_1",
+          "perk": "Skeleton Key CSF.esp|80E",
+          "x": 0.5,
+          "y": 2,
+          "links": []
+        },
+        {
+          "id": "perk03_2",
+          "perk": "Skeleton Key CSF.esp|810",
+          "x": 2.5,
+          "y": 2,
+          "links": []
+        }
+      ]
+    }
+  ]
+}

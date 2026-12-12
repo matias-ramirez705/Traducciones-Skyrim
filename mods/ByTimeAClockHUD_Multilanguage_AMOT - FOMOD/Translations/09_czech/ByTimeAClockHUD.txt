@@ -1,0 +1,112 @@
+# ==============================================================================
+#  By Time A Clock HUD v1.5 - Archivo de idioma para probar: CHECO
+#  Idioma: Čeština
+#
+#  INSTALACIÓN: copia ESTE archivo (ya tiene el nombre correcto) en
+#      Data\Interface\Translations\
+#  reemplazando el que haya (guarda antes una copia del actual), y reinicia
+#  el juego POR COMPLETO (cargar una partida no basta).
+#
+#  COMPROBACIÓN: dejando debug.lang=true como viene, la marca de la era
+#  en la línea de fecha (donde dice "4E") muestra:
+#      [txt*]   este archivo se leyó bien: todo lo que ponga aquí se ve
+#      [txt]    NO se leyó: revisa la ruta y que siga en codificación UTF-8
+#  Cuando el reloj ya se vea como quieres, pon debug.lang=false y la marca
+#  de era volverá a "4E".
+#
+#  Meses: traducción de trabajo para la prueba; el original inglés va al final de cada línea.
+#  Cuando una línea está traducida, su original en inglés va al final
+#  ("# EN: ..."). Formato: una pareja clave=valor por línea; '#' inicia
+#  un comentario. Vale igual para el pack v1.5 normal y el AMOT (ambos
+#  leen este mismo archivo único). Los ByTimeAClockHUD_english.txt /
+#  _spanish.txt de la v1.4 y su clave "language" ya no se usan.
+# ==============================================================================
+
+# Diagnóstico: true muestra [txt*] en la marca de era si el archivo cargó bien.
+debug.lang=false
+
+# ---- Hora ----------------------------------------------------------------------
+# Con true, "7:45 PM" se convierte a 24 horas ("19:45").
+time.24h=true
+# Meridianos: solo se usan con time.24h=false.
+time.am=AM
+time.pm=PM
+
+# ---- Fecha ---------------------------------------------------------------------
+# Con true se quitan los ordinales ingleses ("17th" -> "17").
+date.ordinals=true
+# Conector entre día y mes: "17th of Last Seed" -> "17 <conector> <Mes>".
+date.connector=měsíce                               # EN: of
+# Marca de la era que acompaña al año (se ve con debug.lang=false).
+date.era=4E
+
+# ---- Meses de Tamriel ----------------------------------------------------------
+month.01=Jitřenka                                   # EN: Morning Star
+month.02=Úsvit Slunce                               # EN: Sun's Dawn
+month.03=První Setba                                # EN: First Seed
+month.04=Dláň Deště                                 # EN: Rain's Hand
+month.05=Druhá Setba                                # EN: Second Seed
+month.06=Půlrok                                     # EN: Midyear
+month.07=Zenit Slunce                               # EN: Sun's Height
+month.08=Poslední Setba                             # EN: Last Seed
+month.09=Domácí Ohniště                             # EN: Hearthfire
+month.10=Mrázopád                                   # EN: Frostfall
+month.11=Soumrak Slunce                             # EN: Sun's Dusk
+month.12=Večernice                                  # EN: Evening Star
+
+# ---- Días de la semana ---------------------------------------------------------
+day.01=Sundas
+day.02=Morndas
+day.03=Tirdas
+day.04=Middas
+day.05=Turdas
+day.06=Fredas
+day.07=Loredas
+
+# ---- Partes del día (se añaden a la línea de fecha) ----------------------------
+daypart.01=Pozdní noc                               # EN: Late Night
+daypart.02=Brzké ráno                               # EN: Early Morning
+daypart.03=Ráno                                     # EN: Morning
+daypart.04=Poledne                                  # EN: Midday
+daypart.05=Odpoledne                                # EN: Afternoon
+daypart.06=Večer                                    # EN: Evening
+daypart.07=Noc                                      # EN: Night
+
+# ---- Estaciones (línea de fecha y distintivo; con AMOT Sky, paisaje del 22) ----
+season.01=Jaro                                      # EN: Spring
+season.02=Léto                                      # EN: Summer
+season.03=Podzim                                    # EN: Autumn
+season.04=Zima                                      # EN: Winter
+
+# ---- Fecha real (abreviaturas de día y mes que empuja el DLL) ------------------
+realdow.01=Ne                                       # EN: Sun
+realdow.02=Po                                       # EN: Mon
+realdow.03=Út                                       # EN: Tue
+realdow.04=St                                       # EN: Wed
+realdow.05=Čt                                       # EN: Thu
+realdow.06=Pá                                       # EN: Fri
+realdow.07=So                                       # EN: Sat
+realmon.01=led                                      # EN: Jan
+realmon.02=úno                                      # EN: Feb
+realmon.03=bře                                      # EN: Mar
+realmon.04=dub                                      # EN: Apr
+realmon.05=kvě                                      # EN: May
+realmon.06=čer                                      # EN: Jun
+realmon.07=čvc                                      # EN: Jul
+realmon.08=srp                                      # EN: Aug
+realmon.09=zář                                      # EN: Sep
+realmon.10=říj                                      # EN: Oct
+realmon.11=lis                                      # EN: Nov
+realmon.12=pro                                      # EN: Dec
+
+# ---- Fases lunares (Masser; estilo 18 Lunas Gemelas y AMOT Sky estilo 22) ------
+# true añade la fase al final de la línea de fecha.
+moon.phaseText=false
+moon.phase.01=Nov                                   # EN: New Moon
+moon.phase.02=Dorůstající srpek                     # EN: Waxing Crescent
+moon.phase.03=První čtvrť                           # EN: First Quarter
+moon.phase.04=Dorůstající měsíc                     # EN: Waxing Gibbous
+moon.phase.05=Úplněk                                # EN: Full Moon
+moon.phase.06=Coulající měsíc                       # EN: Waning Gibbous
+moon.phase.07=Poslední čtvrť                        # EN: Last Quarter
+moon.phase.08=Coulající srpek                       # EN: Waning Crescent
