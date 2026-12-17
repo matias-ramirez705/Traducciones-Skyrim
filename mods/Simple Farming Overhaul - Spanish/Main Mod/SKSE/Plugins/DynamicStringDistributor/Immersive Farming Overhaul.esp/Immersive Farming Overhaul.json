@@ -1,0 +1,524 @@
+[
+  {
+    "editor_id": "Water_Plant_Effect_Invisible",
+    "form_id": "06000003|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Invisible Effect That Applies Water Perk",
+    "string": "Efecto invisible que aplica la ventaja de Agua",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOH_Effect_Raining",
+    "form_id": "0600082F|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MGEF FULL",
+    "original": "Raining Effect",
+    "string": "Efecto de lluvia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOH_Spell_IsRaining",
+    "form_id": "06000830|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "SPEL FULL",
+    "original": "RainingCheck",
+    "string": "RainingCheck",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHPlanterSoil",
+    "form_id": "02008240|HearthFires.esm",
+    "index": 1,
+    "type": "ACTI FULL",
+    "original": "Fertile Soil",
+    "string": "Tierra fértil",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BookGarderning1",
+    "form_id": "06000006|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "BOOK FULL",
+    "original": "Guide to Farming",
+    "string": "Guía de cultivo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BookGarderning1",
+    "form_id": "06000006|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "BOOK DESC",
+    "original": "[pagebreak]\r\n<p align=\"center\">\r\n\r\n\r\nGuide To Farming\r\n\r\n\r\nby \r\n\r\n\r\nGunnhild Gratta\r\n\r\nApothecary of Dawnstar\r\n</p>\r\n[pagebreak]\r\n\r\n<p align=\"left\">I came to gardening the way most alchemists do... out of spite. A Khajiit caravan wanted forty septims for a handful of half rotten Blisterwort, and I told the trader I would sooner grow my own. He laughed at me... And he was right to. At least at the time.\r\n\r\nMy stubbornness led me to spend several years learning the ways of the farmer, and I write this book so you might avoid most of the mistakes I made along the way. It may also prove useful if I ever hit my head hard enough to forget everything I have learned.</p>\r\n\r\n[pagebreak]\r\n\r\n<p align=\"left\"><font size=\"28\">On the Seasons</font>\r\n\r\nThe first thing to understand is that a plant remembers the month it was put in the ground. And not every plant thrives on every season.\r\n\r\nThere are four seasons, though anyone who has wintered in the Pale will swear there are only two. Spring runs from First Seed through Second Seed. Summer takes in Midyear, Sun's Height and Last Seed. Autumn comes with Hearthfire, Frostfall and Sun's Dusk, and winter has the remaining months: Evening Star, Morning Star and Sun's Dawn.\r\n\r\nEvery growing thing has a season it favours. Sow it then and it takes eagerly. Sow it in the opposite season and it sulks, and many will not take at all. Spring stands opposite autumn and summer opposite winter. Mountain flowers are spring creatures. Mushrooms of the open wood belong to autumn. Wheat, lavender and the fire-coloured plants of Eastmarch want summer, and they hate the shorter days in Winter.\r\n\r\nSome plants care for no season at all. These are mostly the cave-dwellers, who have never seen the sun to begin with.\r\n\r\nSummer is also quicker. A cabbage that comes up in two days in Sun's Height can take four or five in Morning Star, and the slow growers take longer still in the cold.</p>\r\n\r\n[pagebreak]\r\n\r\n<p align=\"left\"><font size=\"28\">On Frost</font>\r\n\r\nWinter brings frost, and frost is a separate misery from the season itself. Although most plants hate the cold, not all of them do.\r\n\r\nSnowberries and Frost Mirriam are at their best in the snow, where they feel at home. Then there is a second, larger group that does not love the winter but bears it without complaint. Leeks, cabbages, carrots and garlic, for example. Among that group you also have mountain flowers, juniper, tundra cotton, thistle, canis root, the giant lichen of the Hjaalmarch marshes, and apple trees. The frost passes over these. They will not grow any better for the cold, but they will not die of it either.\r\n\r\nIf you must plant a tender thing in winter, do it indoors, where it can be spared the worst of the weather.</p>\r\n\r\n[pagebreak]\r\n\r\n<p align=\"left\"><font size=\"28\">On Water</font>\r\n\r\nA plant wants water, at least once in each growing. Watering daily will improve the chances the plant takes, but it's not strictly necessary. The common herbs will often come up without water, only poorer. Some plants however are quite thirsty, and will not come up at all without it. Deathbells, nirnroots, swamp fungal pods, cabbages and gourds were raised in wet ground, and they die when dry.\r\n\r\nRain is a farmer's friend. If the sky has opened at any point since you planted, your outdoor beds have had their drink and you may leave the watering bucket behind. Rain does not reach under a roof, however. I have lost more than a few indoor plants to thirst. More than I care to admit in writing.</p>\r\n\r\n[pagebreak]\r\n\r\n<p align=\"left\"><font size=\"28\">Under a Roof</font>\r\n\r\nIndoors there is no season and no frost, so nothing is helped by its good month or hurt by its bad one. A summer plant grown indoors will do well enough in winter, but will also not benefit as much from the sun of Last Seed.\r\n\r\nCave plants are another matter. White Cap, Imp Stool, Blisterwort, Bleeding Crown, Namira's Rot and the glowing mushrooms of the deep places all want darkness and a ceiling over them. In an open field they wither and pale and mostly die. In a cellar they flourish. If you collect for poisons, you want a cellar, not a garden.</p>\r\n\r\n[pagebreak]\r\n\r\n<p align=\"left\"><font size=\"28\">The Slow and Stubborn</font>\r\n\r\nTrees, vines and woody shrubs take their time. Apples, Jazbay grapes, juniper, snowberries and canis root will try your patience, and so will the giant lichen and Nirnroot. Plant these where you will not need the ground for a while.\r\n\r\nThen there is difficulty, which is another thing again. A cabbage wants very little from you. Nirnroot, Deathbell and Gleamblossom want a great deal, and even with care, a fair share of them simply refuse to take. The rarer a plant is in the wild, the harder it tends to be in the garden. I suspect this is why they are rare in the first place.</p>\r\n\r\n[pagebreak]\r\n\r\n<p align=\"left\"><font size=\"28\">After the Harvest</font>\r\n\r\nA healthy plant gives again once picked, but each growing cycle is a risk of it withering away. A well-watered plant in its own season seldom fails. A thirsty one left dry in the wrong month often does.\r\n\r\nA withered plant does nothing but occupy the fertile soil. Dig it out with the hoe and plant something else. Do not be sentimental about it.\r\n\r\nThat is the whole of it, more or less. Plant in the right season, water when needed, give cave mushrooms a roof, shelter tender plants from the winter, and have patience with the slow growers. The rest is luck.\r\n\r\nI still buy from the caravans now and then. \r\n\r\nBut never Blisterwort.</p>",
+    "string": "[pagebreak]\n<p align=\"center\">\n\n\nGuía de cultivo\n\n\npor\n\n\nGunnhild Gratta\n\nBoticaria de Lucero del Alba\n</p>\n[pagebreak]\n\n<p align=\"left\">Empecé a dedicarme a la jardinería como lo hacen la mayoría de los alquimistas... por despecho. Una caravana khajiita quería cobrarme cuarenta septims por un puñado de ampollas casi podridas, y le dije al mercader que prefería cultivarlas yo misma. Se rio de mí... Y tenía razón en hacerlo. Al menos en aquel entonces.\n\nMi terquedad me llevó a pasar varios años aprendiendo los métodos de los agricultores, y escribo este libro para que puedas evitar la mayoría de los errores que cometí por el camino. También podría resultar útil si algún día recibo un golpe tan fuerte en la cabeza que olvido todo lo que he aprendido.</p>\n\n[pagebreak]\n\n<p align=\"left\"><font size=\"28\">Sobre las estaciones</font>\n\nLo primero que debes entender es que una planta recuerda el mes en que fue sembrada. Y no todas las plantas prosperan en cualquier estación.\n\nHay cuatro estaciones, aunque cualquiera que haya pasado un invierno en la Empalizada jurará que solo existen dos. La primavera va desde Primera Semilla hasta Segunda Semilla. El verano comprende Medio Año, Altura del Sol y Última Semilla. El otoño llega con Fuego de Hogar, Caída de Escarcha y Ocaso del Sol, y el invierno abarca los meses restantes: Estrella Vespertina, Estrella Matutina y Amanecer del Sol.\n\nCada planta tiene una estación favorita. Si la siembras entonces, crecerá con entusiasmo. Si la siembras en la estación opuesta, crecerá de mala gana, y muchas ni siquiera echarán raíces. La primavera se opone al otoño y el verano al invierno. Las flores de montaña pertenecen a la primavera. Los hongos de los bosques abiertos pertenecen al otoño. El trigo, la lavanda y las plantas de tonos ardientes de Marca Oriental prefieren el verano y detestan los días más cortos del invierno.\n\nA algunas plantas no les importa la estación. Estas suelen ser las que crecen en cuevas, pues nunca han visto la luz del sol.\n\nEl verano también acelera el crecimiento. Un repollo que brota en dos días durante Altura del Sol puede tardar cuatro o cinco durante Estrella Matutina, y las plantas de crecimiento lento tardan todavía más con el frío.</p>\n\n[pagebreak]\n\n<p align=\"left\"><font size=\"28\">Sobre las heladas</font>\n\nEl invierno trae heladas, y estas son un sufrimiento aparte de la propia estación. Aunque a la mayoría de las plantas no les gusta el frío, no todas lo detestan.\n\nLas bayas de nieve y el mirriam helado están en su mejor momento bajo la nieve, donde se sienten como en casa. Luego hay un segundo grupo, más numeroso, que no ama el invierno, pero lo soporta sin quejarse. Por ejemplo, los puerros, los repollos, las zanahorias y el ajo. En ese grupo también se encuentran las flores de montaña, el enebro, el algodón de tundra, el cardo, la raíz de canis, el liquen gigante de los pantanos de Marca de Hjaal y los manzanos. Las heladas no afectan a estas plantas. El frío no hará que crezcan mejor, pero tampoco las matará.\n\nSi tienes que plantar algo delicado en invierno, hazlo en interiores, donde estará protegido de las peores inclemencias del tiempo.</p>\n\n[pagebreak]\n\n<p align=\"left\"><font size=\"28\">Sobre el agua</font>\n\nUna planta necesita agua, al menos una vez durante cada ciclo de crecimiento. Regarla a diario aumentará las probabilidades de que eche raíces, pero no es estrictamente necesario. Las hierbas comunes suelen brotar sin agua, aunque crecen con menor calidad. Sin embargo, algunas plantas son bastante sedientas y no brotarán en absoluto sin ella. Las campanillas de la muerte, las raíces de nirn, las vainas de hongos de pantano, los repollos y las calabazas crecen en terrenos húmedos y mueren cuando se secan.\n\nLa lluvia es amiga del agricultor. Si ha llovido en algún momento desde que plantaste, tus cultivos al aire libre ya han recibido su riego y puedes dejar la regadera a un lado. Sin embargo, la lluvia no llega bajo los techos. He perdido más de una planta de interior por falta de agua. Más de las que me gustaría admitir por escrito.</p>\n\n[pagebreak]\n\n<p align=\"left\"><font size=\"28\">Bajo techo</font>\n\nEn interiores no hay estaciones ni heladas, así que ninguna planta se beneficia de su mes favorito ni sufre durante el menos favorable. Una planta de verano cultivada en interiores crecerá bastante bien durante el invierno, pero tampoco aprovechará tanto el sol de Última Semilla.\n\nLas plantas de las cuevas son otro asunto. Los gorros blancos, los taburetes de diablillo, las ampollas, las coronas sangrientas, la podredumbre de Namira y los hongos luminosos de las profundidades necesitan oscuridad y un techo que los cubra. En un campo abierto se marchitan, palidecen y, en su mayoría, mueren. En un sótano prosperan. Si recolectas ingredientes para venenos, necesitas un sótano, no un jardín.</p>\n\n[pagebreak]\n\n<p align=\"left\"><font size=\"28\">Las plantas lentas y difíciles</font>\n\nLos árboles, las enredaderas y los arbustos leñosos se toman su tiempo. Los manzanos, las uvas jazbay, el enebro, las bayas de nieve y la raíz de canis pondrán a prueba tu paciencia, al igual que el liquen gigante y la raíz de nirn. Plántalos donde no necesites utilizar el terreno durante un tiempo.\n\nLuego está la dificultad, que es otro asunto. Un repollo apenas exige nada de ti. La raíz de nirn, la campanilla de la muerte y la flor de brillo exigen mucho, y aun con todos los cuidados, una buena parte de ellas simplemente se niega a echar raíces. Cuanto más rara es una planta en estado silvestre, más difícil suele ser cultivarla en un jardín. Sospecho que esa es precisamente la razón por la que son tan raras.</p>\n\n[pagebreak]\n\n<p align=\"left\"><font size=\"28\">Después de la cosecha</font>\n\nUna planta sana vuelve a producir después de ser recolectada, pero cada ciclo de crecimiento conlleva el riesgo de que se marchite. Una planta bien regada y cultivada en su estación rara vez falla. Una sedienta que se deja secar durante el mes equivocado suele morir.\n\nUna planta marchita no hace más que ocupar tierra fértil. Desentiérrala con la azada y planta otra cosa. No te encariñes con ella.\n\nEso es todo, más o menos. Planta en la estación adecuada, riega cuando sea necesario, proporciona un techo a los hongos de las cuevas, protege las plantas delicadas del invierno y ten paciencia con las de crecimiento lento. El resto es cuestión de suerte.\n\nTodavía compro de vez en cuando a las caravanas.\n\nPero nunca más ampollas.</p>",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientJarrinRoot",
+    "form_id": "06000801|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Jarrin Root (2)",
+    "string": "Raíz de jarrin (2)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientMountainFlowerYellow",
+    "form_id": "06000803|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Yellow Mountain Flower (3)",
+    "string": "Flor amarilla de montaña (3)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientGleamBlossom",
+    "form_id": "06000805|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Gleam Blossom (3)",
+    "string": "Flor de brillo (3)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientElvesEar",
+    "form_id": "06000806|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Elves Ear (3)",
+    "string": "Oreja de elfo (3)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientFrostMirriam",
+    "form_id": "06000808|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Frost Mirriam (3)",
+    "string": "Mirriam de escarcha (3)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFoodTomato",
+    "form_id": "0600080C|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Tomato (3)",
+    "string": "Tomate (3)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientGarlic",
+    "form_id": "0600080E|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Garlic (4)",
+    "string": "Ajo (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFoodGreenApple",
+    "form_id": "0600080F|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Green Apple (4)",
+    "string": "Manzana verde (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFoodRedApple",
+    "form_id": "06000812|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Red Apple (4)",
+    "string": "Manzana roja (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientTramaRoot",
+    "form_id": "06000814|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Trama Root (4)",
+    "string": "Raíz de trama (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFoodAshYam",
+    "form_id": "06000815|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Ash Yam (4)",
+    "string": "Boniato de ceniza (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientScathecraw",
+    "form_id": "06000818|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Scathecraw (4)",
+    "string": "Rascabuches (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientSpikyGrassAsh",
+    "form_id": "0600081A|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Ashen Grass Pod (3)",
+    "string": "Semilla de hierba cenicienta (3)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientCreepClusterAsh",
+    "form_id": "0600081C|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Ash Creep Cluster (5)",
+    "string": "Raíz trepadora cenicienta (5)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientMoonSugar",
+    "form_id": "0600081F|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Moon Sugar (4)",
+    "string": "Azúcar lunar (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientPoison",
+    "form_id": "06000821|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Poison (4)",
+    "string": "Veneno (4)",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientNirnroot",
+    "form_id": "06000D63|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Nirnroot",
+    "string": "Raíz de nirn",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngredientNirnrootRed",
+    "form_id": "06000D65|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MISC FULL",
+    "original": "Crimson Nirnroot",
+    "string": "Raíz de nirn carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdNirnroot01",
+    "form_id": "020110C8|HearthFires.esm",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Nirnroot",
+    "string": "Raíz de nirn",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdJarrinRoot01",
+    "form_id": "06000800|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Jarrin Root",
+    "string": "Raíz de jarrin",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdMtFlYellow01",
+    "form_id": "06000802|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Yellow Mountain Flower",
+    "string": "Flor amarilla de montaña",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdGleamblossom01",
+    "form_id": "06000804|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Gleam Blossom",
+    "string": "Brote resplandeciente",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdElvesEar01",
+    "form_id": "06000807|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Elves Ear",
+    "string": "Oreja de elfo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdFrostMirriam01",
+    "form_id": "06000809|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Frost Mirriam",
+    "string": "Mirriam de escarcha",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdGarlic01",
+    "form_id": "0600080A|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Garlic",
+    "string": "Ajo",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdTomato01",
+    "form_id": "0600080B|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Tomato",
+    "string": "Tomate",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFloraGreenApple01",
+    "form_id": "06000810|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Green Apple",
+    "string": "Manzana verde",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFloraRedApple01",
+    "form_id": "06000811|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Red Apple",
+    "string": "Manzana roja",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdTramaRoot",
+    "form_id": "06000813|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Trama Root",
+    "string": "Raíz de trama",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseFloraAshYam",
+    "form_id": "06000816|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Ash Yam",
+    "string": "Boniato de ceniza",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdScathecraw",
+    "form_id": "06000817|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Scathecraw",
+    "string": "Rascabuches",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdSpikyGrassAsh01",
+    "form_id": "06000819|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Ashen Grass Pod",
+    "string": "Semilla de hierba cenicienta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdCreepClusterAsh01",
+    "form_id": "0600081B|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Ash Creep Cluster",
+    "string": "Raíz trepadora cenicienta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseNestChicken",
+    "form_id": "0600081D|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Chicken's Nest",
+    "string": "Nido de polluelos",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdMoonSugar",
+    "form_id": "0600081E|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Moon Sugar",
+    "string": "Azúcar lunar",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdPoison",
+    "form_id": "06000820|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Poison Bloom",
+    "string": "Flor venenosa",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHHouseIngrdNirnrootRed01",
+    "form_id": "06000D62|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "TREE FULL",
+    "original": "Crimson Nirnroot",
+    "string": "Raíz de nirn carmesí",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BYOHPlanterNPC",
+    "form_id": "02008248|HearthFires.esm",
+    "index": 1,
+    "type": "NPC_ FULL",
+    "original": "Planter",
+    "string": "Maceta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "MerryfairFarm",
+    "form_id": "000161F3|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Merryfair Farm",
+    "string": "Granja Alegría",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "BattleBornFarm",
+    "form_id": "00016207|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Battle-Born Farm",
+    "string": "Granja de Batallador",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "LoreiusFarmhouse",
+    "form_id": "000161F4|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Loreius Farm",
+    "string": "Granja de Loreio",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "KatlasFarm",
+    "form_id": "000161F7|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Katla's Farm",
+    "string": "Granja de Katla",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "DLC2RRIenthFarm",
+    "form_id": "03018277|Dragonborn.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Ienth Farm",
+    "string": "Granja de los Lenth",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PelagiaFarm",
+    "form_id": "000161EE|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Pelagia Farm",
+    "string": "Granja de Pelagia",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "IvarsteadFellstarFarm",
+    "form_id": "00013A48|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Fellstar Farm",
+    "string": "Granja Estrella Caída",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "ChillfurrowFarm",
+    "form_id": "00016204|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Chillfurrow Farm",
+    "string": "Granja de Escalofrío",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "HollyfrostFarm",
+    "form_id": "000161FB|Skyrim.esm",
+    "index": 1,
+    "type": "CELL FULL",
+    "original": "Hollyfrost Farm",
+    "string": "Granja de Acebo Helado",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Water_Plant_Perk",
+    "form_id": "06000002|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "PERK FULL",
+    "original": "Water Plant Perk",
+    "string": "Ventaja de planta acuática",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "Water_Plant_Perk",
+    "form_id": "06000002|Immersive Farming Overhaul.esp",
+    "index": 0,
+    "type": "PERK EPFD",
+    "original": "Water Plant",
+    "string": "Planta acuática",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PlanterClearWitheredMESSAGE",
+    "form_id": "06000001|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MESG DESC",
+    "original": "The plant has withered. What would you like to do?",
+    "string": "La planta se ha marchitado. ¿Qué te gustaría hacer?",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PlanterClearWitheredMESSAGE",
+    "form_id": "06000001|Immersive Farming Overhaul.esp",
+    "index": 0,
+    "type": "MESG ITXT",
+    "original": "Clear Planter",
+    "string": "Vaciar maceta",
+    "status": "TranslationComplete"
+  },
+  {
+    "editor_id": "PlanterClearWitheredMESSAGE",
+    "form_id": "06000001|Immersive Farming Overhaul.esp",
+    "index": 1,
+    "type": "MESG ITXT",
+    "original": "Do Nothing",
+    "string": "No hacer nada",
+    "status": "TranslationComplete"
+  }
+]
